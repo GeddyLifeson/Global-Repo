@@ -21,12 +21,12 @@
 {"id": "world-of-warcraft|296579", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Structural_Dynamics_of_Flow", "t": "Structural Dynamics of Flow"}
 {"id": "world-of-warcraft|296580", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Striped_Bruffalon", "t": "Striped Bruffalon"}
 {"id": "world-of-warcraft|296581", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stromgarde_Officer", "t": "Stromgarde Officer"}
-{"id": "world-of-warcraft|296582", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stronger-hold_Gauntlets", "t": "Stronger-hold Gauntlets"}
+{"id": "world-of-warcraft|296582", "u": "https://warcraft.wiki.gg/wiki/Stronger-hold_Gauntlets", "t": "Stronger-hold Gauntlets", "b": 2, "k": "armor", "n": "Stronger-hold Gauntlets", "m": 1, "q": "discovery Stronger-hold Gauntlets are crafted with Blacksmithing (300); taught by Plans: Stronger-hold Gauntlets.", "c": "m", "p": [], "s": "discovery Stronger-hold Gauntlets are crafted with Blacksmithing (300); taught by Plans: Stronger-hold Gauntlets."}
 {"id": "world-of-warcraft|296583", "b": 0, "u": "https://warcraft.wiki.gg/wiki/String_of_Fungal_Fruits", "t": "String of Fungal Fruits"}
 {"id": "world-of-warcraft|296584", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strongbox", "t": "Strongbox"}
 {"id": "world-of-warcraft|296585", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
 {"id": "world-of-warcraft|296586", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
-{"id": "world-of-warcraft|296588", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stromgarde_Tabard", "t": "Stromgarde Tabard"}
+{"id": "world-of-warcraft|296588", "u": "https://warcraft.wiki.gg/wiki/Stromgarde_Tabard", "t": "Stromgarde Tabard", "b": 2, "k": "armor", "n": "Stromgarde Tabard", "m": 1, "q": "Stromgarde Tabard is the Alliance quest reward for Rise of the Red Dawn (quest), the climax of the Rise of the Red Dawn storyline.", "c": "m", "p": [], "s": "Stromgarde Tabard is the Alliance quest reward for Rise of the Red Dawn (quest), the climax of the Rise of the Red Dawn storyline."}
 {"id": "world-of-warcraft|296589", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
 {"id": "world-of-warcraft|296590", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
 {"id": "world-of-warcraft|296591", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
@@ -229,7 +229,7 @@
 {"id": "world-of-warcraft|296797", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
 {"id": "world-of-warcraft|296798", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
 {"id": "world-of-warcraft|296799", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
-{"id": "world-of-warcraft|296800", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strongblood%27s_Ceremonial_Cleaver", "t": "Strongblood's Ceremonial Cleaver"}
+{"id": "world-of-warcraft|296800", "u": "https://warcraft.wiki.gg/wiki/Strongblood%27s_Ceremonial_Cleaver", "t": "Strongblood's Ceremonial Cleaver", "b": 2, "k": "weapon", "n": "Strongblood's Ceremonial Cleaver", "m": 1, "q": "Strongblood's Ceremonial Cleaver drops from Nek'zali the Soulcoiler in the Venomous Abyss.", "c": "m", "p": [], "s": "Strongblood's Ceremonial Cleaver drops from Nek'zali the Soulcoiler in the Venomous Abyss."}
 {"id": "world-of-warcraft|296804", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
 {"id": "world-of-warcraft|296805", "b": 0, "u": "", "t": "", "z": "no source page: wiki API table struct, page absent"}
 {"id": "world-of-warcraft|296806", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strong_Sniffin%27_Incense", "t": "Strong Sniffin' Incense"}

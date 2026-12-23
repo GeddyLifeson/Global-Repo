@@ -52,7 +52,7 @@
 {"id": "world-of-warcraft|269209", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Glowmite", "t": "Glowmite"}
 {"id": "world-of-warcraft|269214", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Glyph_of_Shifting_Power", "t": "Glyph of Shifting Power"}
 {"id": "world-of-warcraft|269232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mark_of_the_Sentinel", "t": "Mark of the Sentinel"}
-{"id": "world-of-warcraft|269235", "u": "https://warcraft.wiki.gg/wiki/Gnomelia_Gearheart", "t": "Gnomelia Gearheart", "b": 1, "n": "Gnomelia Gearheart", "p": [{"id": "flight", "m": 1, "q": "This pet has the ability to fly alongside players", "c": "h"}], "x": ["arm cannon blast", "deflection", "build turret", "crush", "launch rocket", "dive bomb"], "f": [], "z": "", "st": "game", "s": "war Gnomelia Gearheart is a gnome companion given to players who complete the tutorial and defeat Hogger in Warcraft Rumble.", "fq": ""}
+{"id": "world-of-warcraft|269235", "u": "https://warcraft.wiki.gg/wiki/Gnomelia_Gearheart", "t": "Gnomelia Gearheart", "b": 1, "n": "Gnomelia Gearheart", "p": [], "x": ["arm cannon blast", "deflection", "build turret", "crush", "launch rocket", "dive bomb"], "f": [], "z": "", "st": "game", "s": "war Gnomelia Gearheart is a gnome companion given to players who complete the tutorial and defeat Hogger in Warcraft Rumble.", "fq": ""}
 {"id": "world-of-warcraft|269241", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Glyph_of_the_Spectral_Lupine", "t": "Glyph of the Spectral Lupine"}
 {"id": "world-of-warcraft|269264", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gnoll_Battle_Plan", "t": "Gnoll Battle Plan"}
 {"id": "world-of-warcraft|269267", "u": "https://warcraft.wiki.gg/wiki/Glyphataur", "t": "Glyphataur", "b": 1, "n": "Glyphataur", "p": [], "x": [], "f": [], "z": "none stated: tauren city NPC, no ability stated", "st": "game", "s": "The Glyphataur is a tauren located in Stormwind City and Orgrimmar.", "fq": ""}
@@ -181,7 +181,7 @@
 {"id": "world-of-warcraft|271034", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Harvester%27s_Edict", "t": "Harvester's Edict"}
 {"id": "world-of-warcraft|271035", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Harvester%27s_Interdiction", "t": "Harvester's Interdiction"}
 {"id": "world-of-warcraft|271038", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Harmonious_Horticulture", "t": "Harmonious Horticulture"}
-{"id": "world-of-warcraft|271052", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Harvesting_Hatchet", "t": "Harvesting Hatchet"}
+{"id": "world-of-warcraft|271052", "u": "https://warcraft.wiki.gg/wiki/Harvesting_Hatchet", "t": "Harvesting Hatchet", "b": 2, "k": "weapon", "n": "Harvesting Hatchet", "m": 1, "q": "The Harvesting Hatchet is sold by Lestia Goldenstrike and Xiz'ro after completing Lumber For You and learning the Lumberjack (passive) passive.", "c": "m", "p": [], "s": "The Harvesting Hatchet is sold by Lestia Goldenstrike and Xiz'ro after completing Lumber For You and learning the Lumberjack (passive) passive."}
 {"id": "world-of-warcraft|271059", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hatching_Mirehunter_Egg", "t": "Hatching Mirehunter Egg"}
 {"id": "world-of-warcraft|271068", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Harrower", "t": "Harrower"}
 {"id": "world-of-warcraft|271076", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hate_Mail", "t": "Hate Mail"}

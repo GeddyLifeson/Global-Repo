@@ -132,7 +132,7 @@
 {"id": "xenoblade|10310", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Language_Teacher", "t": "Language Teacher"}
 {"id": "xenoblade|10315", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Leftherian_Archipelago_Quests", "t": "Leftherian Archipelago Quests"}
 {"id": "xenoblade|10318", "u": "https://xenoblade.fandom.com/wiki/Khulkhan", "t": "Khulkhan", "b": 1, "n": "Khulkhan", "p": [], "x": [], "f": [], "z": "none stated: delivery NPC, no ability stated", "st": "game", "s": "Khulkhan is an NPC in .", "fq": ""}
-{"id": "xenoblade|10321", "u": "https://xenoblade.fandom.com/wiki/Laplas_Driver", "t": "Laplas Driver", "b": 1, "n": "Laplas Driver", "p": [], "x": ["auto-attack", "muscle spark", "power rays", "blaster"], "f": [], "z": "", "st": "game", "s": "The Laplas Driver (Japanese: , Rapurasu Doraibā) is a quest-exclusive enemy in .", "fq": ""}
+{"id": "xenoblade|10321", "u": "https://xenoblade.fandom.com/wiki/Laplas_Driver", "t": "Laplas Driver", "b": 1, "n": "Laplas Driver", "p": [], "x": ["auto-attack", "muscle spark", "power rays"], "f": [], "z": "", "st": "game", "s": "The Laplas Driver (Japanese: , Rapurasu Doraibā) is a quest-exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|10326", "b": 0, "u": "https://xenoblade.fandom.com/wiki/King_of_the_Spring", "t": "King of the Spring"}
 {"id": "xenoblade|10329", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kingdom_Destroyer", "t": "Kingdom Destroyer"}
 {"id": "xenoblade|10344", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lasaria_Region", "t": "Lasaria Region"}
@@ -181,11 +181,11 @@
 {"id": "xenoblade|10968", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lovely_Pom_Pom", "t": "Lovely Pom Pom"}
 {"id": "xenoblade|10971", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lutetia_Petramand", "t": "Lutetia Petramand"}
 {"id": "xenoblade|10972", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lutetium_Petramand", "t": "Lutetium Petramand"}
-{"id": "xenoblade|10973", "b": 2, "k": "vehicle", "n": "Luxaar's Xern", "m": 3, "q": "It is the Xern aircraft of Luxaar", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Luxaar%27s_Xern", "s": "Luxaar's Xern (Japanese: , Rukuzāru Sen'yō Zerun) is a Tyrant in and .", "t": "Luxaar's Xern"}
+{"id": "xenoblade|10973", "b": 2, "k": "vehicle", "n": "Luxaar's Xern", "m": 1, "q": "It is the Xern aircraft of Luxaar", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Luxaar%27s_Xern", "s": "Luxaar's Xern (Japanese: , Rukuzāru Sen'yō Zerun) is a Tyrant in and .", "t": "Luxaar's Xern"}
 {"id": "xenoblade|10976", "u": "https://xenoblade.fandom.com/wiki/Lugalbanda%2C_the_Wanderer-King", "t": "Lugalbanda, the Wanderer-King", "b": 1, "n": "Lugalbanda, the Wanderer-King", "p": [{"id": "energy_beam", "m": 1, "q": "Terrible Eye Beam Ranged 3 Frontal Arc", "c": "m"}], "x": ["lifesteal", "summoning", "fire breath", "acid bomb", "energy drain"], "f": [], "z": "", "st": "game", "s": "Lugalbanda, the Wanderer-King (Japanese: , Hōrō-ō Rugarubanda) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10981", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lofty_Aetrygon", "t": "Lofty Aetrygon"}
-{"id": "xenoblade|11024", "b": 2, "k": "weapon", "n": "M-Laser", "m": 2, "q": "M-Lasers are back weapons for Skells in Xenoblade Chronicles X", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-Laser", "s": "M-Lasers are back weapons for Skells in Xenoblade Chronicles X.", "t": "M-Laser"}
-{"id": "xenoblade|11025", "b": 2, "k": "weapon", "n": "M-Missile", "m": 2, "q": "M-Missiles are shoulder weapons for Skells", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-Missile_%28GA%29", "s": "M-Missiles are shoulder weapons for Skells in .", "t": "M-Missile (GA)"}
+{"id": "xenoblade|11024", "b": 2, "k": "weapon", "n": "M-Laser", "m": 1, "q": "M-Lasers are back weapons for Skells in Xenoblade Chronicles X", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-Laser", "s": "M-Lasers are back weapons for Skells in Xenoblade Chronicles X.", "t": "M-Laser"}
+{"id": "xenoblade|11025", "b": 2, "k": "weapon", "n": "M-Missile", "m": 1, "q": "M-Missiles are shoulder weapons for Skells", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-Missile_%28GA%29", "s": "M-Missiles are shoulder weapons for Skells in .", "t": "M-Missile (GA)"}
 {"id": "xenoblade|11091", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Krast", "t": "Lindwurm Krast"}
 {"id": "xenoblade|11092", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lindwurm", "t": "Lindwurm"}
 {"id": "xenoblade|11093", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Slider", "t": "Lindwurm Slider"}
@@ -241,7 +241,7 @@
 {"id": "xenoblade|11649", "u": "https://xenoblade.fandom.com/wiki/Emillian", "t": "Emillian", "b": 1, "n": "Emillian", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Emillian is an NPC in .", "fq": ""}
 {"id": "xenoblade|11650", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Main_Theme", "t": "Main Theme"}
 {"id": "xenoblade|11654", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M31", "t": "Mechon M31"}
-{"id": "xenoblade|11655", "b": 2, "k": "vehicle", "n": "Mechon Carrier", "m": 3, "q": "Mechon Carriers are flying Vehicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Mechon_Carrier", "s": "Mechon Carriers are flying Vehicles in .", "t": "Mechon Carrier"}
+{"id": "xenoblade|11655", "b": 2, "k": "vehicle", "n": "Mechon Carrier", "m": 1, "q": "Mechon Carriers are flying Vehicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Mechon_Carrier", "s": "Mechon Carriers are flying Vehicles in .", "t": "Mechon Carrier"}
 {"id": "xenoblade|11659", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M64X", "t": "Mechon M64X"}
 {"id": "xenoblade|11685", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechonis_Field_Quests", "t": "Mechonis Field Quests"}
 {"id": "xenoblade|11701", "u": "https://xenoblade.fandom.com/wiki/Masterful_Gigapur", "t": "Masterful Gigapur", "b": 1, "n": "Masterful Gigapur", "p": [{"id": "freeze_breath", "m": 1, "q": "Freeze Breath Ether 2.3 – 2.5 Frontal Arc Chill", "c": "l"}], "x": ["meteor magic", "darkness magic", "ice magic"], "f": [], "z": "", "st": "game", "s": "Masterful Gigapur (Japanese: , Shiden no Gigasuparu) is a Unique Monster in .", "fq": ""}

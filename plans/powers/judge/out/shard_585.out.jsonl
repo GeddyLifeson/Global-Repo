@@ -13,7 +13,7 @@
 {"id": "world-of-warcraft|205315", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Vitriol", "t": "Tainted Vitriol"}
 {"id": "world-of-warcraft|205316", "u": "https://wowpedia.fandom.com/wiki/Taldan", "t": "Taldan", "b": 1, "n": "Taldan", "p": [], "x": [], "f": [], "z": "none stated: deceased drink vendor, no ability stated", "st": "game", "s": "__NOTOC__ Taldan was a night elf drink vendor located in Auberdine in Darkshore.", "fq": ""}
 {"id": "world-of-warcraft|205317", "u": "https://wowpedia.fandom.com/wiki/Takar_the_Seer", "t": "Takar the Seer", "b": 1, "n": "Takar the Seer", "p": [], "x": [], "f": [], "z": "none stated: human camp figure, no ability stated", "st": "game", "s": "Takar the Seer is a human located at Forward Command in the Southern Barrens.", "fq": ""}
-{"id": "world-of-warcraft|205318", "u": "https://wowpedia.fandom.com/wiki/Takk_the_Leaper", "t": "Takk the Leaper", "b": 1, "n": "Takk the Leaper", "p": [{"id": "super_speed", "m": 1, "q": "once popular for its supersonic chase speed", "c": "m"}], "x": ["leaping rush"], "f": [], "z": "", "st": "game", "s": "Takk the Leaper is a named elite rare mob raptor found roaming the ridge southeast of the Sludge Fen in the Barrens.", "fq": ""}
+{"id": "world-of-warcraft|205318", "u": "https://wowpedia.fandom.com/wiki/Takk_the_Leaper", "t": "Takk the Leaper", "b": 1, "n": "Takk the Leaper", "p": [], "x": ["leaping rush"], "f": [], "z": "", "st": "game", "s": "Takk the Leaper is a named elite rare mob raptor found roaming the ridge southeast of the Sludge Fen in the Barrens.", "fq": ""}
 {"id": "world-of-warcraft|205319", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talasite", "t": "Talasite"}
 {"id": "world-of-warcraft|205320", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talbuk", "t": "Talbuk"}
 {"id": "world-of-warcraft|205321", "u": "https://wowpedia.fandom.com/wiki/Talendria", "t": "Talendria", "b": 1, "n": "Talendria", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Talendria is a night elf quest giver located at Nijel's Point in Desolace.", "fq": ""}
@@ -112,8 +112,8 @@
 {"id": "world-of-warcraft|205564", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tales_of_de_Loa%3A_Rezan", "t": "Tales of de Loa: Rezan"}
 {"id": "world-of-warcraft|205565", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tales_of_de_Loa%3A_Shadra", "t": "Tales of de Loa: Shadra"}
 {"id": "world-of-warcraft|205566", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tales_of_de_Loa%3A_Torga", "t": "Tales of de Loa: Torga"}
-{"id": "world-of-warcraft|205568", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talador_Sentinel_Gauntlets", "t": "Talador Sentinel Gauntlets"}
-{"id": "world-of-warcraft|205569", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Blood_Vambraces", "t": "Tainted Blood Vambraces"}
+{"id": "world-of-warcraft|205568", "u": "https://wowpedia.fandom.com/wiki/Talador_Sentinel_Gauntlets", "t": "Talador Sentinel Gauntlets", "b": 2, "k": "armor", "n": "Talador Sentinel Gauntlets", "m": 1, "q": "The Talador Sentinel Gauntlets is a quest reward from Aruumel's Rest.", "c": "m", "p": [], "s": "The Talador Sentinel Gauntlets is a quest reward from Aruumel's Rest."}
+{"id": "world-of-warcraft|205569", "u": "https://wowpedia.fandom.com/wiki/Tainted_Blood_Vambraces", "t": "Tainted Blood Vambraces", "b": 2, "k": "armor", "n": "Tainted Blood Vambraces", "m": 1, "q": "Tainted Blood Vambraces drop from Blood Priest Xak'lar in Nazmir.", "c": "m", "p": [], "s": "Tainted Blood Vambraces drop from Blood Priest Xak'lar in Nazmir."}
 {"id": "world-of-warcraft|205572", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Lightwing", "t": "Tainted Lightwing"}
 {"id": "world-of-warcraft|205575", "u": "https://wowpedia.fandom.com/wiki/Takata", "t": "Takata", "b": 1, "n": "Takata Steelblade", "p": [], "x": [], "f": [], "z": "none stated: tortollan vendor, no ability stated", "st": "game", "s": "Takata Steelblade Takata is a tortollan located at Scaletrader Post in Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|205578", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talanji%27s_Mojo", "t": "Talanji's Mojo"}
@@ -135,7 +135,7 @@
 {"id": "world-of-warcraft|205617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Taking_The_Seat", "t": "Taking The Seat"}
 {"id": "world-of-warcraft|205619", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Centurion_Component", "t": "Tainted Centurion Component"}
 {"id": "world-of-warcraft|205625", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Void-Touched_Core", "t": "Tainted Void-Touched Core"}
-{"id": "world-of-warcraft|205626", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Taldaram%27s_Supple_Slippers", "t": "Taldaram's Supple Slippers"}
+{"id": "world-of-warcraft|205626", "u": "https://wowpedia.fandom.com/wiki/Taldaram%27s_Supple_Slippers", "t": "Taldaram's Supple Slippers", "b": 2, "k": "armor", "n": "Taldaram's Supple Slippers", "m": 1, "q": "Taldaram's Supple Slippers drop from Prince Taldaram at the Fleshwerks in Icecrown during Death Rising.", "c": "m", "p": [], "s": "Taldaram's Supple Slippers drop from Prince Taldaram at the Fleshwerks in Icecrown during Death Rising."}
 {"id": "world-of-warcraft|205627", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Anima_Mass", "t": "Tainted Anima Mass"}
 {"id": "world-of-warcraft|205628", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tal%27gurub_Loa_Priest", "t": "Tal'gurub Loa Priest"}
 {"id": "world-of-warcraft|205629", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Take_the_Bite_Out_of_%27Em", "t": "Take the Bite Out of 'Em"}
@@ -156,7 +156,7 @@
 {"id": "world-of-warcraft|205652", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tal%27gurub_Villager", "t": "Tal'gurub Villager"}
 {"id": "world-of-warcraft|205653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tal%27gurub_Headhunter", "t": "Tal'gurub Headhunter"}
 {"id": "world-of-warcraft|205654", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Walker", "t": "Tainted Walker"}
-{"id": "world-of-warcraft|205655", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tainted_Corruptor%27s_Vambraces", "t": "Tainted Corruptor's Vambraces"}
+{"id": "world-of-warcraft|205655", "u": "https://wowpedia.fandom.com/wiki/Tainted_Corruptor%27s_Vambraces", "t": "Tainted Corruptor's Vambraces", "b": 2, "k": "armor", "n": "Tainted Corruptor's Vambraces", "m": 1, "q": "The Tainted Corruptor's Vambraces drop from Occularus in Val and Inquisitor Meto in Naigtal.", "c": "m", "p": [], "s": "The Tainted Corruptor's Vambraces drop from Occularus in Val and Inquisitor Meto in Naigtal."}
 {"id": "world-of-warcraft|205657", "u": "https://wowpedia.fandom.com/wiki/Talendara", "t": "Talendara", "b": 1, "n": "Talendara", "p": [], "x": [], "f": [], "z": "none stated: blue dragonspawn; no ability stated", "st": "game", "s": "Talendara is a blue dragonspawn located at the Artisan's Market in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|205658", "u": "https://wowpedia.fandom.com/wiki/Tal%27jin", "t": "Tal'jin", "b": 1, "n": "Tal'jin", "p": [], "x": [], "f": [], "z": "none stated: jungle troll innkeeper; no ability stated", "st": "game", "s": "__NOTOC__ Tal'jin is a jungle troll innkeeper located at Theron's Watch in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|205660", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Taking_From_Nature", "t": "Taking From Nature"}
@@ -182,7 +182,7 @@
 {"id": "world-of-warcraft|205706", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talisman_of_Nightbane", "t": "Talisman of Nightbane"}
 {"id": "world-of-warcraft|205709", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tallstalk_Mushroom", "t": "Tallstalk Mushroom"}
 {"id": "world-of-warcraft|205712", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talisman_of_the_Naga_Lord", "t": "Talisman of the Naga Lord"}
-{"id": "world-of-warcraft|205713", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talvash%27s_Enhancing_Necklace", "t": "Talvash's Enhancing Necklace"}
+{"id": "world-of-warcraft|205713", "u": "https://wowpedia.fandom.com/wiki/Talvash%27s_Enhancing_Necklace", "t": "Talvash's Enhancing Necklace", "b": 2, "k": "armor", "n": "Talvash's Enhancing Necklace", "m": 1, "q": "Talvash's Enhancing Necklace is a quest reward from Restoring the Necklace (2).", "c": "m", "p": [], "s": "Talvash's Enhancing Necklace is a quest reward from Restoring the Necklace (2)."}
 {"id": "world-of-warcraft|205714", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talvash%27s_Gold_Ring", "t": "Talvash's Gold Ring"}
 {"id": "world-of-warcraft|205716", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talisman_of_the_Breaker", "t": "Talisman of the Breaker"}
 {"id": "world-of-warcraft|205718", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talisman_of_the_Sun_King", "t": "Talisman of the Sun King"}
@@ -195,7 +195,7 @@
 {"id": "world-of-warcraft|205742", "u": "https://wowpedia.fandom.com/wiki/Talonpriest_Skizzik", "t": "Talonpriest Skizzik", "b": 1, "n": "Talonpriest Skizzik", "p": [], "x": ["shadow magic", "mind flay", "psychic scream", "shadow nova"], "f": [], "z": "", "st": "game", "s": "Skizzik __NOTOC__ Talonpriest Skizzik can be found in Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|205743", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Taming_the_Beast_quest_chain_%28night_elf%29", "t": "Taming the Beast quest chain (night elf)"}
 {"id": "world-of-warcraft|205747", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talisman_of_Corruption", "t": "Talisman of Corruption"}
-{"id": "world-of-warcraft|205752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talonguard_Greaves", "t": "Talonguard Greaves"}
+{"id": "world-of-warcraft|205752", "u": "https://wowpedia.fandom.com/wiki/Talonguard_Greaves", "t": "Talonguard Greaves", "b": 2, "k": "armor", "n": "Talonguard Greaves", "m": 1, "q": "Talonguard Greaves are a world drop from almost any mob in Outland.", "c": "m", "p": [], "s": "Talonguard Greaves are a world drop from almost any mob in Outland."}
 {"id": "world-of-warcraft|205761", "u": "https://wowpedia.fandom.com/wiki/Talonpriest_Zellek", "t": "Talonpriest Zellek", "b": 1, "n": "Talonpriest Zellek", "p": [], "x": ["drain life", "head smash"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Talonpriest Zellek can be found at Skettis in Terokkar Forest in the west part of the Blackwind Lake at the highest top of the treehouse village.", "fq": ""}
 {"id": "world-of-warcraft|205763", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talisman_of_the_Wild", "t": "Talisman of the Wild"}
 {"id": "world-of-warcraft|205764", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talvash%27s_Scrying_Bowl", "t": "Talvash's Scrying Bowl"}
@@ -244,7 +244,7 @@
 {"id": "world-of-warcraft|205861", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talonpriest_Mask", "t": "Talonpriest Mask"}
 {"id": "world-of-warcraft|205862", "u": "https://wowpedia.fandom.com/wiki/Tall_Buck", "t": "Tall Buck", "b": 1, "n": "Tall Buck", "p": [], "x": [], "f": [], "z": "none stated: talbuk stallion, no ability stated", "st": "game", "s": "Tall Buck is a large talbuk stallion who dwells in a small swamp at the Lonely Falls in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|205863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talisman_of_the_Fomor", "t": "Talisman of the Fomor"}
-{"id": "world-of-warcraft|205864", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talon_Guard_Staff", "t": "Talon Guard Staff"}
+{"id": "world-of-warcraft|205864", "u": "https://wowpedia.fandom.com/wiki/Talon_Guard_Staff", "t": "Talon Guard Staff", "b": 2, "k": "weapon", "n": "Talon Guard Staff", "m": 1, "q": "The Talon Guard Staff is a quest reward from When All Is Aligned.", "c": "m", "p": [], "s": "The Talon Guard Staff is a quest reward from When All Is Aligned."}
 {"id": "world-of-warcraft|205867", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Talon_Guard", "t": "Talon Guard"}
 {"id": "world-of-warcraft|205870", "u": "https://wowpedia.fandom.com/wiki/Talon_Guard_Teth", "t": "Talon Guard Teth", "b": 1, "n": "Talon Guard Teth", "p": [], "x": [], "f": [], "z": "none stated: arakkoa in Stormshield, no ability stated", "st": "game", "s": "Talon Guard Teth is an arakkoa found in the Town Hall in Stormshield.", "fq": ""}
 {"id": "world-of-warcraft|205871", "u": "https://wowpedia.fandom.com/wiki/Talon_Guard_Varook", "t": "Talon Guard Varook", "b": 1, "n": "Talon Guard Varook", "p": [], "x": [], "f": [], "z": "none stated: arakkoa in Stormshield, no ability stated", "st": "game", "s": "Talon Guard Varook is an arakkoa found in the Town Hall in Stormshield.", "fq": ""}

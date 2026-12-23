@@ -2,7 +2,7 @@
 {"id": "world-of-warcraft|155206", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Air", "t": "Phantasmal Air"}
 {"id": "world-of-warcraft|155207", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Cloudscraper", "t": "Phantasmal Cloudscraper"}
 {"id": "world-of-warcraft|155208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pickled_Eagle_Egg", "t": "Pickled Eagle Egg"}
-{"id": "world-of-warcraft|155209", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pharos_Gloves", "t": "Pharos Gloves"}
+{"id": "world-of-warcraft|155209", "u": "https://wowpedia.fandom.com/wiki/Pharos_Gloves", "t": "Pharos Gloves", "b": 2, "k": "armor", "n": "Pharos Gloves", "m": 1, "q": "The Pharos Gloves can be looted from the Gift of the Observer after defeating Algalon the Observer in the 25-man version of Ulduar.", "c": "m", "p": [], "s": "The Pharos Gloves can be looted from the Gift of the Observer after defeating Algalon the Observer in the 25-man version of Ulduar."}
 {"id": "world-of-warcraft|155210", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantom_Mage", "t": "Phantom Mage"}
 {"id": "world-of-warcraft|155211", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phylactery_of_the_Nameless_Lich", "t": "Phylactery of the Nameless Lich"}
 {"id": "world-of-warcraft|155212", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantim_Illusion", "t": "Phantim Illusion"}
@@ -18,7 +18,7 @@
 {"id": "world-of-warcraft|155235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pickled_Guppy", "t": "Pickled Guppy"}
 {"id": "world-of-warcraft|155239", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phod%27s_Head", "t": "Phod's Head"}
 {"id": "world-of-warcraft|155240", "u": "https://wowpedia.fandom.com/wiki/Phloem", "t": "Phloem", "b": 1, "n": "Phloem", "p": [{"id": "blink", "m": 1, "q": "Teleports the caster 20 yd. forward unless something is in the way.", "c": "h"}], "x": ["frost magic", "meteor summoning", "spell haste"], "f": [], "z": "", "st": "game", "s": "Phloem is one of Archmage Xylem's apprentices located at the Arcane Pinnacle in Azshara.", "fq": ""}
-{"id": "world-of-warcraft|155242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pigskin_Gloves", "t": "Pigskin Gloves"}
+{"id": "world-of-warcraft|155242", "u": "https://wowpedia.fandom.com/wiki/Pigskin_Gloves", "t": "Pigskin Gloves", "b": 2, "k": "armor", "n": "Pigskin Gloves", "m": 1, "q": "Pigskin Gloves is a quest reward from A Fate Worse Than Butchery.", "c": "m", "p": [], "s": "Pigskin Gloves is a quest reward from A Fate Worse Than Butchery."}
 {"id": "world-of-warcraft|155247", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phoenix_Egg", "t": "Phoenix Egg"}
 {"id": "world-of-warcraft|155249", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phoenix_Hall", "t": "Phoenix Hall"}
 {"id": "world-of-warcraft|155251", "u": "https://wowpedia.fandom.com/wiki/Piggy", "t": "Piggy", "b": 1, "n": "Piggy", "p": [], "x": [], "f": [], "z": "none stated: named pig, no ability stated", "st": "game", "s": "Piggy is a pig located in Cattail Lake in the Valley of the Four Winds.", "fq": ""}
@@ -26,7 +26,7 @@
 {"id": "world-of-warcraft|155257", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Water", "t": "Phantasmal Water"}
 {"id": "world-of-warcraft|155262", "u": "https://wowpedia.fandom.com/wiki/Phil", "t": "Phil", "b": 1, "n": "Phil", "p": [], "x": [], "f": [], "z": "none stated: named NPC, no ability stated", "st": "game", "s": "Phil can be found in the Cavern of Times instance, Escape from Durnholde Keep.", "fq": ""}
 {"id": "world-of-warcraft|155267", "u": "https://wowpedia.fandom.com/wiki/Pierre_Fishflay", "t": "Pierre Fishflay", "b": 1, "n": "Pierre Fishflay", "p": [], "x": [], "f": [], "z": "none stated: goblin quest giver and chef, no ability stated", "st": "game", "s": "Pierre Fishflay is a goblin quest giver and fish vendor who is the chef for the neutral goblin port of Bogpaddle.", "fq": ""}
-{"id": "world-of-warcraft|155268", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Hammer", "t": "Phantasmal Hammer"}
+{"id": "world-of-warcraft|155268", "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Hammer", "t": "Phantasmal Hammer", "b": 2, "k": "weapon", "n": "Phantasmal Hammer", "m": 1, "q": "Phantasmal Hammer is created with Blacksmithing (560); taught by trainers.", "c": "m", "p": [], "s": "Phantasmal Hammer is created with Blacksmithing (560); taught by trainers."}
 {"id": "world-of-warcraft|155275", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pierre", "t": "Pierre"}
 {"id": "world-of-warcraft|155285", "u": "https://wowpedia.fandom.com/wiki/Phalanax", "t": "Phalanax", "b": 1, "n": "Phalanax", "p": [], "x": [], "f": [], "z": "none stated: rare named beetle, no ability stated", "st": "game", "s": "Phalanx (golem) Phalanax is a rare beetle found inside the western cave at Boulderfist Hall in the Arathi Highlands.", "fq": ""}
 {"id": "world-of-warcraft|155287", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantom_Pearltusk", "t": "Phantom Pearltusk"}
@@ -60,7 +60,7 @@
 {"id": "world-of-warcraft|155381", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pheromone_Bomb", "t": "Pheromone Bomb"}
 {"id": "world-of-warcraft|155382", "u": "https://wowpedia.fandom.com/wiki/Picta", "t": "Picta", "b": 1, "n": "Picta", "p": [], "x": [], "f": [], "z": "none stated: pterrordax pet, no ability stated", "st": "game", "s": "Picta is a pterrordax located in the Sliver in Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|155383", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phial_of_the_Arcane_Tempest", "t": "Phial of the Arcane Tempest"}
-{"id": "world-of-warcraft|155385", "u": "https://wowpedia.fandom.com/wiki/Phillip_Carter_Tracey", "t": "Phillip Carter Tracey", "b": 1, "n": "Phillip Carter Tracey", "p": [{"id": "blink", "m": 1, "q": "The caster trades place with one of his images.", "c": "h"}], "x": ["pistol", "melee slap", "claw attacks", "reckless vulnerability", "clone summoning", "shadow magic", "shadowstep", "ambush"], "f": [], "z": "", "st": "game", "s": "Brawler's Guild __NOTOC__ Phillip Carter Tracey is a worgen located in Brawl'gar Arena and Bizmo's Brawlpub.", "fq": ""}
+{"id": "world-of-warcraft|155385", "u": "https://wowpedia.fandom.com/wiki/Phillip_Carter_Tracey", "t": "Phillip Carter Tracey", "b": 1, "n": "Phillip Carter Tracey", "p": [{"id": "blink", "m": 1, "q": "The caster trades place with one of his images.", "c": "h"}], "x": ["melee slap", "claw attacks", "reckless vulnerability", "clone summoning", "shadow magic", "shadowstep", "ambush"], "f": [], "z": "", "st": "game", "s": "Brawler's Guild __NOTOC__ Phillip Carter Tracey is a worgen located in Brawl'gar Arena and Bizmo's Brawlpub.", "fq": ""}
 {"id": "world-of-warcraft|155388", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phalynx", "t": "Phalynx"}
 {"id": "world-of-warcraft|155394", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Haunch", "t": "Phantasmal Haunch"}
 {"id": "world-of-warcraft|155396", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmic_Watcher", "t": "Phantasmic Watcher"}
@@ -73,15 +73,15 @@
 {"id": "world-of-warcraft|155408", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phial_of_Ravenous_Slime", "t": "Phial of Ravenous Slime"}
 {"id": "world-of-warcraft|155409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Piece_of_Shredded_Scroll", "t": "Piece of Shredded Scroll"}
 {"id": "world-of-warcraft|155411", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Reaper", "t": "Phaeweald Reaper"}
-{"id": "world-of-warcraft|155412", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Sabatons", "t": "Phaeweald Sabatons"}
-{"id": "world-of-warcraft|155413", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Rapier", "t": "Phaeweald Rapier"}
+{"id": "world-of-warcraft|155412", "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Sabatons", "t": "Phaeweald Sabatons", "b": 2, "k": "armor", "n": "Phaeweald Sabatons", "m": 1, "q": "Sl Phaeweald Sabatons were created with Blacksmithing (65); taught by trainers.", "c": "m", "p": [], "s": "Sl Phaeweald Sabatons were created with Blacksmithing (65); taught by trainers."}
+{"id": "world-of-warcraft|155413", "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Rapier", "t": "Phaeweald Rapier", "b": 2, "k": "weapon", "n": "Phaeweald Rapier", "m": 1, "q": "Sl Phaeweald Rapiers were created with Blacksmithing (70); taught by trainers.", "c": "m", "p": [], "s": "Sl Phaeweald Rapiers were created with Blacksmithing (70); taught by trainers."}
 {"id": "world-of-warcraft|155414", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Warglaive", "t": "Phaeweald Warglaive"}
-{"id": "world-of-warcraft|155415", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Waistguard", "t": "Phaeweald Waistguard"}
-{"id": "world-of-warcraft|155416", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Spear", "t": "Phaeweald Spear"}
+{"id": "world-of-warcraft|155415", "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Waistguard", "t": "Phaeweald Waistguard", "b": 2, "k": "armor", "n": "Phaeweald Waistguard", "m": 1, "q": "Sl Phaeweald Waistguards were created with Blacksmithing (80); taught by trainers.", "c": "m", "p": [], "s": "Sl Phaeweald Waistguards were created with Blacksmithing (80); taught by trainers."}
+{"id": "world-of-warcraft|155416", "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Spear", "t": "Phaeweald Spear", "b": 2, "k": "weapon", "n": "Phaeweald Spear", "m": 1, "q": "Sl Phaeweald Spears were created with Blacksmithing (100); taught by trainers.", "c": "m", "p": [], "s": "Sl Phaeweald Spears were created with Blacksmithing (100); taught by trainers."}
 {"id": "world-of-warcraft|155417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Smasher", "t": "Phaeweald Smasher"}
 {"id": "world-of-warcraft|155418", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phaeweald_Shanker", "t": "Phaeweald Shanker"}
-{"id": "world-of-warcraft|155422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantom_Stalker_Shoulders", "t": "Phantom Stalker Shoulders"}
-{"id": "world-of-warcraft|155423", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmic_Kris", "t": "Phantasmic Kris"}
+{"id": "world-of-warcraft|155422", "u": "https://wowpedia.fandom.com/wiki/Phantom_Stalker_Shoulders", "t": "Phantom Stalker Shoulders", "b": 2, "k": "armor", "n": "Phantom Stalker Shoulders", "m": 1, "q": "Phantom Stalker Shoulders drop from King Rastakhan in the Battle of Dazar'alor.", "c": "m", "p": [], "s": "Phantom Stalker Shoulders drop from King Rastakhan in the Battle of Dazar'alor."}
+{"id": "world-of-warcraft|155423", "u": "https://wowpedia.fandom.com/wiki/Phantasmic_Kris", "t": "Phantasmic Kris", "b": 2, "k": "weapon", "n": "Phantasmic Kris", "m": 1, "q": "The Phantasmic Kris drops from The Black Knight at Deathspeaker's Watch in Icecrown during Death Rising.", "c": "m", "p": [], "s": "The Phantasmic Kris drops from The Black Knight at Deathspeaker's Watch in Icecrown during Death Rising."}
 {"id": "world-of-warcraft|155424", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmic_Seal_of_the_Prophet", "t": "Phantasmic Seal of the Prophet"}
 {"id": "world-of-warcraft|155429", "u": "https://wowpedia.fandom.com/wiki/Photonic_Gearhaggle", "t": "Photonic Gearhaggle", "b": 1, "n": "Photonic Gearhaggle", "p": [], "x": [], "f": [], "z": "none stated: auctioneer NPC, no ability stated", "st": "game", "s": "Photonic Gearhaggle is a mechagnome located in the Hall of Shapes in Oribos.", "fq": ""}
 {"id": "world-of-warcraft|155430", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phillip_Zhang", "t": "Phillip Zhang"}
@@ -97,13 +97,13 @@
 {"id": "world-of-warcraft|155448", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmagoria", "t": "Phantasmagoria"}
 {"id": "world-of-warcraft|155449", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Masquerade_Guise", "t": "Phantasmal Masquerade Guise"}
 {"id": "world-of-warcraft|155450", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phasing_Korthian_Shrine", "t": "Phasing Korthian Shrine"}
-{"id": "world-of-warcraft|155451", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pigman_Waistband", "t": "Pigman Waistband"}
+{"id": "world-of-warcraft|155451", "u": "https://wowpedia.fandom.com/wiki/Pigman_Waistband", "t": "Pigman Waistband", "b": 2, "k": "armor", "n": "Pigman Waistband", "m": 1, "q": "Pigman Waistband is a quest reward from The Far Watch Offensive.", "c": "m", "p": [], "s": "Pigman Waistband is a quest reward from The Far Watch Offensive."}
 {"id": "world-of-warcraft|155452", "u": "https://wowpedia.fandom.com/wiki/Pickle", "t": "Pickle", "b": 1, "n": "Pickle", "p": [], "x": [], "f": [], "z": "none stated: skrat NPC, no ability stated", "st": "game", "s": "Pickle is a skrat located in the hallway entrance of the Grand Menagerie in Tazavesh, the Veiled Market.", "fq": ""}
 {"id": "world-of-warcraft|155453", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasma-Forged_Striders", "t": "Phantasma-Forged Striders"}
-{"id": "world-of-warcraft|155454", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantom-Stalker%27s_Legplates", "t": "Phantom-Stalker's Legplates"}
+{"id": "world-of-warcraft|155454", "u": "https://wowpedia.fandom.com/wiki/Phantom-Stalker%27s_Legplates", "t": "Phantom-Stalker's Legplates", "b": 2, "k": "armor", "n": "Phantom-Stalker's Legplates", "m": 1, "q": "The Phantom-Stalker's Legplates drop from Zograthos in the Tremaculum in The Maw.", "c": "m", "p": [], "s": "The Phantom-Stalker's Legplates drop from Zograthos in the Tremaculum in The Maw."}
 {"id": "world-of-warcraft|155455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phial_of_Putrefaction", "t": "Phial of Putrefaction"}
-{"id": "world-of-warcraft|155456", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Piercing_Timbre_Crossbow", "t": "Piercing Timbre Crossbow"}
-{"id": "world-of-warcraft|155458", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantom_Chain_Tunic", "t": "Phantom Chain Tunic"}
+{"id": "world-of-warcraft|155456", "u": "https://wowpedia.fandom.com/wiki/Piercing_Timbre_Crossbow", "t": "Piercing Timbre Crossbow", "b": 2, "k": "weapon", "n": "Piercing Timbre Crossbow", "m": 1, "q": "Piercing Timbre Crossbow drops from Collector Astorestes in Bastion.", "c": "m", "p": [], "s": "Piercing Timbre Crossbow drops from Collector Astorestes in Bastion."}
+{"id": "world-of-warcraft|155458", "u": "https://wowpedia.fandom.com/wiki/Phantom_Chain_Tunic", "t": "Phantom Chain Tunic", "b": 2, "k": "armor", "n": "Phantom Chain Tunic", "m": 1, "q": "Phantom Chain Tunic is a quest reward from Deception and Trickery.", "c": "m", "p": [], "s": "Phantom Chain Tunic is a quest reward from Deception and Trickery."}
 {"id": "world-of-warcraft|155460", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Piece_of_Meat", "t": "Piece of Meat"}
 {"id": "world-of-warcraft|155462", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Piece_of_Goop", "t": "Piece of Goop"}
 {"id": "world-of-warcraft|155466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phalynx_of_Purity", "t": "Phalynx of Purity"}
@@ -116,15 +116,15 @@
 {"id": "world-of-warcraft|155479", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phial_of_Patience", "t": "Phial of Patience"}
 {"id": "world-of-warcraft|155482", "u": "https://wowpedia.fandom.com/wiki/Phantrius", "t": "Phantrius", "b": 1, "n": "Phantrius", "p": [], "x": [], "f": [], "z": "none stated: wylderdrake NPC, no ability stated", "st": "game", "s": "Phantrius is a wylderdrake located in the tower of the Roasted Ram in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|155484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Picante_Pomfruit_Cake", "t": "Picante Pomfruit Cake"}
-{"id": "world-of-warcraft|155485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pickaxe_Blade", "t": "Pickaxe Blade"}
+{"id": "world-of-warcraft|155485", "u": "https://wowpedia.fandom.com/wiki/Pickaxe_Blade", "t": "Pickaxe Blade", "b": 2, "k": "weapon", "n": "Pickaxe Blade", "m": 1, "q": "Pickaxe Blade is an Iskaaran Fishing Gear Material looted from the Old Pickaxe at Three-Falls Lookout in the Azure Span.", "c": "m", "p": [], "s": "__NOTOC__ Pickaxe Blade is an Iskaaran Fishing Gear Material looted from the Old Pickaxe at Three-Falls Lookout in the Azure Span."}
 {"id": "world-of-warcraft|155486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phoenix_Ash_Talisman", "t": "Phoenix Ash Talisman"}
-{"id": "world-of-warcraft|155490", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phoenix_Feather_Pendant", "t": "Phoenix Feather Pendant"}
+{"id": "world-of-warcraft|155490", "u": "https://wowpedia.fandom.com/wiki/Phoenix_Feather_Pendant", "t": "Phoenix Feather Pendant", "b": 2, "k": "armor", "n": "Phoenix Feather Pendant", "m": 1, "q": "Phoenix Feather Pendant drops from Eldoren the Reborn in Thaldraszus.", "c": "m", "p": [], "s": "Phoenix Feather Pendant drops from Eldoren the Reborn in Thaldraszus."}
 {"id": "world-of-warcraft|155496", "u": "https://wowpedia.fandom.com/wiki/Piercer_Gigra", "t": "Piercer Gigra", "b": 1, "n": "Piercer Gigra", "p": [], "x": ["ally buffs", "fire damage", "knockback", "interrupt"], "f": [], "z": "", "st": "game", "s": "Waking Shores __NOTOC__ Piercer Gigra is a djaradin located in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|155498", "u": "https://wowpedia.fandom.com/wiki/Phenran", "t": "Phenran", "b": 1, "n": "Phenran", "p": [], "x": ["disorientation", "charge attack", "stun", "holy magic", "bolt conjuring"], "f": [], "z": "", "st": "game", "s": "Thaldraszus __NOTOC__ Phenran is a titan watcher located in Tyrhold in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|155499", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phenran%27s_Discordant_Smasher", "t": "Phenran's Discordant Smasher"}
 {"id": "world-of-warcraft|155501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phantasmal_Seeker", "t": "Phantasmal Seeker"}
 {"id": "world-of-warcraft|155502", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phylacterweave", "t": "Phylacterweave"}
-{"id": "world-of-warcraft|155503", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phoenix-Plume_Gloves", "t": "Phoenix-Plume Gloves"}
+{"id": "world-of-warcraft|155503", "u": "https://wowpedia.fandom.com/wiki/Phoenix-Plume_Gloves", "t": "Phoenix-Plume Gloves", "b": 2, "k": "armor", "n": "Phoenix-Plume Gloves", "m": 1, "q": "Phoenix-Plume Gloves drops from Assault of the Zaqali in Aberrus, the Shadowed Crucible.", "c": "m", "p": [], "s": "Phoenix-Plume Gloves drops from Assault of the Zaqali in Aberrus, the Shadowed Crucible."}
 {"id": "world-of-warcraft|155504", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Piece_of_Dragonkin_Eggshell", "t": "Piece of Dragonkin Eggshell"}
 {"id": "world-of-warcraft|155505", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pharyngeal_Jaw", "t": "Pharyngeal Jaw"}
 {"id": "world-of-warcraft|155507", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Phosphorescent_Armplates", "t": "Phosphorescent Armplates"}
@@ -140,17 +140,17 @@
 {"id": "world-of-warcraft|155522", "u": "https://wowpedia.fandom.com/wiki/Pikkle", "t": "Pikkle", "b": 1, "n": "Pikkle", "p": [], "x": [], "f": [], "z": "none stated: mining trainer, no ability stated", "st": "game", "s": "Pikkle is a goblin mining trainer located in Gadgetzan in Tanaris.", "fq": ""}
 {"id": "world-of-warcraft|155523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_of_Fangs", "t": "Pit of Fangs"}
 {"id": "world-of-warcraft|155524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Commander", "t": "Pit Commander"}
-{"id": "world-of-warcraft|155525", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pikeman_Shield", "t": "Pikeman Shield"}
+{"id": "world-of-warcraft|155525", "u": "https://wowpedia.fandom.com/wiki/Pikeman_Shield", "t": "Pikeman Shield", "b": 2, "k": "armor", "n": "Pikeman Shield", "m": 1, "q": "Pikeman Shield is a quest reward from Report to Goldshire.", "c": "m", "p": [], "s": "__NOTOC__ Pikeman Shield is a quest reward from Report to Goldshire."}
 {"id": "world-of-warcraft|155526", "u": "https://wowpedia.fandom.com/wiki/Pimgib", "t": "Pimgib", "b": 1, "n": "Pimgib", "p": [{"id": "fireball", "m": 1, "q": "Inflicts 192 to 258 Fire damage to an enemy.", "c": "h"}], "x": ["blast wave", "flame buffet"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Pimgib is an imp that accompanies Lethtendris in eastern Dire Maul.", "fq": ""}
 {"id": "world-of-warcraft|155528", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pikeman", "t": "Pikeman"}
 {"id": "world-of-warcraft|155529", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Lord_%28Warcraft_III%29", "t": "Pit Lord (Warcraft III)"}
 {"id": "world-of-warcraft|155531", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pink_Murloc_Egg", "t": "Pink Murloc Egg"}
 {"id": "world-of-warcraft|155532", "b": 0, "u": "", "t": "", "z": "no source page: no source page: absent from wiki"}
 {"id": "world-of-warcraft|155533", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Fighter%27s_Shield", "t": "Pit Fighter's Shield"}
-{"id": "world-of-warcraft|155535", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pious_Legwraps", "t": "Pious Legwraps"}
+{"id": "world-of-warcraft|155535", "u": "https://wowpedia.fandom.com/wiki/Pious_Legwraps", "t": "Pious Legwraps", "b": 2, "k": "armor", "n": "Pious Legwraps", "m": 1, "q": "Pious Legwraps is a quest reward from The Tower of Althalaxx (9).", "c": "m", "p": [], "s": "Pious Legwraps is a quest reward from The Tower of Althalaxx (9)."}
 {"id": "world-of-warcraft|155537", "u": "https://wowpedia.fandom.com/wiki/Pilot_Marsha", "t": "Pilot Marsha", "b": 1, "n": "Pilot Marsha", "p": [], "x": [], "f": [], "z": "none stated: engineering vendor, no ability stated", "st": "game", "s": "__NOTOC__ Pilot Marsha is a Forsaken engineering vendor located at the Nesingwary Safari in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|155541", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pink_Dye", "t": "Pink Dye"}
-{"id": "world-of-warcraft|155542", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pillager%27s_Gauntlets", "t": "Pillager's Gauntlets"}
+{"id": "world-of-warcraft|155542", "u": "https://wowpedia.fandom.com/wiki/Pillager%27s_Gauntlets", "t": "Pillager's Gauntlets", "b": 2, "k": "armor", "n": "Pillager's Gauntlets", "m": 1, "q": "Pillager's Gauntlets are a rare drop from trash mobs in the Black Temple.", "c": "m", "p": [], "s": "Pillager's Gauntlets are a rare drop from trash mobs in the Black Temple."}
 {"id": "world-of-warcraft|155544", "u": "https://wowpedia.fandom.com/wiki/Pilgrim_Gal%27ressa", "t": "Pilgrim Gal'ressa", "b": 1, "n": "Pilgrim Gal'ressa", "p": [], "x": [], "f": [], "z": "none stated: pilgrim NPC, no ability stated", "st": "game", "s": "Pilgrim Gal'ressa can be found in Falcon Watch.", "fq": ""}
 {"id": "world-of-warcraft|155547", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pitchfork", "t": "Pitchfork"}
 {"id": "world-of-warcraft|155548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate%27s_Footlocker", "t": "Pirate's Footlocker"}
@@ -180,25 +180,25 @@
 {"id": "world-of-warcraft|155599", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilgrim", "t": "Pilgrim"}
 {"id": "world-of-warcraft|155601", "b": 0, "u": "", "t": "", "z": "no source page: no source page: absent from wiki"}
 {"id": "world-of-warcraft|155602", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_of_Saron", "t": "Pit of Saron"}
-{"id": "world-of-warcraft|155603", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilgrim%27s_Dress", "t": "Pilgrim's Dress"}
+{"id": "world-of-warcraft|155603", "u": "https://wowpedia.fandom.com/wiki/Pilgrim%27s_Dress", "t": "Pilgrim's Dress", "b": 2, "k": "armor", "n": "Pilgrim's Dress", "m": 1, "q": "The Pilgrim's Dress is a reward from the following quests: Can't Get Enough Turkey Don't Forget The Stuffing!", "c": "m", "p": [], "s": "The Pilgrim's Dress is a reward from the following quests: Can't Get Enough Turkey Don't Forget The Stuffing!"}
 {"id": "world-of-warcraft|155607", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilgrim%27s_Bounty_Vendor", "t": "Pilgrim's Bounty Vendor"}
 {"id": "world-of-warcraft|155608", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilgrim%27s_Supplies_quest_chain", "t": "Pilgrim's Supplies quest chain"}
 {"id": "world-of-warcraft|155611", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pillars_of_Might", "t": "Pillars of Might"}
 {"id": "world-of-warcraft|155614", "u": "https://wowpedia.fandom.com/wiki/Pilot_Muzzlesprock", "t": "Pilot Muzzlesprock", "b": 1, "n": "Pilot Muzzlesprock", "p": [], "x": [], "f": [], "z": "none stated: gnome pilot, no ability stated", "st": "game", "s": "Pilot Muzzlesprock is a gnome who participated in the Operation: Gnomeregan in Dun Morogh.", "fq": ""}
 {"id": "world-of-warcraft|155617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pincer_Entrails", "t": "Pincer Entrails"}
-{"id": "world-of-warcraft|155618", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilot%27s_Gloves", "t": "Pilot's Gloves"}
-{"id": "world-of-warcraft|155619", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pikeman_Trousers", "t": "Pikeman Trousers"}
+{"id": "world-of-warcraft|155618", "u": "https://wowpedia.fandom.com/wiki/Pilot%27s_Gloves", "t": "Pilot's Gloves", "b": 2, "k": "armor", "n": "Pilot's Gloves", "m": 1, "q": "Pilot's Gloves are a quest reward from Get to the Gyrochoppa!", "c": "m", "p": [], "s": "Pilot's Gloves are a quest reward from Get to the Gyrochoppa!"}
+{"id": "world-of-warcraft|155619", "u": "https://wowpedia.fandom.com/wiki/Pikeman_Trousers", "t": "Pikeman Trousers", "b": 2, "k": "armor", "n": "Pikeman Trousers", "m": 1, "q": "Pikeman Trousers are a quest reward from Report to Goldshire.", "c": "m", "p": [], "s": "Pikeman Trousers are a quest reward from Report to Goldshire."}
 {"id": "world-of-warcraft|155622", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_of_Scales", "t": "Pit of Scales"}
 {"id": "world-of-warcraft|155623", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate%27s_Crowbar", "t": "Pirate's Crowbar"}
 {"id": "world-of-warcraft|155628", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate_Signal_Horn", "t": "Pirate Signal Horn"}
-{"id": "world-of-warcraft|155629", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Heart_Bracers", "t": "Pit Heart Bracers"}
+{"id": "world-of-warcraft|155629", "u": "https://wowpedia.fandom.com/wiki/Pit_Heart_Bracers", "t": "Pit Heart Bracers", "b": 2, "k": "armor", "n": "Pit Heart Bracers", "m": 1, "q": "Pit Heart Bracers are a quest reward from The Pit of Scales (quest).", "c": "m", "p": [], "s": "Pit Heart Bracers are a quest reward from The Pit of Scales (quest)."}
 {"id": "world-of-warcraft|155631", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pip%27s_Solution_Agitator", "t": "Pip's Solution Agitator"}
 {"id": "world-of-warcraft|155633", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pipe_of_Franclorn_Forgewright", "t": "Pipe of Franclorn Forgewright"}
 {"id": "world-of-warcraft|155634", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pine_Nut_Bread", "t": "Pine Nut Bread"}
 {"id": "world-of-warcraft|155636", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Viper", "t": "Pit Viper"}
 {"id": "world-of-warcraft|155638", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_of_Saron_NPCs", "t": "Pit of Saron NPCs"}
-{"id": "world-of-warcraft|155639", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate_Sinker%27s_Gloves", "t": "Pirate Sinker's Gloves"}
-{"id": "world-of-warcraft|155640", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate_Sinker%27s_Bracers", "t": "Pirate Sinker's Bracers"}
+{"id": "world-of-warcraft|155639", "u": "https://wowpedia.fandom.com/wiki/Pirate_Sinker%27s_Gloves", "t": "Pirate Sinker's Gloves", "b": 2, "k": "armor", "n": "Pirate Sinker's Gloves", "m": 1, "q": "Pirate Sinker's Gloves are a quest reward from Circle the Wagons... er, Boats (Horde).", "c": "m", "p": [], "s": "Pirate Sinker's Gloves are a quest reward from Circle the Wagons..."}
+{"id": "world-of-warcraft|155640", "u": "https://wowpedia.fandom.com/wiki/Pirate_Sinker%27s_Bracers", "t": "Pirate Sinker's Bracers", "b": 2, "k": "armor", "n": "Pirate Sinker's Bracers", "m": 1, "q": "Pirate Sinker's Bracers are a quest reward from Circle the Wagons... er, Boats (Alliance).", "c": "m", "p": [], "s": "Pirate Sinker's Bracers are a quest reward from Circle the Wagons..."}
 {"id": "world-of-warcraft|155641", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate_Booty", "t": "Pirate Booty"}
 {"id": "world-of-warcraft|155642", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pillaclencher%27s_Ornate_Pillow", "t": "Pillaclencher's Ornate Pillow"}
 {"id": "world-of-warcraft|155643", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilgrim%27s_Precipice", "t": "Pilgrim's Precipice"}
@@ -206,7 +206,7 @@
 {"id": "world-of-warcraft|155645", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate_Party_Crasher", "t": "Pirate Party Crasher"}
 {"id": "world-of-warcraft|155648", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ping_Pong_Champion", "t": "Ping Pong Champion"}
 {"id": "world-of-warcraft|155653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pile_of_Corpses", "t": "Pile of Corpses"}
-{"id": "world-of-warcraft|155654", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pink_Spring_Circlet", "t": "Pink Spring Circlet"}
+{"id": "world-of-warcraft|155654", "u": "https://wowpedia.fandom.com/wiki/Pink_Spring_Circlet", "t": "Pink Spring Circlet", "b": 2, "k": "armor", "n": "Pink Spring Circlet", "m": 1, "q": "The Pink Spring Circlet can be purchased from Noblegarden Merchants and Noblegarden Vendors during Noblegarden for 50 Noblegarden Chocolate.", "c": "m", "p": [], "s": "The Pink Spring Circlet can be purchased from Noblegarden Merchants and Noblegarden Vendors during Noblegarden for 50 Noblegarden Chocolate."}
 {"id": "world-of-warcraft|155655", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilfered_Pumpkin", "t": "Pilfered Pumpkin"}
 {"id": "world-of-warcraft|155656", "u": "https://wowpedia.fandom.com/wiki/Ping_Marlfur", "t": "Ping Marlfur", "b": 1, "n": "Ping Marlfur", "p": [], "x": [], "f": [], "z": "none stated: pandaren NPC, no ability stated", "st": "game", "s": "Ping Marlfur is a pandaren found at Stoneplow Fields in the Valley of the Four Winds.", "fq": ""}
 {"id": "world-of-warcraft|155662", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pink_Turnip_Seeds", "t": "Pink Turnip Seeds"}
@@ -214,7 +214,7 @@
 {"id": "world-of-warcraft|155664", "u": "https://wowpedia.fandom.com/wiki/Mitsua", "t": "Mitsua", "b": 1, "n": "Mitsua", "p": [], "x": [], "f": [], "z": "none stated: pandaren NPC, no ability stated", "st": "game", "s": "Mitsua is a pandaren residing in Honeydew Village in the Jade Forest.", "fq": ""}
 {"id": "world-of-warcraft|155665", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pile_of_Quillboar_Tusks", "t": "Pile of Quillboar Tusks"}
 {"id": "world-of-warcraft|155668", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pinnacle_of_Storms", "t": "Pinnacle of Storms"}
-{"id": "world-of-warcraft|155669", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pistonhammer_Gun", "t": "Pistonhammer Gun"}
+{"id": "world-of-warcraft|155669", "u": "https://wowpedia.fandom.com/wiki/Pistonhammer_Gun", "t": "Pistonhammer Gun", "b": 2, "k": "weapon", "n": "Pistonhammer Gun", "m": 1, "q": "Pistonhammer Gun is a quest reward from Batteries Not Yet Included.", "c": "m", "p": [], "s": "Pistonhammer Gun is a quest reward from Batteries Not Yet Included."}
 {"id": "world-of-warcraft|155673", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pirate%27s_Musket", "t": "Pirate's Musket"}
 {"id": "world-of-warcraft|155674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilgrimage", "t": "Pilgrimage"}
 {"id": "world-of-warcraft|155677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pile_of_Elemental_Ash", "t": "Pile of Elemental Ash"}
@@ -223,7 +223,7 @@
 {"id": "world-of-warcraft|155684", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pineapple_Lounge_Cushion", "t": "Pineapple Lounge Cushion"}
 {"id": "world-of-warcraft|155685", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pip%27s_Shanker", "t": "Pip's Shanker"}
 {"id": "world-of-warcraft|155686", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pilgrim%27s_Road", "t": "Pilgrim's Road"}
-{"id": "world-of-warcraft|155694", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit-Extracted_Stone_Signet", "t": "Pit-Extracted Stone Signet"}
+{"id": "world-of-warcraft|155694", "u": "https://wowpedia.fandom.com/wiki/Pit-Extracted_Stone_Signet", "t": "Pit-Extracted Stone Signet", "b": 2, "k": "armor", "n": "Pit-Extracted Stone Signet", "m": 1, "q": "__NOTOC__ Pit-Extracted Stone Signet drops from Kormrok in Hellfire Citadel.", "c": "m", "p": [], "s": "__NOTOC__ Pit-Extracted Stone Signet drops from Kormrok in Hellfire Citadel."}
 {"id": "world-of-warcraft|155696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pip%27s_Flenser", "t": "Pip's Flenser"}
 {"id": "world-of-warcraft|155697", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pillars_of_Creation", "t": "Pillars of Creation"}
 {"id": "world-of-warcraft|155698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pinchwhistle_Point", "t": "Pinchwhistle Point"}
@@ -232,7 +232,7 @@
 {"id": "world-of-warcraft|155701", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Beast", "t": "Pit Beast"}
 {"id": "world-of-warcraft|155703", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Announcer", "t": "Pit Announcer"}
 {"id": "world-of-warcraft|155705", "u": "https://wowpedia.fandom.com/wiki/Pip_%22the_Pen%22_Russlehide", "t": "Pip \"the Pen\" Russlehide", "b": 1, "n": "Pip \"the Pen\" Russlehide", "p": [], "x": [], "f": [], "z": "none stated: orc vendor, no ability stated", "st": "game", "s": "Pip \"the Pen\" Russlehide is an orc vendor located outside the Bladespire Citadel in Frostfire Ridge.", "fq": ""}
-{"id": "world-of-warcraft|155706", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_Lord%27s_Cuffs", "t": "Pit Lord's Cuffs"}
+{"id": "world-of-warcraft|155706", "u": "https://wowpedia.fandom.com/wiki/Pit_Lord%27s_Cuffs", "t": "Pit Lord's Cuffs", "b": 2, "k": "armor", "n": "Pit Lord's Cuffs", "m": 1, "q": "Pit Lord's Cuffs (gold) Pit Lord's Cuffs drop from General Volroth in the Soul Engine on Mardum.", "c": "m", "p": [], "s": "Pit Lord's Cuffs (gold) Pit Lord's Cuffs drop from General Volroth in the Soul Engine on Mardum."}
 {"id": "world-of-warcraft|155707", "u": "https://wowpedia.fandom.com/wiki/Pillik", "t": "Pillik", "b": 1, "n": "Pillik", "p": [{"id": "fireball", "m": 1, "q": "Fire a bolt of fel fire at the target, dealing Fire damage.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "Pillik is an imp scoutleader of the Burning Legion.", "fq": ""}
 {"id": "world-of-warcraft|155709", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pit_of_the_Devourer", "t": "Pit of the Devourer"}
 {"id": "world-of-warcraft|155710", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pillars_of_Fate", "t": "Pillars of Fate"}

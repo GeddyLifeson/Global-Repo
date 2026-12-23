@@ -15,7 +15,7 @@
 {"id": "world-of-warcraft|129142", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lunar_Priestess", "t": "Lunar Priestess"}
 {"id": "world-of-warcraft|129144", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lun%27alai_Druid", "t": "Lun'alai Druid"}
 {"id": "world-of-warcraft|129218", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lurker%27s_Piercing_Gaze", "t": "Lurker's Piercing Gaze"}
-{"id": "world-of-warcraft|129219", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lurking_Schemer%27s_Band", "t": "Lurking Schemer's Band"}
+{"id": "world-of-warcraft|129219", "u": "https://wowpedia.fandom.com/wiki/Lurking_Schemer%27s_Band", "t": "Lurking Schemer's Band", "b": 2, "k": "armor", "n": "Lurking Schemer's Band", "m": 1, "q": "Lurking Schemer's Band drops from elite mobs in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Lurking Schemer's Band drops from elite mobs in Ny'alotha, the Waking City."}
 {"id": "world-of-warcraft|129228", "b": 2, "k": "armor", "n": "Lunar-Wrath Headgear", "m": 1, "q": "Lunar-Wrath Headgear drops from the Sisters of the Moon in the Tomb of Sargeras.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Lunar-Wrath_Headgear", "s": "Lunar-Wrath Headgear drops from the Sisters of the Moon in the Tomb of Sargeras.", "t": "Lunar-Wrath Headgear"}
 {"id": "world-of-warcraft|129341", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lyceum", "t": "Lyceum"}
 {"id": "world-of-warcraft|129342", "b": 0, "u": "https://wowpedia.fandom.com/wiki/MMO-Champion", "t": "MMO-Champion"}
@@ -226,7 +226,7 @@
 {"id": "world-of-warcraft|131923", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana-Injected_Chronarch_Power_Core", "t": "Mana-Injected Chronarch Power Core"}
 {"id": "world-of-warcraft|131971", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana-Engorged_Spiderling", "t": "Mana-Engorged Spiderling"}
 {"id": "world-of-warcraft|131996", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mandate_of_the_Valkyra", "t": "Mandate of the Valkyra"}
-{"id": "world-of-warcraft|131998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manastalker_Collar", "t": "Manastalker Collar"}
+{"id": "world-of-warcraft|131998", "u": "https://wowpedia.fandom.com/wiki/Manastalker_Collar", "t": "Manastalker Collar", "b": 2, "k": "armor", "n": "Manastalker Collar", "m": 1, "q": "Manastalker Collar drops from the following: Lord Commander Alexius in Stormheim Fel Commander Erixtol in Highmountain Xeritas in Azsuna Dread Vizier Gra'tork in Val'sharah This item is also created", "c": "m", "p": [], "s": "Manastalker Collar drops from the following: Lord Commander Alexius in Stormheim Fel Commander Erixtol in Highmountain Xeritas in Azsuna Dread Vizier Gra'tork in Val'sharah This item is also created from Relinquished Necklace."}
 {"id": "world-of-warcraft|132002", "u": "https://wowpedia.fandom.com/wiki/Man%27zul", "t": "Man'zul", "b": 1, "n": "Man'zul", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Man'zul is a member of the Goldtusk Gang at the Goldtusk Inn in Vol'dun.", "fq": ""}
 {"id": "world-of-warcraft|132008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana-Starved_Nightborne_Socialite", "t": "Mana-Starved Nightborne Socialite"}
 {"id": "world-of-warcraft|132015", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manacle_of_Dominance", "t": "Manacle of Dominance"}

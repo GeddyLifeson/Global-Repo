@@ -9,10 +9,10 @@
 {"id": "world-of-warcraft|74526", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Experimental_Dragon_Pack", "t": "Experimental Dragon Pack"}
 {"id": "world-of-warcraft|74528", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorative_Fisher", "t": "Explorative Fisher"}
 {"id": "world-of-warcraft|74529", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expeditious_Fortification", "t": "Expeditious Fortification"}
-{"id": "world-of-warcraft|74531", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Helm", "t": "Explorer's Expert Helm"}
-{"id": "world-of-warcraft|74532", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Spaulders", "t": "Explorer's Expert Spaulders"}
-{"id": "world-of-warcraft|74533", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Gauntlets", "t": "Explorer's Expert Gauntlets"}
-{"id": "world-of-warcraft|74534", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Greaves", "t": "Explorer's Expert Greaves"}
+{"id": "world-of-warcraft|74531", "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Helm", "t": "Explorer's Expert Helm", "b": 2, "k": "armor", "n": "Explorer's Expert Helm", "m": 1, "q": "Explorer's Expert Helm is created with Dragon Isles Blacksmithing (50); taught by blacksmithing trainers on the Dragon Isles for 180.", "c": "m", "p": [], "s": "Explorer's Expert Helm is created with Dragon Isles Blacksmithing (50); taught by blacksmithing trainers on the Dragon Isles for 180."}
+{"id": "world-of-warcraft|74532", "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Spaulders", "t": "Explorer's Expert Spaulders", "b": 2, "k": "armor", "n": "Explorer's Expert Spaulders", "m": 1, "q": "Explorer's Expert Spaulders are created with Dragon Isles Blacksmithing (50); taught by blacksmithing trainers on the Dragon Isles for 170.", "c": "m", "p": [], "s": "Explorer's Expert Spaulders are created with Dragon Isles Blacksmithing (50); taught by blacksmithing trainers on the Dragon Isles for 170."}
+{"id": "world-of-warcraft|74533", "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Gauntlets", "t": "Explorer's Expert Gauntlets", "b": 2, "k": "armor", "n": "Explorer's Expert Gauntlets", "m": 1, "q": "Explorer's Expert Gauntlets are created with Dragon Isles Blacksmithing (40); taught by blacksmithing trainers in the Dragon Isles for 140.", "c": "m", "p": [], "s": "Explorer's Expert Gauntlets are created with Dragon Isles Blacksmithing (40); taught by blacksmithing trainers in the Dragon Isles for 140."}
+{"id": "world-of-warcraft|74534", "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Greaves", "t": "Explorer's Expert Greaves", "b": 2, "k": "armor", "n": "Explorer's Expert Greaves", "m": 1, "q": "Explorer's Expert Greaves is created with Dragon Isles Blacksmithing (35); taught by blacksmithing trainers on the Dragon Isles for 150.", "c": "m", "p": [], "s": "Explorer's Expert Greaves is created with Dragon Isles Blacksmithing (35); taught by blacksmithing trainers on the Dragon Isles for 150."}
 {"id": "world-of-warcraft|74535", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Expert_Clasp", "t": "Explorer's Expert Clasp"}
 {"id": "world-of-warcraft|74536", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expelled_Earth_Elemental", "t": "Expelled Earth Elemental"}
 {"id": "world-of-warcraft|74537", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expelled_Rubble", "t": "Expelled Rubble"}
@@ -51,7 +51,7 @@
 {"id": "world-of-warcraft|74613", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Sea", "t": "Eye of the Sea"}
 {"id": "world-of-warcraft|74616", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Eternity", "t": "Eye of Eternity"}
 {"id": "world-of-warcraft|74617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Acherus", "t": "Eye of Acherus"}
-{"id": "world-of-warcraft|74618", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisite_Spider-Silk_Footwraps", "t": "Exquisite Spider-Silk Footwraps"}
+{"id": "world-of-warcraft|74618", "u": "https://wowpedia.fandom.com/wiki/Exquisite_Spider-Silk_Footwraps", "t": "Exquisite Spider-Silk Footwraps", "b": 2, "k": "armor", "n": "Exquisite Spider-Silk Footwraps", "m": 1, "q": "Exquisite Spider-Silk Footwraps drop from Krik'thir the Gatewatcher in Azjol-Nerub on normal mode.", "c": "m", "p": [], "s": "__NOTOC__ Exquisite Spider-Silk Footwraps drop from Krik'thir the Gatewatcher in Azjol-Nerub on normal mode."}
 {"id": "world-of-warcraft|74619", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Acherus_Control_Mechanism", "t": "Eye of Acherus Control Mechanism"}
 {"id": "world-of-warcraft|74620", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exterminate_the_Intruders", "t": "Exterminate the Intruders"}
 {"id": "world-of-warcraft|74622", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Prophets", "t": "Eye of the Prophets"}
@@ -160,7 +160,7 @@
 {"id": "world-of-warcraft|74843", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Elune", "t": "Eye of Elune"}
 {"id": "world-of-warcraft|74844", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Peroth%27arn", "t": "Eye of Peroth'arn"}
 {"id": "world-of-warcraft|74845", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expurgation_%28Azerite_trait%29", "t": "Expurgation (Azerite trait)"}
-{"id": "world-of-warcraft|74846", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra_Large_Hat", "t": "Extra Large Hat"}
+{"id": "world-of-warcraft|74846", "u": "https://wowpedia.fandom.com/wiki/Extra_Large_Hat", "t": "Extra Large Hat", "b": 2, "k": "armor", "n": "Extra Large Hat", "m": 1, "q": "Extra Large Hat can be purchased from Ta'tru in Revendreth for the currency used that week which consists of the following: ?x Creeping Crawler Meat, ?x Laestrite Ore, ?x Vigil's Torch, or 30x", "c": "m", "p": [], "s": "Extra Large Hat can be purchased from Ta'tru in Revendreth for the currency used that week which consists of the following: ?x Creeping Crawler Meat, ?x Laestrite Ore, ?x Vigil's Torch, or 30x Shadowy Shank."}
 {"id": "world-of-warcraft|74853", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisite_Ingredients_%28item%29", "t": "Exquisite Ingredients (item)"}
 {"id": "world-of-warcraft|74854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra-Large_Plate", "t": "Extra-Large Plate"}
 {"id": "world-of-warcraft|74855", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Jailer_%28mechanic%29", "t": "Eye of the Jailer (mechanic)"}
@@ -176,7 +176,7 @@
 {"id": "world-of-warcraft|74873", "u": "https://wowpedia.fandom.com/wiki/Eyegor", "t": "Eyegor", "b": 1, "n": "Eyegor", "p": [], "x": [], "f": [], "z": "none stated: dredger pet tamer; pet battles are a skill, no ability stated", "st": "game", "s": "Eyegor is a dredger pet tamer located at the Decimated Crossroad in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|74876", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisite_Earring", "t": "Exquisite Earring"}
 {"id": "world-of-warcraft|74877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Beholder", "t": "Eye of the Beholder"}
-{"id": "world-of-warcraft|74879", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisitely_Aerodynamic_Shoulderpads", "t": "Exquisitely Aerodynamic Shoulderpads"}
+{"id": "world-of-warcraft|74879", "u": "https://wowpedia.fandom.com/wiki/Exquisitely_Aerodynamic_Shoulderpads", "t": "Exquisitely Aerodynamic Shoulderpads", "b": 2, "k": "armor", "n": "Exquisitely Aerodynamic Shoulderpads", "m": 1, "q": "Exquisitely Aerodynamic Shoulderpads drops from Mogul Razdunk in the MOTHERLODE!!.", "c": "m", "p": [], "s": "Exquisitely Aerodynamic Shoulderpads drops from Mogul Razdunk in the MOTHERLODE!!."}
 {"id": "world-of-warcraft|74880", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exposed_Wiring", "t": "Exposed Wiring"}
 {"id": "world-of-warcraft|74881", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eyes_of_the_Earth_Mother", "t": "Eyes of the Earth Mother"}
 {"id": "world-of-warcraft|74882", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exterminator%27s_Crest_of_the_Damned", "t": "Exterminator's Crest of the Damned"}
@@ -190,7 +190,7 @@
 {"id": "world-of-warcraft|74891", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_F%27harg", "t": "Eye of F'harg"}
 {"id": "world-of-warcraft|74892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Shatug", "t": "Eye of Shatug"}
 {"id": "world-of-warcraft|74893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye%27s_Overlook", "t": "Eye's Overlook"}
-{"id": "world-of-warcraft|74896", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye-Plucker_Grips", "t": "Eye-Plucker Grips"}
+{"id": "world-of-warcraft|74896", "u": "https://wowpedia.fandom.com/wiki/Eye-Plucker_Grips", "t": "Eye-Plucker Grips", "b": 2, "k": "armor", "n": "Eye-Plucker Grips", "m": 1, "q": "Eye-Plucker Grips are a quest reward from The Mind's Eye (Alliance).", "c": "m", "p": [], "s": "Eye-Plucker Grips are a quest reward from The Mind's Eye (Alliance)."}
 {"id": "world-of-warcraft|74899", "u": "https://wowpedia.fandom.com/wiki/Expunged_Arrogance", "t": "Expunged Arrogance", "b": 1, "n": "Expunged Arrogance", "p": [], "x": [], "f": [], "z": "none stated: manifestation, no ability stated", "st": "game", "s": "Sl Expunged Arrogance was a manifestation located in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|74902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Tectus", "t": "Eye of Tectus"}
 {"id": "world-of-warcraft|74905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Wailer", "t": "Eye of the Wailer"}
@@ -198,7 +198,7 @@
 {"id": "world-of-warcraft|74908", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extract_of_Prodigious_Sands", "t": "Extract of Prodigious Sands"}
 {"id": "world-of-warcraft|74909", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Vorath", "t": "Eye of Vorath"}
 {"id": "world-of-warcraft|74911", "u": "https://wowpedia.fandom.com/wiki/Eye_of_Il%27gynoth", "t": "Eye of Il'gynoth", "b": 1, "n": "Eye of Il'gynoth", "p": [{"id": "giant_size", "m": 1, "q": "The Eye of Il'gynoth is a giant eye located in the reflection of Un'Goro Crater", "c": "m"}], "x": ["shadow magic", "death blossom", "nightmare gaze", "damage reduction"], "f": [], "z": "", "st": "game", "s": "The Eye of Il'gynoth is a giant eye located in the reflection of Un'Goro Crater within the The Emerald Nightmare.", "fq": ""}
-{"id": "world-of-warcraft|74912", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisite_Necklace", "t": "Exquisite Necklace"}
+{"id": "world-of-warcraft|74912", "u": "https://wowpedia.fandom.com/wiki/Exquisite_Necklace", "t": "Exquisite Necklace", "b": 2, "k": "armor", "n": "Exquisite Necklace", "m": 1, "q": "The Exquisite Necklace is looted from the Heavy Chest and Gold Piles within the Zskera Vaults in the Forbidden Reach.", "c": "m", "p": [], "s": "The Exquisite Necklace is looted from the Heavy Chest and Gold Piles within the Zskera Vaults in the Forbidden Reach."}
 {"id": "world-of-warcraft|74914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exuberant_Foal", "t": "Exuberant Foal"}
 {"id": "world-of-warcraft|74915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra_Crispy_Mutton", "t": "Extra Crispy Mutton"}
 {"id": "world-of-warcraft|74919", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Vengeful_Hurricane", "t": "Eye of the Vengeful Hurricane"}

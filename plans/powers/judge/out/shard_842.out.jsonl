@@ -61,7 +61,7 @@
 {"id": "xenoblade|5009", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demon_Boar", "t": "Demon Boar"}
 {"id": "xenoblade|5010", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doom_Mask", "t": "Doom Mask"}
 {"id": "xenoblade|5011", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dithblade_Fragment", "t": "Dithblade Fragment"}
-{"id": "xenoblade|5012", "b": 2, "k": "vehicle", "n": "Deva Caladar", "m": 3, "q": "a Wrothian Skell piloted by Ga Buidhe", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Deva_Caladar", "s": "The Deva Caladar (Japanese: , Deva Kakara) is a Story Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Deva Caladar"}
+{"id": "xenoblade|5012", "b": 2, "k": "vehicle", "n": "Deva Caladar", "m": 1, "q": "a Wrothian Skell piloted by Ga Buidhe", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Deva_Caladar", "s": "The Deva Caladar (Japanese: , Deva Kakara) is a Story Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Deva Caladar"}
 {"id": "xenoblade|5013", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Den_of_the_Dead", "t": "Den of the Dead"}
 {"id": "xenoblade|5014", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dopang_Caravan", "t": "Dopang Caravan"}
 {"id": "xenoblade|5015", "u": "https://xenoblade.fandom.com/wiki/Demetrio%2C_the_Tempestuous", "t": "Demetrio, the Tempestuous", "b": 1, "n": "Demetrio, the Tempestuous", "p": [], "x": ["gatling punch", "megaton punch", "rock toss"], "f": [], "z": "", "st": "game", "s": "Demetrio, the Tempestuous (Japanese: , Reppū no Demetorio) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
@@ -71,7 +71,7 @@
 {"id": "xenoblade|5019", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dirty_Fighter", "t": "Dirty Fighter"}
 {"id": "xenoblade|5020", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Double_Spike", "t": "Double Spike"}
 {"id": "xenoblade|5021", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Double_Reflect", "t": "Double Reflect"}
-{"id": "xenoblade|5022", "b": 2, "k": "vehicle", "n": "Dolba the Wrecker", "m": 3, "q": "Human-Made Skell piloted by a Harrier named Dolba", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Dolba_the_Wrecker", "s": "Dolba the Wrecker (Japanese: , Kowashiya Doruba) is Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Dolba the Wrecker"}
+{"id": "xenoblade|5022", "b": 2, "k": "vehicle", "n": "Dolba the Wrecker", "m": 1, "q": "Human-Made Skell piloted by a Harrier named Dolba", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Dolba_the_Wrecker", "s": "Dolba the Wrecker (Japanese: , Kowashiya Doruba) is Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Dolba the Wrecker"}
 {"id": "xenoblade|5023", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Seed", "t": "Diamond Seed"}
 {"id": "xenoblade|5025", "u": "https://xenoblade.fandom.com/wiki/Demise_Ictus", "t": "Demise Ictus", "b": 1, "n": "The Demise Ictus", "p": [], "x": ["ether shot", "roar"], "f": [], "z": "", "st": "game", "s": "The Demise Ictus (Japanese: , Demaisu Manda) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|5026", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dinner_Discussion", "t": "Dinner Discussion"}
@@ -81,8 +81,8 @@
 {"id": "xenoblade|5030", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Distilled_Sap", "t": "Distilled Sap"}
 {"id": "xenoblade|5031", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Developed_Balaena_Fat", "t": "Developed Balaena Fat"}
 {"id": "xenoblade|5033", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dirty_Work", "t": "Dirty Work"}
-{"id": "xenoblade|5034", "b": 2, "k": "weapon", "n": "Deus-Crusher", "m": 3, "q": "The Deus-Crusher is a superweapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Deus-Crusher", "s": "The Deus-Crusher is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Deus-Crusher"}
-{"id": "xenoblade|5035", "b": 2, "k": "weapon", "n": "Detonation-F", "m": 3, "q": "Detonation-F is a superweapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Detonation-F", "s": "Detonation-F is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Detonation-F"}
+{"id": "xenoblade|5034", "b": 2, "k": "weapon", "n": "Deus-Crusher", "m": 1, "q": "The Deus-Crusher is a superweapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Deus-Crusher", "s": "The Deus-Crusher is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Deus-Crusher"}
+{"id": "xenoblade|5035", "b": 2, "k": "weapon", "n": "Detonation-F", "m": 1, "q": "Detonation-F is a superweapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Detonation-F", "s": "Detonation-F is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Detonation-F"}
 {"id": "xenoblade|5036", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deva_Caladar%27s_Red_Ear", "t": "Deva Caladar's Red Ear"}
 {"id": "xenoblade|5037", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dirty_Cloth", "t": "Dirty Cloth"}
 {"id": "xenoblade|5045", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dilus_A", "t": "Dilus A"}

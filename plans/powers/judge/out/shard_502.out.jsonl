@@ -7,7 +7,7 @@
 {"id": "world-of-warcraft|162199", "u": "https://wowpedia.fandom.com/wiki/Quartermaster_Tallybolt", "t": "Quartermaster Tallybolt", "b": 1, "n": "Quartermaster Tallybolt", "p": [], "x": ["charge", "cleave", "commanding shout"], "f": [], "z": "", "st": "game", "s": "Tiragarde Sound Quartermaster Tallybolt is a gnome located in Tiragarde Sound during Faction Assaults.", "fq": ""}
 {"id": "world-of-warcraft|162201", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Qiraji_Tank", "t": "Qiraji Tank"}
 {"id": "world-of-warcraft|162204", "u": "https://wowpedia.fandom.com/wiki/Queen_Tzxi%27kik", "t": "Queen Tzxi'kik", "b": 1, "n": "Queen Tzxi'kik", "p": [], "x": ["poison", "charge"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Queen Tzxi'kik is a wasp located in Zul'Nazman in Nazmir.", "fq": ""}
-{"id": "world-of-warcraft|162205", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Specter_Legwraps", "t": "Queensguard Specter Legwraps"}
+{"id": "world-of-warcraft|162205", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Specter_Legwraps", "t": "Queensguard Specter Legwraps", "b": 2, "k": "armor", "n": "Queensguard Specter Legwraps", "m": 1, "q": "Queensguard Specter Legwraps drop from Za'amar the Queen's Blade in Nazmir.", "c": "m", "p": [], "s": "Queensguard Specter Legwraps drop from Za'amar the Queen's Blade in Nazmir."}
 {"id": "world-of-warcraft|162207", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quasi-Faceted_Scanner", "t": "Quasi-Faceted Scanner"}
 {"id": "world-of-warcraft|162209", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queen%27s_Court", "t": "Queen's Court"}
 {"id": "world-of-warcraft|162211", "u": "https://wowpedia.fandom.com/wiki/Qiz_Slickcopper", "t": "Qiz Slickcopper", "b": 1, "n": "Qiz Slickcopper", "p": [], "x": [], "f": [], "z": "none stated: Goblin NPC giving wanted quests, no ability stated", "st": "game", "s": "Qiz Slickcopper is a goblin located in the cave of Waning Glacier in Tiragarde Sound.", "fq": ""}
@@ -16,16 +16,16 @@
 {"id": "world-of-warcraft|162220", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quartermaster%27s_Note", "t": "Quartermaster's Note"}
 {"id": "world-of-warcraft|162222", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quartermaster%27s_Insignia", "t": "Quartermaster's Insignia"}
 {"id": "world-of-warcraft|162223", "b": 2, "k": "armor", "n": "Quartius Breastplate", "m": 1, "q": "Quartius Breastplate is an Azerite armor chestpiece that was never made available.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Quartius_Breastplate", "s": "Quartius Breastplate is an Azerite armor chestpiece that was never made available.", "t": "Quartius Breastplate"}
-{"id": "world-of-warcraft|162227", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Gauntlets", "t": "Queensguard Gauntlets"}
-{"id": "world-of-warcraft|162228", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Chestplate", "t": "Queensguard Chestplate"}
-{"id": "world-of-warcraft|162229", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Sabatons", "t": "Queensguard Sabatons"}
-{"id": "world-of-warcraft|162232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Vambraces", "t": "Queensguard Vambraces"}
-{"id": "world-of-warcraft|162233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Girdle", "t": "Queensguard Girdle"}
-{"id": "world-of-warcraft|162234", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Greaves", "t": "Queensguard Greaves"}
-{"id": "world-of-warcraft|162235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Cloak", "t": "Queensguard Cloak"}
+{"id": "world-of-warcraft|162227", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Gauntlets", "t": "Queensguard Gauntlets", "b": 2, "k": "armor", "n": "Queensguard Gauntlets", "m": 1, "q": "Queensguard Gauntlets are a quest reward from Winter Be Comin'.", "c": "m", "p": [], "s": "Queensguard Gauntlets are a quest reward from Winter Be Comin'."}
+{"id": "world-of-warcraft|162228", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Chestplate", "t": "Queensguard Chestplate", "b": 2, "k": "armor", "n": "Queensguard Chestplate", "m": 1, "q": "Queensguard Chestplate is a quest reward from Their New Home.", "c": "m", "p": [], "s": "Queensguard Chestplate is a quest reward from Their New Home."}
+{"id": "world-of-warcraft|162229", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Sabatons", "t": "Queensguard Sabatons", "b": 2, "k": "armor", "n": "Queensguard Sabatons", "m": 1, "q": "Queensguard Sabatons are a quest reward from The Garden of Night.", "c": "m", "p": [], "s": "Queensguard Sabatons are a quest reward from The Garden of Night."}
+{"id": "world-of-warcraft|162232", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Vambraces", "t": "Queensguard Vambraces", "b": 2, "k": "armor", "n": "Queensguard Vambraces", "m": 1, "q": "Queensguard Vambraces are a quest reward from Report to Lord Herne.", "c": "m", "p": [], "s": "Queensguard Vambraces are a quest reward from Report to Lord Herne."}
+{"id": "world-of-warcraft|162233", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Girdle", "t": "Queensguard Girdle", "b": 2, "k": "armor", "n": "Queensguard Girdle", "m": 1, "q": "Queensguard Girdle is a quest reward from Return to the Den.", "c": "m", "p": [], "s": "Queensguard Girdle is a quest reward from Return to the Den."}
+{"id": "world-of-warcraft|162234", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Greaves", "t": "Queensguard Greaves", "b": 2, "k": "armor", "n": "Queensguard Greaves", "m": 1, "q": "Queensguard Greaves are a quest reward from Tracking the Shadows.", "c": "m", "p": [], "s": "Queensguard Greaves are a quest reward from Tracking the Shadows."}
+{"id": "world-of-warcraft|162235", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Cloak", "t": "Queensguard Cloak", "b": 2, "k": "armor", "n": "Queensguard Cloak", "m": 1, "q": "Queensguard Cloak is a quest reward from One Little Whisper.", "c": "m", "p": [], "s": "Queensguard Cloak is a quest reward from One Little Whisper."}
 {"id": "world-of-warcraft|162236", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Qiraji_Major", "t": "Qiraji Major"}
 {"id": "world-of-warcraft|162237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Greathelm", "t": "Queensguard Greathelm"}
-{"id": "world-of-warcraft|162238", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queensguard_Pauldrons", "t": "Queensguard Pauldrons"}
+{"id": "world-of-warcraft|162238", "u": "https://wowpedia.fandom.com/wiki/Queensguard_Pauldrons", "t": "Queensguard Pauldrons", "b": 2, "k": "armor", "n": "Queensguard Pauldrons", "m": 1, "q": "Queensguard Pauldrons are a quest reward from Unbroken Bonds.", "c": "m", "p": [], "s": "Queensguard Pauldrons are a quest reward from Unbroken Bonds."}
 {"id": "world-of-warcraft|162239", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queen%27s_Frozen_Tear", "t": "Queen's Frozen Tear"}
 {"id": "world-of-warcraft|162241", "u": "https://wowpedia.fandom.com/wiki/Quartermaster_Rahm", "t": "Quartermaster Rahm", "b": 1, "n": "Quartermaster Rahm", "p": [], "x": ["death knight"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Quartermaster Rahm is a human death knight who followed Darion Mograine to the Maw during the initial assault.", "fq": ""}
 {"id": "world-of-warcraft|162242", "u": "https://wowpedia.fandom.com/wiki/Quartermaster_Andre", "t": "Quartermaster Andre", "b": 1, "n": "Quartermaster Andre", "p": [], "x": [], "f": [], "z": "none stated: Gladiator vendor, no ability stated", "st": "game", "s": "Quartermaster Andre is a gladiator vendor located in the northernmost barrack of the Theater of Pain in Maldraxxus during the initial phase of the Maldraxxus storyline.", "fq": ""}
@@ -38,8 +38,8 @@
 {"id": "world-of-warcraft|162256", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quadrangular_Object", "t": "Quadrangular Object"}
 {"id": "world-of-warcraft|162257", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quadrangular_Altar", "t": "Quadrangular Altar"}
 {"id": "world-of-warcraft|162258", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quartus_Locus_Arrangement", "t": "Quartus Locus Arrangement"}
-{"id": "world-of-warcraft|162261", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quarantine_Protocol_Treads", "t": "Quarantine Protocol Treads"}
-{"id": "world-of-warcraft|162264", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quarry_Slayer_Glaive", "t": "Quarry Slayer Glaive"}
+{"id": "world-of-warcraft|162261", "u": "https://wowpedia.fandom.com/wiki/Quarantine_Protocol_Treads", "t": "Quarantine Protocol Treads", "b": 2, "k": "armor", "n": "Quarantine Protocol Treads", "m": 1, "q": "Quarantine Protocol Treads drop from Zek'voz in Uldir.", "c": "m", "p": [], "s": "Quarantine Protocol Treads drop from Zek'voz in Uldir."}
+{"id": "world-of-warcraft|162264", "u": "https://wowpedia.fandom.com/wiki/Quarry_Slayer_Glaive", "t": "Quarry Slayer Glaive", "b": 2, "k": "weapon", "n": "Quarry Slayer Glaive", "m": 1, "q": "The Quarry Slayer Glaive drops from Granyth in the Nokhud Offensive.", "c": "m", "p": [], "s": "The Quarry Slayer Glaive drops from Granyth in the Nokhud Offensive."}
 {"id": "world-of-warcraft|162265", "u": "https://wowpedia.fandom.com/wiki/Quartermaster_Furlein", "t": "Quartermaster Furlein", "b": 1, "n": "Quartermaster Furlein", "p": [], "x": [], "f": [], "z": "none stated: Nightborne quartermaster, no ability stated", "st": "game", "s": "Quartermaster Furlein is a nightborne located on the Defiant Dragonscale in Durotar.", "fq": ""}
 {"id": "world-of-warcraft|162266", "u": "https://wowpedia.fandom.com/wiki/Quartermaster_Gensai", "t": "Quartermaster Gensai", "b": 1, "n": "Quartermaster Gensai", "p": [], "x": [], "f": [], "z": "none stated: quartermaster NPC, no ability stated", "st": "game", "s": "Quartermaster Gensai is a centaur located in a tent next to the river in northeastern Teerakai in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|162267", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quarreling_Gardener", "t": "Quarreling Gardener"}
@@ -69,7 +69,7 @@
 {"id": "world-of-warcraft|162323", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quel%27dorei_Channeling_Rod", "t": "Quel'dorei Channeling Rod"}
 {"id": "world-of-warcraft|162334", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quest_Log", "t": "Quest Log"}
 {"id": "world-of-warcraft|162335", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quest_boss", "t": "Quest boss"}
-{"id": "world-of-warcraft|162340", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quest_Giver%27s_Pauldrons", "t": "Quest Giver's Pauldrons"}
+{"id": "world-of-warcraft|162340", "u": "https://wowpedia.fandom.com/wiki/Quest_Giver%27s_Pauldrons", "t": "Quest Giver's Pauldrons", "b": 2, "k": "armor", "n": "Quest Giver's Pauldrons", "m": 1, "q": "Quest Giver's Pauldrons is a quest reward from Welcome to the Machine.", "c": "m", "p": [], "s": "Quest Giver's Pauldrons is a quest reward from Welcome to the Machine."}
 {"id": "world-of-warcraft|162341", "b": 0, "u": "https://wowpedia.fandom.com/wiki/QuestID", "t": "QuestID"}
 {"id": "world-of-warcraft|162343", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quiver", "t": "Quiver"}
 {"id": "world-of-warcraft|162344", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RW", "t": "RW"}
@@ -89,7 +89,7 @@
 {"id": "world-of-warcraft|162365", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RGBToHex", "t": "RGBToHex"}
 {"id": "world-of-warcraft|162366", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RGBPercToHex", "t": "RGBPercToHex"}
 {"id": "world-of-warcraft|162367", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quest_locked", "t": "Quest locked"}
-{"id": "world-of-warcraft|162370", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quintis%27_Research_Gloves", "t": "Quintis' Research Gloves"}
+{"id": "world-of-warcraft|162370", "u": "https://wowpedia.fandom.com/wiki/Quintis%27_Research_Gloves", "t": "Quintis' Research Gloves", "b": 2, "k": "armor", "n": "Quintis' Research Gloves", "m": 1, "q": "Quintis' Research Gloves are a quest reward from The Mystery of Morrowgrain.", "c": "m", "p": [], "s": "Quintis' Research Gloves are a quest reward from The Mystery of Morrowgrain."}
 {"id": "world-of-warcraft|162371", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quest_starting_item", "t": "Quest starting item"}
 {"id": "world-of-warcraft|162372", "b": 0, "u": "https://wowpedia.fandom.com/wiki/R.O.I.D.S.", "t": "R.O.I.D.S."}
 {"id": "world-of-warcraft|162375", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RAnS0m", "t": "RAnS0m"}
@@ -97,7 +97,7 @@
 {"id": "world-of-warcraft|162379", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quillfang_Ravager", "t": "Quillfang Ravager"}
 {"id": "world-of-warcraft|162380", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quillfang_Skitterer", "t": "Quillfang Skitterer"}
 {"id": "world-of-warcraft|162381", "u": "https://wowpedia.fandom.com/wiki/Quinn_Yorick", "t": "Quinn Yorick", "b": 1, "n": "Quinn Yorick", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Quinn Yorick is a Forsaken found upstairs in a house in the Ivar Patch in Silverpine Forest.", "fq": ""}
-{"id": "world-of-warcraft|162382", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilted_Bracers", "t": "Quilted Bracers"}
+{"id": "world-of-warcraft|162382", "u": "https://wowpedia.fandom.com/wiki/Quilted_Bracers", "t": "Quilted Bracers", "b": 2, "k": "armor", "n": "Quilted Bracers", "m": 1, "q": "4.0.3a Quilted Bracers are a quest reward from Ivar the Foul (quest).", "c": "m", "p": [], "s": "4.0.3a Quilted Bracers are a quest reward from Ivar the Foul (quest)."}
 {"id": "world-of-warcraft|162383", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quinn%27s_Potion", "t": "Quinn's Potion"}
 {"id": "world-of-warcraft|162384", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RPG_classes", "t": "RPG classes"}
 {"id": "world-of-warcraft|162387", "b": 2, "k": "weapon", "n": "Quickening Blade of the Prince", "m": 1, "q": "It hasn't been cleaned of the blood it spilled.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Quickening_Blade_of_the_Prince", "s": "The Quickening Blade of the Prince drops from Kael'thas Sunstrider in the Magisters' Terrace.", "t": "Quickening Blade of the Prince"}
@@ -112,18 +112,18 @@
 {"id": "world-of-warcraft|162409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RX-214_Repair-o-matic_Station", "t": "RX-214 Repair-o-matic Station"}
 {"id": "world-of-warcraft|162410", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quickblade_of_Cold_Return", "t": "Quickblade of Cold Return"}
 {"id": "world-of-warcraft|162412", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Cap", "t": "Quick Cap"}
-{"id": "world-of-warcraft|162416", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quill_Impaled_Boots", "t": "Quill Impaled Boots"}
+{"id": "world-of-warcraft|162416", "u": "https://wowpedia.fandom.com/wiki/Quill_Impaled_Boots", "t": "Quill Impaled Boots", "b": 2, "k": "armor", "n": "Quill Impaled Boots", "m": 1, "q": "Quill Impaled Boots are a quest reward from Our Tribe, Imprisoned.", "c": "m", "p": [], "s": "Quill Impaled Boots are a quest reward from Our Tribe, Imprisoned."}
 {"id": "world-of-warcraft|162420", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RMP", "t": "RMP"}
 {"id": "world-of-warcraft|162421", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quicksilver", "t": "Quicksilver"}
-{"id": "world-of-warcraft|162422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quicksilver_Amulet", "t": "Quicksilver Amulet"}
+{"id": "world-of-warcraft|162422", "u": "https://wowpedia.fandom.com/wiki/Quicksilver_Amulet", "t": "Quicksilver Amulet", "b": 2, "k": "armor", "n": "Quicksilver Amulet", "m": 1, "q": "__NOTOC__ Quicksilver Amulet drops from Karsh Steelbender in Blackrock Caverns.", "c": "m", "p": [], "s": "__NOTOC__ Quicksilver Amulet drops from Karsh Steelbender in Blackrock Caverns."}
 {"id": "world-of-warcraft|162428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilboar_Tusk", "t": "Quilboar Tusk"}
-{"id": "world-of-warcraft|162429", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilboar_Skin_Gloves", "t": "Quilboar Skin Gloves"}
+{"id": "world-of-warcraft|162429", "u": "https://wowpedia.fandom.com/wiki/Quilboar_Skin_Gloves", "t": "Quilboar Skin Gloves", "b": 2, "k": "armor", "n": "Quilboar Skin Gloves", "m": 1, "q": "Quilboar Skin Gloves are a quest reward from Consumed by Hatred.", "c": "m", "p": [], "s": "Quilboar Skin Gloves are a quest reward from Consumed by Hatred."}
 {"id": "world-of-warcraft|162430", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queue", "t": "Queue"}
 {"id": "world-of-warcraft|162431", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Queuing_Quiver", "t": "Queuing Quiver"}
 {"id": "world-of-warcraft|162432", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quickstep_Galoshes", "t": "Quickstep Galoshes"}
 {"id": "world-of-warcraft|162434", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Cogwheel", "t": "Quick Cogwheel"}
 {"id": "world-of-warcraft|162435", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quicksilver_Alchemist_Stone", "t": "Quicksilver Alchemist Stone"}
-{"id": "world-of-warcraft|162438", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilboar_Hide_Leggings", "t": "Quilboar Hide Leggings"}
+{"id": "world-of-warcraft|162438", "u": "https://wowpedia.fandom.com/wiki/Quilboar_Hide_Leggings", "t": "Quilboar Hide Leggings", "b": 2, "k": "armor", "n": "Quilboar Hide Leggings", "m": 1, "q": "Quilboar Hide Leggings are a quest reward from Raggaran's Fury.", "c": "m", "p": [], "s": "Quilboar Hide Leggings are a quest reward from Raggaran's Fury."}
 {"id": "world-of-warcraft|162440", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quill_of_the_Bird-Queen", "t": "Quill of the Bird-Queen"}
 {"id": "world-of-warcraft|162443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quest_for_Pandaria", "t": "Quest for Pandaria"}
 {"id": "world-of-warcraft|162451", "u": "https://wowpedia.fandom.com/wiki/Quintessence_of_Despair", "t": "Quintessence of Despair", "b": 1, "n": "Quintessence of Despair", "p": [], "x": [], "f": [], "z": "none stated: named sha location; no ability stated", "st": "game", "s": "Krasarang Wilds Quintessence of Despair is a sha located in Krasarang Wilds.", "fq": ""}
@@ -188,7 +188,7 @@
 {"id": "world-of-warcraft|162570", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Lightsphene", "t": "Quick Lightsphene"}
 {"id": "world-of-warcraft|162571", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Dawnlight", "t": "Quick Dawnlight"}
 {"id": "world-of-warcraft|162572", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Azsunite", "t": "Quick Azsunite"}
-{"id": "world-of-warcraft|162574", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quillstitch_Greatcloak", "t": "Quillstitch Greatcloak"}
+{"id": "world-of-warcraft|162574", "u": "https://wowpedia.fandom.com/wiki/Quillstitch_Greatcloak", "t": "Quillstitch Greatcloak", "b": 2, "k": "armor", "n": "Quillstitch Greatcloak", "m": 1, "q": "The Quillstitch Greatcloak drops from the Quillrat Matriarch at Hawthorne's Plot in Drustvar.", "c": "m", "p": [], "s": "The Quillstitch Greatcloak drops from the Quillrat Matriarch at Hawthorne's Plot in Drustvar."}
 {"id": "world-of-warcraft|162575", "u": "https://wowpedia.fandom.com/wiki/Qyrix_the_Hatchet", "t": "Qyrix the Hatchet", "b": 1, "n": "Qyrix the Hatchet", "p": [], "x": ["adapted", "chains of ice", "death grip", "death strike", "draenic living action potion", "frost fever", "frost strike", "frostscythe", "howling blast", "icebound fortitude", "mind freeze", "obliterate", "pvp trinket", "remorseless winter"], "f": [], "z": "", "st": "game", "s": "Arathi Basin Qyrix the Hatchet is a goblin located in Arathi Basin during Brawl: Comp Stomp for Alliance players.", "fq": ""}
 {"id": "world-of-warcraft|162580", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RECEIVED_ACHIEVEMENT_MEMBER_LIST", "t": "RECEIVED ACHIEVEMENT MEMBER LIST"}
 {"id": "world-of-warcraft|162581", "b": 0, "u": "https://wowpedia.fandom.com/wiki/REPORT_PLAYER_RESULT", "t": "REPORT PLAYER RESULT"}
@@ -231,18 +231,18 @@
 {"id": "world-of-warcraft|162665", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RUNEFORGE_LEGENDARY_CRAFTING_OPENED", "t": "RUNEFORGE LEGENDARY CRAFTING OPENED"}
 {"id": "world-of-warcraft|162667", "b": 0, "u": "https://wowpedia.fandom.com/wiki/R%27chll", "t": "R'chll"}
 {"id": "world-of-warcraft|162670", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilboar_Briarpatch", "t": "Quilboar Briarpatch"}
-{"id": "world-of-warcraft|162672", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilboar_Linked_Gauntlets", "t": "Quilboar Linked Gauntlets"}
+{"id": "world-of-warcraft|162672", "u": "https://wowpedia.fandom.com/wiki/Quilboar_Linked_Gauntlets", "t": "Quilboar Linked Gauntlets", "b": 2, "k": "armor", "n": "Quilboar Linked Gauntlets", "m": 1, "q": "Quilboar Linked Gauntlets are a quest reward from Consumed by Hatred.", "c": "m", "p": [], "s": "Quilboar Linked Gauntlets are a quest reward from Consumed by Hatred."}
 {"id": "world-of-warcraft|162673", "u": "https://wowpedia.fandom.com/wiki/Questzertauren", "t": "Questzertauren", "b": 1, "n": "Questzertauren", "p": [], "x": [], "f": [], "z": "none stated: test tauren, quotes only, no ability stated", "st": "game", "s": "The Questzertauren is a tauren located in various places during alpha and beta testing.", "fq": ""}
 {"id": "world-of-warcraft|162674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Questionable_Mawshrooms", "t": "Questionable Mawshrooms"}
 {"id": "world-of-warcraft|162677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilboar_Restraint", "t": "Quilboar Restraint"}
 {"id": "world-of-warcraft|162678", "u": "https://wowpedia.fandom.com/wiki/Questionable_Trader", "t": "Questionable Trader", "b": 1, "n": "Questionable Trader", "p": [], "x": [], "f": [], "z": "none stated: broker vendor, no ability stated", "st": "game", "s": "The Questionable Trader is a broker located just past Tazavesh Customs Enforcement in Tazavesh, the Veiled Market.", "fq": ""}
 {"id": "world-of-warcraft|162679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Sand_Spinel", "t": "Quick Sand Spinel"}
-{"id": "world-of-warcraft|162680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Oxxein_Necklace", "t": "Quick Oxxein Necklace"}
-{"id": "world-of-warcraft|162681", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Oxxein_Ring", "t": "Quick Oxxein Ring"}
-{"id": "world-of-warcraft|162682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Laestrite_Choker", "t": "Quick Laestrite Choker"}
-{"id": "world-of-warcraft|162683", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quick_Laestrite_Band", "t": "Quick Laestrite Band"}
+{"id": "world-of-warcraft|162680", "u": "https://wowpedia.fandom.com/wiki/Quick_Oxxein_Necklace", "t": "Quick Oxxein Necklace", "b": 2, "k": "armor", "n": "Quick Oxxein Necklace", "m": 1, "q": "Quick Oxxein Necklace is created with Shadowlands Jewelcrafting (100); taught by Appraiser Au'vesk.", "c": "m", "p": [], "s": "Quick Oxxein Necklace is created with Shadowlands Jewelcrafting (100); taught by Appraiser Au'vesk."}
+{"id": "world-of-warcraft|162681", "u": "https://wowpedia.fandom.com/wiki/Quick_Oxxein_Ring", "t": "Quick Oxxein Ring", "b": 2, "k": "armor", "n": "Quick Oxxein Ring", "m": 1, "q": "Quick Oxxein Ring is created with Shadowlands Jewelcrafting (100); taught by Appraiser Au'vesk.", "c": "m", "p": [], "s": "Quick Oxxein Ring is created with Shadowlands Jewelcrafting (100); taught by Appraiser Au'vesk."}
+{"id": "world-of-warcraft|162682", "u": "https://wowpedia.fandom.com/wiki/Quick_Laestrite_Choker", "t": "Quick Laestrite Choker", "b": 2, "k": "armor", "n": "Quick Laestrite Choker", "m": 1, "q": "Quick Laestrite Choker is created with Shadowlands Jewelcrafting (50); taught by Appraiser Au'vesk.", "c": "m", "p": [], "s": "Quick Laestrite Choker is created with Shadowlands Jewelcrafting (50); taught by Appraiser Au'vesk."}
+{"id": "world-of-warcraft|162683", "u": "https://wowpedia.fandom.com/wiki/Quick_Laestrite_Band", "t": "Quick Laestrite Band", "b": 2, "k": "armor", "n": "Quick Laestrite Band", "m": 1, "q": "Quick Laestrite Band is created with Shadowlands Jewelcrafting (35); taught by Appraiser Au'vesk.", "c": "m", "p": [], "s": "Quick Laestrite Band is created with Shadowlands Jewelcrafting (35); taught by Appraiser Au'vesk."}
 {"id": "world-of-warcraft|162684", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RJR_Rifle", "t": "RJR Rifle"}
-{"id": "world-of-warcraft|162688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quilboar_Woven_Chain_Pants", "t": "Quilboar Woven Chain Pants"}
+{"id": "world-of-warcraft|162688", "u": "https://wowpedia.fandom.com/wiki/Quilboar_Woven_Chain_Pants", "t": "Quilboar Woven Chain Pants", "b": 2, "k": "armor", "n": "Quilboar Woven Chain Pants", "m": 1, "q": "Quilboar Woven Chain Pants are a quest reward from Raggaran's Fury.", "c": "m", "p": [], "s": "Quilboar Woven Chain Pants are a quest reward from Raggaran's Fury."}
 {"id": "world-of-warcraft|162692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quintus_Locus_Arrangement", "t": "Quintus Locus Arrangement"}
 {"id": "world-of-warcraft|162693", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Questionable_Meat_Product", "t": "Questionable Meat Product"}
 {"id": "world-of-warcraft|162694", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Quiver_of_Shado-Pan_Fire_Arrows", "t": "Quiver of Shado-Pan Fire Arrows"}

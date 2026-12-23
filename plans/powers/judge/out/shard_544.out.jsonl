@@ -9,9 +9,9 @@
 {"id": "world-of-warcraft|184453", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowmaw_Panther", "t": "Shadowmaw Panther"}
 {"id": "world-of-warcraft|184455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadoweave_Cloth", "t": "Shadoweave Cloth"}
 {"id": "world-of-warcraft|184461", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowforge_Bushmaster", "t": "Shadowforge Bushmaster"}
-{"id": "world-of-warcraft|184463", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowbrim_Travel_Hat", "t": "Shadowbrim Travel Hat"}
-{"id": "world-of-warcraft|184465", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowcast_Tunic", "t": "Shadowcast Tunic"}
-{"id": "world-of-warcraft|184466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowmaster%27s_Boots", "t": "Shadowmaster's Boots"}
+{"id": "world-of-warcraft|184463", "u": "https://wowpedia.fandom.com/wiki/Shadowbrim_Travel_Hat", "t": "Shadowbrim Travel Hat", "b": 2, "k": "armor", "n": "Shadowbrim Travel Hat", "m": 1, "q": "Shadowbrim Travel Hat is a quest reward from Disrupt Their Reinforcements.", "c": "m", "p": [], "s": "Shadowbrim Travel Hat is a quest reward from Disrupt Their Reinforcements."}
+{"id": "world-of-warcraft|184465", "u": "https://wowpedia.fandom.com/wiki/Shadowcast_Tunic", "t": "Shadowcast Tunic", "b": 2, "k": "armor", "n": "Shadowcast Tunic", "m": 1, "q": "Shadowcast Tunic is a quest reward from Drill the Drillmaster and The Foot of the Citadel.", "c": "m", "p": [], "s": "Shadowcast Tunic is a quest reward from Drill the Drillmaster and The Foot of the Citadel."}
+{"id": "world-of-warcraft|184466", "u": "https://wowpedia.fandom.com/wiki/Shadowmaster%27s_Boots", "t": "Shadowmaster's Boots", "b": 2, "k": "armor", "n": "Shadowmaster's Boots", "m": 1, "q": "Shadowmaster's Boots drop from Mother Shahraz in the Black Temple.", "c": "m", "p": [], "s": "Shadowmaster's Boots drop from Mother Shahraz in the Black Temple."}
 {"id": "world-of-warcraft|184471", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowmaw_Claw", "t": "Shadowmaw Claw"}
 {"id": "world-of-warcraft|184472", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowcaster_Mace", "t": "Shadowcaster Mace"}
 {"id": "world-of-warcraft|184473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowforge_Ruffian", "t": "Shadowforge Ruffian"}
@@ -38,11 +38,11 @@
 {"id": "world-of-warcraft|184521", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowforge_Darkweaver", "t": "Shadowforge Darkweaver"}
 {"id": "world-of-warcraft|184522", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowforge_Tunneler", "t": "Shadowforge Tunneler"}
 {"id": "world-of-warcraft|184523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowforge_Warrior", "t": "Shadowforge Warrior"}
-{"id": "world-of-warcraft|184525", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowhide_Boots", "t": "Shadowhide Boots"}
+{"id": "world-of-warcraft|184525", "u": "https://wowpedia.fandom.com/wiki/Shadowhide_Boots", "t": "Shadowhide Boots", "b": 2, "k": "armor", "n": "Shadowhide Boots", "m": 1, "q": "Shadowhide Boots is a quest reward from Shadowhide Extinction.", "c": "m", "p": [], "s": "Shadowhide Boots is a quest reward from Shadowhide Extinction."}
 {"id": "world-of-warcraft|184527", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlurk_Ridge", "t": "Shadowlurk Ridge"}
 {"id": "world-of-warcraft|184528", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowdeep_Reagents", "t": "Shadowdeep Reagents"}
 {"id": "world-of-warcraft|184535", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowfang_Keep_Guild_Run", "t": "Shadowfang Keep Guild Run"}
-{"id": "world-of-warcraft|184539", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowleaf_Bow", "t": "Shadowleaf Bow"}
+{"id": "world-of-warcraft|184539", "u": "https://wowpedia.fandom.com/wiki/Shadowleaf_Bow", "t": "Shadowleaf Bow", "b": 2, "k": "weapon", "n": "Shadowleaf Bow", "m": 1, "q": "Shadowleaf Bow is a quest reward from Might of the Sentinels.", "c": "m", "p": [], "s": "Shadowleaf Bow is a quest reward from Might of the Sentinels."}
 {"id": "world-of-warcraft|184546", "u": "https://wowpedia.fandom.com/wiki/Shadowmaster_Sydow", "t": "Shadowmaster Sydow", "b": 1, "n": "Shadowmaster Sydow", "p": [], "x": ["shadow magic", "shadow fissure", "unleash souls", "crackling shadows"], "f": [], "z": "", "st": "game", "s": "Shadowmaster Sydow is a mogu located at Mistfall Village of Vale of Eternal Blossoms.", "fq": ""}
 {"id": "world-of-warcraft|184547", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowfae_Trickster", "t": "Shadowfae Trickster"}
 {"id": "world-of-warcraft|184548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowfae_Madcap", "t": "Shadowfae Madcap"}
@@ -110,16 +110,16 @@
 {"id": "world-of-warcraft|184698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_Cook", "t": "Shadowlands Cook"}
 {"id": "world-of-warcraft|184699", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_Fisherman", "t": "Shadowlands Fisherman"}
 {"id": "world-of-warcraft|184700", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands%3A_A_Chilling_Summons", "t": "Shadowlands: A Chilling Summons"}
-{"id": "world-of-warcraft|184703", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Necklace", "t": "Shadowghast Necklace"}
-{"id": "world-of-warcraft|184704", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Ring", "t": "Shadowghast Ring"}
-{"id": "world-of-warcraft|184705", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Armguards", "t": "Shadowghast Armguards"}
-{"id": "world-of-warcraft|184711", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Breastplate", "t": "Shadowghast Breastplate"}
+{"id": "world-of-warcraft|184703", "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Necklace", "t": "Shadowghast Necklace", "b": 2, "k": "armor", "n": "Shadowghast Necklace", "m": 1, "q": "Shadowghast Necklace is crafted with Shadowlands Jewelcrafting (100).", "c": "m", "p": [], "s": "Shadowghast Necklace is crafted with Shadowlands Jewelcrafting (100)."}
+{"id": "world-of-warcraft|184704", "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Ring", "t": "Shadowghast Ring", "b": 2, "k": "armor", "n": "Shadowghast Ring", "m": 1, "q": "The Shadowghast Ring is created with Jewelcrafting (100); taught by Appraiser Au'vesk in the Hall of Shapes in Oribos The higher item level versions require more of the same crafting materials: Rank", "c": "m", "p": [], "s": "The Shadowghast Ring is created with Jewelcrafting (100); taught by Appraiser Au'vesk in the Hall of Shapes in Oribos The higher item level versions require more of the same crafting materials: Rank I"}
+{"id": "world-of-warcraft|184705", "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Armguards", "t": "Shadowghast Armguards", "b": 2, "k": "armor", "n": "Shadowghast Armguards", "m": 1, "q": "Shadowghast Armguards are created with Shadowlands Blacksmithing (100)", "c": "m", "p": [], "s": "Shadowghast Armguards are created with Shadowlands Blacksmithing (100) == Patch changes == == External links == 171419"}
+{"id": "world-of-warcraft|184711", "u": "https://wowpedia.fandom.com/wiki/Shadowghast_Breastplate", "t": "Shadowghast Breastplate", "b": 2, "k": "armor", "n": "Shadowghast Breastplate", "m": 1, "q": "Shadowghast Breastplate is created with Shadowlands Blacksmithing (100); taught by Smith Au'berk in Oribos.", "c": "m", "p": [], "s": "Shadowghast Breastplate is created with Shadowlands Blacksmithing (100); taught by Smith Au'berk in Oribos."}
 {"id": "world-of-warcraft|184713", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowcore_Oil", "t": "Shadowcore Oil"}
-{"id": "world-of-warcraft|184714", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cloak", "t": "Shadowlace Cloak"}
+{"id": "world-of-warcraft|184714", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cloak", "t": "Shadowlace Cloak", "b": 2, "k": "armor", "n": "Shadowlace Cloak", "m": 1, "q": "Shadowlace Cloaks are crafted with Shadowlands Tailoring (75); taught by Pattern: Shadowlace Cloak.", "c": "m", "p": [], "s": "Shadowlace Cloaks are crafted with Shadowlands Tailoring (75); taught by Pattern: Shadowlace Cloak."}
 {"id": "world-of-warcraft|184715", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_Mini%3A_Grandmaster_Vole", "t": "Shadowlands Mini: Grandmaster Vole"}
 {"id": "world-of-warcraft|184716", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_campaign", "t": "Shadowlands campaign"}
 {"id": "world-of-warcraft|184717", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_proficiency", "t": "Shadowlands proficiency"}
-{"id": "world-of-warcraft|184721", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowhide_Footguards", "t": "Shadowhide Footguards"}
+{"id": "world-of-warcraft|184721", "u": "https://wowpedia.fandom.com/wiki/Shadowhide_Footguards", "t": "Shadowhide Footguards", "b": 2, "k": "armor", "n": "Shadowhide Footguards", "m": 1, "q": "The Shadowhide Footguards are a quest reward from Shadowhide Extinction.", "c": "m", "p": [], "s": "The Shadowhide Footguards are a quest reward from Shadowhide Extinction."}
 {"id": "world-of-warcraft|184722", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_alchemy_recipes", "t": "Shadowlands alchemy recipes"}
 {"id": "world-of-warcraft|184723", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_in-game_cinematics", "t": "Shadowlands in-game cinematics"}
 {"id": "world-of-warcraft|184724", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_blacksmithing_plans", "t": "Shadowlands blacksmithing plans"}
@@ -130,18 +130,18 @@
 {"id": "world-of-warcraft|184730", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_Voyager", "t": "Shadowlands Voyager"}
 {"id": "world-of-warcraft|184738", "u": "https://wowpedia.fandom.com/wiki/Shadowfeather", "t": "Shadowfeather", "b": 1, "n": "Shadowfeather", "p": [{"id": "gravity_repulse", "m": 1, "q": "Flings quills at all targets for 507 Physical damage every 1 second and pushes everyone back.", "c": "l"}], "x": ["raking talons"], "f": [], "z": "", "st": "game", "s": "Shadowfeather is a roc located in Mulgore in the Emerald Nightmare.", "fq": ""}
 {"id": "world-of-warcraft|184743", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_Season_2", "t": "Shadowlands Season 2"}
-{"id": "world-of-warcraft|184746", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Mantle", "t": "Shadowlace Mantle"}
-{"id": "world-of-warcraft|184747", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Trousers", "t": "Shadowlace Trousers"}
-{"id": "world-of-warcraft|184748", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Tunic", "t": "Shadowlace Tunic"}
-{"id": "world-of-warcraft|184749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cowl", "t": "Shadowlace Cowl"}
-{"id": "world-of-warcraft|184750", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Handwraps", "t": "Shadowlace Handwraps"}
-{"id": "world-of-warcraft|184751", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cord", "t": "Shadowlace Cord"}
-{"id": "world-of-warcraft|184752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Footwraps", "t": "Shadowlace Footwraps"}
-{"id": "world-of-warcraft|184753", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cuffs", "t": "Shadowlace Cuffs"}
+{"id": "world-of-warcraft|184746", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Mantle", "t": "Shadowlace Mantle", "b": 2, "k": "armor", "n": "Shadowlace Mantle", "m": 1, "q": "Shadowlace Mantle is created with Shadowlands Tailoring (95); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Mantle is created with Shadowlands Tailoring (95); taught by Stitcher Au'phes in Oribos."}
+{"id": "world-of-warcraft|184747", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Trousers", "t": "Shadowlace Trousers", "b": 2, "k": "armor", "n": "Shadowlace Trousers", "m": 1, "q": "Shadowlace Trousers are created with Shadowlands Tailoring (90); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Trousers are created with Shadowlands Tailoring (90); taught by Stitcher Au'phes in Oribos."}
+{"id": "world-of-warcraft|184748", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Tunic", "t": "Shadowlace Tunic", "b": 2, "k": "armor", "n": "Shadowlace Tunic", "m": 1, "q": "Shadowlace Tunic is created with Shadowlands Tailoring (80); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Tunic is created with Shadowlands Tailoring (80); taught by Stitcher Au'phes in Oribos."}
+{"id": "world-of-warcraft|184749", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cowl", "t": "Shadowlace Cowl", "b": 2, "k": "armor", "n": "Shadowlace Cowl", "m": 1, "q": "Shadowlace Cowl are created with Shadowlands Tailoring (75); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Cowl are created with Shadowlands Tailoring (75); taught by Stitcher Au'phes in Oribos."}
+{"id": "world-of-warcraft|184750", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Handwraps", "t": "Shadowlace Handwraps", "b": 2, "k": "armor", "n": "Shadowlace Handwraps", "m": 1, "q": "Shadowlace Handwraps are created with Shadowlands Tailoring (65); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Handwraps are created with Shadowlands Tailoring (65); taught by Stitcher Au'phes in Oribos."}
+{"id": "world-of-warcraft|184751", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cord", "t": "Shadowlace Cord", "b": 2, "k": "armor", "n": "Shadowlace Cord", "m": 1, "q": "Shadowlace Cord is created with Shadowlands Tailoring (60); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Cord is created with Shadowlands Tailoring (60); taught by Stitcher Au'phes in Oribos."}
+{"id": "world-of-warcraft|184752", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Footwraps", "t": "Shadowlace Footwraps", "b": 2, "k": "armor", "n": "Shadowlace Footwraps", "m": 1, "q": "Shadowlace Footwraps are created with Shadowlands Tailoring (55); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Footwraps are created with Shadowlands Tailoring (55); taught by Stitcher Au'phes in Oribos."}
+{"id": "world-of-warcraft|184753", "u": "https://wowpedia.fandom.com/wiki/Shadowlace_Cuffs", "t": "Shadowlace Cuffs", "b": 2, "k": "armor", "n": "Shadowlace Cuffs", "m": 1, "q": "Shadowlace Cuffs are created with Shadowlands Tailoring (50); taught by Stitcher Au'phes in Oribos.", "c": "m", "p": [], "s": "Shadowlace Cuffs are created with Shadowlands Tailoring (50); taught by Stitcher Au'phes in Oribos."}
 {"id": "world-of-warcraft|184754", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowed_Orb_of_Torment", "t": "Shadowed Orb of Torment"}
 {"id": "world-of-warcraft|184759", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_jewelcrafting_designs", "t": "Shadowlands jewelcrafting designs"}
 {"id": "world-of-warcraft|184760", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowfused_Chain_Coif", "t": "Shadowfused Chain Coif"}
-{"id": "world-of-warcraft|184762", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowhirl_Waistwrap", "t": "Shadowhirl Waistwrap"}
+{"id": "world-of-warcraft|184762", "u": "https://wowpedia.fandom.com/wiki/Shadowhirl_Waistwrap", "t": "Shadowhirl Waistwrap", "b": 2, "k": "armor", "n": "Shadowhirl Waistwrap", "m": 1, "q": "Shadowhirl Waistwrap drops from Ventunax in Spires of Ascension.", "c": "m", "p": [], "s": "Shadowhirl Waistwrap drops from Ventunax in Spires of Ascension."}
 {"id": "world-of-warcraft|184763", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands%3A_Chains_of_Domination", "t": "Shadowlands: Chains of Domination"}
 {"id": "world-of-warcraft|184765", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowglen_Rations", "t": "Shadowglen Rations"}
 {"id": "world-of-warcraft|184767", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowlands_Explorer", "t": "Shadowlands Explorer"}
@@ -169,7 +169,7 @@
 {"id": "world-of-warcraft|184814", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowthread_Cave", "t": "Shadowthread Cave"}
 {"id": "world-of-warcraft|184815", "b": 2, "k": "armor", "n": "Shadowy Laced Handwraps", "m": 1, "q": "Shadowy Laced Handwraps is a pair of Level 48 Rare quality Cloth Gloves", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Shadowy_Laced_Handwraps", "s": "Shadowy Laced Handwraps is a pair of Level 48 quality Cloth Gloves that improve Intellect, Stamina and Haste.", "t": "Shadowy Laced Handwraps"}
 {"id": "world-of-warcraft|184816", "u": "https://wowpedia.fandom.com/wiki/Shadowpriest_Sezz%27ziz", "t": "Shadowpriest Sezz'ziz", "b": 1, "n": "Shadowpriest Sezz'ziz", "p": [], "x": ["shadow magic", "psychic scream", "healing magic", "holy magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Shadowpriest Sezz'ziz is an elite sand troll found in Zul'Farrak.", "fq": ""}
-{"id": "world-of-warcraft|184817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowskin_Gloves", "t": "Shadowskin Gloves"}
+{"id": "world-of-warcraft|184817", "u": "https://wowpedia.fandom.com/wiki/Shadowskin_Gloves", "t": "Shadowskin Gloves", "b": 2, "k": "armor", "n": "Shadowskin Gloves", "m": 1, "q": "Shadowskin Gloves are created by Leatherworkers and are great for Rogues and Hunters.", "c": "m", "p": [], "s": "Shadowskin Gloves are created by Leatherworkers and are great for Rogues and Hunters."}
 {"id": "world-of-warcraft|184819", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowprey_Guardian", "t": "Shadowprey Guardian"}
 {"id": "world-of-warcraft|184821", "b": 2, "k": "armor", "n": "Shadowy Mail Greaves", "m": 1, "q": "Shadowy Mail Greaves are mail feet armor with Shadow Resistance", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Shadowy_Mail_Greaves", "s": "Shadowy Mail Greaves are mail feet armor with Shadow Resistance and a substantial amount of Stamina.", "t": "Shadowy Mail Greaves"}
 {"id": "world-of-warcraft|184822", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadumbra%27s_Head_%28quest%29", "t": "Shadumbra's Head (quest)"}
@@ -188,7 +188,7 @@
 {"id": "world-of-warcraft|184841", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shaffar%27s_Wrappings", "t": "Shaffar's Wrappings"}
 {"id": "world-of-warcraft|184842", "b": 2, "k": "armor", "n": "Shadowvine Cloak of Infusion", "m": 1, "q": "Shadowvine Cloak of Infusion is an epic cloak", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Shadowvine_Cloak_of_Infusion", "s": "Shadowvine Cloak of Infusion is an epic cloak, best suited for healers.", "t": "Shadowvine Cloak of Infusion"}
 {"id": "world-of-warcraft|184843", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
-{"id": "world-of-warcraft|184846", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowy_Belt", "t": "Shadowy Belt"}
+{"id": "world-of-warcraft|184846", "u": "https://wowpedia.fandom.com/wiki/Shadowy_Belt", "t": "Shadowy Belt", "b": 2, "k": "armor", "n": "Shadowy Belt", "m": 1, "q": "Shadowy Belt is a quest reward from The Undermarket (quest).", "c": "m", "p": [], "s": "Shadowy Belt is a quest reward from The Undermarket (quest)."}
 {"id": "world-of-warcraft|184847", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowpine_tribe", "t": "Shadowpine tribe"}
 {"id": "world-of-warcraft|184848", "u": "https://wowpedia.fandom.com/wiki/Shadrek", "t": "Shadrek", "b": 1, "n": "Shadrek", "p": [], "x": ["ethereal"], "f": [], "z": "", "st": "game", "s": "Shadrek is an ethereal quest giver located at Aeris Landing in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|184849", "u": "https://wowpedia.fandom.com/wiki/Shadowstalker_Kaide", "t": "Shadowstalker Kaide", "b": 1, "n": "Shadowstalker Kaide", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Shadowstalker Kaide is a Forsaken quest giver located at Stonebreaker Camp in Terokkar Forest.", "fq": ""}
@@ -203,7 +203,7 @@
 {"id": "world-of-warcraft|184866", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowpine_Oracle", "t": "Shadowpine Oracle"}
 {"id": "world-of-warcraft|184867", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowsilk_Poacher", "t": "Shadowsilk Poacher"}
 {"id": "world-of-warcraft|184869", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shady_Rest", "t": "Shady Rest"}
-{"id": "world-of-warcraft|184872", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowtooth_Trollskin_Cuirass", "t": "Shadowtooth Trollskin Cuirass"}
+{"id": "world-of-warcraft|184872", "u": "https://wowpedia.fandom.com/wiki/Shadowtooth_Trollskin_Cuirass", "t": "Shadowtooth Trollskin Cuirass", "b": 2, "k": "armor", "n": "Shadowtooth Trollskin Cuirass", "m": 1, "q": "Shadowtooth Trollskin Cuirass drops from Jan'alai in Zul'Aman.", "c": "m", "p": [], "s": "Shadowtooth Trollskin Cuirass drops from Jan'alai in Zul'Aman."}
 {"id": "world-of-warcraft|184874", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowshard_Rumbler", "t": "Shadowshard Rumbler"}
 {"id": "world-of-warcraft|184875", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowshard_Smasher", "t": "Shadowshard Smasher"}
 {"id": "world-of-warcraft|184876", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowpine_Witch", "t": "Shadowpine Witch"}
@@ -240,11 +240,11 @@
 {"id": "world-of-warcraft|184915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shake_Your_Bunny-Maker", "t": "Shake Your Bunny-Maker"}
 {"id": "world-of-warcraft|184916", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowstalkers", "t": "Shadowstalkers"}
 {"id": "world-of-warcraft|184919", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowy_Mercenary", "t": "Shadowy Mercenary"}
-{"id": "world-of-warcraft|184921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shaggy_Wyrmleather_Leggings", "t": "Shaggy Wyrmleather Leggings"}
+{"id": "world-of-warcraft|184921", "u": "https://wowpedia.fandom.com/wiki/Shaggy_Wyrmleather_Leggings", "t": "Shaggy Wyrmleather Leggings", "b": 2, "k": "armor", "n": "Shaggy Wyrmleather Leggings", "m": 1, "q": "Shaggy Wyrmleather Leggings drop from Scourgelord Tyrannus in the Pit of Saron.", "c": "m", "p": [], "s": "Shaggy Wyrmleather Leggings drop from Scourgelord Tyrannus in the Pit of Saron."}
 {"id": "world-of-warcraft|184925", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shaffar%27s_ethereals", "t": "Shaffar's ethereals"}
 {"id": "world-of-warcraft|184929", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowsworn_Warlock", "t": "Shadowsworn Warlock"}
 {"id": "world-of-warcraft|184930", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowsworn_Enforcer", "t": "Shadowsworn Enforcer"}
 {"id": "world-of-warcraft|184931", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowsworn_Dreadweaver", "t": "Shadowsworn Dreadweaver"}
-{"id": "world-of-warcraft|184933", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadraspawn_Mantle", "t": "Shadraspawn Mantle"}
+{"id": "world-of-warcraft|184933", "u": "https://wowpedia.fandom.com/wiki/Shadraspawn_Mantle", "t": "Shadraspawn Mantle", "b": 2, "k": "armor", "n": "Shadraspawn Mantle", "m": 1, "q": "Shadraspawn Mantle is a quest reward from Can't Make An Omelette Without....", "c": "m", "p": [], "s": "Shadraspawn Mantle is a quest reward from Can't Make An Omelette Without...."}
 {"id": "world-of-warcraft|184937", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowspirit_Diamond", "t": "Shadowspirit Diamond"}
 {"id": "world-of-warcraft|184938", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowstout", "t": "Shadowstout"}

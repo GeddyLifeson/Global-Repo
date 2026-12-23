@@ -84,7 +84,7 @@
 {"id": "world-of-warcraft|91118", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Moon", "t": "Gloves of the Moon"}
 {"id": "world-of-warcraft|91122", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Magical_Bracelets", "t": "Glowing Magical Bracelets"}
 {"id": "world-of-warcraft|91130", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Crystal_Insignia", "t": "Glowing Crystal Insignia"}
-{"id": "world-of-warcraft|91151", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Shadowhide_Pendant", "t": "Glowing Shadowhide Pendant"}
+{"id": "world-of-warcraft|91151", "u": "https://wowpedia.fandom.com/wiki/Glowing_Shadowhide_Pendant", "t": "Glowing Shadowhide Pendant", "b": 2, "k": "armor", "n": "Glowing Shadowhide Pendant", "m": 1, "q": "Glowing Shadowhide Pendant drops from the following gnolls in Redridge Mountains: Rabid Shadowhide Gnoll Rohh the Silent Shadowhide Darkweaver Shadowhide Warrior Shadowhide Gnoll Shadowhide Assassin", "c": "m", "p": [], "s": "Glowing Shadowhide Pendant drops from the following gnolls in Redridge Mountains: Rabid Shadowhide Gnoll Rohh the Silent Shadowhide Darkweaver Shadowhide Warrior Shadowhide Gnoll Shadowhide Assassin S"}
 {"id": "world-of-warcraft|91156", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glutton_Shackle", "t": "Glutton Shackle"}
 {"id": "world-of-warcraft|91174", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Anti-Magic_Shell", "t": "Glyph of Anti-Magic Shell"}
 {"id": "world-of-warcraft|91305", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Toxin", "t": "Glowing Toxin"}
@@ -95,7 +95,7 @@
 {"id": "world-of-warcraft|91422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Azerite", "t": "Glowing Azerite"}
 {"id": "world-of-warcraft|91423", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Azerite_Crystal", "t": "Glowing Azerite Crystal"}
 {"id": "world-of-warcraft|91424", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Azerite_Geode", "t": "Glowing Azerite Geode"}
-{"id": "world-of-warcraft|91429", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Carnivore_Treads", "t": "Gluttonous Carnivore Treads"}
+{"id": "world-of-warcraft|91429", "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Carnivore_Treads", "t": "Gluttonous Carnivore Treads", "b": 2, "k": "armor", "n": "Gluttonous Carnivore Treads", "m": 1, "q": "Gluttonous Carnivore Treads drop from Gut-Gut the Glutton in a cave atop a mountain in eastern Vol'dun, directly east of the Vulpera Hideaway.", "c": "m", "p": [], "s": "Gluttonous Carnivore Treads drop from Gut-Gut the Glutton in a cave atop a mountain in eastern Vol'dun, directly east of the Vulpera Hideaway."}
 {"id": "world-of-warcraft|91434", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowfly_Wedge_Salad", "t": "Glowfly Wedge Salad"}
 {"id": "world-of-warcraft|91451", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Leystone_Deposit", "t": "Glowing Leystone Deposit"}
 {"id": "world-of-warcraft|91453", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Blood_Tick", "t": "Gluttonous Blood Tick"}
@@ -156,7 +156,7 @@
 {"id": "world-of-warcraft|92548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Alchemist_%28Warcraft_II%29", "t": "Goblin Alchemist (Warcraft II)"}
 {"id": "world-of-warcraft|92562", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Punting", "t": "Gnome Punting"}
 {"id": "world-of-warcraft|92580", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_starting_experience", "t": "Gnomish starting experience"}
-{"id": "world-of-warcraft|92588", "b": 2, "k": "armor", "n": "Gnomeregan Battle Suit", "m": 2, "q": "armored suits with a steam engine", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Battle_Suit", "s": "The Gnomeregan Battle Suits are wearable bipedal steam-powered battle engines.", "t": "Gnomeregan Battle Suit"}
+{"id": "world-of-warcraft|92588", "b": 2, "k": "armor", "n": "Gnomeregan Battle Suit", "m": 1, "q": "armored suits with a steam engine", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Battle_Suit", "s": "The Gnomeregan Battle Suits are wearable bipedal steam-powered battle engines.", "t": "Gnomeregan Battle Suit"}
 {"id": "world-of-warcraft|92606", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Satchel", "t": "Gnomeregan Satchel"}
 {"id": "world-of-warcraft|92612", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Admirer", "t": "Goblin Admirer"}
 {"id": "world-of-warcraft|92623", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Institute_of_Tinkering", "t": "Gnomeregan Institute of Tinkering"}
@@ -164,7 +164,7 @@
 {"id": "world-of-warcraft|92631", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Decoy", "t": "Gnoll Decoy"}
 {"id": "world-of-warcraft|92634", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gobble_Strike", "t": "Gobble Strike"}
 {"id": "world-of-warcraft|92651", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Gearworks", "t": "Gnomish Gearworks"}
-{"id": "world-of-warcraft|92658", "b": 2, "k": "vehicle", "n": "Gnomish Submarine", "m": 2, "q": "This watertight vessel can submerge beneath the waves", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomish_Submarine_%28Warcraft_II%29", "s": "The resourceful Gnomish Inventors have designed an amazing craft known as the Submarine.", "t": "Gnomish Submarine (Warcraft II)"}
+{"id": "world-of-warcraft|92658", "b": 2, "k": "vehicle", "n": "Gnomish Submarine", "m": 1, "q": "This watertight vessel can submerge beneath the waves", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomish_Submarine_%28Warcraft_II%29", "s": "The resourceful Gnomish Inventors have designed an amazing craft known as the Submarine.", "t": "Gnomish Submarine (Warcraft II)"}
 {"id": "world-of-warcraft|92666", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Warlord", "t": "Gnoll Warlord"}
 {"id": "world-of-warcraft|92683", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Bomber", "t": "Goblin Bomber"}
 {"id": "world-of-warcraft|92685", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnawer", "t": "Gnawer"}
@@ -178,7 +178,7 @@
 {"id": "world-of-warcraft|92743", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeisium", "t": "Gnomeisium"}
 {"id": "world-of-warcraft|92749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnashing_Terror", "t": "Gnashing Terror"}
 {"id": "world-of-warcraft|92771", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Gyro-Engineer", "t": "Gnomish Gyro-Engineer"}
-{"id": "world-of-warcraft|92779", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Kindred_Bracers", "t": "Gnoll Kindred Bracers"}
+{"id": "world-of-warcraft|92779", "u": "https://wowpedia.fandom.com/wiki/Gnoll_Kindred_Bracers", "t": "Gnoll Kindred Bracers", "b": 2, "k": "armor", "n": "Gnoll Kindred Bracers", "m": 1, "q": "Gnoll Kindred Bracers drop from Redridge Thrashers in the Redridge Mountains.", "c": "m", "p": [], "s": "Gnoll Kindred Bracers drop from Redridge Thrashers in the Redridge Mountains."}
 {"id": "world-of-warcraft|92784", "u": "https://wowpedia.fandom.com/wiki/Gnashing_Horror", "t": "Gnashing Horror", "b": 1, "n": "Gnashing Horror", "p": [{"id": "whirlwind", "m": 1, "q": "The caster whirls around, inflicting Physical damage to all nearby enemies.", "c": "m"}], "x": ["frosty spittle", "slam"], "f": [], "z": "", "st": "game", "s": "Island Expedition Gnashing Horror is a jormungar located in Island Expedition.", "fq": ""}
 {"id": "world-of-warcraft|92831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold", "t": "Gold"}
 {"id": "world-of-warcraft|92845", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Power_Core", "t": "Gold Power Core"}
@@ -198,14 +198,14 @@
 {"id": "world-of-warcraft|93073", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Godafoss_Essence", "t": "Godafoss Essence"}
 {"id": "world-of-warcraft|93089", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Harvester_%28Stonetalon_Mountains%29", "t": "Goblin Harvester (Stonetalon Mountains)"}
 {"id": "world-of-warcraft|93090", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Stripminer", "t": "Goblin Stripminer"}
-{"id": "world-of-warcraft|93104", "b": 2, "k": "vehicle", "n": "Goblin Gyrocopter", "m": 2, "q": "Drop several :Azerite bombs from the goblin gyrocopter.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Goblin_Gyrocopter", "s": "Goblin Gyrocopter is a gyrocopter located in Norwington Estate in Tiragarde Sound when the Horde briefly took it.", "t": "Goblin Gyrocopter"}
+{"id": "world-of-warcraft|93104", "b": 2, "k": "vehicle", "n": "Goblin Gyrocopter", "m": 1, "q": "Drop several :Azerite bombs from the goblin gyrocopter.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Goblin_Gyrocopter", "s": "Goblin Gyrocopter is a gyrocopter located in Norwington Estate in Tiragarde Sound when the Horde briefly took it.", "t": "Goblin Gyrocopter"}
 {"id": "world-of-warcraft|93125", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Mining_Pick", "t": "Goblin Mining Pick"}
 {"id": "world-of-warcraft|93126", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Going_Viral", "t": "Going Viral"}
 {"id": "world-of-warcraft|93132", "u": "https://wowpedia.fandom.com/wiki/Gol%27kun_the_Vicious", "t": "Gol'kun the Vicious", "b": 1, "n": "Gol'kun the Vicious", "p": [], "x": ["bestial howl", "bite", "monstrous chomp"], "f": [], "z": "", "st": "game", "s": "Island Expedition Gol'kun the Vicious is a wolf located in Island Expeditions.", "fq": ""}
 {"id": "world-of-warcraft|93133", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gogamog", "t": "Gogamog"}
 {"id": "world-of-warcraft|93134", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Heavy_Gun", "t": "Goblin Heavy Gun"}
 {"id": "world-of-warcraft|93145", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Recovery_Drone", "t": "Goblin Recovery Drone"}
-{"id": "world-of-warcraft|93153", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Star_Boots", "t": "Gold Star Boots"}
+{"id": "world-of-warcraft|93153", "u": "https://wowpedia.fandom.com/wiki/Gold_Star_Boots", "t": "Gold Star Boots", "b": 2, "k": "armor", "n": "Gold Star Boots", "m": 1, "q": "Gold Star Boots are a quest reward from Call to Arms (quest).", "c": "m", "p": [], "s": "Gold Star Boots are a quest reward from Call to Arms (quest)."}
 {"id": "world-of-warcraft|93165", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Gumbo_Kettle_%28quest%29", "t": "Goblin Gumbo Kettle (quest)"}
 {"id": "world-of-warcraft|93190", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golem", "t": "Golem"}
 {"id": "world-of-warcraft|93195", "u": "https://wowpedia.fandom.com/wiki/Golemagg_the_Incinerator", "t": "Golemagg the Incinerator", "b": 1, "n": "Golemagg the Incinerator", "p": [{"id": "fireball", "m": 1, "q": "Pyroblast — Inflicts 1009 Fire damage to an enemy and scorches the target for an additional 84 damage every 3 sec. for 12 sec.", "c": "l"}], "x": ["fire magic", "earthquake", "magma splash", "damage buff"], "f": [], "z": "", "st": "game", "s": "The most feared soldiers of Ragnaros's elemental forces are the molten giants, and among them Golemagg the Incinerator is unrivaled for his sheer brutality and savage efficiency.", "fq": ""}
@@ -231,7 +231,7 @@
 {"id": "world-of-warcraft|93425", "u": "https://wowpedia.fandom.com/wiki/Golden_Arachnodrone", "t": "Golden Arachnodrone", "b": 1, "n": "Golden Arachnodrone", "p": [], "x": [], "f": [], "z": "none stated: mechanical spider, no ability stated", "st": "game", "s": "The Golden Arachnodrone is a mechanical spider found on Alcaz Island in Dustwallow Marsh.", "fq": ""}
 {"id": "world-of-warcraft|93428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Minnow", "t": "Golden Minnow"}
 {"id": "world-of-warcraft|93437", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Throne", "t": "Golden Throne"}
-{"id": "world-of-warcraft|93451", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_City_Greatcloak", "t": "Golden City Greatcloak"}
+{"id": "world-of-warcraft|93451", "u": "https://wowpedia.fandom.com/wiki/Golden_City_Greatcloak", "t": "Golden City Greatcloak", "b": 2, "k": "armor", "n": "Golden City Greatcloak", "m": 1, "q": "The Golden City Greatcloak is a quest reward from Deterrent.", "c": "m", "p": [], "s": "The Golden City Greatcloak is a quest reward from Deterrent."}
 {"id": "world-of-warcraft|93459", "u": "https://wowpedia.fandom.com/wiki/Golden_King", "t": "Golden King", "b": 1, "n": "Golden King", "p": [], "x": [], "f": [], "z": "none stated: lion in Stormwind, no ability stated", "st": "game", "s": "Golden King is a lion located in the Trade District of Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|93476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldtusk_Inn", "t": "Goldtusk Inn"}
 {"id": "world-of-warcraft|93486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldsnuffle", "t": "Goldsnuffle"}

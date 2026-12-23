@@ -38,7 +38,7 @@
 {"id": "world-of-warcraft|91441", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Arcane_Trunk", "t": "Glowing Arcane Trunk"}
 {"id": "world-of-warcraft|91443", "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Hydra", "t": "Gluttonous Hydra", "b": 1, "n": "Gluttonous Hydra", "p": [], "x": ["bite", "vile blood"], "f": [], "z": "", "st": "game", "s": "The Gluttonous Hydra is a hydra located at the Gloaming Reef in Val'sharah.", "fq": ""}
 {"id": "world-of-warcraft|91444", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Unshackled_Arcana", "t": "Gloves of Unshackled Arcana"}
-{"id": "world-of-warcraft|91449", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Wristwraps", "t": "Gluttonous Wristwraps"}
+{"id": "world-of-warcraft|91449", "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Wristwraps", "t": "Gluttonous Wristwraps", "b": 2, "k": "armor", "n": "Gluttonous Wristwraps", "m": 1, "q": "The Gluttonous Wristwraps are a quest reward from WANTED: Gorgebeak.", "c": "m", "p": [], "s": "The Gluttonous Wristwraps are a quest reward from WANTED: Gorgebeak."}
 {"id": "world-of-warcraft|91452", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Endmire_Stinger", "t": "Glowing Endmire Stinger"}
 {"id": "world-of-warcraft|91455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Viscera", "t": "Glowing Viscera"}
 {"id": "world-of-warcraft|91456", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Tidesages", "t": "Gloves of the Tidesages"}
@@ -46,7 +46,7 @@
 {"id": "world-of-warcraft|91459", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Runeblade", "t": "Glowing Runeblade"}
 {"id": "world-of-warcraft|91460", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Undying_Pact", "t": "Gloves of the Undying Pact"}
 {"id": "world-of-warcraft|91461", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Iron_Reavers", "t": "Gloves of the Iron Reavers"}
-{"id": "world-of-warcraft|91464", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Felskull_Belt", "t": "Glowing Felskull Belt"}
+{"id": "world-of-warcraft|91464", "u": "https://wowpedia.fandom.com/wiki/Glowing_Felskull_Belt", "t": "Glowing Felskull Belt", "b": 2, "k": "armor", "n": "Glowing Felskull Belt", "m": 1, "q": "Glowing Felskull Belt drops from Soulslicer in Fang'rila in Tanaan Jungle.", "c": "m", "p": [], "s": "Glowing Felskull Belt drops from Soulslicer in Fang'rila in Tanaan Jungle."}
 {"id": "world-of-warcraft|91466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Volatile_Ice", "t": "Gloves of Volatile Ice"}
 {"id": "world-of-warcraft|91467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glutharn%27s_Decay", "t": "Glutharn's Decay"}
 {"id": "world-of-warcraft|91469", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glow_Sticks", "t": "Glow Sticks"}
@@ -54,14 +54,14 @@
 {"id": "world-of-warcraft|91474", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Assimilation", "t": "Glyph of Assimilation"}
 {"id": "world-of-warcraft|91476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Rondel", "t": "Gluttonous Rondel"}
 {"id": "world-of-warcraft|91477", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Wayward_Compulsions", "t": "Gloves of Wayward Compulsions"}
-{"id": "world-of-warcraft|91478", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Dark_Shroud", "t": "Gloves of the Dark Shroud"}
+{"id": "world-of-warcraft|91478", "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Dark_Shroud", "t": "Gloves of the Dark Shroud", "b": 2, "k": "armor", "n": "Gloves of the Dark Shroud", "m": 1, "q": "Gloves of the Dark Shroud drop from Saprish in Seat of the Triumvirate.", "c": "m", "p": [], "s": "Gloves of the Dark Shroud drop from Saprish in Seat of the Triumvirate."}
 {"id": "world-of-warcraft|91479", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Dashing_Scoundrel", "t": "Gloves of the Dashing Scoundrel"}
 {"id": "world-of-warcraft|91480", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Venerated_Spirits", "t": "Gloves of Venerated Spirits"}
 {"id": "world-of-warcraft|91485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Energizer", "t": "Glowing Energizer"}
 {"id": "world-of-warcraft|91487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Unseen_Evil", "t": "Gloves of Unseen Evil"}
 {"id": "world-of-warcraft|91488", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Synchronous_Elements", "t": "Gloves of Synchronous Elements"}
 {"id": "world-of-warcraft|91489", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Insatiable_Maw", "t": "Gloves of the Insatiable Maw"}
-{"id": "world-of-warcraft|91490", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Alabaster_Ring", "t": "Glowing Alabaster Ring"}
+{"id": "world-of-warcraft|91490", "u": "https://wowpedia.fandom.com/wiki/Glowing_Alabaster_Ring", "t": "Glowing Alabaster Ring", "b": 2, "k": "armor", "n": "Glowing Alabaster Ring", "m": 1, "q": "TBC The Glowing Alabaster Ring would have been a quest reward from Provoking the Warboss.", "c": "m", "p": [], "s": "TBC The Glowing Alabaster Ring would have been a quest reward from Provoking the Warboss."}
 {"id": "world-of-warcraft|91494", "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Overgrowth", "t": "Gluttonous Overgrowth", "b": 1, "n": "Gluttonous Overgrowth", "p": [], "x": ["leaf storm", "putrid breath", "vampiric bite", "vampirism"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gluttonous Overgrowth is a lasher located in the Catalyst Gardens in Zereth Mortis.", "fq": ""}
 {"id": "world-of-warcraft|91496", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glutharn%27s_Stash", "t": "Glutharn's Stash"}
 {"id": "world-of-warcraft|91497", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Gardbrace", "t": "Gluttonous Gardbrace"}
@@ -77,7 +77,7 @@
 {"id": "world-of-warcraft|91511", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Honored_Valarjar", "t": "Gloves of the Honored Valarjar"}
 {"id": "world-of-warcraft|91512", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glub", "t": "Glub"}
 {"id": "world-of-warcraft|91513", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Banehollow%27s_Soulstone", "t": "Glyph of Banehollow's Soulstone"}
-{"id": "world-of-warcraft|91514", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Veridian_Necklace", "t": "Glowing Veridian Necklace"}
+{"id": "world-of-warcraft|91514", "u": "https://wowpedia.fandom.com/wiki/Glowing_Veridian_Necklace", "t": "Glowing Veridian Necklace", "b": 2, "k": "armor", "n": "Glowing Veridian Necklace", "m": 1, "q": "Glowing Veridian Necklace drops from the Viridian King at the Viridian Throne in Zaralek Cavern.", "c": "m", "p": [], "s": "Glowing Veridian Necklace drops from the Viridian King at the Viridian Throne in Zaralek Cavern."}
 {"id": "world-of-warcraft|91515", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Crystal_Bookmark", "t": "Glowing Crystal Bookmark"}
 {"id": "world-of-warcraft|91517", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Raging_Tempests", "t": "Gloves of Raging Tempests"}
 {"id": "world-of-warcraft|91519", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Forward_Skirmisher", "t": "Gloves of the Forward Skirmisher"}
@@ -105,7 +105,7 @@
 {"id": "world-of-warcraft|91576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Frost_Nova", "t": "Glyph of Frost Nova"}
 {"id": "world-of-warcraft|91578", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Corruption", "t": "Glyph of Corruption"}
 {"id": "world-of-warcraft|91579", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Flame_Shock", "t": "Glyph of Flame Shock"}
-{"id": "world-of-warcraft|91582", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Maul", "t": "Glyph of Maul"}
+{"id": "world-of-warcraft|91582", "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Maul", "t": "Glyph of Maul", "b": 2, "k": "weapon", "n": "Glyph of Maul", "m": 1, "q": "Glyph of Maul is created with Inscription (90); taught by inscription trainers.", "c": "m", "p": [], "s": "Glyph of Maul is created with Inscription (90); taught by inscription trainers."}
 {"id": "world-of-warcraft|91584", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Healthstone", "t": "Glyph of Healthstone"}
 {"id": "world-of-warcraft|91586", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Lightning_Shield_%28Wrath_Classic%29", "t": "Glyph of Lightning Shield (Wrath Classic)"}
 {"id": "world-of-warcraft|91587", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Entangling_Roots", "t": "Glyph of Entangling Roots"}
@@ -247,4 +247,4 @@
 {"id": "world-of-warcraft|92116", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Seal_of_Command", "t": "Glyph of Seal of Command"}
 {"id": "world-of-warcraft|92121", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Penguin", "t": "Glyph of the Penguin"}
 {"id": "world-of-warcraft|92123", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Wise", "t": "Glyph of the Wise"}
-{"id": "world-of-warcraft|92124", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnarlpine_Leggings", "t": "Gnarlpine Leggings"}
+{"id": "world-of-warcraft|92124", "u": "https://wowpedia.fandom.com/wiki/Gnarlpine_Leggings", "t": "Gnarlpine Leggings", "b": 2, "k": "armor", "n": "Gnarlpine Leggings", "m": 1, "q": "Gnarlpine Leggings drop from Uruson, a rare spawn furbolg in Starbreeze Village in Teldrassil.", "c": "m", "p": [], "s": "Gnarlpine Leggings drop from Uruson, a rare spawn furbolg in Starbreeze Village in Teldrassil."}

@@ -32,7 +32,7 @@
 {"id": "world-of-warcraft|66200", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Pathfinder", "t": "Earthen Ring Pathfinder"}
 {"id": "world-of-warcraft|66201", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Scout", "t": "Earthen Ring Scout"}
 {"id": "world-of-warcraft|66232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earhelm", "t": "Earhelm"}
-{"id": "world-of-warcraft|66241", "b": 0, "u": "https://wowpedia.fandom.com/wiki/E%27ko_Gatherer%27s_Belt", "t": "E'ko Gatherer's Belt"}
+{"id": "world-of-warcraft|66241", "u": "https://wowpedia.fandom.com/wiki/E%27ko_Gatherer%27s_Belt", "t": "E'ko Gatherer's Belt", "b": 2, "k": "armor", "n": "E'ko Gatherer's Belt", "m": 1, "q": "E'ko Gatherer's Belt is a quest reward from Doin' De E'ko Magic.", "c": "m", "p": [], "s": "E'ko Gatherer's Belt is a quest reward from Doin' De E'ko Magic."}
 {"id": "world-of-warcraft|66250", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Destroyer", "t": "Earthen Destroyer"}
 {"id": "world-of-warcraft|66257", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Early_Advantage", "t": "Early Advantage"}
 {"id": "world-of-warcraft|66315", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dying_Stars", "t": "Dying Stars"}
@@ -132,7 +132,7 @@
 {"id": "world-of-warcraft|67209", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Echo_of_Azeroth", "t": "Echo of Azeroth"}
 {"id": "world-of-warcraft|67227", "u": "https://wowpedia.fandom.com/wiki/Eerie_Conglomeration", "t": "Eerie Conglomeration", "b": 1, "n": "Eerie Conglomeration", "p": [], "x": ["blazing swipe", "necrotic breath", "undead"], "f": [], "z": "", "st": "game", "s": "Island Expedition Eerie Conglomeration is a bone wraith located in Island Expeditions.", "fq": ""}
 {"id": "world-of-warcraft|67228", "u": "https://wowpedia.fandom.com/wiki/Egg-Tender_Kahasz", "t": "Egg-Tender Kahasz", "b": 1, "n": "Egg-Tender Kahasz", "p": [], "x": ["curse magic", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Island Expedition Egg-Tender Kahasz is a nerubian located in Island Expeditions.", "fq": ""}
-{"id": "world-of-warcraft|67229", "u": "https://wowpedia.fandom.com/wiki/Egg-Tender_Ny%27xik", "t": "Egg-Tender Ny'xik", "b": 1, "n": "Egg-Tender Ny'xik", "p": [], "x": ["blinding sand", "flail", "nature magic"], "f": [], "z": "", "st": "game", "s": "Island Expedition Egg-Tender Ny'xik is a beetle located in Island Expeditions.", "fq": ""}
+{"id": "world-of-warcraft|67229", "u": "https://wowpedia.fandom.com/wiki/Egg-Tender_Ny%27xik", "t": "Egg-Tender Ny'xik", "b": 1, "n": "Egg-Tender Ny'xik", "p": [], "x": ["blinding sand", "nature magic"], "f": [], "z": "", "st": "game", "s": "Island Expedition Egg-Tender Ny'xik is a beetle located in Island Expeditions.", "fq": ""}
 {"id": "world-of-warcraft|67233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Echoes_of_Elisande", "t": "Echoes of Elisande"}
 {"id": "world-of-warcraft|67234", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Edge_of_Hatred", "t": "Edge of Hatred"}
 {"id": "world-of-warcraft|67235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Edgelurker", "t": "Edgelurker"}

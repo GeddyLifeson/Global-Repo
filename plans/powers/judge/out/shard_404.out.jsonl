@@ -65,7 +65,7 @@
 {"id": "world-of-warcraft|110616", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incessantly_Ticking_Clock", "t": "Incessantly Ticking Clock"}
 {"id": "world-of-warcraft|110617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incensed_Rastari_Prelate", "t": "Incensed Rastari Prelate"}
 {"id": "world-of-warcraft|110623", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incandescent_Sliver", "t": "Incandescent Sliver"}
-{"id": "world-of-warcraft|110624", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indomitable_Bearskin_Cloak", "t": "Indomitable Bearskin Cloak"}
+{"id": "world-of-warcraft|110624", "u": "https://wowpedia.fandom.com/wiki/Indomitable_Bearskin_Cloak", "t": "Indomitable Bearskin Cloak", "b": 2, "k": "armor", "n": "Indomitable Bearskin Cloak", "m": 1, "q": "Indomitable Bearskin Cloak drops from Mordvigbjorn in Stormheim.", "c": "m", "p": [], "s": "Indomitable Bearskin Cloak drops from Mordvigbjorn in Stormheim."}
 {"id": "world-of-warcraft|110633", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incandescent_Azerite_Slivershards", "t": "Incandescent Azerite Slivershards"}
 {"id": "world-of-warcraft|110636", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incubator%27s_Bellcap", "t": "Incubator's Bellcap"}
 {"id": "world-of-warcraft|110639", "u": "https://wowpedia.fandom.com/wiki/Indigo", "t": "Indigo", "b": 1, "n": "Indigo", "p": [], "x": [], "f": [], "z": "none stated: Faerie pet, quest target, no ability stated", "st": "game", "s": "Indigo (pet) Indigo is a faerie located in Torghast, Tower of the Damned.", "fq": ""}
@@ -82,18 +82,18 @@
 {"id": "world-of-warcraft|110662", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incantation_of_Swiftness_%28conduit%29", "t": "Incantation of Swiftness (conduit)"}
 {"id": "world-of-warcraft|110663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incite_the_Pack", "t": "Incite the Pack"}
 {"id": "world-of-warcraft|110665", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incinerated_Arcane_Tome", "t": "Incinerated Arcane Tome"}
-{"id": "world-of-warcraft|110666", "u": "https://wowpedia.fandom.com/wiki/Indomitable_Schmitd", "t": "Indomitable Schmitd", "b": 1, "n": "Indomitable Schmitd", "p": [], "x": ["gash", "ground pound", "hack tendon", "meat hook", "shield"], "f": [], "z": "", "st": "game", "s": "Indomitable Schmitd is an abomination located at the Spearhead in Maldraxxus.", "fq": ""}
+{"id": "world-of-warcraft|110666", "u": "https://wowpedia.fandom.com/wiki/Indomitable_Schmitd", "t": "Indomitable Schmitd", "b": 1, "n": "Indomitable Schmitd", "p": [], "x": ["gash", "ground pound", "hack tendon", "meat hook"], "f": [], "z": "", "st": "game", "s": "Indomitable Schmitd is an abomination located at the Spearhead in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|110668", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_the_Hot_Seat", "t": "In the Hot Seat"}
 {"id": "world-of-warcraft|110673", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_Need_of_Assistance", "t": "In Need of Assistance"}
 {"id": "world-of-warcraft|110674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_Darkness%2C_Found", "t": "In Darkness, Found"}
 {"id": "world-of-warcraft|110675", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incinerating_Oil", "t": "Incinerating Oil"}
-{"id": "world-of-warcraft|110676", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inconspicuous_Footguards", "t": "Inconspicuous Footguards"}
-{"id": "world-of-warcraft|110677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inciter%27s_Treads", "t": "Inciter's Treads"}
-{"id": "world-of-warcraft|110678", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inciter%27s_Cord", "t": "Inciter's Cord"}
-{"id": "world-of-warcraft|110679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inciter%27s_Cuffs", "t": "Inciter's Cuffs"}
-{"id": "world-of-warcraft|110680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Boots", "t": "Incendiary Boots"}
-{"id": "world-of-warcraft|110681", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Helm", "t": "Incendiary Helm"}
-{"id": "world-of-warcraft|110682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Belt", "t": "Incendiary Belt"}
+{"id": "world-of-warcraft|110676", "u": "https://wowpedia.fandom.com/wiki/Inconspicuous_Footguards", "t": "Inconspicuous Footguards", "b": 2, "k": "armor", "n": "Inconspicuous Footguards", "m": 1, "q": "Inconspicuous Footguards are a quest reward from A Wolf in Bear's Clothing.", "c": "m", "p": [], "s": "Inconspicuous Footguards are a quest reward from A Wolf in Bear's Clothing."}
+{"id": "world-of-warcraft|110677", "u": "https://wowpedia.fandom.com/wiki/Inciter%27s_Treads", "t": "Inciter's Treads", "b": 2, "k": "armor", "n": "Inciter's Treads", "m": 1, "q": "Inciter's Treads are looted from Crusader's Crate of Battlefield Goods.", "c": "m", "p": [], "s": "Inciter's Treads are looted from Crusader's Crate of Battlefield Goods."}
+{"id": "world-of-warcraft|110678", "u": "https://wowpedia.fandom.com/wiki/Inciter%27s_Cord", "t": "Inciter's Cord", "b": 2, "k": "armor", "n": "Inciter's Cord", "m": 1, "q": "Inciter's Cord is looted from Crusader's Crate of Battlefield Goods.", "c": "m", "p": [], "s": "Inciter's Cord is looted from Crusader's Crate of Battlefield Goods."}
+{"id": "world-of-warcraft|110679", "u": "https://wowpedia.fandom.com/wiki/Inciter%27s_Cuffs", "t": "Inciter's Cuffs", "b": 2, "k": "armor", "n": "Inciter's Cuffs", "m": 1, "q": "Inciter's Cuffs is looted from Crusader's Crate of Battlefield Goods.", "c": "m", "p": [], "s": "Inciter's Cuffs is looted from Crusader's Crate of Battlefield Goods."}
+{"id": "world-of-warcraft|110680", "u": "https://wowpedia.fandom.com/wiki/Incendiary_Boots", "t": "Incendiary Boots", "b": 2, "k": "armor", "n": "Incendiary Boots", "m": 1, "q": "Incendiary Boots is looted from Rival's Crate of Battlefield Goods.", "c": "m", "p": [], "s": "Incendiary Boots is looted from Rival's Crate of Battlefield Goods."}
+{"id": "world-of-warcraft|110681", "u": "https://wowpedia.fandom.com/wiki/Incendiary_Helm", "t": "Incendiary Helm", "b": 2, "k": "armor", "n": "Incendiary Helm", "m": 1, "q": "Incendiary Helm is looted from Rival's Crate of Battlefield Goods.", "c": "m", "p": [], "s": "Incendiary Helm is looted from Rival's Crate of Battlefield Goods."}
+{"id": "world-of-warcraft|110682", "u": "https://wowpedia.fandom.com/wiki/Incendiary_Belt", "t": "Incendiary Belt", "b": 2, "k": "armor", "n": "Incendiary Belt", "m": 1, "q": "Incendiary Belt is looted from Rival's Crate of Battlefield Goods.", "c": "m", "p": [], "s": "Incendiary Belt is looted from Rival's Crate of Battlefield Goods."}
 {"id": "world-of-warcraft|110695", "u": "https://wowpedia.fandom.com/wiki/Incinerator_Arkolath", "t": "Incinerator Arkolath", "b": 1, "n": "Incinerator Arkolath", "p": [], "x": ["soulforge flames", "inferno", "melt soul", "scorching blast", "fire magic"], "f": [], "z": "", "st": "game", "s": "Mythic+ Shadowlands Mythic+ Season 2 Incinerator Arkolath is one of the four Mawsworn servants who appear in Mythic+ dungeons with the Tormented affix.", "fq": ""}
 {"id": "world-of-warcraft|110697", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incense_of_Patience", "t": "Incense of Patience"}
 {"id": "world-of-warcraft|110698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incense_of_Knowledge", "t": "Incense of Knowledge"}
@@ -135,7 +135,7 @@
 {"id": "world-of-warcraft|110770", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|110771", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indurium_Ore", "t": "Indurium Ore"}
 {"id": "world-of-warcraft|110772", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Marksen", "t": "Infiltrator Marksen", "b": 1, "n": "Infiltrator Marksen", "p": [], "x": ["zombie form"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Infiltrator Marksen is a human quest ender located in Stonard in the Swamp of Sorrows.", "fq": ""}
-{"id": "world-of-warcraft|110773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infiltrator%27s_Cloak", "t": "Infiltrator's Cloak"}
+{"id": "world-of-warcraft|110773", "u": "https://wowpedia.fandom.com/wiki/Infiltrator%27s_Cloak", "t": "Infiltrator's Cloak", "b": 2, "k": "armor", "n": "Infiltrator's Cloak", "m": 1, "q": "Infiltrator's Cloak is a quest reward from Zeth'Gor Must Burn! (Horde).", "c": "m", "p": [], "s": "Infiltrator's Cloak is a quest reward from Zeth'Gor Must Burn!"}
 {"id": "world-of-warcraft|110789", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indurium", "t": "Indurium"}
 {"id": "world-of-warcraft|110790", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indurium_Flake", "t": "Indurium Flake"}
 {"id": "world-of-warcraft|110796", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Siegebreaker", "t": "Infernal Siegebreaker"}
@@ -151,7 +151,7 @@
 {"id": "world-of-warcraft|110827", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Abyss", "t": "Infinite Abyss"}
 {"id": "world-of-warcraft|110828", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indu%27le_Warrior", "t": "Indu'le Warrior"}
 {"id": "world-of-warcraft|110834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Dust", "t": "Infinite Dust"}
-{"id": "world-of-warcraft|110838", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infantry_Assault_Blade", "t": "Infantry Assault Blade"}
+{"id": "world-of-warcraft|110838", "u": "https://wowpedia.fandom.com/wiki/Infantry_Assault_Blade", "t": "Infantry Assault Blade", "b": 2, "k": "weapon", "n": "Infantry Assault Blade", "m": 1, "q": "Infantry Assault Blade drops from Prince Keleseth in Utgarde Keep on heroic mode.", "c": "m", "p": [], "s": "__NOTOC__ Infantry Assault Blade drops from Prince Keleseth in Utgarde Keep on heroic mode."}
 {"id": "world-of-warcraft|110839", "u": "https://wowpedia.fandom.com/wiki/Infinite_Corruptor", "t": "Infinite Corruptor", "b": 1, "n": "Infinite Corruptor", "p": [], "x": ["corrupting blight", "void strike"], "f": [], "z": "", "st": "game", "s": "Infinite Corruptor is a boss located deep within Stratholme.", "fq": ""}
 {"id": "world-of-warcraft|110840", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Hunter", "t": "Infinite Hunter"}
 {"id": "world-of-warcraft|110841", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Agent", "t": "Infinite Agent"}
@@ -165,14 +165,14 @@
 {"id": "world-of-warcraft|110865", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Servant", "t": "Infernal Servant"}
 {"id": "world-of-warcraft|110870", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Ink", "t": "Inferno Ink"}
 {"id": "world-of-warcraft|110871", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Stone", "t": "Inferno Stone"}
-{"id": "world-of-warcraft|110875", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infectis_Incher_Leggings", "t": "Infectis Incher Leggings"}
-{"id": "world-of-warcraft|110876", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infectis_Puffer_Gloves", "t": "Infectis Puffer Gloves"}
+{"id": "world-of-warcraft|110875", "u": "https://wowpedia.fandom.com/wiki/Infectis_Incher_Leggings", "t": "Infectis Incher Leggings", "b": 2, "k": "armor", "n": "Infectis Incher Leggings", "m": 1, "q": "Infectis Incher Leggings is a quest reward from Frederick's Fish Fancy.", "c": "m", "p": [], "s": "Infectis Incher Leggings is a quest reward from Frederick's Fish Fancy."}
+{"id": "world-of-warcraft|110876", "u": "https://wowpedia.fandom.com/wiki/Infectis_Puffer_Gloves", "t": "Infectis Puffer Gloves", "b": 2, "k": "armor", "n": "Infectis Puffer Gloves", "m": 1, "q": "Infectis Puffer Gloves is a quest reward from Frederick's Fish Fancy.", "c": "m", "p": [], "s": "Infectis Puffer Gloves is a quest reward from Frederick's Fish Fancy."}
 {"id": "world-of-warcraft|110877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infectis_Puffer_Sashimi", "t": "Infectis Puffer Sashimi"}
 {"id": "world-of-warcraft|110878", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Ruby_Ring", "t": "Infested Ruby Ring"}
 {"id": "world-of-warcraft|110879", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|110883", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Ambassadors", "t": "Infernal Ambassadors"}
 {"id": "world-of-warcraft|110885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Bear", "t": "Infested Bear"}
-{"id": "world-of-warcraft|110888", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Loop", "t": "Infinite Loop"}
+{"id": "world-of-warcraft|110888", "u": "https://wowpedia.fandom.com/wiki/Infinite_Loop", "t": "Infinite Loop", "b": 2, "k": "armor", "n": "Infinite Loop", "m": 1, "q": "Infinite Loop drops from Morchok, Warlord Zon'ozz, Yor'sahj the Unsleeping, Hagara the Stormbinder, Ultraxion and Warmaster Blackhorn in Dragon Soul.", "c": "m", "p": [], "s": "Infinite Loop drops from Morchok, Warlord Zon'ozz, Yor'sahj the Unsleeping, Hagara the Stormbinder, Ultraxion and Warmaster Blackhorn in Dragon Soul."}
 {"id": "world-of-warcraft|110890", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infesting_Jormungar", "t": "Infesting Jormungar"}
 {"id": "world-of-warcraft|110892", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Ik%27thal", "t": "Infiltrator Ik'thal", "b": 1, "n": "Infiltrator Ik'thal", "p": [], "x": [], "f": [], "z": "none stated: Named mantid, no ability stated", "st": "game", "s": "Infiltrator Ik'thal is a mantid located in Briny Muck in the Dread Wastes.", "fq": ""}
 {"id": "world-of-warcraft|110893", "u": "https://wowpedia.fandom.com/wiki/Infernus", "t": "Infernus", "b": 1, "n": "Infernus", "p": [{"id": "dash", "m": 1, "q": "The fire elemental rushes forward, leaving a blazing train behind.", "c": "l"}], "x": ["fire magic", "fire aura"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Infernus is an unbound fire elemental, imprisoned at Durnholde Keep in Hillsbrad Foothills.", "fq": ""}
@@ -191,11 +191,11 @@
 {"id": "world-of-warcraft|110915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Bruiser", "t": "Infected Bruiser"}
 {"id": "world-of-warcraft|110917", "u": "https://wowpedia.fandom.com/wiki/Infested_Venomfang", "t": "Infested Venomfang", "b": 1, "n": "Infested Venomfang", "p": [], "x": ["spore attack"], "f": [], "z": "", "st": "game", "s": "Everbloom Infested Venomfang is a spider wandering the road towards Xeri'tac's Burrow in the Everbloom.", "fq": ""}
 {"id": "world-of-warcraft|110918", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Icecaller", "t": "Infested Icecaller"}
-{"id": "world-of-warcraft|110920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Breath_Sandals", "t": "Inferno Breath Sandals"}
+{"id": "world-of-warcraft|110920", "u": "https://wowpedia.fandom.com/wiki/Inferno_Breath_Sandals", "t": "Inferno Breath Sandals", "b": 2, "k": "armor", "n": "Inferno Breath Sandals", "m": 1, "q": "Inferno Breath Sandals drops from Beastlord Darmac in Blackrock Foundry.", "c": "m", "p": [], "s": "Inferno Breath Sandals drops from Beastlord Darmac in Blackrock Foundry."}
 {"id": "world-of-warcraft|110921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Direwolf", "t": "Infernal Direwolf"}
 {"id": "world-of-warcraft|110924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Elemental_Mass", "t": "Inert Elemental Mass"}
 {"id": "world-of-warcraft|110930", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infantry_Leather_Cap", "t": "Infantry Leather Cap"}
-{"id": "world-of-warcraft|110938", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Firecord_Sash", "t": "Infernal Firecord Sash"}
+{"id": "world-of-warcraft|110938", "u": "https://wowpedia.fandom.com/wiki/Infernal_Firecord_Sash", "t": "Infernal Firecord Sash", "b": 2, "k": "armor", "n": "Infernal Firecord Sash", "m": 1, "q": "The Infernal Firecord Sash is a quest reward, for night elves, from Frozen in Time.", "c": "m", "p": [], "s": "The Infernal Firecord Sash is a quest reward, for night elves, from Frozen in Time."}
 {"id": "world-of-warcraft|110943", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Brutalizer", "t": "Infernal Brutalizer"}
 {"id": "world-of-warcraft|110944", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Lord", "t": "Infernal Lord"}
 {"id": "world-of-warcraft|110945", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Brimstone", "t": "Infernal Brimstone"}
@@ -228,7 +228,7 @@
 {"id": "world-of-warcraft|111000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Plunderer", "t": "Infected Plunderer"}
 {"id": "world-of-warcraft|111001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Conqueror", "t": "Inert Conqueror"}
 {"id": "world-of-warcraft|111002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Tide_Watcher", "t": "Inert Tide Watcher"}
-{"id": "world-of-warcraft|111003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno%27s_March_Shoulderpads", "t": "Inferno's March Shoulderpads"}
+{"id": "world-of-warcraft|111003", "u": "https://wowpedia.fandom.com/wiki/Inferno%27s_March_Shoulderpads", "t": "Inferno's March Shoulderpads", "b": 2, "k": "armor", "n": "Inferno's March Shoulderpads", "m": 1, "q": "The Inferno's March Shoulderpads is a quest reward from Trial of Valor: The Once and Future Lord of Shadows.", "c": "m", "p": [], "s": "The Inferno's March Shoulderpads is a quest reward from Trial of Valor: The Once and Future Lord of Shadows."}
 {"id": "world-of-warcraft|111004", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Saurolisk_Egg", "t": "Infected Saurolisk Egg"}
 {"id": "world-of-warcraft|111005", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Saurolisk", "t": "Infected Saurolisk"}
 {"id": "world-of-warcraft|111008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Bloodstone_Shard", "t": "Infernal Bloodstone Shard"}

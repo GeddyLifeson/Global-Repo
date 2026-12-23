@@ -20,7 +20,7 @@
 {"id": "world-of-warcraft|80882", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flashbang_Grenade", "t": "Flashbang Grenade"}
 {"id": "world-of-warcraft|80884", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flamescale_Wyrmkin", "t": "Flamescale Wyrmkin"}
 {"id": "world-of-warcraft|80885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flamescale_Broodling", "t": "Flamescale Broodling"}
-{"id": "world-of-warcraft|80887", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flamebringer%27s_Crown", "t": "Flamebringer's Crown"}
+{"id": "world-of-warcraft|80887", "u": "https://wowpedia.fandom.com/wiki/Flamebringer%27s_Crown", "t": "Flamebringer's Crown", "b": 2, "k": "armor", "n": "Flamebringer's Crown", "m": 1, "q": "Flamebringer's Crown is a reward for completing Valkyrion Must Burn.", "c": "m", "p": [], "s": "Flamebringer's Crown is a reward for completing Valkyrion Must Burn."}
 {"id": "world-of-warcraft|80889", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flameseer%27s_Staff", "t": "Flameseer's Staff"}
 {"id": "world-of-warcraft|80893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flame_Blossom", "t": "Flame Blossom"}
 {"id": "world-of-warcraft|80894", "b": 2, "k": "armor", "n": "Flamesear Leggings", "m": 1, "q": "Flamesear Leggings is a quest reward from Might of the Firelord", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Flamesear_Leggings", "s": "Flamesear Leggings is a quest reward from Might of the Firelord.", "t": "Flamesear Leggings"}
@@ -86,7 +86,7 @@
 {"id": "world-of-warcraft|81052", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flashfoot_Marsuul", "t": "Flashfoot Marsuul"}
 {"id": "world-of-warcraft|81055", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flame_Turret", "t": "Flame Turret"}
 {"id": "world-of-warcraft|81056", "u": "https://wowpedia.fandom.com/wiki/Flammus", "t": "Flammus", "b": 1, "n": "Flammus", "p": [], "x": [], "f": [], "z": "none stated: infernal, no ability stated", "st": "game", "s": "Flammus was a infernal who landed on Suramar's shores with other infernal to begin an attack.", "fq": ""}
-{"id": "world-of-warcraft|81058", "u": "https://wowpedia.fandom.com/wiki/Flap-Flap", "t": "Flap-Flap", "b": 1, "n": "Flap-Flap", "p": [{"id": "flight", "m": 1, "q": "Like my new wings? Fast they may be, no slicky can hide from me!", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "Flap-Flap is a winged hozen located at the Hozen Throne in Dazar'alor.", "fq": ""}
+{"id": "world-of-warcraft|81058", "u": "https://wowpedia.fandom.com/wiki/Flap-Flap", "t": "Flap-Flap", "b": 1, "n": "Flap-Flap", "p": [{"id": "flight", "m": 1, "q": "Like my new wings? Fast they may be, no slicky can hide from me!", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Flap-Flap is a winged hozen located at the Hozen Throne in Dazar'alor.", "fq": "", "rv": ["flight"]}
 {"id": "world-of-warcraft|81061", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flame_of_Taeshalach", "t": "Flame of Taeshalach"}
 {"id": "world-of-warcraft|81062", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flames_of_the_Pit", "t": "Flames of the Pit"}
 {"id": "world-of-warcraft|81063", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flames_of_the_Black_Harvest", "t": "Flames of the Black Harvest"}
@@ -208,7 +208,7 @@
 {"id": "world-of-warcraft|81283", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flashgrowth_Mote", "t": "Flashgrowth Mote"}
 {"id": "world-of-warcraft|81288", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flashing_Cogwheel", "t": "Flashing Cogwheel"}
 {"id": "world-of-warcraft|81289", "u": "https://wowpedia.fandom.com/wiki/Fledgling_Gorishi_Colossus", "t": "Fledgling Gorishi Colossus", "b": 1, "n": "Fledgling Gorishi Colossus", "p": [{"id": "giant_size", "m": 1, "q": "is a gigantic silithid colossus that dwells in the hive in southern Un'Goro Crater", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "The Fledgling Gorishi Colossus is a gigantic silithid colossus that dwells in the hive in southern Un'Goro Crater.", "fq": ""}
-{"id": "world-of-warcraft|81291", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flesh_Giant_Toe-Ring", "t": "Flesh Giant Toe-Ring"}
+{"id": "world-of-warcraft|81291", "u": "https://wowpedia.fandom.com/wiki/Flesh_Giant_Toe-Ring", "t": "Flesh Giant Toe-Ring", "b": 2, "k": "armor", "n": "Flesh Giant Toe-Ring", "m": 1, "q": "Flesh Giant Toe-Ring is a quest reward from Counter-Plague Research.", "c": "m", "p": [], "s": "Flesh Giant Toe-Ring is a quest reward from Counter-Plague Research."}
 {"id": "world-of-warcraft|81292", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flesh_Tentacle", "t": "Flesh Tentacle"}
 {"id": "world-of-warcraft|81293", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flask_of_Battle", "t": "Flask of Battle"}
 {"id": "world-of-warcraft|81294", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flawless_Victory", "t": "Flawless Victory"}

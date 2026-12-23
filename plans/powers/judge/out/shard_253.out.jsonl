@@ -52,13 +52,13 @@
 {"id": "world-of-warcraft|136732", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE row, no page resolved"}
 {"id": "world-of-warcraft|136734", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Might_of_the_Worldsplitter", "t": "Might of the Worldsplitter"}
 {"id": "world-of-warcraft|136735", "u": "https://wowpedia.fandom.com/wiki/Messana", "t": "Messana", "b": 1, "n": "Messana", "p": [], "x": [], "f": [], "z": "none stated: aranakk, no ability stated", "st": "game", "s": "Messana is an aranakk located next to Grimshadow in Keres' Rest in Maldraxxus while the world quest Drawing Out the Poison is available.", "fq": ""}
-{"id": "world-of-warcraft|136740", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Miasma-Lacquered_Jerkin", "t": "Miasma-Lacquered Jerkin"}
+{"id": "world-of-warcraft|136740", "u": "https://wowpedia.fandom.com/wiki/Miasma-Lacquered_Jerkin", "t": "Miasma-Lacquered Jerkin", "b": 2, "k": "armor", "n": "Miasma-Lacquered Jerkin", "m": 1, "q": "Miasma-Lacquered Jerkin is dropped by Hungering Destroyer in Castle Nathria.", "c": "m", "p": [], "s": "Miasma-Lacquered Jerkin is dropped by Hungering Destroyer in Castle Nathria."}
 {"id": "world-of-warcraft|136743", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mighty_Pour", "t": "Mighty Pour"}
 {"id": "world-of-warcraft|136744", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mi%27kai%27s_Deathscythe", "t": "Mi'kai's Deathscythe"}
 {"id": "world-of-warcraft|136759", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mighty_Mammoth_Ribs", "t": "Mighty Mammoth Ribs"}
 {"id": "world-of-warcraft|136766", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Messenger_Ohuna", "t": "Messenger Ohuna"}
 {"id": "world-of-warcraft|136767", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Meticulously-Tuned_Gear", "t": "Meticulously-Tuned Gear"}
-{"id": "world-of-warcraft|136779", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mighty_Chain_Footpads", "t": "Mighty Chain Footpads"}
+{"id": "world-of-warcraft|136779", "u": "https://wowpedia.fandom.com/wiki/Mighty_Chain_Footpads", "t": "Mighty Chain Footpads", "b": 2, "k": "armor", "n": "Mighty Chain Footpads", "m": 1, "q": "Mighty Chain Footpads drop from Brogrul the Mighty in the Snowblind Cliffs in Highmountain.", "c": "m", "p": [], "s": "Mighty Chain Footpads drop from Brogrul the Mighty in the Snowblind Cliffs in Highmountain."}
 {"id": "world-of-warcraft|136783", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Michael_Bell", "t": "Michael Bell"}
 {"id": "world-of-warcraft|136787", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Micky_Neilson", "t": "Micky Neilson"}
 {"id": "world-of-warcraft|136789", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mind_Blast", "t": "Mind Blast"}
@@ -124,7 +124,7 @@
 {"id": "world-of-warcraft|137426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Minor_Corruption", "t": "Minor Corruption"}
 {"id": "world-of-warcraft|137439", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mire_Whelk", "t": "Mire Whelk"}
 {"id": "world-of-warcraft|137440", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Miniaturized_Power_Core", "t": "Miniaturized Power Core"}
-{"id": "world-of-warcraft|137451", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mirage-Weaver%27s_Gauntlets", "t": "Mirage-Weaver's Gauntlets"}
+{"id": "world-of-warcraft|137451", "u": "https://wowpedia.fandom.com/wiki/Mirage-Weaver%27s_Gauntlets", "t": "Mirage-Weaver's Gauntlets", "b": 2, "k": "armor", "n": "Mirage-Weaver's Gauntlets", "m": 1, "q": "Mirage-Weaver's Gauntlets drop from Fury of N'Zoth in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Mirage-Weaver's Gauntlets drop from Fury of N'Zoth in Ny'alotha, the Waking City."}
 {"id": "world-of-warcraft|137455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mirror_of_Spell_Turning", "t": "Mirror of Spell Turning"}
 {"id": "world-of-warcraft|137470", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Minor_Hex", "t": "Minor Hex"}
 {"id": "world-of-warcraft|137505", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Miniaturized_Steam_Turbine", "t": "Miniaturized Steam Turbine"}
@@ -202,7 +202,7 @@
 {"id": "world-of-warcraft|138386", "u": "https://wowpedia.fandom.com/wiki/Mokvar_the_Treasurer", "t": "Mokvar the Treasurer", "b": 1, "n": "Mokvar the Treasurer", "p": [], "x": ["mind control", "thrown projectile"], "f": [], "z": "", "st": "game", "s": "Mokvar the Treasurer was an orc located in the Bank of Orgrimmar found in the Valley of Strength.", "fq": ""}
 {"id": "world-of-warcraft|138393", "b": 2, "k": "weapon", "n": "Mograine's Might", "m": 1, "q": "is a powerful two-handed mace", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Mograine%27s_Might", "s": "Mograine's Might is a powerful two-handed mace.", "t": "Mograine's Might"}
 {"id": "world-of-warcraft|138446", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mohawk", "t": "Mohawk"}
-{"id": "world-of-warcraft|138484", "u": "https://wowpedia.fandom.com/wiki/Moira_Steelwing", "t": "Moira Steelwing", "b": 1, "n": "Moira Steelwing", "p": [{"id": "flight", "m": 1, "q": "Moira Steelwing is the gryphon flight master found at Thargad's Camp in Desolace.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Moira Steelwing is the gryphon flight master found at Thargad's Camp in Desolace.", "fq": ""}
+{"id": "world-of-warcraft|138484", "u": "https://wowpedia.fandom.com/wiki/Moira_Steelwing", "t": "Moira Steelwing", "b": 1, "n": "Moira Steelwing", "p": [], "x": [], "f": [], "z": "none stated: no ability left after quote review", "st": "game", "s": "__NOTOC__ Moira Steelwing is the gryphon flight master found at Thargad's Camp in Desolace.", "fq": ""}
 {"id": "world-of-warcraft|138489", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Molten_Front", "t": "Molten Front"}
 {"id": "world-of-warcraft|138495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Molten_Flow", "t": "Molten Flow"}
 {"id": "world-of-warcraft|138507", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mogu%27shan_Palace", "t": "Mogu'shan Palace"}
@@ -228,7 +228,7 @@
 {"id": "world-of-warcraft|138796", "u": "https://wowpedia.fandom.com/wiki/Monnos_the_Elder", "t": "Monnos the Elder", "b": 1, "n": "Monnos the Elder", "p": [], "x": [], "f": [], "z": "none stated: elite rare mountain giant, no ability stated", "st": "game", "s": "Monnos the Elder was an elite rare mountain giant found in Azshara.", "fq": ""}
 {"id": "world-of-warcraft|138802", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Moon-Touched_Bands", "t": "Moon-Touched Bands"}
 {"id": "world-of-warcraft|138807", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Moongraze_Woods", "t": "Moongraze Woods"}
-{"id": "world-of-warcraft|138823", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Moonchild_Leggings", "t": "Moonchild Leggings"}
+{"id": "world-of-warcraft|138823", "u": "https://wowpedia.fandom.com/wiki/Moonchild_Leggings", "t": "Moonchild Leggings", "b": 2, "k": "armor", "n": "Moonchild Leggings", "m": 1, "q": "Moonchild Leggings drops from Broggok in the Blood Furnace on Heroic mode.", "c": "m", "p": [], "s": "Moonchild Leggings drops from Broggok in the Blood Furnace on Heroic mode."}
 {"id": "world-of-warcraft|138826", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Moonkin_Headdress", "t": "Moonkin Headdress"}
 {"id": "world-of-warcraft|138829", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Moonglade_quests", "t": "Moonglade quests"}
 {"id": "world-of-warcraft|138833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Monstrous_Kaliri", "t": "Monstrous Kaliri"}

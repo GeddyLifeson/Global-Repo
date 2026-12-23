@@ -3,8 +3,8 @@
 {"id": "world-of-warcraft|230230", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vinyl%3A_Depths_of_Ulduar", "t": "Vinyl: Depths of Ulduar"}
 {"id": "world-of-warcraft|230237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vindicators%27_Sanctum", "t": "Vindicators' Sanctum"}
 {"id": "world-of-warcraft|230269", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Violent_Tremors", "t": "Violent Tremors"}
-{"id": "world-of-warcraft|230278", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vindicator%27s_Chain_Boots", "t": "Vindicator's Chain Boots"}
-{"id": "world-of-warcraft|230328", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vileweave_Cuffs", "t": "Vileweave Cuffs"}
+{"id": "world-of-warcraft|230278", "u": "https://wowpedia.fandom.com/wiki/Vindicator%27s_Chain_Boots", "t": "Vindicator's Chain Boots", "b": 2, "k": "armor", "n": "Vindicator's Chain Boots", "m": 1, "q": "Vindicator's Chain Boots are a quest reward from I Shoot Magic Into the Darkness.", "c": "m", "p": [], "s": "Vindicator's Chain Boots are a quest reward from I Shoot Magic Into the Darkness."}
+{"id": "world-of-warcraft|230328", "u": "https://wowpedia.fandom.com/wiki/Vileweave_Cuffs", "t": "Vileweave Cuffs", "b": 2, "k": "armor", "n": "Vileweave Cuffs", "m": 1, "q": "Vileweave Cuffs drops from Fel Commander Erixtol in Highmountain and Lord Commander Alexius in Stormheim.", "c": "m", "p": [], "s": "Vileweave Cuffs drops from Fel Commander Erixtol in Highmountain and Lord Commander Alexius in Stormheim."}
 {"id": "world-of-warcraft|230329", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vileweave_Amice", "t": "Vileweave Amice"}
 {"id": "world-of-warcraft|230345", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voice_Chat", "t": "Voice Chat"}
 {"id": "world-of-warcraft|230368", "u": "https://wowpedia.fandom.com/wiki/Voggah_Deathgrip", "t": "Voggah Deathgrip", "b": 1, "n": "Voggah Deathgrip", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Voggah Deathgrip is an orc quest giver located by the Horde entrance to Alterac Valley in the Hillsbrad Foothills.", "fq": ""}
@@ -50,18 +50,18 @@
 {"id": "world-of-warcraft|230907", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Wand", "t": "Void Wand"}
 {"id": "world-of-warcraft|230925", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voidmender%27s_Shadowgem", "t": "Voidmender's Shadowgem"}
 {"id": "world-of-warcraft|230926", "u": "https://wowpedia.fandom.com/wiki/Vol%27jamba", "t": "Vol'jamba", "b": 1, "n": "Vol'jamba", "p": [{"id": "blink", "m": 1, "q": "Translocates the caster to a nearby location.", "c": "m"}], "x": ["sight", "shadow magic", "summoning", "disorientation"], "f": [], "z": "", "st": "game", "s": "Vol'jamba was a Zandalari troll who was a pupil of Zul.", "fq": ""}
-{"id": "world-of-warcraft|230935", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voidgazer_Cap", "t": "Voidgazer Cap"}
-{"id": "world-of-warcraft|230936", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voidgazer_Chain_Hood", "t": "Voidgazer Chain Hood"}
+{"id": "world-of-warcraft|230935", "u": "https://wowpedia.fandom.com/wiki/Voidgazer_Cap", "t": "Voidgazer Cap", "b": 2, "k": "armor", "n": "Voidgazer Cap", "m": 1, "q": "The Voidgazer Cap is a quest reward from The Shadowmoon Clan.", "c": "m", "p": [], "s": "The Voidgazer Cap is a quest reward from The Shadowmoon Clan."}
+{"id": "world-of-warcraft|230936", "u": "https://wowpedia.fandom.com/wiki/Voidgazer_Chain_Hood", "t": "Voidgazer Chain Hood", "b": 2, "k": "armor", "n": "Voidgazer Chain Hood", "m": 1, "q": "The Voidgazer Chain Hood is a quest reward from The Shadowmoon Clan.", "c": "m", "p": [], "s": "The Voidgazer Chain Hood is a quest reward from The Shadowmoon Clan."}
 {"id": "world-of-warcraft|230937", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voidgazer_Headcover", "t": "Voidgazer Headcover"}
-{"id": "world-of-warcraft|230938", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voidgazer_Headguard", "t": "Voidgazer Headguard"}
+{"id": "world-of-warcraft|230938", "u": "https://wowpedia.fandom.com/wiki/Voidgazer_Headguard", "t": "Voidgazer Headguard", "b": 2, "k": "armor", "n": "Voidgazer Headguard", "m": 1, "q": "The Voidgazer Headguard is a quest reward from The Shadowmoon Clan.", "c": "m", "p": [], "s": "The Voidgazer Headguard is a quest reward from The Shadowmoon Clan."}
 {"id": "world-of-warcraft|230943", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Tendril", "t": "Void Tendril"}
 {"id": "world-of-warcraft|230953", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Power_Core", "t": "Void Power Core"}
 {"id": "world-of-warcraft|230957", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Elf_Representative", "t": "Void Elf Representative"}
 {"id": "world-of-warcraft|230975", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Ascendant", "t": "Void Ascendant"}
-{"id": "world-of-warcraft|230981", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void-Drenched_Wristwraps", "t": "Void-Drenched Wristwraps"}
+{"id": "world-of-warcraft|230981", "u": "https://wowpedia.fandom.com/wiki/Void-Drenched_Wristwraps", "t": "Void-Drenched Wristwraps", "b": 2, "k": "armor", "n": "Void-Drenched Wristwraps", "m": 1, "q": "Void-Drenched Wristwraps drop from the Hivemind in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Void-Drenched Wristwraps drop from the Hivemind in Ny'alotha, the Waking City."}
 {"id": "world-of-warcraft|231026", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void-Twisted_Titanshard", "t": "Void-Twisted Titanshard"}
-{"id": "world-of-warcraft|231027", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void-Etched_Band", "t": "Void-Etched Band"}
-{"id": "world-of-warcraft|231028", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Ascendant%27s_Mantle", "t": "Void Ascendant's Mantle"}
+{"id": "world-of-warcraft|231027", "u": "https://wowpedia.fandom.com/wiki/Void-Etched_Band", "t": "Void-Etched Band", "b": 2, "k": "armor", "n": "Void-Etched Band", "m": 1, "q": "Void-Etched Band drops from Shad'har the Insatiable in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Void-Etched Band drops from Shad'har the Insatiable in Ny'alotha, the Waking City."}
+{"id": "world-of-warcraft|231028", "u": "https://wowpedia.fandom.com/wiki/Void_Ascendant%27s_Mantle", "t": "Void Ascendant's Mantle", "b": 2, "k": "armor", "n": "Void Ascendant's Mantle", "m": 1, "q": "Void Ascendant's Mantle drops from Vexiona in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Void Ascendant's Mantle drops from Vexiona in Ny'alotha, the Waking City."}
 {"id": "world-of-warcraft|231029", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Fanatic", "t": "Void Fanatic"}
 {"id": "world-of-warcraft|231030", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Void_Hunter", "t": "Void Hunter"}
 {"id": "world-of-warcraft|231031", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voidspawn_Annihilator", "t": "Voidspawn Annihilator"}
@@ -71,13 +71,13 @@
 {"id": "world-of-warcraft|231142", "u": "https://wowpedia.fandom.com/wiki/Volchan", "t": "Volchan", "b": 1, "n": "Volchan", "p": [], "x": ["fire nova", "flamecrack"], "f": [], "z": "", "st": "game", "s": ".]] Volchan is a rare molten giant found in the western region of the Burning Steppes, patrolling the lava beneath the bridge going into Blackrock Mountain.", "fq": ""}
 {"id": "world-of-warcraft|231146", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Volatile_Mutation", "t": "Volatile Mutation"}
 {"id": "world-of-warcraft|231150", "u": "https://wowpedia.fandom.com/wiki/Voren%27thal_the_Seer", "t": "Voren'thal the Seer", "b": 1, "n": "Voren'thal the Seer", "p": [], "x": ["prophecy", "arcane magic"], "f": [], "z": "", "st": "game", "s": "We need to show our people who Kael'thas is really working for.", "fq": ""}
-{"id": "world-of-warcraft|231155", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voodoo_Mantle", "t": "Voodoo Mantle"}
+{"id": "world-of-warcraft|231155", "u": "https://wowpedia.fandom.com/wiki/Voodoo_Mantle", "t": "Voodoo Mantle", "b": 2, "k": "armor", "n": "Voodoo Mantle", "m": 1, "q": "Voodoo Mantle was a quest reward from Jin'Zil's Forest Magic.", "c": "m", "p": [], "s": "Voodoo Mantle was a quest reward from Jin'Zil's Forest Magic."}
 {"id": "world-of-warcraft|231194", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vordrassil%27s_Heart", "t": "Vordrassil's Heart"}
 {"id": "world-of-warcraft|231195", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vordrassil_Pass", "t": "Vordrassil Pass"}
 {"id": "world-of-warcraft|231196", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vordrassil%27s_Limb", "t": "Vordrassil's Limb"}
 {"id": "world-of-warcraft|231197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vordrassil%27s_Tears", "t": "Vordrassil's Tears"}
 {"id": "world-of-warcraft|231205", "u": "https://wowpedia.fandom.com/wiki/Volcanoth", "t": "Volcanoth", "b": 1, "n": "Volcanoth", "p": [], "x": ["fire breath"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Volcanoth is an immense fire turtle which dwells in Volcanoth's Lair and is worshipped as a god by the pygmies of the Lost Isles, but it's not really a god according to Hobart Grapplehammer.", "fq": ""}
-{"id": "world-of-warcraft|231209", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vorrel%27s_Wedding_Ring", "t": "Vorrel's Wedding Ring"}
+{"id": "world-of-warcraft|231209", "u": "https://wowpedia.fandom.com/wiki/Vorrel%27s_Wedding_Ring", "t": "Vorrel's Wedding Ring", "b": 2, "k": "armor", "n": "Vorrel's Wedding Ring", "m": 1, "q": "Vorrel's Wedding Ring drops from Nancy Vishas in Alterac Mountains.", "c": "m", "p": [], "s": "Vorrel's Wedding Ring drops from Nancy Vishas in Alterac Mountains."}
 {"id": "world-of-warcraft|231210", "u": "https://wowpedia.fandom.com/wiki/Vor%27Illian", "t": "Vor'Illian", "b": 1, "n": "Vor'Illian", "p": [], "x": ["swordsmanship"], "f": [], "z": "", "st": "game", "s": "Vor'Illian was the twin of Lo'Vellian.", "fq": ""}
 {"id": "world-of-warcraft|231212", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row, dungeon text only"}
 {"id": "world-of-warcraft|231220", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Volcanoth%27s_Lair", "t": "Volcanoth's Lair"}
@@ -100,7 +100,7 @@
 {"id": "world-of-warcraft|231469", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Volatile_Flesh", "t": "Volatile Flesh"}
 {"id": "world-of-warcraft|231470", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Volatile_Phantasm", "t": "Volatile Phantasm"}
 {"id": "world-of-warcraft|231481", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Volcanic_Plumage", "t": "Volcanic Plumage"}
-{"id": "world-of-warcraft|231484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Volatile_Shadestitch_Legguards", "t": "Volatile Shadestitch Legguards"}
+{"id": "world-of-warcraft|231484", "u": "https://wowpedia.fandom.com/wiki/Volatile_Shadestitch_Legguards", "t": "Volatile Shadestitch Legguards", "b": 2, "k": "armor", "n": "Volatile Shadestitch Legguards", "m": 1, "q": "Volatile Shadestitch Legguards are dropped by Hungering Destroyer in Castle Nathria.", "c": "m", "p": [], "s": "Volatile Shadestitch Legguards are dropped by Hungering Destroyer in Castle Nathria."}
 {"id": "world-of-warcraft|231519", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vombata", "t": "Vombata"}
 {"id": "world-of-warcraft|231520", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vorquin", "t": "Vorquin"}
 {"id": "world-of-warcraft|231522", "u": "https://wowpedia.fandom.com/wiki/Volebel", "t": "Volebel", "b": 1, "n": "Sentinel Osar", "p": [], "x": [], "f": [], "z": "none stated: flight master NPC; flying is a service, not a personal power", "st": "game", "s": "Sentinel Osar is a nightborne flight master located at Emberwatch in the Ohn'ahran Plains.", "fq": ""}

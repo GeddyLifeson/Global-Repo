@@ -5,7 +5,7 @@
 {"id": "world-of-warcraft|141671", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystical_Skyfire_Diamond", "t": "Mystical Skyfire Diamond"}
 {"id": "world-of-warcraft|141672", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic_Shawl", "t": "Mystic Shawl"}
 {"id": "world-of-warcraft|141673", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystwood", "t": "Mystwood"}
-{"id": "world-of-warcraft|141676", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic%27s_Slippers", "t": "Mystic's Slippers"}
+{"id": "world-of-warcraft|141676", "u": "https://wowpedia.fandom.com/wiki/Mystic%27s_Slippers", "t": "Mystic's Slippers", "b": 2, "k": "armor", "n": "Mystic's Slippers", "m": 1, "q": "The Mystic's Slippers drop from mobs in the zones in northern Kalimdor.", "c": "m", "p": [], "s": "The Mystic's Slippers drop from mobs in the zones in northern Kalimdor."}
 {"id": "world-of-warcraft|141688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hillman%27s_collection", "t": "Hillman's collection"}
 {"id": "world-of-warcraft|141700", "u": "https://wowpedia.fandom.com/wiki/Mystic_Makittuq", "t": "Mystic Makittuq", "b": 1, "n": "Mystic Makittuq", "p": [], "x": [], "f": [], "z": "none stated: poison and reagent vendor, no ability stated", "st": "game", "s": "Mystic Makittuq is a tuskarr poison and reagent vendor located at the Moa'ki Harbor in the Dragonblight.", "fq": ""}
 {"id": "world-of-warcraft|141713", "u": "https://wowpedia.fandom.com/wiki/Mystic_Tomkin", "t": "Mystic Tomkin", "b": 1, "n": "Mystic Tomkin", "p": [], "x": [], "f": [], "z": "none stated: tuskarr storyteller, no ability stated", "st": "game", "s": "Mystic Tomkin is a tuskarr mystic found in Unu'pe in the Borean Tundra.", "fq": ""}
@@ -15,7 +15,7 @@
 {"id": "world-of-warcraft|141729", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystically_Superior", "t": "Mystically Superior"}
 {"id": "world-of-warcraft|141730", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystically_Epic", "t": "Mystically Epic"}
 {"id": "world-of-warcraft|141732", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystlash_Hydra_Oil", "t": "Mystlash Hydra Oil"}
-{"id": "world-of-warcraft|141734", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic_Perpetual_Motion_Mace", "t": "Mystic Perpetual Motion Mace"}
+{"id": "world-of-warcraft|141734", "u": "https://wowpedia.fandom.com/wiki/Mystic_Perpetual_Motion_Mace", "t": "Mystic Perpetual Motion Mace", "b": 2, "k": "weapon", "n": "Mystic Perpetual Motion Mace", "m": 1, "q": "Mystic Perpetual Motion Mace is a quest reward from Unleash Hell.", "c": "m", "p": [], "s": "Mystic Perpetual Motion Mace is a quest reward from Unleash Hell."}
 {"id": "world-of-warcraft|141738", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Paragons_of_the_Klaxxi", "t": "Mythic: Paragons of the Klaxxi"}
 {"id": "world-of-warcraft|141739", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Garrosh_Hellscream", "t": "Mythic: Garrosh Hellscream"}
 {"id": "world-of-warcraft|141740", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Norushen", "t": "Mythic: Norushen"}
@@ -187,8 +187,8 @@
 {"id": "world-of-warcraft|141932", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Blackwater_Behemoth", "t": "Mythic: Blackwater Behemoth"}
 {"id": "world-of-warcraft|141934", "b": 0, "u": "https://wowpedia.fandom.com/wiki/N%27lyeth%2C_Sliver_of_N%27Zoth", "t": "N'lyeth, Sliver of N'Zoth"}
 {"id": "world-of-warcraft|141935", "b": 0, "u": "https://wowpedia.fandom.com/wiki/N%27Zoth_Bonestripper", "t": "N'Zoth Bonestripper"}
-{"id": "world-of-warcraft|141937", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic_Wakener%27s_Blade", "t": "Mystic Wakener's Blade"}
-{"id": "world-of-warcraft|141953", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic_Wakener%27s_Dagger", "t": "Mystic Wakener's Dagger"}
+{"id": "world-of-warcraft|141937", "u": "https://wowpedia.fandom.com/wiki/Mystic_Wakener%27s_Blade", "t": "Mystic Wakener's Blade", "b": 2, "k": "weapon", "n": "Mystic Wakener's Blade", "m": 1, "q": "The Mystic Wakener's Blade drops from Talestra the Vile at Darkfall Ridge in Krokuun.", "c": "m", "p": [], "s": "The Mystic Wakener's Blade drops from Talestra the Vile at Darkfall Ridge in Krokuun."}
+{"id": "world-of-warcraft|141953", "u": "https://wowpedia.fandom.com/wiki/Mystic_Wakener%27s_Dagger", "t": "Mystic Wakener's Dagger", "b": 2, "k": "weapon", "n": "Mystic Wakener's Dagger", "m": 1, "q": "The Mystic Wakener's Dagger drops from Mistress Il'thendra at the Spirit Crucible in the Antoran Wastes.", "c": "m", "p": [], "s": "The Mystic Wakener's Dagger drops from Mistress Il'thendra at the Spirit Crucible in the Antoran Wastes."}
 {"id": "world-of-warcraft|141954", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic_Invitational_Keystone", "t": "Mythic Invitational Keystone"}
 {"id": "world-of-warcraft|141955", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Sanguine_Depths", "t": "Mythic: Sanguine Depths"}
 {"id": "world-of-warcraft|141956", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Sanguine_Depths_Guild_Run", "t": "Mythic: Sanguine Depths Guild Run"}

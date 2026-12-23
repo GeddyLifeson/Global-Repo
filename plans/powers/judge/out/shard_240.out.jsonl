@@ -12,11 +12,11 @@
 {"id": "world-of-warcraft|93978", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gordawg%27s_Boulder", "t": "Gordawg's Boulder"}
 {"id": "world-of-warcraft|93987", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Spellblade", "t": "Gorewrought Spellblade"}
 {"id": "world-of-warcraft|93991", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorefiend%27s_Domination", "t": "Gorefiend's Domination"}
-{"id": "world-of-warcraft|93993", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Shortsword", "t": "Gorewrought Shortsword"}
-{"id": "world-of-warcraft|93994", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Greatsword", "t": "Gorewrought Greatsword"}
-{"id": "world-of-warcraft|93995", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Crossbow", "t": "Gorewrought Crossbow"}
+{"id": "world-of-warcraft|93993", "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Shortsword", "t": "Gorewrought Shortsword", "b": 2, "k": "weapon", "n": "Gorewrought Shortsword", "m": 1, "q": "Gorewrought Shortsword drops from Bloated Lootfly in Maldraxxus.", "c": "m", "p": [], "s": "Gorewrought Shortsword drops from Bloated Lootfly in Maldraxxus."}
+{"id": "world-of-warcraft|93994", "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Greatsword", "t": "Gorewrought Greatsword", "b": 2, "k": "weapon", "n": "Gorewrought Greatsword", "m": 1, "q": "Gorewrought Greatsword drops from Bloated Lootfly in Maldraxxus.", "c": "m", "p": [], "s": "Gorewrought Greatsword drops from Bloated Lootfly in Maldraxxus."}
+{"id": "world-of-warcraft|93995", "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Crossbow", "t": "Gorewrought Crossbow", "b": 2, "k": "weapon", "n": "Gorewrought Crossbow", "m": 1, "q": "Gorewrought Crossbow drops from Bloated Lootfly in Maldraxxus.", "c": "m", "p": [], "s": "Gorewrought Crossbow drops from Bloated Lootfly in Maldraxxus."}
 {"id": "world-of-warcraft|93996", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Warblade", "t": "Gorewrought Warblade"}
-{"id": "world-of-warcraft|93997", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Greatstaff", "t": "Gorewrought Greatstaff"}
+{"id": "world-of-warcraft|93997", "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Greatstaff", "t": "Gorewrought Greatstaff", "b": 2, "k": "weapon", "n": "Gorewrought Greatstaff", "m": 1, "q": "Gorewrought Greatstaff drops from Bloated Lootfly in Maldraxxus.", "c": "m", "p": [], "s": "Gorewrought Greatstaff drops from Bloated Lootfly in Maldraxxus."}
 {"id": "world-of-warcraft|93998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Crusher", "t": "Gorewrought Crusher"}
 {"id": "world-of-warcraft|93999", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Bonesaw", "t": "Gorewrought Bonesaw"}
 {"id": "world-of-warcraft|94001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorewrought_Warglaive", "t": "Gorewrought Warglaive"}
@@ -48,7 +48,7 @@
 {"id": "world-of-warcraft|94363", "u": "https://wowpedia.fandom.com/wiki/Gowzis", "t": "Gowzis", "b": 1, "n": "Gowzis", "p": [], "x": [], "f": [], "z": "none stated: Orc Horde refugee; no ability stated", "st": "game", "s": "Gowzis is orc among the band of Horde refugees that were cared for by the apothecary Cotley.", "fq": ""}
 {"id": "world-of-warcraft|94380", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorm_Sac", "t": "Gorm Sac"}
 {"id": "world-of-warcraft|94399", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gorian_Sorcerer", "t": "Gorian Sorcerer"}
-{"id": "world-of-warcraft|94412", "u": "https://wowpedia.fandom.com/wiki/Gothra_the_Trembler", "t": "Gothra the Trembler", "b": 1, "n": "Gothra the Trembler", "p": [{"id": "invulnerability", "m": 1, "q": "Players cannot normally attack the behemoth, but they can redirect the Light through four mirrors to destroy it.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Gothra the Trembler is a charred behemoth serving as the boss of the Venthyr Assault at the Tremaculum in the Maw.", "fq": ""}
+{"id": "world-of-warcraft|94412", "u": "https://wowpedia.fandom.com/wiki/Gothra_the_Trembler", "t": "Gothra the Trembler", "b": 1, "n": "Gothra the Trembler", "p": [{"id": "invulnerability", "m": 1, "q": "Players cannot normally attack the behemoth, but they can redirect the Light through four mirrors to destroy it.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Gothra the Trembler is a charred behemoth serving as the boss of the Venthyr Assault at the Tremaculum in the Maw.", "fq": "", "rv": ["invulnerability"]}
 {"id": "world-of-warcraft|94474", "u": "https://wowpedia.fandom.com/wiki/Gothal", "t": "Gothal", "b": 1, "n": "Gothal", "p": [], "x": [], "f": [], "z": "none stated: Tauren trading post NPC; no ability stated", "st": "game", "s": "Gothal is a tauren located at Zen'shiri Trading Post in the Valley of Strength in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|94475", "u": "https://wowpedia.fandom.com/wiki/Gornbroad_Sharpeye", "t": "Gornbroad Sharpeye", "b": 1, "n": "Gornbroad Sharpeye", "p": [], "x": ["stealth"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gornbroad Sharpeye is a Highmountain tauren sneaking around the Drag in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|94493", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grain_Caravan", "t": "Grain Caravan"}
@@ -106,7 +106,7 @@
 {"id": "world-of-warcraft|95180", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grease_Pail", "t": "Grease Pail"}
 {"id": "world-of-warcraft|95183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greasemonkey_Union_Rep", "t": "Greasemonkey Union Rep"}
 {"id": "world-of-warcraft|95188", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greasemonkey_Laborer", "t": "Greasemonkey Laborer"}
-{"id": "world-of-warcraft|95190", "b": 2, "k": "vehicle", "n": "Greasy Eel", "m": 2, "q": "a goblin submarine", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Greasy_Eel", "s": "The Greasy Eel is a goblin submarine captained by Captain Krooz.", "t": "Greasy Eel"}
+{"id": "world-of-warcraft|95190", "b": 2, "k": "vehicle", "n": "Greasy Eel", "m": 1, "q": "a goblin submarine", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Greasy_Eel", "s": "The Greasy Eel is a goblin submarine captained by Captain Krooz.", "t": "Greasy Eel"}
 {"id": "world-of-warcraft|95215", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Brown_Dragon_Turtle_%28NPC%29", "t": "Great Brown Dragon Turtle (NPC)"}
 {"id": "world-of-warcraft|95226", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasping_Tendrils", "t": "Grasping Tendrils"}
 {"id": "world-of-warcraft|95245", "u": "https://wowpedia.fandom.com/wiki/Grawlash_the_Frenzied", "t": "Grawlash the Frenzied", "b": 1, "n": "Grawlash the Frenzied", "p": [], "x": ["enrage", "bleed claw"], "f": [], "z": "", "st": "game", "s": "Island Expedition Grawlash the Frenzied is a furbolg located in Island Expeditions.", "fq": ""}
@@ -117,7 +117,7 @@
 {"id": "world-of-warcraft|95342", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Mystic_Essence", "t": "Greater Mystic Essence"}
 {"id": "world-of-warcraft|95343", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Astral_Essence", "t": "Greater Astral Essence"}
 {"id": "world-of-warcraft|95350", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Strength_%28gloves_enchant%29", "t": "Greater Strength (gloves enchant)"}
-{"id": "world-of-warcraft|95351", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Magic_Wand", "t": "Greater Magic Wand"}
+{"id": "world-of-warcraft|95351", "u": "https://wowpedia.fandom.com/wiki/Greater_Magic_Wand", "t": "Greater Magic Wand", "b": 2, "k": "weapon", "n": "Greater Magic Wand", "m": 1, "q": "The Greater Magic Wand is created with Enchanting (70); taught by trainers.", "c": "m", "p": [], "s": "The Greater Magic Wand is created with Enchanting (70); taught by trainers."}
 {"id": "world-of-warcraft|95352", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Blessing_of_Might", "t": "Greater Blessing of Might"}
 {"id": "world-of-warcraft|95353", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Blessing_of_Wisdom", "t": "Greater Blessing of Wisdom"}
 {"id": "world-of-warcraft|95367", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Blessing_of_Kings", "t": "Greater Blessing of Kings"}

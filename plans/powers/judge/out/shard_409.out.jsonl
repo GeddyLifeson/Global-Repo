@@ -4,7 +4,7 @@
 {"id": "world-of-warcraft|113223", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironclad_Cove", "t": "Ironclad Cove"}
 {"id": "world-of-warcraft|113228", "b": 2, "k": "armor", "n": "Ironplate Buckler", "m": 1, "q": "Ironplate Buckler is a quest reward from Filthy Paws (Classic).", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironplate_Buckler", "s": "Ironplate Buckler is a quest reward from Filthy Paws (Classic).", "t": "Ironplate Buckler"}
 {"id": "world-of-warcraft|113229", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironheart_Chain", "t": "Ironheart Chain"}
-{"id": "world-of-warcraft|113230", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Memorial_Ring", "t": "Ironforge Memorial Ring"}
+{"id": "world-of-warcraft|113230", "u": "https://wowpedia.fandom.com/wiki/Ironforge_Memorial_Ring", "t": "Ironforge Memorial Ring", "b": 2, "k": "armor", "n": "Ironforge Memorial Ring", "m": 1, "q": "The Ironforge Memorial Ring is a quest reward from A King's Tribute (3).", "c": "m", "p": [], "s": "The Ironforge Memorial Ring is a quest reward from A King's Tribute (3)."}
 {"id": "world-of-warcraft|113233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironshield_Potion", "t": "Ironshield Potion"}
 {"id": "world-of-warcraft|113240", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Mint", "t": "Ironforge Mint"}
 {"id": "world-of-warcraft|113242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironspine_Petrifier", "t": "Ironspine Petrifier"}
@@ -23,7 +23,7 @@
 {"id": "world-of-warcraft|113287", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Cavalryman", "t": "Ironforge Cavalryman"}
 {"id": "world-of-warcraft|113289", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|113295", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
-{"id": "world-of-warcraft|113297", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Tabard", "t": "Ironforge Tabard"}
+{"id": "world-of-warcraft|113297", "u": "https://wowpedia.fandom.com/wiki/Ironforge_Tabard", "t": "Ironforge Tabard", "b": 2, "k": "armor", "n": "Ironforge Tabard", "m": 1, "q": "Ironforge Tabard is sold by Captain Stonehelm in Ironforge for 10", "c": "m", "p": [], "s": "Ironforge Tabard is sold by Captain Stonehelm in Ironforge for 10 == History == Before , this item was sold by Derrick Brindlebeard at the Argent Tournament Grounds in Icecrown for 50 to players who h"}
 {"id": "world-of-warcraft|113299", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Irondeep", "t": "Irondeep"}
 {"id": "world-of-warcraft|113301", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironroot_Lasher", "t": "Ironroot Lasher"}
 {"id": "world-of-warcraft|113302", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Valiant", "t": "Ironforge Valiant"}
@@ -63,7 +63,7 @@
 {"id": "world-of-warcraft|113352", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfur_Herdling", "t": "Ironfur Herdling"}
 {"id": "world-of-warcraft|113353", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfur_Grazer", "t": "Ironfur Grazer"}
 {"id": "world-of-warcraft|113354", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfur_Great_Bull", "t": "Ironfur Great Bull"}
-{"id": "world-of-warcraft|113355", "u": "https://wowpedia.fandom.com/wiki/Ironfur_Steelhorn", "t": "Ironfur Steelhorn", "b": 1, "n": "Ironfur Steelhorn", "p": [{"id": "iron_shirt", "m": 1, "q": "The caster fluffs up its fur, reducing damage taken by 45.", "c": "l"}], "x": ["headbutt", "ox charge"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ironfur Steelhorn is a yak located on the Timeless Isle.", "fq": ""}
+{"id": "world-of-warcraft|113355", "u": "https://wowpedia.fandom.com/wiki/Ironfur_Steelhorn", "t": "Ironfur Steelhorn", "b": 1, "n": "Ironfur Steelhorn", "p": [{"id": "iron_shirt", "m": 1, "q": "The caster fluffs up its fur, reducing damage taken by 45.", "c": "l"}], "x": ["headbutt", "ox charge"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ironfur Steelhorn is a yak located on the Timeless Isle.", "fq": "", "rv": ["iron_shirt"]}
 {"id": "world-of-warcraft|113356", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Cabalist", "t": "Ironforge Cabalist"}
 {"id": "world-of-warcraft|113357", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Treasure_Guardian", "t": "Iron Treasure Guardian"}
 {"id": "world-of-warcraft|113358", "u": "https://wowpedia.fandom.com/wiki/Ironshaper_Peng", "t": "Ironshaper Peng", "b": 1, "n": "Ironshaper Peng", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "Ironshaper Peng is a blacksmithing supplies vendor located at the Gao-Ran Battlefront in Townlong Steppes.", "fq": ""}
@@ -103,7 +103,7 @@
 {"id": "world-of-warcraft|113419", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Blastsmith", "t": "Ironforge Blastsmith"}
 {"id": "world-of-warcraft|113425", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Cannoneer", "t": "Ironforge Cannoneer"}
 {"id": "world-of-warcraft|113426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Crusader", "t": "Ironforge Crusader"}
-{"id": "world-of-warcraft|113427", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironbound_Collar", "t": "Ironbound Collar"}
+{"id": "world-of-warcraft|113427", "u": "https://wowpedia.fandom.com/wiki/Ironbound_Collar", "t": "Ironbound Collar", "b": 2, "k": "armor", "n": "Ironbound Collar", "m": 1, "q": "Companion __NOTOC__ The Ironbound Collar drops from Razorscale in Ulduar.", "c": "m", "p": [], "s": "Companion __NOTOC__ The Ironbound Collar drops from Razorscale in Ulduar."}
 {"id": "world-of-warcraft|113431", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Will_of_the_Order", "t": "Iron Will of the Order"}
 {"id": "world-of-warcraft|113432", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Paladin", "t": "Ironforge Paladin"}
 {"id": "world-of-warcraft|113433", "u": "https://wowpedia.fandom.com/wiki/Ironskin_Cao", "t": "Ironskin Cao", "b": 1, "n": "Ironskin Cao", "p": [], "x": [], "f": [], "z": "none stated: pandaren, no ability stated", "st": "game", "s": "Ironskin Cao is a pandaren located at the Temple of Five Dawns on the Wandering Isle.", "fq": ""}
@@ -136,7 +136,7 @@
 {"id": "world-of-warcraft|113482", "u": "https://wowpedia.fandom.com/wiki/Ironbarb_Skyreaver", "t": "Ironbarb Skyreaver", "b": 1, "n": "Ironbarb Skyreaver", "p": [], "x": [], "f": [], "z": "none stated: rylak, no ability stated", "st": "game", "s": "Upper Blackrock Spire Ironbarb Skyreaver is a rylak located at the Blackrock Stadium in Upper Blackrock Spire.", "fq": ""}
 {"id": "world-of-warcraft|113483", "b": 2, "k": "armor", "n": "Iron Wolf Hood", "m": 1, "q": "The Iron Wolf Hood is a drop from the Kor'kron Dark Shaman encounter.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Wolf_Hood", "s": "The Iron Wolf Hood is a drop from the Kor'kron Dark Shaman encounter.", "t": "Iron Wolf Hood"}
 {"id": "world-of-warcraft|113484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironspine_Protocol", "t": "Ironspine Protocol"}
-{"id": "world-of-warcraft|113487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Warbrave_Band", "t": "Iron Warbrave Band"}
+{"id": "world-of-warcraft|113487", "u": "https://wowpedia.fandom.com/wiki/Iron_Warbrave_Band", "t": "Iron Warbrave Band", "b": 2, "k": "armor", "n": "Iron Warbrave Band", "m": 1, "q": "legion The Iron Warbrave Band was a quest reward from Dargrul and the Hammer.", "c": "m", "p": [], "s": "legion The Iron Warbrave Band was a quest reward from Dargrul and the Hammer."}
 {"id": "world-of-warcraft|113488", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Brigade_Mortarman", "t": "Ironforge Brigade Mortarman"}
 {"id": "world-of-warcraft|113491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironclad_Frostclaw", "t": "Ironclad Frostclaw"}
 {"id": "world-of-warcraft|113492", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Tower", "t": "Iron Tower"}
@@ -146,7 +146,7 @@
 {"id": "world-of-warcraft|113498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironbound", "t": "Ironbound"}
 {"id": "world-of-warcraft|113499", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironbound_Invader", "t": "Ironbound Invader"}
 {"id": "world-of-warcraft|113500", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironmarch_War_Banner", "t": "Ironmarch War Banner"}
-{"id": "world-of-warcraft|113502", "b": 2, "k": "vehicle", "n": "Ironmonger", "m": 2, "q": "Ironmonger is a siege engine located in Zuldazar during Faction Assaults.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironmonger", "s": "Ironmonger is a siege engine located in Zuldazar during Faction Assaults.", "t": "Ironmonger"}
+{"id": "world-of-warcraft|113502", "b": 2, "k": "vehicle", "n": "Ironmonger", "m": 1, "q": "Ironmonger is a siege engine located in Zuldazar during Faction Assaults.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironmonger", "s": "Ironmonger is a siege engine located in Zuldazar during Faction Assaults.", "t": "Ironmonger"}
 {"id": "world-of-warcraft|113505", "b": 2, "k": "weapon", "n": "Irontide Gambler's Dagger", "m": 1, "q": "Irontide Gambler's Dagger is a quest reward from The Irontide Crew.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Irontide_Gambler%27s_Dagger", "s": "Irontide Gambler's Dagger is a quest reward from The Irontide Crew.", "t": "Irontide Gambler's Dagger"}
 {"id": "world-of-warcraft|113512", "b": 2, "k": "armor", "n": "Ironcrest Bulwark", "m": 1, "q": "Ironcrest Bulwark is a quest reward from world quests on Kul Tiras.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironcrest_Bulwark", "s": "Ironcrest Bulwark is a quest reward from world quests on Kul Tiras.", "t": "Ironcrest Bulwark"}
 {"id": "world-of-warcraft|113513", "b": 2, "k": "weapon", "n": "Ironcrest Greatblade", "m": 1, "q": "Ironcrest Greatblade is a quest reward from world quests on Kul Tiras.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironcrest_Greatblade", "s": "Ironcrest Greatblade is a quest reward from world quests on Kul Tiras.", "t": "Ironcrest Greatblade"}
@@ -171,7 +171,7 @@
 {"id": "world-of-warcraft|113547", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Trench", "t": "Iron Trench"}
 {"id": "world-of-warcraft|113548", "b": 2, "k": "armor", "n": "Ironhull's Reinforced Legplates", "m": 1, "q": "Ironhull's Reinforced Legplates drop from the Tidesage Council", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironhull%27s_Reinforced_Legplates", "s": "Ironhull's Reinforced Legplates drop from the Tidesage Council in the Shrine of the Storm.", "t": "Ironhull's Reinforced Legplates"}
 {"id": "world-of-warcraft|113549", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironhull_Apprentice", "t": "Ironhull Apprentice"}
-{"id": "world-of-warcraft|113551", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Gauntlets", "t": "Ironforge Gauntlets"}
+{"id": "world-of-warcraft|113551", "u": "https://wowpedia.fandom.com/wiki/Ironforge_Gauntlets", "t": "Ironforge Gauntlets", "b": 2, "k": "armor", "n": "Ironforge Gauntlets", "m": 1, "q": "wow Ironforge Gauntlets are created with Blacksmithing (140); taught by Plans: Ironforge Gauntlets.", "c": "m", "p": [], "s": "wow Ironforge Gauntlets are created with Blacksmithing (140); taught by Plans: Ironforge Gauntlets."}
 {"id": "world-of-warcraft|113553", "u": "https://wowpedia.fandom.com/wiki/Ironkeeper_Salryx", "t": "Ironkeeper Salryx", "b": 1, "n": "Ironkeeper Salryx", "p": [], "x": ["crashing death", "harrow", "pain spike", "surge of pain", "shadow magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ironkeeper Salryx is a Maw subjugator located at Helgarde Keep in the Maw.", "fq": ""}
 {"id": "world-of-warcraft|113554", "u": "https://wowpedia.fandom.com/wiki/Irongrasp", "t": "Irongrasp", "b": 1, "n": "Irongrasp", "p": [], "x": ["undead", "metal fist", "haymaker", "ironskin", "face punch", "black claw", "dark fate"], "f": [], "z": "", "st": "game", "s": "Companion Irongrasp is a crawling hand battle pet that drops from Soulrender Dormazain in the Sanctum of Domination.", "fq": ""}
 {"id": "world-of-warcraft|113555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Chain", "t": "Ironforge Chain"}

@@ -14,7 +14,7 @@
 {"id": "world-of-warcraft|278895", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Merciless_Wastes", "t": "Merciless Wastes"}
 {"id": "world-of-warcraft|278896", "u": "https://warcraft.wiki.gg/wiki/Mercenary_Acquisitionist", "t": "Mercenary Acquisitionist", "b": 1, "n": "Mercenary Aquisitionist", "p": [], "x": ["arcanoconstruct salvo", "borrow power"], "f": [], "z": "", "st": "game", "s": "tww 3 Delves The War Within delve Mercenary Aquisitionist is a broker that can replace the regular encounters in any delve that has the Nemesis Strongbox affix during The War Within Season 3.", "fq": ""}
 {"id": "world-of-warcraft|278897", "u": "https://warcraft.wiki.gg/wiki/Mereldar_Ardent", "t": "Mereldar Ardent", "b": 1, "n": "Mereldar Ardent", "p": [], "x": [], "f": [], "z": "none stated: ordinary Arathi NPC, no ability stated", "st": "game", "s": "Hallowfall Mereldar Ardents are Arathi located in Mereldar in Hallowfall.", "fq": ""}
-{"id": "world-of-warcraft|278898", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mereldar_Blacksmithing_Hammer", "t": "Mereldar Blacksmithing Hammer"}
+{"id": "world-of-warcraft|278898", "u": "https://warcraft.wiki.gg/wiki/Mereldar_Blacksmithing_Hammer", "t": "Mereldar Blacksmithing Hammer", "b": 2, "k": "weapon", "n": "Mereldar Blacksmithing Hammer", "m": 1, "q": "Mereldar Blacksmithing Hammer is looted from Arathi Soldier's Coffer.", "c": "m", "p": [], "s": "Mereldar Blacksmithing Hammer is looted from Arathi Soldier's Coffer."}
 {"id": "world-of-warcraft|278899", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mercurial_Visage", "t": "Mercurial Visage"}
 {"id": "world-of-warcraft|278901", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Meredil_Lockjaw", "t": "Meredil Lockjaw"}
 {"id": "world-of-warcraft|278902", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Meredil_Thrashmaw", "t": "Meredil Thrashmaw"}
@@ -213,7 +213,7 @@
 {"id": "world-of-warcraft|279300", "u": "https://warcraft.wiki.gg/wiki/Militia_Commander_Balor", "t": "Militia Commander Balor", "b": 1, "n": "Militia Commander Balor", "p": [], "x": [], "f": [], "z": "none stated: card ally character, no supernatural ability stated", "st": "game", "s": "Militia Commander Balor Alliance Ally 7 8 Human 4 Melee Throne of the Tides Throne of the Tides (TCG) 124 263 Rare Michael Komarck Militia Commander Balor is an ally card from the Throne of the Tides set.", "fq": ""}
 {"id": "world-of-warcraft|279301", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mining-on-Demand", "t": "Mining-on-Demand"}
 {"id": "world-of-warcraft|279303", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Minding_Our_Duty", "t": "Minding Our Duty"}
-{"id": "world-of-warcraft|279304", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Miniature_Hand-Crafted_Mask", "t": "Miniature Hand-Crafted Mask"}
+{"id": "world-of-warcraft|279304", "u": "https://warcraft.wiki.gg/wiki/Miniature_Hand-Crafted_Mask", "t": "Miniature Hand-Crafted Mask", "b": 2, "k": "armor", "n": "Miniature Hand-Crafted Mask", "m": 1, "q": "Miniature Hand-Crafted Mask is looted from the Crumbling Urn in the Ring of Glory on the Coiled Isle.", "c": "m", "p": [], "s": "Miniature Hand-Crafted Mask is looted from the Crumbling Urn in the Ring of Glory on the Coiled Isle."}
 {"id": "world-of-warcraft|279309", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mining_node", "t": "Mining node"}
 {"id": "world-of-warcraft|279310", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mischievous_Podling", "t": "Mischievous Podling"}
 {"id": "world-of-warcraft|279312", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mining_Carts", "t": "Mining Carts"}

@@ -1,10 +1,10 @@
 {"id": "world-of-warcraft|284679", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Portal_to_the_Twilight_Highlands", "t": "Portal to the Twilight Highlands"}
 {"id": "world-of-warcraft|284712", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_Core", "t": "Power Core"}
 {"id": "world-of-warcraft|284716", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_of_the_Dream", "t": "Power of the Dream"}
-{"id": "world-of-warcraft|284722", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_Depleted_Boots", "t": "Power Depleted Boots"}
+{"id": "world-of-warcraft|284722", "u": "https://warcraft.wiki.gg/wiki/Power_Depleted_Boots", "t": "Power Depleted Boots", "b": 2, "k": "armor", "n": "Power Depleted Boots", "m": 1, "q": "discovery Power Depleted Boots drop from the Electrocutioner 6000, Mechanical Menagerie, and Mekgineer Thermaplugg in Gnomeregan.", "c": "m", "p": [], "s": "discovery Power Depleted Boots drop from the Electrocutioner 6000, Mechanical Menagerie, and Mekgineer Thermaplugg in Gnomeregan."}
 {"id": "world-of-warcraft|284723", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_Depleted_Chest", "t": "Power Depleted Chest"}
 {"id": "world-of-warcraft|284724", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_Depleted_Legs", "t": "Power Depleted Legs"}
-{"id": "world-of-warcraft|284725", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power-Assisted_Lifting_Belt", "t": "Power-Assisted Lifting Belt"}
+{"id": "world-of-warcraft|284725", "u": "https://warcraft.wiki.gg/wiki/Power-Assisted_Lifting_Belt", "t": "Power-Assisted Lifting Belt", "b": 2, "k": "armor", "n": "Power-Assisted Lifting Belt", "m": 1, "q": "discovery Power-Assisted Lifting Belt drops from the Mechanical Menagerie in Gnomeregan.", "c": "m", "p": [], "s": "discovery Power-Assisted Lifting Belt drops from the Mechanical Menagerie in Gnomeregan."}
 {"id": "world-of-warcraft|284726", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Powerful_Enemies%3A_Timeless_Isle", "t": "Powerful Enemies: Timeless Isle"}
 {"id": "world-of-warcraft|284729", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Powerful_Enrage", "t": "Powerful Enrage"}
 {"id": "world-of-warcraft|284738", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Prankster%27s_Note", "t": "Prankster's Note"}
@@ -18,10 +18,10 @@
 {"id": "world-of-warcraft|284751", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_of_the_Obelisks_I", "t": "Power of the Obelisks I"}
 {"id": "world-of-warcraft|284752", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_of_the_Obelisks_II", "t": "Power of the Obelisks II"}
 {"id": "world-of-warcraft|284756", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Powerful_Arcanocrystal_Shard", "t": "Powerful Arcanocrystal Shard"}
-{"id": "world-of-warcraft|284757", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power-Washed_Bracers", "t": "Power-Washed Bracers"}
+{"id": "world-of-warcraft|284757", "u": "https://warcraft.wiki.gg/wiki/Power-Washed_Bracers", "t": "Power-Washed Bracers", "b": 2, "k": "armor", "n": "Power-Washed Bracers", "m": 1, "q": "Power-Washed Bracers is looted from S.C.R.A.P.", "c": "m", "p": [], "s": "Power-Washed Bracers is looted from S.C.R.A.P."}
 {"id": "world-of-warcraft|284760", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power-Washed_Coif", "t": "Power-Washed Coif"}
 {"id": "world-of-warcraft|284762", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power-Washed_Striders", "t": "Power-Washed Striders"}
-{"id": "world-of-warcraft|284788", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_Stance_Breeches", "t": "Power Stance Breeches"}
+{"id": "world-of-warcraft|284788", "u": "https://warcraft.wiki.gg/wiki/Power_Stance_Breeches", "t": "Power Stance Breeches", "b": 2, "k": "armor", "n": "Power Stance Breeches", "m": 1, "q": "Power Stance Breeches drop from named trash mobs in the Voidspire and March on Quel'Danas.", "c": "m", "p": [], "s": "Power Stance Breeches drop from named trash mobs in the Voidspire and March on Quel'Danas."}
 {"id": "world-of-warcraft|284794", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_Clean", "t": "Power Clean"}
 {"id": "world-of-warcraft|284795", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Power_Controls", "t": "Power Controls"}
 {"id": "world-of-warcraft|284821", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Preserved_Contaminant%3A_Avoidant", "t": "Preserved Contaminant: Avoidant"}
@@ -136,7 +136,7 @@
 {"id": "world-of-warcraft|286474", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Raging_Magma_Stone", "t": "Raging Magma Stone"}
 {"id": "world-of-warcraft|286500", "u": "https://warcraft.wiki.gg/wiki/Rakka", "t": "Rakka", "b": 1, "n": "Rakka", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "Rakka is a nerubian skitterling located in the Umbral Bazaar in the City of Threads in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|286501", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Raisin%27_Brann", "t": "Raisin' Brann"}
-{"id": "world-of-warcraft|286510", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Raging_Destroyer%27s_Helm", "t": "Raging Destroyer's Helm"}
+{"id": "world-of-warcraft|286510", "u": "https://warcraft.wiki.gg/wiki/Raging_Destroyer%27s_Helm", "t": "Raging Destroyer's Helm", "b": 2, "k": "armor", "n": "Raging Destroyer's Helm", "m": 1, "q": "discovery Raging Destroyer's Helm drops from the Reborn Council in the Scarlet Enclave.", "c": "m", "p": [], "s": "discovery Raging Destroyer's Helm drops from the Reborn Council in the Scarlet Enclave."}
 {"id": "world-of-warcraft|286526", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rain_of_Frogs", "t": "Rain of Frogs"}
 {"id": "world-of-warcraft|286565", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Raging_Shout", "t": "Raging Shout"}
 {"id": "world-of-warcraft|286570", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rambleshire_Mosswool", "t": "Rambleshire Mosswool"}
@@ -147,7 +147,7 @@
 {"id": "world-of-warcraft|286643", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rallying_Swarm", "t": "Rallying Swarm"}
 {"id": "world-of-warcraft|286646", "u": "https://warcraft.wiki.gg/wiki/Rashok%2C_the_Elder", "t": "Rashok, the Elder", "b": 1, "n": "Rashok, the Elder", "p": [{"id": "barrage", "m": 1, "q": "Rashok launches a barrage of shadowflame missiles across the chamber.", "c": "m"}], "x": ["fire mastery", "ancient fury", "searing slam", "lava vortex", "unleash shadowflame", "shadowlava blast", "charged smash", "flaming slash", "earthen crush", "smoldering rage", "scorching heatwave", "shadowflame fissures", "shadowflame"], "f": [], "z": "", "st": "game", "s": "Rashok, the Elder is a boss in Aberrus, the Shadowed Crucible.", "fq": "For 20,000 years, Rashok would be drained of flame, until his fellow djaradin launched an assault on Aberrus to free him."}
 {"id": "world-of-warcraft|286651", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rashon%2C_the_Immortal_Blaze", "t": "Rashon, the Immortal Blaze"}
-{"id": "world-of-warcraft|286662", "u": "https://warcraft.wiki.gg/wiki/Rasha%27nan", "t": "Rasha'nan", "b": 1, "n": "Rasha'nan", "p": [{"id": "flight", "m": 1, "q": "transformed from a proud nerubian into a monstrous, winged horror", "c": "m"}, {"id": "invulnerability", "m": 1, "q": "granting Rasha'nan immunity from damage for 9 sec", "c": "h"}], "x": ["acid", "webs", "summoning", "damage over time", "stun", "melee", "pulling"], "f": [], "z": "", "st": "game", "s": "Nerub-ar Palace Rasha'nan is a boss in Nerub-ar Palace.", "fq": ""}
+{"id": "world-of-warcraft|286662", "u": "https://warcraft.wiki.gg/wiki/Rasha%27nan", "t": "Rasha'nan", "b": 1, "n": "Rasha'nan", "p": [{"id": "flight", "m": 1, "q": "transformed from a proud nerubian into a monstrous, winged horror", "c": "l"}, {"id": "invulnerability", "m": 1, "q": "granting Rasha'nan immunity from damage for 9 sec", "c": "h"}], "x": ["acid", "webs", "summoning", "damage over time", "stun", "melee", "pulling"], "f": [], "z": "", "st": "game", "s": "Nerub-ar Palace Rasha'nan is a boss in Nerub-ar Palace.", "fq": "", "rv": ["flight"]}
 {"id": "world-of-warcraft|286681", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rapid_Consumption", "t": "Rapid Consumption"}
 {"id": "world-of-warcraft|286682", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rapid_Turret", "t": "Rapid Turret"}
 {"id": "world-of-warcraft|286686", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Raptor_Swipe_%28hunter_talent%29", "t": "Raptor Swipe (hunter talent)"}
@@ -211,7 +211,7 @@
 {"id": "world-of-warcraft|287319", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Redeeming_Dispel", "t": "Redeeming Dispel"}
 {"id": "world-of-warcraft|287328", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Recruitment_Fliers", "t": "Recruitment Fliers"}
 {"id": "world-of-warcraft|287334", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Recycling", "t": "Recycling"}
-{"id": "world-of-warcraft|287365", "u": "https://warcraft.wiki.gg/wiki/Reese_%28companion%29", "t": "Reese (companion)", "b": 1, "n": "Reese (companion)", "p": [{"id": "flight", "m": 1, "q": "Reese is an arcane familiar in the form of a flying squirrel", "c": "l"}], "x": ["arcane magic", "feedback", "frenzy", "drain power", "powerball", "deep research", "swarm"], "f": [], "z": "", "st": "game", "s": "Companion Reese is an arcane familiar in the form of a flying squirrel.", "fq": ""}
+{"id": "world-of-warcraft|287365", "u": "https://warcraft.wiki.gg/wiki/Reese_%28companion%29", "t": "Reese (companion)", "b": 1, "n": "Reese (companion)", "p": [{"id": "flight", "m": 1, "q": "Reese is an arcane familiar in the form of a flying squirrel", "c": "l"}], "x": ["arcane magic", "feedback", "frenzy", "drain power", "powerball", "deep research", "swarm"], "f": [], "z": "", "st": "game", "s": "Companion Reese is an arcane familiar in the form of a flying squirrel.", "fq": "", "rv": ["flight"]}
 {"id": "world-of-warcraft|287389", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Regenerating_Ore", "t": "Regenerating Ore"}
 {"id": "world-of-warcraft|287427", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Refulgent_Copper", "t": "Refulgent Copper"}
 {"id": "world-of-warcraft|287429", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Refulgent_Copper_Ingot", "t": "Refulgent Copper Ingot"}
@@ -235,7 +235,7 @@
 {"id": "world-of-warcraft|287646", "b": 0, "u": "", "t": "", "z": "no source page: no source page: The Remnant book not found"}
 {"id": "world-of-warcraft|287649", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Remembrance_of_the_Fallen_City", "t": "Remembrance of the Fallen City"}
 {"id": "world-of-warcraft|287722", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Remembered_Crystal_Pylon", "t": "Remembered Crystal Pylon"}
-{"id": "world-of-warcraft|287732", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Reliquary_Tabard", "t": "Reliquary Tabard"}
+{"id": "world-of-warcraft|287732", "u": "https://warcraft.wiki.gg/wiki/Reliquary_Tabard", "t": "Reliquary Tabard", "b": 2, "k": "armor", "n": "Reliquary Tabard", "m": 1, "q": "wearing the tabard.]] Reliquary Tabard is sold by Kiatke in Stormwind City and Orgrimmar for 500 during Cataclysm Timewalking weeks.", "c": "m", "p": [], "s": "wearing the tabard.]] Reliquary Tabard is sold by Kiatke in Stormwind City and Orgrimmar for 500 during Cataclysm Timewalking weeks."}
 {"id": "world-of-warcraft|287734", "u": "https://warcraft.wiki.gg/wiki/Remkor", "t": "Remkor", "b": 1, "n": "Remkor", "p": [], "x": [], "f": [], "z": "none stated: skitterling NPC; no ability stated", "st": "game", "s": "Remkor is a skitterling located in Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|287743", "u": "https://warcraft.wiki.gg/wiki/Remnants_of_Sindragosa", "t": "Remnants of Sindragosa", "b": 1, "n": "Remnants of Sindragosa", "p": [], "x": ["ghost", "shapeshifting", "arcane magic", "ice magic", "rooting", "pulling", "physical attacks", "damage amplification"], "f": [], "z": "", "st": "game", "s": "Aberrus, the Shadowed Crucible Remnants of Sindragosa is a blue dragon ghost of Sindragosa in the form of a frost wyrm summoned by the blue dragonflight at the bottom of the Azure Vault during The Last Conflict.", "fq": ""}
 {"id": "world-of-warcraft|287795", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Renascent_Dream", "t": "Renascent Dream"}

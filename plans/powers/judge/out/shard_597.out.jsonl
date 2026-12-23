@@ -45,7 +45,7 @@
 {"id": "world-of-warcraft|213910", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Widow%27s_Embrace", "t": "The Widow's Embrace"}
 {"id": "world-of-warcraft|213911", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Windwatcher", "t": "The Windwatcher"}
 {"id": "world-of-warcraft|213917", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Warden%27s_Cage_%28Aldor%29", "t": "The Warden's Cage (Aldor)"}
-{"id": "world-of-warcraft|213918", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Witch_Doctor%27s_Wraps", "t": "The Witch Doctor's Wraps"}
+{"id": "world-of-warcraft|213918", "u": "https://wowpedia.fandom.com/wiki/The_Witch_Doctor%27s_Wraps", "t": "The Witch Doctor's Wraps", "b": 2, "k": "armor", "n": "The Witch Doctor's Wraps", "m": 1, "q": "The Witch Doctor's Wraps is a quest reward from Have You Ever Seen One of These?.", "c": "m", "p": [], "s": "The Witch Doctor's Wraps is a quest reward from Have You Ever Seen One of These?."}
 {"id": "world-of-warcraft|213919", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Willbreaker", "t": "The Willbreaker"}
 {"id": "world-of-warcraft|213920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Warp_Rifts", "t": "The Warp Rifts"}
 {"id": "world-of-warcraft|213921", "b": 2, "k": "armor", "n": "The Wavemender's Mantle", "m": 1, "q": "The Wavemender's Mantle is an epic mail shoulder armor for shaman.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/The_Wavemender%27s_Mantle", "s": "The Wavemender's Mantle is an epic mail shoulder armor for shaman.", "t": "The Wavemender's Mantle"}
@@ -61,7 +61,7 @@
 {"id": "world-of-warcraft|213945", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Violet_Hold_Key", "t": "The Violet Hold Key"}
 {"id": "world-of-warcraft|213951", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Winter_Veil_Gourmet", "t": "The Winter Veil Gourmet"}
 {"id": "world-of-warcraft|213952", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Warning_%28WC3_Human%29", "t": "The Warning (WC3 Human)"}
-{"id": "world-of-warcraft|213953", "b": 2, "k": "vehicle", "n": "The Windrunner", "m": 2, "q": "The Windrunner is a Forsaken battleship, and the flagship of the Windrunner Fleet", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/The_Windrunner", "s": "__NOTOC__ The Windrunner is a Forsaken battleship, and the flagship of the Windrunner Fleet, which is located off the Derelict Strand in the Howling Fjord.", "t": "The Windrunner"}
+{"id": "world-of-warcraft|213953", "b": 2, "k": "vehicle", "n": "The Windrunner", "m": 1, "q": "The Windrunner is a Forsaken battleship, and the flagship of the Windrunner Fleet", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/The_Windrunner", "s": "__NOTOC__ The Windrunner is a Forsaken battleship, and the flagship of the Windrunner Fleet, which is located off the Derelict Strand in the Howling Fjord.", "t": "The Windrunner"}
 {"id": "world-of-warcraft|213955", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Warlord%27s_Terrace", "t": "The Warlord's Terrace"}
 {"id": "world-of-warcraft|213956", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Wreckage_of_Lordaeron_%28WC3_Orc%29", "t": "The Wreckage of Lordaeron (WC3 Orc)"}
 {"id": "world-of-warcraft|213957", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Winds_of_the_North", "t": "The Winds of the North"}
@@ -120,7 +120,7 @@
 {"id": "world-of-warcraft|214182", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Leather", "t": "Thick Leather"}
 {"id": "world-of-warcraft|214183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Hide", "t": "Thick Hide"}
 {"id": "world-of-warcraft|214184", "u": "https://wowpedia.fandom.com/wiki/Therazane", "t": "Therazane", "b": 1, "n": "Therazane", "p": [{"id": "levitation", "m": 1, "q": "always seen floating just above the ground", "c": "m"}], "x": ["earth manipulation", "earth sinking"], "f": [], "z": "", "st": "game", "s": "Therazane the Stonemother is the Elemental Lord of earth, and formerly one of the Old Gods' lieutenants.", "fq": ""}
-{"id": "world-of-warcraft|214186", "u": "https://wowpedia.fandom.com/wiki/Theka_the_Martyr", "t": "Theka the Martyr", "b": 1, "n": "Theka the Martyr", "p": [{"id": "invulnerability", "m": 1, "q": "he transforms, making him immune to Physical and Shadow damage for 15 sec.", "c": "h"}], "x": ["undead", "plague"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Theka the Martyr is an elite undead sand troll mini-boss found in Zul'Farrak.", "fq": ""}
+{"id": "world-of-warcraft|214186", "u": "https://wowpedia.fandom.com/wiki/Theka_the_Martyr", "t": "Theka the Martyr", "b": 1, "n": "Theka the Martyr", "p": [], "x": ["undead", "plague"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Theka the Martyr is an elite undead sand troll mini-boss found in Zul'Farrak.", "fq": ""}
 {"id": "world-of-warcraft|214187", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Theramore_Spies", "t": "Theramore Spies"}
 {"id": "world-of-warcraft|214188", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Leather_Ammo_Pouch", "t": "Thick Leather Ammo Pouch"}
 {"id": "world-of-warcraft|214189", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thero%27shan", "t": "Thero'shan"}
@@ -149,9 +149,9 @@
 {"id": "world-of-warcraft|214236", "b": 0, "u": "https://wowpedia.fandom.com/wiki/There_Can_Be_Only_One_Response", "t": "There Can Be Only One Response"}
 {"id": "world-of-warcraft|214238", "b": 0, "u": "https://wowpedia.fandom.com/wiki/There%27s_No_Explanation_for_Fashion", "t": "There's No Explanation for Fashion"}
 {"id": "world-of-warcraft|214239", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Draenic_Armor", "t": "Thick Draenic Armor"}
-{"id": "world-of-warcraft|214240", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Draenic_Gloves", "t": "Thick Draenic Gloves"}
-{"id": "world-of-warcraft|214241", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Draenic_Pants", "t": "Thick Draenic Pants"}
-{"id": "world-of-warcraft|214242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Draenic_Vest", "t": "Thick Draenic Vest"}
+{"id": "world-of-warcraft|214240", "u": "https://wowpedia.fandom.com/wiki/Thick_Draenic_Gloves", "t": "Thick Draenic Gloves", "b": 2, "k": "armor", "n": "Thick Draenic Gloves", "m": 1, "q": "Thick Draenic Gloves are created with Leatherworking (300); taught by trainers.", "c": "m", "p": [], "s": "Thick Draenic Gloves are created with Leatherworking (300); taught by trainers."}
+{"id": "world-of-warcraft|214241", "u": "https://wowpedia.fandom.com/wiki/Thick_Draenic_Pants", "t": "Thick Draenic Pants", "b": 2, "k": "armor", "n": "Thick Draenic Pants", "m": 1, "q": "Thick Draenic Pants are created with Leatherworking (315); taught by trainers.", "c": "m", "p": [], "s": "Thick Draenic Pants are created with Leatherworking (315); taught by trainers."}
+{"id": "world-of-warcraft|214242", "u": "https://wowpedia.fandom.com/wiki/Thick_Draenic_Vest", "t": "Thick Draenic Vest", "b": 2, "k": "armor", "n": "Thick Draenic Vest", "m": 1, "q": "Thick Draenic Vest is created with Leatherworking (330); taught by any Master Leatherworking Trainer.", "c": "m", "p": [], "s": "Thick Draenic Vest is created with Leatherworking (330); taught by any Master Leatherworking Trainer."}
 {"id": "world-of-warcraft|214248", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thermaplugg%27s_Safe_Combination", "t": "Thermaplugg's Safe Combination"}
 {"id": "world-of-warcraft|214255", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Hydra_Scale", "t": "Thick Hydra Scale"}
 {"id": "world-of-warcraft|214260", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Black_Claw", "t": "Thick Black Claw"}
@@ -160,7 +160,7 @@
 {"id": "world-of-warcraft|214269", "u": "https://wowpedia.fandom.com/wiki/Theresa", "t": "Theresa", "b": 1, "n": "Theresa", "p": [], "x": [], "f": [], "z": "none stated: Gerard's experiment courier, no ability stated", "st": "game", "s": "Theresa is an experiment of Gerard Abernathy who removed parts of her brain and stimulated other parts.", "fq": ""}
 {"id": "world-of-warcraft|214270", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Theramore_Deserter", "t": "Theramore Deserter"}
 {"id": "world-of-warcraft|214272", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thermaplugg%27s_Safe", "t": "Thermaplugg's Safe"}
-{"id": "world-of-warcraft|214273", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Bark_Buckler", "t": "Thick Bark Buckler"}
+{"id": "world-of-warcraft|214273", "u": "https://wowpedia.fandom.com/wiki/Thick_Bark_Buckler", "t": "Thick Bark Buckler", "b": 2, "k": "armor", "n": "Thick Bark Buckler", "m": 1, "q": "Thick Bark Buckler is a quest reward from Attack on Camp Narache.", "c": "m", "p": [], "s": "Thick Bark Buckler is a quest reward from Attack on Camp Narache."}
 {"id": "world-of-warcraft|214275", "u": "https://wowpedia.fandom.com/wiki/Thiassi_the_Lightning_Bringer", "t": "Thiassi the Lightning Bringer", "b": 1, "n": "Thiassi the Lightning Bringer", "p": [{"id": "giant_size", "m": 1, "q": "After his conversion into an undead flesh giant", "c": "l"}], "x": ["undead", "stormbolt", "war stomp"], "f": [], "z": "", "st": "game", "s": "Thiassi the Lightning Bringer is the brother of the king of storm giants, Gymer.", "fq": ""}
 {"id": "world-of-warcraft|214277", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thel%27zan%27s_Phylactery", "t": "Thel'zan's Phylactery"}
 {"id": "world-of-warcraft|214284", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Theramore_Guard", "t": "Theramore Guard"}
@@ -172,7 +172,7 @@
 {"id": "world-of-warcraft|214294", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE row, no page"}
 {"id": "world-of-warcraft|214298", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Fur_Clothing_Scraps", "t": "Thick Fur Clothing Scraps"}
 {"id": "world-of-warcraft|214300", "b": 0, "u": "https://wowpedia.fandom.com/wiki/They_Love_Me_In_That_Tunnel", "t": "They Love Me In That Tunnel"}
-{"id": "world-of-warcraft|214307", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thelsamar_Breastplate", "t": "Thelsamar Breastplate"}
+{"id": "world-of-warcraft|214307", "u": "https://wowpedia.fandom.com/wiki/Thelsamar_Breastplate", "t": "Thelsamar Breastplate", "b": 2, "k": "armor", "n": "Thelsamar Breastplate", "m": 1, "q": "Thelsamar Breastplate is a quest reward from Gathering Idols.", "c": "m", "p": [], "s": "Thelsamar Breastplate is a quest reward from Gathering Idols."}
 {"id": "world-of-warcraft|214316", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Embalming_Fluid", "t": "Thick Embalming Fluid"}
 {"id": "world-of-warcraft|214317", "u": "https://wowpedia.fandom.com/wiki/Therisa_Sallow", "t": "Therisa Sallow", "b": 1, "n": "Therisa Sallow", "p": [], "x": [], "f": [], "z": "none stated: profession trainer, no ability stated", "st": "game", "s": "Therisa Sallow is a Forsaken profession trainer located at the Calston Estate in Tirisfal Glades.", "fq": ""}
 {"id": "world-of-warcraft|214319", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thelgen_Seismic_Record", "t": "Thelgen Seismic Record"}
@@ -212,7 +212,7 @@
 {"id": "world-of-warcraft|214408", "u": "https://wowpedia.fandom.com/wiki/Thel%27draz", "t": "Thel'draz", "b": 1, "n": "Thel'draz", "p": [], "x": [], "f": [], "z": "none stated: named nathrezim, no ability stated", "st": "game", "s": "Thel'draz is a nathrezim that appears at the Legion Invasion locations.", "fq": ""}
 {"id": "world-of-warcraft|214410", "b": 0, "u": "https://wowpedia.fandom.com/wiki/They_Came_From_the_Sea", "t": "They Came From the Sea"}
 {"id": "world-of-warcraft|214411", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Theramore_Deck_Hand", "t": "Theramore Deck Hand"}
-{"id": "world-of-warcraft|214412", "b": 2, "k": "vehicle", "n": "Theramore's Revenge", "m": 3, "q": "Theramore's Revenge is a carrier located at the Lunarfall Shipyard", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Theramore%27s_Revenge", "s": "Theramore's Revenge is a carrier located at the Lunarfall Shipyard in .", "t": "Theramore's Revenge"}
+{"id": "world-of-warcraft|214412", "b": 2, "k": "vehicle", "n": "Theramore's Revenge", "m": 1, "q": "Theramore's Revenge is a carrier located at the Lunarfall Shipyard", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Theramore%27s_Revenge", "s": "Theramore's Revenge is a carrier located at the Lunarfall Shipyard in .", "t": "Theramore's Revenge"}
 {"id": "world-of-warcraft|214417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_best_reason_to_play_Paladin", "t": "The best reason to play Paladin"}
 {"id": "world-of-warcraft|214418", "b": 0, "u": "https://wowpedia.fandom.com/wiki/There%27s_a_Boss_In_There", "t": "There's a Boss In There"}
 {"id": "world-of-warcraft|214428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Theramore_Marksman", "t": "Theramore Marksman"}
@@ -235,12 +235,12 @@
 {"id": "world-of-warcraft|214484", "u": "https://wowpedia.fandom.com/wiki/Thex", "t": "Thex", "b": 1, "n": "Thex", "p": [], "x": ["shamanism"], "f": [], "z": "", "st": "game", "s": "Thex is a jungle troll located in the Valley of Honor in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|214491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Theater_of_Pain", "t": "Theater of Pain"}
 {"id": "world-of-warcraft|214495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thesis_Paper_Page", "t": "Thesis Paper Page"}
-{"id": "world-of-warcraft|214496", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Leather_Gauntlets", "t": "Thick Leather Gauntlets"}
+{"id": "world-of-warcraft|214496", "u": "https://wowpedia.fandom.com/wiki/Thick_Leather_Gauntlets", "t": "Thick Leather Gauntlets", "b": 2, "k": "armor", "n": "Thick Leather Gauntlets", "m": 1, "q": "Thick Leather Gauntlets are a quest reward from Forbidden Quilboar Necromancy.", "c": "m", "p": [], "s": "Thick Leather Gauntlets are a quest reward from Forbidden Quilboar Necromancy."}
 {"id": "world-of-warcraft|214497", "u": "https://wowpedia.fandom.com/wiki/Themelios", "t": "Themelios", "b": 1, "n": "Themelios", "p": [], "x": [], "f": [], "z": "none stated: steward NPC, no ability stated", "st": "game", "s": "Themelios is a steward located at Cliffs of Respite in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|214498", "u": "https://wowpedia.fandom.com/wiki/Thela_Soulsipper", "t": "Thela Soulsipper", "b": 1, "n": "Thela Soulsipper", "p": [], "x": [], "f": [], "z": "none stated: venthyr NPC, no ability stated", "st": "game", "s": "Thela Soulsipper is a venthyr located in Torghast, Tower of the Damned.", "fq": ""}
 {"id": "world-of-warcraft|214499", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Zandalari_Menu", "t": "The Zandalari Menu"}
 {"id": "world-of-warcraft|214504", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Cocoon", "t": "Thick Cocoon"}
-{"id": "world-of-warcraft|214505", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Theryssia%27s_White_Gown", "t": "Theryssia's White Gown"}
+{"id": "world-of-warcraft|214505", "u": "https://wowpedia.fandom.com/wiki/Theryssia%27s_White_Gown", "t": "Theryssia's White Gown", "b": 2, "k": "armor", "n": "Theryssia's White Gown", "m": 1, "q": "Theryssia's White Gown drops from Theryssia in Heroes' Rest in Val'sharah.", "c": "m", "p": [], "s": "Theryssia's White Gown drops from Theryssia in Heroes' Rest in Val'sharah."}
 {"id": "world-of-warcraft|214507", "u": "https://wowpedia.fandom.com/wiki/Thelonia_the_Cruel", "t": "Thelonia the Cruel", "b": 1, "n": "Thelonia the Cruel", "p": [], "x": ["barbed net"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Thelonia the Cruel is a Mawsworn kyrian located in Calcis in the Maw during the Escape from the Maw.", "fq": ""}
 {"id": "world-of-warcraft|214511", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Their_New_Home", "t": "Their New Home"}
 {"id": "world-of-warcraft|214512", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Thick_Gormhide", "t": "Thick Gormhide"}

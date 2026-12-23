@@ -40,14 +40,14 @@
 {"id": "world-of-warcraft|196463", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritwalker_Ebonhorn%27s_Coin", "t": "Spiritwalker Ebonhorn's Coin"}
 {"id": "world-of-warcraft|196465", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spitescale_Cavern", "t": "Spitescale Cavern"}
 {"id": "world-of-warcraft|196466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Torch", "t": "Spirit Torch"}
-{"id": "world-of-warcraft|196468", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Cowl", "t": "Spiritmend Cowl"}
-{"id": "world-of-warcraft|196470", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Belt", "t": "Spiritmend Belt"}
-{"id": "world-of-warcraft|196471", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Shoulders", "t": "Spiritmend Shoulders"}
-{"id": "world-of-warcraft|196472", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Boots", "t": "Spiritmend Boots"}
-{"id": "world-of-warcraft|196473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Bracers", "t": "Spiritmend Bracers"}
+{"id": "world-of-warcraft|196468", "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Cowl", "t": "Spiritmend Cowl", "b": 2, "k": "armor", "n": "Spiritmend Cowl", "m": 1, "q": "Spiritmend Cowl is created with Cataclysm Tailoring (35); taught by trainers.", "c": "m", "p": [], "s": "Spiritmend Cowl is created with Cataclysm Tailoring (35); taught by trainers."}
+{"id": "world-of-warcraft|196470", "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Belt", "t": "Spiritmend Belt", "b": 2, "k": "armor", "n": "Spiritmend Belt", "m": 1, "q": "Spiritmend Belt is created with Cataclysm Tailoring (20); taught by trainers.", "c": "m", "p": [], "s": "Spiritmend Belt is created with Cataclysm Tailoring (20); taught by trainers."}
+{"id": "world-of-warcraft|196471", "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Shoulders", "t": "Spiritmend Shoulders", "b": 2, "k": "armor", "n": "Spiritmend Shoulders", "m": 1, "q": "Spiritmend Shoulders are created with Cataclysm Tailoring (25); taught by trainers.", "c": "m", "p": [], "s": "Spiritmend Shoulders are created with Cataclysm Tailoring (25); taught by trainers."}
+{"id": "world-of-warcraft|196472", "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Boots", "t": "Spiritmend Boots", "b": 2, "k": "armor", "n": "Spiritmend Boots", "m": 1, "q": "Spiritmend Boots are created with Cataclysm Tailoring (25); taught by trainers.", "c": "m", "p": [], "s": "Spiritmend Boots are created with Cataclysm Tailoring (25); taught by trainers."}
+{"id": "world-of-warcraft|196473", "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Bracers", "t": "Spiritmend Bracers", "b": 2, "k": "armor", "n": "Spiritmend Bracers", "m": 1, "q": "Spiritmend Bracers are created with Cataclysm Tailoring (20); taught by trainers.", "c": "m", "p": [], "s": "Spiritmend Bracers are created with Cataclysm Tailoring (20); taught by trainers."}
 {"id": "world-of-warcraft|196474", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Gloves", "t": "Spiritmend Gloves"}
-{"id": "world-of-warcraft|196475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Leggings", "t": "Spiritmend Leggings"}
-{"id": "world-of-warcraft|196476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Robe", "t": "Spiritmend Robe"}
+{"id": "world-of-warcraft|196475", "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Leggings", "t": "Spiritmend Leggings", "b": 2, "k": "armor", "n": "Spiritmend Leggings", "m": 1, "q": "Spiritmend Leggings are created with Cataclysm Tailoring (30); taught by trainers.", "c": "m", "p": [], "s": "Spiritmend Leggings are created with Cataclysm Tailoring (30); taught by trainers."}
+{"id": "world-of-warcraft|196476", "u": "https://wowpedia.fandom.com/wiki/Spiritmend_Robe", "t": "Spiritmend Robe", "b": 2, "k": "armor", "n": "Spiritmend Robe", "m": 1, "q": "Spiritmend Robe is created with Cataclysm Tailoring (35); taught by trainers.", "c": "m", "p": [], "s": "Spiritmend Robe is created with Cataclysm Tailoring (35); taught by trainers."}
 {"id": "world-of-warcraft|196479", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_of_Eche%27ro", "t": "Spirit of Eche'ro"}
 {"id": "world-of-warcraft|196480", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Spirits", "t": "Spirit Spirits"}
 {"id": "world-of-warcraft|196485", "b": 2, "k": "vehicle", "n": "Spirit of Auberdine", "m": 1, "q": "is a carrier located at the Lunarfall Shipyard", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Spirit_of_Auberdine", "s": "Spirit of Auberdine is a carrier located at the Lunarfall Shipyard in .", "t": "Spirit of Auberdine"}
@@ -60,7 +60,7 @@
 {"id": "world-of-warcraft|196513", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Spiteful Arbiters row has no page"}
 {"id": "world-of-warcraft|196517", "u": "https://wowpedia.fandom.com/wiki/Spirit_of_Vilnak%27dor", "t": "Spirit of Vilnak'dor", "b": 1, "n": "Spirit of Vilnak'dor", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Spirit of Vilnak'dor is Vilnak'dor's ghost appearing as a tiki mask taunting the Horde adventurers in Warport Rastari in Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|196518", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spite_of_Vol%27jamba", "t": "Spite of Vol'jamba"}
-{"id": "world-of-warcraft|196519", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Twister%27s_Band", "t": "Spirit Twister's Band"}
+{"id": "world-of-warcraft|196519", "u": "https://wowpedia.fandom.com/wiki/Spirit_Twister%27s_Band", "t": "Spirit Twister's Band", "b": 2, "k": "armor", "n": "Spirit Twister's Band", "m": 1, "q": "The Spirit Twister's Band is a quest reward from Needs a Little Body.", "c": "m", "p": [], "s": "The Spirit Twister's Band is a quest reward from Needs a Little Body."}
 {"id": "world-of-warcraft|196523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spitefin_Behemoth", "t": "Spitefin Behemoth"}
 {"id": "world-of-warcraft|196524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spitefin_Harpooner", "t": "Spitefin Harpooner"}
 {"id": "world-of-warcraft|196525", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spitefin_Myrmidon", "t": "Spitefin Myrmidon"}
@@ -82,15 +82,15 @@
 {"id": "world-of-warcraft|196561", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritwing_Glimmerfly", "t": "Spiritwing Glimmerfly"}
 {"id": "world-of-warcraft|196563", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirited_Skymane", "t": "Spirited Skymane"}
 {"id": "world-of-warcraft|196564", "u": "https://wowpedia.fandom.com/wiki/Spirit_of_Malorne", "t": "Spirit of Malorne", "b": 1, "n": "Spirit of Malorne", "p": [], "x": ["ghost", "antlers of malorne", "presence of malorne"], "f": [], "z": "", "st": "game", "s": "Mount Hyjal The Spirit of Malorne is the stag ghost of Malorne located in Mount Hyjal.", "fq": ""}
-{"id": "world-of-warcraft|196565", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Cord", "t": "Spirit Tender's Cord"}
-{"id": "world-of-warcraft|196566", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Hood", "t": "Spirit Tender's Hood"}
-{"id": "world-of-warcraft|196567", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Robe", "t": "Spirit Tender's Robe"}
-{"id": "world-of-warcraft|196568", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Mantle", "t": "Spirit Tender's Mantle"}
-{"id": "world-of-warcraft|196570", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Handwraps", "t": "Spirit Tender's Handwraps"}
-{"id": "world-of-warcraft|196571", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Cuffs", "t": "Spirit Tender's Cuffs"}
-{"id": "world-of-warcraft|196573", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Slippers", "t": "Spirit Tender's Slippers"}
+{"id": "world-of-warcraft|196565", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Cord", "t": "Spirit Tender's Cord", "b": 2, "k": "armor", "n": "Spirit Tender's Cord", "m": 1, "q": "Spirit Tender's Cord is a quest reward from Belly Full of Fae.", "c": "m", "p": [], "s": "Spirit Tender's Cord is a quest reward from Belly Full of Fae."}
+{"id": "world-of-warcraft|196566", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Hood", "t": "Spirit Tender's Hood", "b": 2, "k": "armor", "n": "Spirit Tender's Hood", "m": 1, "q": "Spirit Tender's Hood is a quest reward from End of the Dream.", "c": "m", "p": [], "s": "Spirit Tender's Hood is a quest reward from End of the Dream."}
+{"id": "world-of-warcraft|196567", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Robe", "t": "Spirit Tender's Robe", "b": 2, "k": "armor", "n": "Spirit Tender's Robe", "m": 1, "q": "Spirit Tender's Robe is a quest reward from Heartless (quest).", "c": "m", "p": [], "s": "Spirit Tender's Robe is a quest reward from Heartless (quest)."}
+{"id": "world-of-warcraft|196568", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Mantle", "t": "Spirit Tender's Mantle", "b": 2, "k": "armor", "n": "Spirit Tender's Mantle", "m": 1, "q": "The Spirit Tender's Mantle is a quest reward from I Know Your Face.", "c": "m", "p": [], "s": "The Spirit Tender's Mantle is a quest reward from I Know Your Face."}
+{"id": "world-of-warcraft|196570", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Handwraps", "t": "Spirit Tender's Handwraps", "b": 2, "k": "armor", "n": "Spirit Tender's Handwraps", "m": 1, "q": "Spirit Tender's Handwraps are a quest reward from Souls Come Home.", "c": "m", "p": [], "s": "Spirit Tender's Handwraps are a quest reward from Souls Come Home."}
+{"id": "world-of-warcraft|196571", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Cuffs", "t": "Spirit Tender's Cuffs", "b": 2, "k": "armor", "n": "Spirit Tender's Cuffs", "m": 1, "q": "Spirit Tender's Cuffs are a quest reward from Unknown Assailants.", "c": "m", "p": [], "s": "Spirit Tender's Cuffs are a quest reward from Unknown Assailants."}
+{"id": "world-of-warcraft|196573", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Slippers", "t": "Spirit Tender's Slippers", "b": 2, "k": "armor", "n": "Spirit Tender's Slippers", "m": 1, "q": "Spirit Tender's Slippers are a quest reward from Souls of the Forest.", "c": "m", "p": [], "s": "Spirit Tender's Slippers are a quest reward from Souls of the Forest."}
 {"id": "world-of-warcraft|196574", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritual_Healing_Potion", "t": "Spiritual Healing Potion"}
-{"id": "world-of-warcraft|196575", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Leggings", "t": "Spirit Tender's Leggings"}
+{"id": "world-of-warcraft|196575", "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Leggings", "t": "Spirit Tender's Leggings", "b": 2, "k": "armor", "n": "Spirit Tender's Leggings", "m": 1, "q": "Spirit Tender's Leggings are a quest reward from When a Gorm Eats a God.", "c": "m", "p": [], "s": "Spirit Tender's Leggings are a quest reward from When a Gorm Eats a God."}
 {"id": "world-of-warcraft|196576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiteful_Apparitions", "t": "Spiteful Apparitions"}
 {"id": "world-of-warcraft|196579", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritual_Mana_Potion", "t": "Spiritual Mana Potion"}
 {"id": "world-of-warcraft|196581", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_of_Preservation", "t": "Spirit of Preservation"}
@@ -102,7 +102,7 @@
 {"id": "world-of-warcraft|196594", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritual_Rejuvenation_Potion", "t": "Spiritual Rejuvenation Potion"}
 {"id": "world-of-warcraft|196595", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritual_Anti-Venom", "t": "Spiritual Anti-Venom"}
 {"id": "world-of-warcraft|196596", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritual_Alchemy_Stone", "t": "Spiritual Alchemy Stone"}
-{"id": "world-of-warcraft|196597", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirited_Kraken%27s_Eye_Loop", "t": "Spirited Kraken's Eye Loop"}
+{"id": "world-of-warcraft|196597", "u": "https://wowpedia.fandom.com/wiki/Spirited_Kraken%27s_Eye_Loop", "t": "Spirited Kraken's Eye Loop", "b": 2, "k": "armor", "n": "Spirited Kraken's Eye Loop", "m": 1, "q": "Spirited Kraken's Eye Loop is created with Kul Tiran Jewelcrafting (150); taught by Design: Spirited Kraken's Eye Loop.", "c": "m", "p": [], "s": "Spirited Kraken's Eye Loop is created with Kul Tiran Jewelcrafting (150); taught by Design: Spirited Kraken's Eye Loop."}
 {"id": "world-of-warcraft|196598", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritsong%27s_Rest", "t": "Spiritsong's Rest"}
 {"id": "world-of-warcraft|196605", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiritmender%27s_Handwraps", "t": "Spiritmender's Handwraps"}
 {"id": "world-of-warcraft|196607", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Tender%27s_Bulb", "t": "Spirit Tender's Bulb"}
@@ -148,15 +148,15 @@
 {"id": "world-of-warcraft|196674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Split_Bone_Necklace", "t": "Split Bone Necklace"}
 {"id": "world-of-warcraft|196677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintered_Log", "t": "Splintered Log"}
 {"id": "world-of-warcraft|196678", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporebat_Eye", "t": "Sporebat Eye"}
-{"id": "world-of-warcraft|196680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintering_Battle_Axe", "t": "Splintering Battle Axe"}
+{"id": "world-of-warcraft|196680", "u": "https://wowpedia.fandom.com/wiki/Splintering_Battle_Axe", "t": "Splintering Battle Axe", "b": 2, "k": "weapon", "n": "Splintering Battle Axe", "m": 1, "q": "Splintering Battle Axe is a world drop from mobs in the level 42-50 range.", "c": "m", "p": [], "s": "Splintering Battle Axe is a world drop from mobs in the level 42-50 range."}
 {"id": "world-of-warcraft|196682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spotted_Feltail", "t": "Spotted Feltail"}
 {"id": "world-of-warcraft|196683", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintsteel_Armor", "t": "Splintsteel Armor"}
 {"id": "world-of-warcraft|196684", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Springpaw Appetizers"}
 {"id": "world-of-warcraft|196685", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spraggle%27s_Canteen", "t": "Spraggle's Canteen"}
 {"id": "world-of-warcraft|196688", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Splitting Hatchet"}
 {"id": "world-of-warcraft|196691", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springpaw_Pelt", "t": "Springpaw Pelt"}
-{"id": "world-of-warcraft|196692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springpaw_Hide_Leggings", "t": "Springpaw Hide Leggings"}
-{"id": "world-of-warcraft|196693", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springpaw_Hide_Cloak", "t": "Springpaw Hide Cloak"}
+{"id": "world-of-warcraft|196692", "u": "https://wowpedia.fandom.com/wiki/Springpaw_Hide_Leggings", "t": "Springpaw Hide Leggings", "b": 2, "k": "armor", "n": "Springpaw Hide Leggings", "m": 1, "q": "Springpaw Hide Leggings are a quest reward from Pelt Collection", "c": "m", "p": [], "s": "Springpaw Hide Leggings are a quest reward from Pelt Collection == Patch changes == == External links == 22951 es:Leotardos de pellejo de garragil"}
+{"id": "world-of-warcraft|196693", "u": "https://wowpedia.fandom.com/wiki/Springpaw_Hide_Cloak", "t": "Springpaw Hide Cloak", "b": 2, "k": "armor", "n": "Springpaw Hide Cloak", "m": 1, "q": "Springpaw Hide Cloak is a quest reward from Pelt Collection.", "c": "m", "p": [], "s": "Springpaw Hide Cloak is a quest reward from Pelt Collection."}
 {"id": "world-of-warcraft|196694", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springpaw_Appetizer", "t": "Springpaw Appetizer"}
 {"id": "world-of-warcraft|196695", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintertree_Raider", "t": "Splintertree Raider"}
 {"id": "world-of-warcraft|196696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporeggar_Preserver", "t": "Sporeggar Preserver"}
@@ -172,8 +172,8 @@
 {"id": "world-of-warcraft|196716", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Split_Personality", "t": "Split Personality"}
 {"id": "world-of-warcraft|196717", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spore_Loser_%2810_player%29", "t": "Spore Loser (10 player)"}
 {"id": "world-of-warcraft|196720", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Flowers", "t": "Spring Flowers"}
-{"id": "world-of-warcraft|196721", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Circlet", "t": "Spring Circlet"}
-{"id": "world-of-warcraft|196722", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Robes", "t": "Spring Robes"}
+{"id": "world-of-warcraft|196721", "u": "https://wowpedia.fandom.com/wiki/Spring_Circlet", "t": "Spring Circlet", "b": 2, "k": "armor", "n": "Spring Circlet", "m": 1, "q": "The Spring Circlet can be purchased from Noblegarden Merchants and Noblegarden Vendors during Noblegarden for 50 Noblegarden Chocolate.", "c": "m", "p": [], "s": "The Spring Circlet can be purchased from Noblegarden Merchants and Noblegarden Vendors during Noblegarden for 50 Noblegarden Chocolate."}
+{"id": "world-of-warcraft|196722", "u": "https://wowpedia.fandom.com/wiki/Spring_Robes", "t": "Spring Robes", "b": 2, "k": "armor", "n": "Spring Robes", "m": 1, "q": "Spring Robes are sold by Noblegarden Merchants and Noblegarden Vendors during Noblegarden for 50 Noblegarden Chocolate and can rarely be found inside Brightly Colored Eggs.", "c": "m", "p": [], "s": "Spring Robes are sold by Noblegarden Merchants and Noblegarden Vendors during Noblegarden for 50 Noblegarden Chocolate and can rarely be found inside Brightly Colored Eggs."}
 {"id": "world-of-warcraft|196723", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Rabbit%27s_Foot", "t": "Spring Rabbit's Foot"}
 {"id": "world-of-warcraft|196724", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Gatherer", "t": "Spring Gatherer"}
 {"id": "world-of-warcraft|196725", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Fling", "t": "Spring Fling"}
@@ -195,12 +195,12 @@
 {"id": "world-of-warcraft|196748", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintertree_Guard", "t": "Splintertree Guard"}
 {"id": "world-of-warcraft|196749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splithoof_Heights", "t": "Splithoof Heights"}
 {"id": "world-of-warcraft|196751", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spool_of_Rope", "t": "Spool of Rope"}
-{"id": "world-of-warcraft|196753", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splinterproof_Bracers", "t": "Splinterproof Bracers"}
+{"id": "world-of-warcraft|196753", "u": "https://wowpedia.fandom.com/wiki/Splinterproof_Bracers", "t": "Splinterproof Bracers", "b": 2, "k": "armor", "n": "Splinterproof Bracers", "m": 1, "q": "Splinterproof Bracers is a quest reward from A Strange Disc.", "c": "m", "p": [], "s": "Splinterproof Bracers is a quest reward from A Strange Disc."}
 {"id": "world-of-warcraft|196754", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spitter", "t": "Spitter"}
 {"id": "world-of-warcraft|196758", "b": 2, "k": "weapon", "n": "splinter gun", "m": 1, "q": "fire hundreds of thorn-sized wooden darts in a single shot", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Splinter_gun", "s": "This weapon sues steam pressure to fire hundreds of thorn-sized wooden darts in a single shot.", "t": "Splinter gun"}
 {"id": "world-of-warcraft|196768", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintered_Path", "t": "Splintered Path"}
 {"id": "world-of-warcraft|196770", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Road", "t": "Spring Road"}
-{"id": "world-of-warcraft|196772", "b": 2, "k": "vehicle", "n": "Splintertree Demolisher", "m": 2, "q": "is a demolisher bombarding the attacking night elves at Splintertree Post", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Splintertree_Demolisher", "s": "The Ashenvale Demolisher is a demolisher bombarding the attacking night elves at Splintertree Post in Ashenvale.", "t": "Splintertree Demolisher"}
+{"id": "world-of-warcraft|196772", "b": 2, "k": "vehicle", "n": "Splintertree Demolisher", "m": 1, "q": "is a demolisher bombarding the attacking night elves at Splintertree Post", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Splintertree_Demolisher", "s": "The Ashenvale Demolisher is a demolisher bombarding the attacking night elves at Splintertree Post in Ashenvale.", "t": "Splintertree Demolisher"}
 {"id": "world-of-warcraft|196773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintertree_Overseer", "t": "Splintertree Overseer"}
 {"id": "world-of-warcraft|196774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintertree_Mine", "t": "Splintertree Mine"}
 {"id": "world-of-warcraft|196775", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintertree_Peon", "t": "Splintertree Peon"}
@@ -244,7 +244,7 @@
 {"id": "world-of-warcraft|196862", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintered_Thrall", "t": "Splintered Thrall"}
 {"id": "world-of-warcraft|196864", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splinterbone_Frostweaver", "t": "Splinterbone Frostweaver"}
 {"id": "world-of-warcraft|196868", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporonite_Bomb", "t": "Sporonite Bomb"}
-{"id": "world-of-warcraft|196870", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spitescale_Stompers", "t": "Spitescale Stompers"}
+{"id": "world-of-warcraft|196870", "u": "https://wowpedia.fandom.com/wiki/Spitescale_Stompers", "t": "Spitescale Stompers", "b": 2, "k": "armor", "n": "Spitescale Stompers", "m": 1, "q": "The Spitescale Stompers are a quest reward from An Ancient Enemy.", "c": "m", "p": [], "s": "The Spitescale Stompers are a quest reward from An Ancient Enemy."}
 {"id": "world-of-warcraft|196871", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spooky_Incantation", "t": "Spooky Incantation"}
 {"id": "world-of-warcraft|196872", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spoiled_Manawine_Dregs", "t": "Spoiled Manawine Dregs"}
 {"id": "world-of-warcraft|196874", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splitter_of_the_Horde_Vanguard", "t": "Splitter of the Horde Vanguard"}

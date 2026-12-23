@@ -96,7 +96,7 @@
 {"id": "world-of-warcraft|162738", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ragefire_Shaman", "t": "Ragefire Shaman"}
 {"id": "world-of-warcraft|162739", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rage_Scar_Hold", "t": "Rage Scar Hold"}
 {"id": "world-of-warcraft|162749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ragetotem_tribe", "t": "Ragetotem tribe"}
-{"id": "world-of-warcraft|162754", "u": "https://wowpedia.fandom.com/wiki/Raac", "t": "Raac", "b": 1, "n": "Raac", "p": [{"id": "flight", "m": 1, "q": "Raac is a small reptilian winged serpent", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "Raac is a small reptilian winged serpent seen in the Sunwell Trilogy, who hatches from an egg hidden in Anveena's house.", "fq": ""}
+{"id": "world-of-warcraft|162754", "u": "https://wowpedia.fandom.com/wiki/Raac", "t": "Raac", "b": 1, "n": "Raac", "p": [{"id": "flight", "m": 1, "q": "Raac is a small reptilian winged serpent", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Raac is a small reptilian winged serpent seen in the Sunwell Trilogy, who hatches from an egg hidden in Anveena's house.", "fq": "", "rv": ["flight"]}
 {"id": "world-of-warcraft|162759", "u": "https://wowpedia.fandom.com/wiki/Raene_Wolfrunner", "t": "Raene Wolfrunner", "b": 1, "n": "Raene Wolfrunner", "p": [], "x": [], "f": [], "z": "none stated: night elf quest giver in Astranaar, no ability stated", "st": "game", "s": "Raene Wolfrunner is a night elf quest giver located in Astranaar in Ashenvale.", "fq": ""}
 {"id": "world-of-warcraft|162775", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Raging_Beast%27s_Blood", "t": "Raging Beast's Blood"}
 {"id": "world-of-warcraft|162792", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Radiant_Silver_Bracers", "t": "Radiant Silver Bracers"}
@@ -206,7 +206,7 @@
 {"id": "world-of-warcraft|164150", "u": "https://wowpedia.fandom.com/wiki/Rauen_Moontear", "t": "Rauen Moontear", "b": 1, "n": "Rauen Moontear", "p": [], "x": ["portal magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Rauen Moontear is a night elf located at Valaar's Berth in the Azuremyst Isle.", "fq": ""}
 {"id": "world-of-warcraft|164153", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ratwhisker_Luckydo", "t": "Ratwhisker Luckydo"}
 {"id": "world-of-warcraft|164173", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rastari_Defender", "t": "Rastari Defender"}
-{"id": "world-of-warcraft|164186", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rastari_Bracers", "t": "Rastari Bracers"}
+{"id": "world-of-warcraft|164186", "u": "https://wowpedia.fandom.com/wiki/Rastari_Bracers", "t": "Rastari Bracers", "b": 2, "k": "armor", "n": "Rastari Bracers", "m": 1, "q": "The Rastari Bracers are a quest reward from Show of Strength.", "c": "m", "p": [], "s": "The Rastari Bracers are a quest reward from Show of Strength."}
 {"id": "world-of-warcraft|164208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rastari_Skull_Whistle", "t": "Rastari Skull Whistle"}
 {"id": "world-of-warcraft|164227", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ravager_Cage_Key", "t": "Ravager Cage Key"}
 {"id": "world-of-warcraft|164228", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rappel_Point", "t": "Rappel Point"}

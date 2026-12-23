@@ -9,7 +9,7 @@
 {"id": "world-of-warcraft|245465", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Abandoned_Beach_Chair", "t": "Abandoned Beach Chair"}
 {"id": "world-of-warcraft|245466", "b": 0, "u": "https://warcraft.wiki.gg/wiki/A_Whiff_of_Help", "t": "A Whiff of Help"}
 {"id": "world-of-warcraft|245468", "u": "https://warcraft.wiki.gg/wiki/Aberee", "t": "Aberee", "b": 1, "n": "Aberee", "p": [], "x": [], "f": [], "z": "none stated: goblin NPC, no ability stated", "st": "game", "s": "Aberee is a goblin located in the Verdant Gutters in the Ringing Deeps.", "fq": ""}
-{"id": "world-of-warcraft|245469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Abducted_Lawman%27s_Gavel", "t": "Abducted Lawman's Gavel"}
+{"id": "world-of-warcraft|245469", "u": "https://warcraft.wiki.gg/wiki/Abducted_Lawman%27s_Gavel", "t": "Abducted Lawman's Gavel", "b": 2, "k": "weapon", "n": "Abducted Lawman's Gavel", "m": 1, "q": "Abducted Lawman's Gavel drops from Spore-infused Shalewing in the Ringing Deeps and Duskshadow in Hallowfall.", "c": "m", "p": [], "s": "Abducted Lawman's Gavel drops from Spore-infused Shalewing in the Ringing Deeps and Duskshadow in Hallowfall."}
 {"id": "world-of-warcraft|245470", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Abandoned_Toolbox", "t": "Abandoned Toolbox"}
 {"id": "world-of-warcraft|245471", "u": "https://warcraft.wiki.gg/wiki/Abandoned_Strike_Breaker", "t": "Abandoned Strike Breaker", "b": 2, "k": "vehicle", "n": "Abandoned Strike Breaker", "m": 1, "q": "Abandoned Strike Breakers are shredders located at the Heaps in the Undermine.", "c": "m", "p": [], "s": "Undermine Abandoned Strike Breakers are shredders located at the Heaps in the Undermine."}
 {"id": "world-of-warcraft|245472", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Aberrant_Voidfin_School", "t": "Aberrant Voidfin School"}
@@ -167,7 +167,7 @@
 {"id": "world-of-warcraft|245699", "u": "https://warcraft.wiki.gg/wiki/Acolyte%27s_Infused_Leggings", "t": "Acolyte's Infused Leggings", "b": 2, "k": "armor", "n": "Acolyte's Infused Leggings", "m": 1, "q": "Acolyte's Infused Leggings have a chance to drop from mobs in Manaforge Omega.", "c": "m", "p": [], "s": "Acolyte's Infused Leggings have a chance to drop from mobs in Manaforge Omega."}
 {"id": "world-of-warcraft|245700", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Acid-Filled_Sack", "t": "Acid-Filled Sack"}
 {"id": "world-of-warcraft|245701", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Acid_Braised_Beetle", "t": "Acid Braised Beetle"}
-{"id": "world-of-warcraft|245702", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Acid-Etched_Pendant", "t": "Acid-Etched Pendant"}
+{"id": "world-of-warcraft|245702", "u": "https://warcraft.wiki.gg/wiki/Acid-Etched_Pendant", "t": "Acid-Etched Pendant", "b": 2, "k": "armor", "n": "Acid-Etched Pendant", "m": 1, "q": "Acid-Etched Pendant is looted from Hunter's Threadspun Cache in Azj-Kahet.", "c": "m", "p": [], "s": "Acid-Etched Pendant is looted from Hunter's Threadspun Cache in Azj-Kahet."}
 {"id": "world-of-warcraft|245703", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Accursed_Apparition", "t": "Accursed Apparition"}
 {"id": "world-of-warcraft|245704", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Acidburst_Goren", "t": "Acidburst Goren"}
 {"id": "world-of-warcraft|245705", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Acidback_Roller", "t": "Acidback Roller"}

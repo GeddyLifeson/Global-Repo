@@ -104,8 +104,8 @@
 {"id": "world-of-warcraft|280008", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mountaineer%27s_Vest", "t": "Mountaineer's Vest"}
 {"id": "world-of-warcraft|280012", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mountain_of_Muscle_and_Scars", "t": "Mountain of Muscle and Scars"}
 {"id": "world-of-warcraft|280021", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mountainview_Post", "t": "Mountainview Post"}
-{"id": "world-of-warcraft|280043", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mountainborne_Cape", "t": "Mountainborne Cape"}
-{"id": "world-of-warcraft|280044", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mountainborne_Shroud", "t": "Mountainborne Shroud"}
+{"id": "world-of-warcraft|280043", "u": "https://warcraft.wiki.gg/wiki/Mountainborne_Cape", "t": "Mountainborne Cape", "b": 2, "k": "armor", "n": "Mountainborne Cape", "m": 1, "q": "item Mountainborne Cape is an appearance unlocked through the use of Ensemble: Stormborne Wraps.", "c": "m", "p": [], "s": "item Mountainborne Cape is an appearance unlocked through the use of Ensemble: Stormborne Wraps."}
+{"id": "world-of-warcraft|280044", "u": "https://warcraft.wiki.gg/wiki/Mountainborne_Shroud", "t": "Mountainborne Shroud", "b": 2, "k": "armor", "n": "Mountainborne Shroud", "m": 1, "q": "item Mountainborne Shroud is an appearance unlocked through the use of Ensemble: Stormborne Wraps.", "c": "m", "p": [], "s": "item Mountainborne Shroud is an appearance unlocked through the use of Ensemble: Stormborne Wraps."}
 {"id": "world-of-warcraft|280050", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mrglgrgl_of_Grglmrgl", "t": "Mrglgrgl of Grglmrgl"}
 {"id": "world-of-warcraft|280061", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mummy_Wrap", "t": "Mummy Wrap"}
 {"id": "world-of-warcraft|280062", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Mud_Rake", "t": "Mud Rake"}

@@ -18,7 +18,7 @@
 {"id": "world-of-warcraft|143539", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neleimour", "t": "Neleimour"}
 {"id": "world-of-warcraft|143540", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Needle_and_Thread", "t": "Needle and Thread"}
 {"id": "world-of-warcraft|143541", "u": "https://wowpedia.fandom.com/wiki/Neejala", "t": "Neejala", "b": 1, "n": "Neejala", "p": [], "x": [], "f": [], "z": "none stated: jungle troll follower, no ability stated", "st": "game", "s": "Neejala is a jungle troll follower located at Frostwall in Frostfire Ridge.", "fq": ""}
-{"id": "world-of-warcraft|143542", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nefarious_Ring", "t": "Nefarious Ring"}
+{"id": "world-of-warcraft|143542", "u": "https://wowpedia.fandom.com/wiki/Nefarious_Ring", "t": "Nefarious Ring", "b": 2, "k": "armor", "n": "Nefarious Ring", "m": 1, "q": "Nefarious Ring drops from Count Nefarious at the Soul Engine on Mardum.", "c": "m", "p": [], "s": "Nefarious Ring drops from Count Nefarious at the Soul Engine on Mardum."}
 {"id": "world-of-warcraft|143544", "u": "https://wowpedia.fandom.com/wiki/Nelach%2C_the_All-Seeing", "t": "Nelach, the All-Seeing", "b": 1, "n": "Nelach, the All-Seeing", "p": [], "x": [], "f": [], "z": "none stated: inquisitor, no ability stated", "st": "game", "s": "Nelach, the All-Seeing is an inquisitor located at the Jagganoth's Lair in the Dreadscar Rift.", "fq": ""}
 {"id": "world-of-warcraft|143546", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neil_Kaplan", "t": "Neil Kaplan"}
 {"id": "world-of-warcraft|143551", "u": "https://wowpedia.fandom.com/wiki/Nelforus", "t": "Nelforus", "b": 1, "n": "Nelforus", "p": [], "x": [], "f": [], "z": "none stated: nathrezim, no ability stated", "st": "game", "s": "Nelforus is a nathrezim that appears at the Legion Invasion locations.", "fq": ""}
@@ -32,7 +32,7 @@
 {"id": "world-of-warcraft|143587", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neferset_Scryer", "t": "Neferset Scryer"}
 {"id": "world-of-warcraft|143589", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neferset_Sentry", "t": "Neferset Sentry"}
 {"id": "world-of-warcraft|143590", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neferset_Smuggler", "t": "Neferset Smuggler"}
-{"id": "world-of-warcraft|143594", "b": 2, "k": "vehicle", "n": "Neltharion's Madness", "m": 2, "q": "Neltharion's Madness is a submarine located at the Lunarfall Shipyard", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Neltharion%27s_Madness", "s": "Neltharion's Madness is a submarine located at the Lunarfall Shipyard in or at the Frostwall Shipyard in Frostfire Ridge.", "t": "Neltharion's Madness"}
+{"id": "world-of-warcraft|143594", "b": 2, "k": "vehicle", "n": "Neltharion's Madness", "m": 1, "q": "Neltharion's Madness is a submarine located at the Lunarfall Shipyard", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Neltharion%27s_Madness", "s": "Neltharion's Madness is a submarine located at the Lunarfall Shipyard in or at the Frostwall Shipyard in Frostfire Ridge.", "t": "Neltharion's Madness"}
 {"id": "world-of-warcraft|143595", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nefarious_Madame", "t": "Nefarious Madame"}
 {"id": "world-of-warcraft|143596", "u": "https://wowpedia.fandom.com/wiki/Nelal", "t": "Nelal", "b": 1, "n": "Nelal", "p": [], "x": [], "f": [], "z": "none stated: corrupted keeper, no ability stated", "st": "game", "s": "Antorus, the Burning Throne Nelal was a corrupted keeper meant to be located in Antorus, the Burning Throne.", "fq": ""}
 {"id": "world-of-warcraft|143597", "u": "https://wowpedia.fandom.com/wiki/Nellie_Voguesong", "t": "Nellie Voguesong", "b": 1, "n": "Nellie Voguesong", "p": [], "x": [], "f": [], "z": "none stated: blood elf vendor, no ability stated", "st": "game", "s": "Trial of Style Nellie Voguesong is a blood elf located at the Assembly Chamber inside the Magisters' Terrace during the Trial of Style.", "fq": ""}
@@ -57,7 +57,7 @@
 {"id": "world-of-warcraft|143638", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nemea%27s_Javelin", "t": "Nemea's Javelin"}
 {"id": "world-of-warcraft|143639", "u": "https://wowpedia.fandom.com/wiki/Needler_Zhesalla", "t": "Needler Zhesalla", "b": 1, "n": "Needler Zhesalla", "p": [{"id": "barrage", "m": 1, "q": "Fires a blast of incendiary sparks in a cone in front of the caster, inflicting Fire damage", "c": "m"}], "x": ["shrapnel shot"], "f": [], "z": "", "st": "game", "s": "Vale of Eternal Blossoms __NOTOC__ Needler Zhesalla is a mantid located in the Vale of Eternal Blossoms.", "fq": ""}
 {"id": "world-of-warcraft|143643", "u": "https://wowpedia.fandom.com/wiki/Nemaeus", "t": "Nemaeus", "b": 1, "n": "Nemaeus", "p": [], "x": [], "f": [], "z": "none stated: larion, no ability stated", "st": "game", "s": "Bastion Nemaeus is a larion located at the Aspirant's Crucible in Bastion.", "fq": ""}
-{"id": "world-of-warcraft|143644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neglected_Luck_Pendant", "t": "Neglected Luck Pendant"}
+{"id": "world-of-warcraft|143644", "u": "https://wowpedia.fandom.com/wiki/Neglected_Luck_Pendant", "t": "Neglected Luck Pendant", "b": 2, "k": "armor", "n": "Neglected Luck Pendant", "m": 1, "q": "Neglected Luck Pendant is a quest reward from Signs and Portents.", "c": "m", "p": [], "s": "Neglected Luck Pendant is a quest reward from Signs and Portents."}
 {"id": "world-of-warcraft|143645", "u": "https://wowpedia.fandom.com/wiki/Nelwyn", "t": "Nelwyn", "b": 1, "n": "Nelwyn", "p": [], "x": ["illusion"], "f": [], "z": "", "st": "game", "s": "Ardenweald Nelwyn is a sylvar located in the Heartwood Grove in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|143646", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necromantic_Oil_%28starter%29", "t": "Necromantic Oil (starter)"}
 {"id": "world-of-warcraft|143647", "u": "https://wowpedia.fandom.com/wiki/Neena", "t": "Neena", "b": 1, "n": "Neena", "p": [], "x": ["soul", "construct form"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Neena is a worgen soul located in Maldraxxus that becomes a Maldraxxi construct in a shape of a dog.", "fq": ""}
@@ -69,7 +69,7 @@
 {"id": "world-of-warcraft|143654", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necrotic_Pigment", "t": "Necrotic Pigment"}
 {"id": "world-of-warcraft|143656", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necrotic_Leather", "t": "Necrotic Leather"}
 {"id": "world-of-warcraft|143657", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necrotic_Barrage", "t": "Necrotic Barrage"}
-{"id": "world-of-warcraft|143658", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necromantic_Wristwraps", "t": "Necromantic Wristwraps"}
+{"id": "world-of-warcraft|143658", "u": "https://wowpedia.fandom.com/wiki/Necromantic_Wristwraps", "t": "Necromantic Wristwraps", "b": 2, "k": "armor", "n": "Necromantic Wristwraps", "m": 1, "q": "The Necromantic Wristwraps drop from Novos the Summoner at Scourgeholme in Icecrown during Death Rising.", "c": "m", "p": [], "s": "The Necromantic Wristwraps drop from Novos the Summoner at Scourgeholme in Icecrown during Death Rising."}
 {"id": "world-of-warcraft|143659", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necroray_Egg", "t": "Necroray Egg"}
 {"id": "world-of-warcraft|143661", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necromantic_Scourer", "t": "Necromantic Scourer"}
 {"id": "world-of-warcraft|143663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necromantic_Guide", "t": "Necromantic Guide"}
@@ -116,15 +116,15 @@
 {"id": "world-of-warcraft|143732", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nefarious_Tormentor%27s_Spaulders", "t": "Nefarious Tormentor's Spaulders"}
 {"id": "world-of-warcraft|143733", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necrotic_Fetish", "t": "Necrotic Fetish"}
 {"id": "world-of-warcraft|143734", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neena%27s_Fetch_Stick", "t": "Neena's Fetch Stick"}
-{"id": "world-of-warcraft|143735", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nefarious_Tormentor%27s_Vambraces", "t": "Nefarious Tormentor's Vambraces"}
+{"id": "world-of-warcraft|143735", "u": "https://wowpedia.fandom.com/wiki/Nefarious_Tormentor%27s_Vambraces", "t": "Nefarious Tormentor's Vambraces", "b": 2, "k": "armor", "n": "Nefarious Tormentor's Vambraces", "m": 1, "q": "Nefarious Tormentor's Vambraces are looted from the following caches: Cache of the Amathet Cache of the Aqir Swarm Cache of the Black Empire Cache of the Fallen Mogu Cache of the Mantid Swarm", "c": "m", "p": [], "s": "Nefarious Tormentor's Vambraces are looted from the following caches: Cache of the Amathet Cache of the Aqir Swarm Cache of the Black Empire Cache of the Fallen Mogu Cache of the Mantid Swarm == Patch"}
 {"id": "world-of-warcraft|143736", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neglected_Conductor", "t": "Neglected Conductor"}
 {"id": "world-of-warcraft|143737", "u": "https://wowpedia.fandom.com/wiki/Nem_Shelley", "t": "Nem Shelley", "b": 1, "n": "Nem Shelley", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Nem Shelley is a Forsaken located in the Ruins of Lordaeron in Tirisfal Glades.", "fq": ""}
-{"id": "world-of-warcraft|143738", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nefarious_Light-Step_Slippers", "t": "Nefarious Light-Step Slippers"}
+{"id": "world-of-warcraft|143738", "u": "https://wowpedia.fandom.com/wiki/Nefarious_Light-Step_Slippers", "t": "Nefarious Light-Step Slippers", "b": 2, "k": "armor", "n": "Nefarious Light-Step Slippers", "m": 1, "q": "The Nefarious Light-Step Slippers drop from Matron Folnuna in Cen'gar, Mistress Alluradel in Bonich and Inquisitor Meto in Naigtal.", "c": "m", "p": [], "s": "The Nefarious Light-Step Slippers drop from Matron Folnuna in Cen'gar, Mistress Alluradel in Bonich and Inquisitor Meto in Naigtal."}
 {"id": "world-of-warcraft|143740", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neltharian_Channeler%27s_Rod", "t": "Neltharian Channeler's Rod"}
 {"id": "world-of-warcraft|143742", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neglected_Mole_Machine", "t": "Neglected Mole Machine"}
 {"id": "world-of-warcraft|143745", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nectar_Filled_Panthis", "t": "Nectar Filled Panthis"}
 {"id": "world-of-warcraft|143746", "u": "https://wowpedia.fandom.com/wiki/Nehmeh", "t": "Nehmeh", "b": 1, "n": "Nehmeh", "p": [], "x": [], "f": [], "z": "none stated: Centaur vendor at Artisan's Market; no ability stated", "st": "game", "s": "Nehmeh is a centaur located at the Artisan's Market in Valdrakken.", "fq": ""}
-{"id": "world-of-warcraft|143747", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Needlessly_Complex_Wristguards", "t": "Needlessly Complex Wristguards"}
+{"id": "world-of-warcraft|143747", "u": "https://wowpedia.fandom.com/wiki/Needlessly_Complex_Wristguards", "t": "Needlessly Complex Wristguards", "b": 2, "k": "armor", "n": "Needlessly Complex Wristguards", "m": 1, "q": "Needlessly Complex Wristguards are created by Dragon Isles Engineering (50); taught by Schematic: Needlessly Complex Wristguards.", "c": "m", "p": [], "s": "Needlessly Complex Wristguards are created by Dragon Isles Engineering (50); taught by Schematic: Needlessly Complex Wristguards."}
 {"id": "world-of-warcraft|143748", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neltharax%2C_Enemy_of_the_Sky", "t": "Neltharax, Enemy of the Sky"}
 {"id": "world-of-warcraft|143749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Needlespine_Shimmerback", "t": "Needlespine Shimmerback"}
 {"id": "world-of-warcraft|143750", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Needlespine_Cobra", "t": "Needlespine Cobra"}
@@ -143,7 +143,7 @@
 {"id": "world-of-warcraft|143765", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neltharion%27s_Legacy", "t": "Neltharion's Legacy"}
 {"id": "world-of-warcraft|143766", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necroth", "t": "Necroth"}
 {"id": "world-of-warcraft|143767", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neldris%27s_Sinewy_Scapula", "t": "Neldris's Sinewy Scapula"}
-{"id": "world-of-warcraft|143768", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Necrotic_Gown", "t": "Necrotic Gown"}
+{"id": "world-of-warcraft|143768", "u": "https://wowpedia.fandom.com/wiki/Necrotic_Gown", "t": "Necrotic Gown", "b": 2, "k": "armor", "n": "Necrotic Gown", "m": 1, "q": "Necrotic Gown is created with Classic Tailoring (300); taught by Ancient Pattern: Necrotic Gown.", "c": "m", "p": [], "s": "Necrotic Gown is created with Classic Tailoring (300); taught by Ancient Pattern: Necrotic Gown."}
 {"id": "world-of-warcraft|143770", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nelthazan_Artifact_Fragments", "t": "Nelthazan Artifact Fragments"}
 {"id": "world-of-warcraft|143772", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neil_Googe", "t": "Neil Googe"}
 {"id": "world-of-warcraft|143774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nerubian", "t": "Nerubian"}
@@ -170,12 +170,12 @@
 {"id": "world-of-warcraft|143799", "b": 2, "k": "armor", "n": "Nemesis Spaulders", "m": 1, "q": "The Nemesis Spaulders are part of the Nemesis Raiment, the raid Tier 2 armor set for Warlocks", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Nemesis_Spaulders", "s": "The Nemesis Spaulders are part of the Nemesis Raiment, the raid Tier 2 armor set for Warlocks.", "t": "Nemesis Spaulders"}
 {"id": "world-of-warcraft|143800", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Netherbloom", "t": "Netherbloom"}
 {"id": "world-of-warcraft|143802", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Vortex", "t": "Nether Vortex"}
-{"id": "world-of-warcraft|143803", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Netherdrake_Helm", "t": "Netherdrake Helm"}
+{"id": "world-of-warcraft|143803", "u": "https://wowpedia.fandom.com/wiki/Netherdrake_Helm", "t": "Netherdrake Helm", "b": 2, "k": "armor", "n": "Netherdrake Helm", "m": 1, "q": "The Netherdrake Helm is crafted with Leatherworking (365); taught by Pattern: Netherdrake Helm, a world drop from Outland.", "c": "m", "p": [], "s": "The Netherdrake Helm is crafted with Leatherworking (365); taught by Pattern: Netherdrake Helm, a world drop from Outland."}
 {"id": "world-of-warcraft|143805", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Technician", "t": "Nether Technician"}
 {"id": "world-of-warcraft|143806", "u": "https://wowpedia.fandom.com/wiki/Nether-Stalker_Khay%27ji", "t": "Nether-Stalker Khay'ji", "b": 1, "n": "Nether-Stalker Khay'ji", "p": [], "x": ["ethereal"], "f": [], "z": "", "st": "game", "s": "Nether-Stalker Khay'ji is an ethereal quest giver located at Area 52 in the Netherstorm.", "fq": ""}
 {"id": "world-of-warcraft|143807", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nerves_of_Steel", "t": "Nerves of Steel"}
 {"id": "world-of-warcraft|143810", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Protection", "t": "Nether Protection"}
-{"id": "world-of-warcraft|143819", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Plate_Shirt", "t": "Nether Plate Shirt"}
+{"id": "world-of-warcraft|143819", "u": "https://wowpedia.fandom.com/wiki/Nether_Plate_Shirt", "t": "Nether Plate Shirt", "b": 2, "k": "armor", "n": "Nether Plate Shirt", "m": 1, "q": "__NOTOC__ Nether Plate Shirt is crafted with Blacksmithing (360); taught once by Armorsmithing trainers.", "c": "m", "p": [], "s": "__NOTOC__ Nether Plate Shirt is crafted with Blacksmithing (360); taught once by Armorsmithing trainers."}
 {"id": "world-of-warcraft|143822", "u": "https://wowpedia.fandom.com/wiki/Nerubian_Overseer", "t": "Nerubian Overseer", "b": 1, "n": "Nerubian Overseer", "p": [], "x": ["scarab summoning", "shadow magic", "webs"], "f": [], "z": "", "st": "game", "s": "The Nerubian Overseer is a rare crypt fiend found in front of the entrance to Terrorweb Tunnel from the Thondroril River side in the Eastern Plaguelands.", "fq": ""}
 {"id": "world-of-warcraft|143823", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nethercleft_Leg_Armor", "t": "Nethercleft Leg Armor"}
 {"id": "world-of-warcraft|143825", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nesingwary_Safari", "t": "Nesingwary Safari"}
@@ -184,8 +184,8 @@
 {"id": "world-of-warcraft|143831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Drake", "t": "Nether Drake"}
 {"id": "world-of-warcraft|143833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Dragon", "t": "Nether Dragon"}
 {"id": "world-of-warcraft|143834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neophyte%27s_Boots", "t": "Neophyte's Boots"}
-{"id": "world-of-warcraft|143837", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether-Lace_Robe", "t": "Nether-Lace Robe"}
-{"id": "world-of-warcraft|143838", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether-Lace_Tunic", "t": "Nether-Lace Tunic"}
+{"id": "world-of-warcraft|143837", "u": "https://wowpedia.fandom.com/wiki/Nether-Lace_Robe", "t": "Nether-Lace Robe", "b": 2, "k": "armor", "n": "Nether-Lace Robe", "m": 1, "q": "Nether-Lace Robe is a quest reward from Nether-lace Garment.", "c": "m", "p": [], "s": "Nether-Lace Robe is a quest reward from Nether-lace Garment."}
+{"id": "world-of-warcraft|143838", "u": "https://wowpedia.fandom.com/wiki/Nether-Lace_Tunic", "t": "Nether-Lace Tunic", "b": 2, "k": "armor", "n": "Nether-Lace Tunic", "m": 1, "q": "Nether-Lace Tunic is a quest reward from Nether-lace Garment.", "c": "m", "p": [], "s": "Nether-Lace Tunic is a quest reward from Nether-lace Garment."}
 {"id": "world-of-warcraft|143840", "b": 2, "k": "weapon", "n": "Netherbane", "m": 1, "q": "Netherbane is an epic one-handed axe", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Netherbane", "s": ":If the axe doesn't kill you, the glow will definitely blind you.", "t": "Netherbane"}
 {"id": "world-of-warcraft|143841", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nethergarde_Bitter", "t": "Nethergarde Bitter"}
 {"id": "world-of-warcraft|143842", "u": "https://wowpedia.fandom.com/wiki/Nether-Stalker_Oazul", "t": "Nether-Stalker Oazul", "b": 1, "n": "Nether-Stalker Oazul", "p": [], "x": ["ethereal"], "f": [], "z": "", "st": "game", "s": "Nether-Stalker Oazul is an ethereal quest giver located at Tuluman's Landing in the Netherstorm.", "fq": ""}
@@ -196,7 +196,7 @@
 {"id": "world-of-warcraft|143848", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nethekurse%27s_Rod_of_Torment", "t": "Nethekurse's Rod of Torment"}
 {"id": "world-of-warcraft|143849", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nethercite_Ore_%28quest%29", "t": "Nethercite Ore (quest)"}
 {"id": "world-of-warcraft|143850", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Netherdust_Pollen_%28quest%29", "t": "Netherdust Pollen (quest)"}
-{"id": "world-of-warcraft|143856", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Shadow_Tunic", "t": "Nether Shadow Tunic"}
+{"id": "world-of-warcraft|143856", "u": "https://wowpedia.fandom.com/wiki/Nether_Shadow_Tunic", "t": "Nether Shadow Tunic", "b": 2, "k": "armor", "n": "Nether Shadow Tunic", "m": 1, "q": "Nether Shadow Tunic drops from Supremus in the Black Temple.", "c": "m", "p": [], "s": "Nether Shadow Tunic drops from Supremus in the Black Temple."}
 {"id": "world-of-warcraft|143861", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Spike", "t": "Nether Spike"}
 {"id": "world-of-warcraft|143862", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nerubian_queen", "t": "Nerubian queen"}
 {"id": "world-of-warcraft|143863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nerubian_spiderlord", "t": "Nerubian spiderlord"}

@@ -131,8 +131,8 @@
 {"id": "world-of-warcraft|165461", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rebellious_Citizen", "t": "Rebellious Citizen"}
 {"id": "world-of-warcraft|165523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Realizing_Your_Potential", "t": "Realizing Your Potential"}
 {"id": "world-of-warcraft|165526", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Realm_First%21_Battle_for_Azeroth_Keystone_Master", "t": "Realm First! Battle for Azeroth Keystone Master"}
-{"id": "world-of-warcraft|165536", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reality-Shatter_Vambraces", "t": "Reality-Shatter Vambraces"}
-{"id": "world-of-warcraft|165552", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reality-Defying_Greaves", "t": "Reality-Defying Greaves"}
+{"id": "world-of-warcraft|165536", "u": "https://wowpedia.fandom.com/wiki/Reality-Shatter_Vambraces", "t": "Reality-Shatter Vambraces", "b": 2, "k": "armor", "n": "Reality-Shatter Vambraces", "m": 1, "q": "The Reality-Shatter Vambraces drop from Mueh'zala in de Other Side.", "c": "m", "p": [], "s": "The Reality-Shatter Vambraces drop from Mueh'zala in de Other Side."}
+{"id": "world-of-warcraft|165552", "u": "https://wowpedia.fandom.com/wiki/Reality-Defying_Greaves", "t": "Reality-Defying Greaves", "b": 2, "k": "armor", "n": "Reality-Defying Greaves", "m": 1, "q": "Reality-Defying Greaves drop from Ra-den the Despoiled in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Reality-Defying Greaves drop from Ra-den the Despoiled in Ny'alotha, the Waking City."}
 {"id": "world-of-warcraft|165553", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Realm_First%21_Shadowlands_Keystone_Master", "t": "Realm First! Shadowlands Keystone Master"}
 {"id": "world-of-warcraft|165554", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Realmlord%27s_Insignia", "t": "Realmlord's Insignia"}
 {"id": "world-of-warcraft|165560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rear_Staging_Area", "t": "Rear Staging Area"}
@@ -173,7 +173,7 @@
 {"id": "world-of-warcraft|166515", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redemption", "t": "Redemption"}
 {"id": "world-of-warcraft|166532", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Hakkari_Bijou", "t": "Red Hakkari Bijou"}
 {"id": "world-of-warcraft|166572", "b": 2, "k": "weapon", "n": "Redridge Machete", "m": 1, "q": "Redridge Machete drops from Redridge Poachers in the Redridge Mountains.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Redridge_Machete", "s": "Redridge Machete drops from Redridge Poachers in the Redridge Mountains.", "t": "Redridge Machete"}
-{"id": "world-of-warcraft|166597", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Defias_Mask", "t": "Red Defias Mask"}
+{"id": "world-of-warcraft|166597", "u": "https://wowpedia.fandom.com/wiki/Red_Defias_Mask", "t": "Red Defias Mask", "b": 2, "k": "armor", "n": "Red Defias Mask", "m": 1, "q": "__NOTOC__ The Red Defias Mask drops from members of the Defias Brotherhood throughout Westfall.", "c": "m", "p": [], "s": "__NOTOC__ The Red Defias Mask drops from members of the Defias Brotherhood throughout Westfall."}
 {"id": "world-of-warcraft|166606", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Hot_Wings", "t": "Red Hot Wings", "z": ""}
 {"id": "world-of-warcraft|166613", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Smoke_Flare", "t": "Red Smoke Flare"}
 {"id": "world-of-warcraft|166622", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redridge_pack", "t": "Redridge pack"}
@@ -188,7 +188,7 @@
 {"id": "world-of-warcraft|166660", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Guardian_Drake", "t": "Red Guardian Drake"}
 {"id": "world-of-warcraft|166661", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Drakonid", "t": "Red Drakonid"}
 {"id": "world-of-warcraft|166670", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redridge_Gnoll_Collar", "t": "Redridge Gnoll Collar"}
-{"id": "world-of-warcraft|166677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Ceremonial_Dagger", "t": "Red Ceremonial Dagger"}
+{"id": "world-of-warcraft|166677", "u": "https://wowpedia.fandom.com/wiki/Red_Ceremonial_Dagger", "t": "Red Ceremonial Dagger", "b": 2, "k": "weapon", "n": "Red Ceremonial Dagger", "m": 1, "q": "Red Ceremonial Dagger is a quest reward from Rite of Strength.", "c": "m", "p": [], "s": "Red Ceremonial Dagger is a quest reward from Rite of Strength."}
 {"id": "world-of-warcraft|166683", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Canyon_Mining_%26_Jewelcrafting", "t": "Red Canyon Mining & Jewelcrafting"}
 {"id": "world-of-warcraft|166693", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redridge_Garrison_Watchman", "t": "Redridge Garrison Watchman"}
 {"id": "world-of-warcraft|166724", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redridge_Fox_Kit", "t": "Redridge Fox Kit"}
@@ -214,7 +214,7 @@
 {"id": "world-of-warcraft|166910", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reincarnation", "t": "Reincarnation"}
 {"id": "world-of-warcraft|166911", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Region", "t": "Region"}
 {"id": "world-of-warcraft|166917", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Regenerating_Belt_of_Vek%27nilash", "t": "Regenerating Belt of Vek'nilash"}
-{"id": "world-of-warcraft|166954", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Refitted_Bruiser_Gauntlets", "t": "Refitted Bruiser Gauntlets"}
+{"id": "world-of-warcraft|166954", "u": "https://wowpedia.fandom.com/wiki/Refitted_Bruiser_Gauntlets", "t": "Refitted Bruiser Gauntlets", "b": 2, "k": "armor", "n": "Refitted Bruiser Gauntlets", "m": 1, "q": "Refitted Bruiser Gauntlets are a quest reward from Challenge to the Black Flight.", "c": "m", "p": [], "s": "Refitted Bruiser Gauntlets are a quest reward from Challenge to the Black Flight."}
 {"id": "world-of-warcraft|166967", "u": "https://wowpedia.fandom.com/wiki/Reese_Langston", "t": "Reese Langston", "b": 1, "n": "Reese Langston", "p": [], "x": [], "f": [], "z": "none stated: drink vendor, no ability stated", "st": "game", "s": "__NOTOC__ Reese Langston is a human drink vendor located in the Pig and Whistle Tavern in the Old Town of Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|166999", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redwood_Trading_Post", "t": "Redwood Trading Post"}
 {"id": "world-of-warcraft|167000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Regem", "t": "Regem"}

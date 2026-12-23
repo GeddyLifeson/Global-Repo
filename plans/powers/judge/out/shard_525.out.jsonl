@@ -14,8 +14,8 @@
 {"id": "world-of-warcraft|174410", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Reckoning", "t": "Rune of Reckoning"}
 {"id": "world-of-warcraft|174412", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rule_of_Threes_%28artifact_trait%29", "t": "Rule of Threes (artifact trait)"}
 {"id": "world-of-warcraft|174417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runebound_Chest", "t": "Runebound Chest"}
-{"id": "world-of-warcraft|174420", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rumpled_Hat", "t": "Rumpled Hat"}
-{"id": "world-of-warcraft|174421", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runebound_Collar", "t": "Runebound Collar"}
+{"id": "world-of-warcraft|174420", "u": "https://wowpedia.fandom.com/wiki/Rumpled_Hat", "t": "Rumpled Hat", "b": 2, "k": "armor", "n": "Rumpled Hat", "m": 1, "q": "Rumpled Hats are looted from Jani's Stashes in Vol'dun and Zuldazar.", "c": "m", "p": [], "s": "Rumpled Hats are looted from Jani's Stashes in Vol'dun and Zuldazar."}
+{"id": "world-of-warcraft|174421", "u": "https://wowpedia.fandom.com/wiki/Runebound_Collar", "t": "Runebound Collar", "b": 2, "k": "armor", "n": "Runebound Collar", "m": 1, "q": "Runebound Collar drops from Aggramar in Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Runebound Collar drops from Aggramar in Antorus, the Burning Throne."}
 {"id": "world-of-warcraft|174422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rumbling_Goliath", "t": "Rumbling Goliath"}
 {"id": "world-of-warcraft|174425", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Endless_Ravening", "t": "Rune of Endless Ravening"}
 {"id": "world-of-warcraft|174426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Darkness", "t": "Rune of Darkness"}
@@ -54,7 +54,7 @@
 {"id": "world-of-warcraft|174489", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Might", "t": "Rune of Might"}
 {"id": "world-of-warcraft|174490", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Insight", "t": "Rune of Insight"}
 {"id": "world-of-warcraft|174491", "u": "https://wowpedia.fandom.com/wiki/Runemaster_Mavrok", "t": "Runemaster Mavrok", "b": 1, "n": "Runemaster Mavrok", "p": [], "x": ["harrow", "pain spike", "wracking torment", "shadow magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Runemaster Mavrok is a Maw caster found in the depths of the Echoing Caverns of the Beastwarrens in the Maw.", "fq": ""}
-{"id": "world-of-warcraft|174496", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runed_Deathbone_Chestplate", "t": "Runed Deathbone Chestplate"}
+{"id": "world-of-warcraft|174496", "u": "https://wowpedia.fandom.com/wiki/Runed_Deathbone_Chestplate", "t": "Runed Deathbone Chestplate", "b": 2, "k": "armor", "n": "Runed Deathbone Chestplate", "m": 1, "q": "Runed Deathbone Chestplate is a quest reward from the heroic version of An End to the Suffering (Scholomance).", "c": "m", "p": [], "s": "Runed Deathbone Chestplate is a quest reward from the heroic version of An End to the Suffering (Scholomance)."}
 {"id": "world-of-warcraft|174497", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Spite", "t": "Rune of Spite"}
 {"id": "world-of-warcraft|174499", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_Codex_Page%3A_Forging", "t": "Rune Codex Page: Forging"}
 {"id": "world-of-warcraft|174500", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_Codex_Page%3A_Souls", "t": "Rune Codex Page: Souls"}
@@ -67,17 +67,17 @@
 {"id": "world-of-warcraft|174509", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Hysteria", "t": "Rune of Hysteria"}
 {"id": "world-of-warcraft|174510", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_of_Spellwarding", "t": "Rune of Spellwarding"}
 {"id": "world-of-warcraft|174511", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune-hardened_Retaliator", "t": "Rune-hardened Retaliator"}
-{"id": "world-of-warcraft|174512", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runebound_Cape", "t": "Runebound Cape"}
-{"id": "world-of-warcraft|174513", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runebound_Tunic", "t": "Runebound Tunic"}
-{"id": "world-of-warcraft|174514", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runebound_Leggings", "t": "Runebound Leggings"}
-{"id": "world-of-warcraft|174515", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runebound_Gloves", "t": "Runebound Gloves"}
-{"id": "world-of-warcraft|174516", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runebound_Mantle", "t": "Runebound Mantle"}
-{"id": "world-of-warcraft|174517", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_Covered_Bindings", "t": "Rune Covered Bindings"}
+{"id": "world-of-warcraft|174512", "u": "https://wowpedia.fandom.com/wiki/Runebound_Cape", "t": "Runebound Cape", "b": 2, "k": "armor", "n": "Runebound Cape", "m": 1, "q": "Runebound Cape drops from the Antoran High Command in Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Runebound Cape drops from the Antoran High Command in Antorus, the Burning Throne."}
+{"id": "world-of-warcraft|174513", "u": "https://wowpedia.fandom.com/wiki/Runebound_Tunic", "t": "Runebound Tunic", "b": 2, "k": "armor", "n": "Runebound Tunic", "m": 1, "q": "Runebound Tunic drops from Eonar the Life-Binder in Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Runebound Tunic drops from Eonar the Life-Binder in Antorus, the Burning Throne."}
+{"id": "world-of-warcraft|174514", "u": "https://wowpedia.fandom.com/wiki/Runebound_Leggings", "t": "Runebound Leggings", "b": 2, "k": "armor", "n": "Runebound Leggings", "m": 1, "q": "Runebound Leggings drop from Imonar the Soulhunter in Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Runebound Leggings drop from Imonar the Soulhunter in Antorus, the Burning Throne."}
+{"id": "world-of-warcraft|174515", "u": "https://wowpedia.fandom.com/wiki/Runebound_Gloves", "t": "Runebound Gloves", "b": 2, "k": "armor", "n": "Runebound Gloves", "m": 1, "q": "Runebound Gloves drop from Kin'garoth in Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Runebound Gloves drop from Kin'garoth in Antorus, the Burning Throne."}
+{"id": "world-of-warcraft|174516", "u": "https://wowpedia.fandom.com/wiki/Runebound_Mantle", "t": "Runebound Mantle", "b": 2, "k": "armor", "n": "Runebound Mantle", "m": 1, "q": "Runebound Mantle drops from the Coven of Shivarra in Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Runebound Mantle drops from the Coven of Shivarra in Antorus, the Burning Throne."}
+{"id": "world-of-warcraft|174517", "u": "https://wowpedia.fandom.com/wiki/Rune_Covered_Bindings", "t": "Rune Covered Bindings", "b": 2, "k": "armor", "n": "Rune Covered Bindings", "m": 1, "q": "The Rune Covered Bindings drop from Valis the Cruel in Perdition Hold in The Maw.", "c": "m", "p": [], "s": "The Rune Covered Bindings drop from Valis the Cruel in Perdition Hold in The Maw."}
 {"id": "world-of-warcraft|174518", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune-Etched_Stone", "t": "Rune-Etched Stone"}
 {"id": "world-of-warcraft|174519", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune-hardened_Instructor", "t": "Rune-hardened Instructor"}
 {"id": "world-of-warcraft|174521", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_Band_of_Healing", "t": "Rune Band of Healing"}
 {"id": "world-of-warcraft|174522", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runas%27_Nearly_Depleted_Ley_Crystal", "t": "Runas' Nearly Depleted Ley Crystal"}
-{"id": "world-of-warcraft|174523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/RuneChain_Girdle", "t": "RuneChain Girdle"}
+{"id": "world-of-warcraft|174523", "u": "https://wowpedia.fandom.com/wiki/RuneChain_Girdle", "t": "RuneChain Girdle", "b": 2, "k": "armor", "n": "RuneChain Girdle", "m": 1, "q": "RuneChain Girdle drops from Trigore the Lasher in the Northern Barrens.", "c": "m", "p": [], "s": "RuneChain Girdle drops from Trigore the Lasher in the Northern Barrens."}
 {"id": "world-of-warcraft|174524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rukhran%27s_Quill", "t": "Rukhran's Quill"}
 {"id": "world-of-warcraft|174526", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rune_Edge", "t": "Rune Edge"}
 {"id": "world-of-warcraft|174529", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runelight_Leaper", "t": "Runelight Leaper"}
@@ -121,14 +121,14 @@
 {"id": "world-of-warcraft|174593", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runestone_Falithas", "t": "Runestone Falithas"}
 {"id": "world-of-warcraft|174594", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runestone_Shan%27dor", "t": "Runestone Shan'dor"}
 {"id": "world-of-warcraft|174596", "u": "https://wowpedia.fandom.com/wiki/Ruogo", "t": "Ruogo", "b": 1, "n": "Ruogo", "p": [], "x": [], "f": [], "z": "none stated: general goods vendor, no ability stated", "st": "game", "s": "__NOTOC__ Ruogo is a draenei general goods vendor located at the Refugee Caravan in Terokkar Forest.", "fq": ""}
-{"id": "world-of-warcraft|174598", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runescale_Girdle", "t": "Runescale Girdle"}
+{"id": "world-of-warcraft|174598", "u": "https://wowpedia.fandom.com/wiki/Runescale_Girdle", "t": "Runescale Girdle", "b": 2, "k": "armor", "n": "Runescale Girdle", "m": 1, "q": "7.0.3 __NOTOC__ Runescale Girdle drops from the rare spawn Trigore the Lasher in the Wailing Caverns in the Northern Barrens.", "c": "m", "p": [], "s": "7.0.3 __NOTOC__ Runescale Girdle drops from the rare spawn Trigore the Lasher in the Wailing Caverns in the Northern Barrens."}
 {"id": "world-of-warcraft|174599", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Cane", "t": "Runic Cane"}
-{"id": "world-of-warcraft|174601", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesteel_Vambraces", "t": "Runesteel Vambraces"}
+{"id": "world-of-warcraft|174601", "u": "https://wowpedia.fandom.com/wiki/Runesteel_Vambraces", "t": "Runesteel Vambraces", "b": 2, "k": "armor", "n": "Runesteel Vambraces", "m": 1, "q": "Runesteel Vambraces are a quest reward from Prayer to Elune (2).", "c": "m", "p": [], "s": "Runesteel Vambraces are a quest reward from Prayer to Elune (2)."}
 {"id": "world-of-warcraft|174604", "b": 2, "k": "armor", "n": "Runetotem's Mantle", "m": 1, "q": "Runetotem's Mantle is an epic leather shoulder armor", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Runetotem%27s_Mantle", "s": "__NOTOC__ Runetotem's Mantle is an epic leather shoulder armor for restoration druids.", "t": "Runetotem's Mantle"}
-{"id": "world-of-warcraft|174605", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rusted_Plate_Girdle", "t": "Rusted Plate Girdle"}
-{"id": "world-of-warcraft|174607", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Hammer", "t": "Runic Hammer"}
-{"id": "world-of-warcraft|174608", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Leather_Bracers", "t": "Runic Leather Bracers"}
-{"id": "world-of-warcraft|174609", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Leather_Belt", "t": "Runic Leather Belt"}
+{"id": "world-of-warcraft|174605", "u": "https://wowpedia.fandom.com/wiki/Rusted_Plate_Girdle", "t": "Rusted Plate Girdle", "b": 2, "k": "armor", "n": "Rusted Plate Girdle", "m": 1, "q": "Rusted Plate Girdle is a quest reward from Curbing the Plague.", "c": "m", "p": [], "s": "Rusted Plate Girdle is a quest reward from Curbing the Plague."}
+{"id": "world-of-warcraft|174607", "u": "https://wowpedia.fandom.com/wiki/Runic_Hammer", "t": "Runic Hammer", "b": 2, "k": "weapon", "n": "Runic Hammer", "m": 1, "q": "Runic Hammer is crafted with Blacksmithing (365); taught by Plans: Runic Hammer, a world drop.", "c": "m", "p": [], "s": "Runic Hammer is crafted with Blacksmithing (365); taught by Plans: Runic Hammer, a world drop."}
+{"id": "world-of-warcraft|174608", "u": "https://wowpedia.fandom.com/wiki/Runic_Leather_Bracers", "t": "Runic Leather Bracers", "b": 2, "k": "armor", "n": "Runic Leather Bracers", "m": 1, "q": "Runic Leather Bracers are created with Leatherworking (275); taught by trainers, formerly Pattern: Runic Leather Bracers.", "c": "m", "p": [], "s": "Runic Leather Bracers are created with Leatherworking (275); taught by trainers, formerly Pattern: Runic Leather Bracers."}
+{"id": "world-of-warcraft|174609", "u": "https://wowpedia.fandom.com/wiki/Runic_Leather_Belt", "t": "Runic Leather Belt", "b": 2, "k": "armor", "n": "Runic Leather Belt", "m": 1, "q": "Runic Leather Belt is created with Leatherworking (280); taught once by Pattern: Runic Leather Belt, now by trainers.", "c": "m", "p": [], "s": "Runic Leather Belt is created with Leatherworking (280); taught once by Pattern: Runic Leather Belt, now by trainers."}
 {"id": "world-of-warcraft|174613", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rusted_Musket", "t": "Rusted Musket"}
 {"id": "world-of-warcraft|174614", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Stone", "t": "Runic Stone"}
 {"id": "world-of-warcraft|174616", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rustcog", "t": "Rustcog"}
@@ -137,7 +137,7 @@
 {"id": "world-of-warcraft|174630", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rusted_Lock", "t": "Rusted Lock"}
 {"id": "world-of-warcraft|174634", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rusted_Pitchfork", "t": "Rusted Pitchfork"}
 {"id": "world-of-warcraft|174635", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Mana_Potion", "t": "Runic Mana Potion"}
-{"id": "world-of-warcraft|174636", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Cage_Chestpiece", "t": "Runic Cage Chestpiece"}
+{"id": "world-of-warcraft|174636", "u": "https://wowpedia.fandom.com/wiki/Runic_Cage_Chestpiece", "t": "Runic Cage Chestpiece", "b": 2, "k": "armor", "n": "Runic Cage Chestpiece", "m": 1, "q": "The Runic Cage Chestpiece drops from Drakos the Interrogator in the Oculus on normal mode.", "c": "m", "p": [], "s": "The Runic Cage Chestpiece drops from Drakos the Interrogator in the Oculus on normal mode."}
 {"id": "world-of-warcraft|174637", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Healing_Potion", "t": "Runic Healing Potion"}
 {"id": "world-of-warcraft|174638", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Keystone", "t": "Runic Keystone"}
 {"id": "world-of-warcraft|174639", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Healing_Injector", "t": "Runic Healing Injector"}
@@ -151,9 +151,9 @@
 {"id": "world-of-warcraft|174672", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runescroll_of_Fortitude", "t": "Runescroll of Fortitude"}
 {"id": "world-of-warcraft|174680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rusted_Prisoner%27s_Footlocker", "t": "Rusted Prisoner's Footlocker"}
 {"id": "world-of-warcraft|174687", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Battle_Golem", "t": "Runic Battle Golem"}
-{"id": "world-of-warcraft|174689", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rust-Scrivened_Leggings", "t": "Rust-Scrivened Leggings"}
+{"id": "world-of-warcraft|174689", "u": "https://wowpedia.fandom.com/wiki/Rust-Scrivened_Leggings", "t": "Rust-Scrivened Leggings", "b": 2, "k": "armor", "n": "Rust-Scrivened Leggings", "m": 1, "q": "Rust-Scrivened Kilt is a quest reward from In the Rear With the Gear.", "c": "m", "p": [], "s": "Rust-Scrivened Kilt is a quest reward from In the Rear With the Gear."}
 {"id": "world-of-warcraft|174693", "u": "https://wowpedia.fandom.com/wiki/Runty", "t": "Runty", "b": 1, "n": "Runty", "p": [], "x": ["fire breath", "lava pool"], "f": [], "z": "", "st": "game", "s": "Runty is one of four pets accompanying Beauty, an optional boss in Blackrock Caverns.", "fq": ""}
-{"id": "world-of-warcraft|174694", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runetotem_Staff", "t": "Runetotem Staff"}
+{"id": "world-of-warcraft|174694", "u": "https://wowpedia.fandom.com/wiki/Runetotem_Staff", "t": "Runetotem Staff", "b": 2, "k": "weapon", "n": "Runetotem Staff", "m": 1, "q": "The Runetotem Staff is a quest reward from More Than Illness (Horde).", "c": "m", "p": [], "s": "The Runetotem Staff is a quest reward from More Than Illness (Horde)."}
 {"id": "world-of-warcraft|174695", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rusted_Cage_Key", "t": "Rusted Cage Key"}
 {"id": "world-of-warcraft|174698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runestone_of_Binding", "t": "Runestone of Binding"}
 {"id": "world-of-warcraft|174701", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rusted_Skystrider", "t": "Rusted Skystrider"}
@@ -189,7 +189,7 @@
 {"id": "world-of-warcraft|174753", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rush_Order%3A_War_Mill", "t": "Rush Order: War Mill"}
 {"id": "world-of-warcraft|174756", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runic_Pouch", "t": "Runic Pouch"}
 {"id": "world-of-warcraft|174757", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rush_Order%3A_Gladiator%27s_Sanctum", "t": "Rush Order: Gladiator's Sanctum"}
-{"id": "world-of-warcraft|174760", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rust-Eaten_Sword", "t": "Rust-Eaten Sword"}
+{"id": "world-of-warcraft|174760", "u": "https://wowpedia.fandom.com/wiki/Rust-Eaten_Sword", "t": "Rust-Eaten Sword", "b": 2, "k": "weapon", "n": "Rust-Eaten Sword", "m": 1, "q": "Rust-Eaten Swords are looted from treasure chests in the Broken Isles.", "c": "m", "p": [], "s": "Rust-Eaten Swords are looted from treasure chests in the Broken Isles."}
 {"id": "world-of-warcraft|174762", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runes_of_the_Darkening", "t": "Runes of the Darkening"}
 {"id": "world-of-warcraft|174764", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runewood", "t": "Runewood"}
 {"id": "world-of-warcraft|174767", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runescale_Koi", "t": "Runescale Koi"}
@@ -223,26 +223,26 @@
 {"id": "world-of-warcraft|174831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ruqin_Marauder", "t": "Ruqin Marauder"}
 {"id": "world-of-warcraft|174832", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ruqin_Firebreather", "t": "Ruqin Firebreather"}
 {"id": "world-of-warcraft|174833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Waistcord", "t": "Runespeaker's Waistcord"}
-{"id": "world-of-warcraft|174834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Waistguard", "t": "Runesworn Waistguard"}
-{"id": "world-of-warcraft|174835", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Bracers", "t": "Runespeaker's Bracers"}
-{"id": "world-of-warcraft|174836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Shoulderguards", "t": "Runesworn Shoulderguards"}
-{"id": "world-of-warcraft|174837", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Mantle", "t": "Runespeaker's Mantle"}
+{"id": "world-of-warcraft|174834", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Waistguard", "t": "Runesworn Waistguard", "b": 2, "k": "armor", "n": "Runesworn Waistguard", "m": 1, "q": "The Runesworn Waistguard is a quest reward from Shadows in the Mists.", "c": "m", "p": [], "s": "The Runesworn Waistguard is a quest reward from Shadows in the Mists."}
+{"id": "world-of-warcraft|174835", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Bracers", "t": "Runespeaker's Bracers", "b": 2, "k": "armor", "n": "Runespeaker's Bracers", "m": 1, "q": "The Runespeaker's Bracers are a quest reward from A Gift for Greymane.", "c": "m", "p": [], "s": "The Runespeaker's Bracers are a quest reward from A Gift for Greymane."}
+{"id": "world-of-warcraft|174836", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Shoulderguards", "t": "Runesworn Shoulderguards", "b": 2, "k": "armor", "n": "Runesworn Shoulderguards", "m": 1, "q": "The Runesworn Shoulderguards are a quest reward from A Gift for Greymane.", "c": "m", "p": [], "s": "The Runesworn Shoulderguards are a quest reward from A Gift for Greymane."}
+{"id": "world-of-warcraft|174837", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Mantle", "t": "Runespeaker's Mantle", "b": 2, "k": "armor", "n": "Runespeaker's Mantle", "m": 1, "q": "The Runespeaker's Mantle is a quest reward from A Gift for Greymane.", "c": "m", "p": [], "s": "The Runespeaker's Mantle is a quest reward from A Gift for Greymane."}
 {"id": "world-of-warcraft|174838", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Armbands", "t": "Runesworn Armbands"}
-{"id": "world-of-warcraft|174839", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Girdle", "t": "Runesworn Girdle"}
-{"id": "world-of-warcraft|174840", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Cinch", "t": "Runespeaker's Cinch"}
-{"id": "world-of-warcraft|174842", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Bindings", "t": "Runesworn Bindings"}
-{"id": "world-of-warcraft|174843", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Cuffs", "t": "Runespeaker's Cuffs"}
+{"id": "world-of-warcraft|174839", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Girdle", "t": "Runesworn Girdle", "b": 2, "k": "armor", "n": "Runesworn Girdle", "m": 1, "q": "Runesworn Girdle is a quest reward from Dances With Ravenbears.", "c": "m", "p": [], "s": "Runesworn Girdle is a quest reward from Dances With Ravenbears."}
+{"id": "world-of-warcraft|174840", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Cinch", "t": "Runespeaker's Cinch", "b": 2, "k": "armor", "n": "Runespeaker's Cinch", "m": 1, "q": "Runespeaker's Cinch is a quest reward from Dances With Ravenbears.", "c": "m", "p": [], "s": "Runespeaker's Cinch is a quest reward from Dances With Ravenbears."}
+{"id": "world-of-warcraft|174842", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Bindings", "t": "Runesworn Bindings", "b": 2, "k": "armor", "n": "Runesworn Bindings", "m": 1, "q": "The Runesworn Bindings are a quest reward from Bjornharta (quest).", "c": "m", "p": [], "s": "The Runesworn Bindings are a quest reward from Bjornharta (quest)."}
+{"id": "world-of-warcraft|174843", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Cuffs", "t": "Runespeaker's Cuffs", "b": 2, "k": "armor", "n": "Runespeaker's Cuffs", "m": 1, "q": "The Runespeaker's Cuffs are a quest reward from Bjornharta (quest).", "c": "m", "p": [], "s": "The Runespeaker's Cuffs are a quest reward from Bjornharta (quest)."}
 {"id": "world-of-warcraft|174844", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runestone_of_Thros", "t": "Runestone of Thros"}
 {"id": "world-of-warcraft|174846", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rustbolt_Resistance", "t": "Rustbolt Resistance"}
-{"id": "world-of-warcraft|174847", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Gloves", "t": "Runespeaker's Gloves"}
-{"id": "world-of-warcraft|174848", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Robes", "t": "Runespeaker's Robes"}
-{"id": "world-of-warcraft|174849", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Chestguard", "t": "Runesworn Chestguard"}
-{"id": "world-of-warcraft|174850", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Grips", "t": "Runesworn Grips"}
-{"id": "world-of-warcraft|174856", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Sandals", "t": "Runespeaker's Sandals"}
-{"id": "world-of-warcraft|174857", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Greaves", "t": "Runesworn Greaves"}
-{"id": "world-of-warcraft|174858", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Trousers", "t": "Runespeaker's Trousers"}
-{"id": "world-of-warcraft|174860", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runesworn_Tunic", "t": "Runesworn Tunic"}
-{"id": "world-of-warcraft|174861", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Vestments", "t": "Runespeaker's Vestments"}
+{"id": "world-of-warcraft|174847", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Gloves", "t": "Runespeaker's Gloves", "b": 2, "k": "armor", "n": "Runespeaker's Gloves", "m": 1, "q": "The Runespeaker's Gloves are a quest reward from Assault and Battery.", "c": "m", "p": [], "s": "The Runespeaker's Gloves are a quest reward from Assault and Battery."}
+{"id": "world-of-warcraft|174848", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Robes", "t": "Runespeaker's Robes", "b": 2, "k": "armor", "n": "Runespeaker's Robes", "m": 1, "q": "The Runespeaker's Robes are a quest reward from Assault and Battery.", "c": "m", "p": [], "s": "The Runespeaker's Robes are a quest reward from Assault and Battery."}
+{"id": "world-of-warcraft|174849", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Chestguard", "t": "Runesworn Chestguard", "b": 2, "k": "armor", "n": "Runesworn Chestguard", "m": 1, "q": "The Runesworn Chestguard is a quest reward from Assault and Battery.", "c": "m", "p": [], "s": "The Runesworn Chestguard is a quest reward from Assault and Battery."}
+{"id": "world-of-warcraft|174850", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Grips", "t": "Runesworn Grips", "b": 2, "k": "armor", "n": "Runesworn Grips", "m": 1, "q": "The Runesworn Grips are a quest reward from Assault and Battery.", "c": "m", "p": [], "s": "The Runesworn Grips are a quest reward from Assault and Battery."}
+{"id": "world-of-warcraft|174856", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Sandals", "t": "Runespeaker's Sandals", "b": 2, "k": "armor", "n": "Runespeaker's Sandals", "m": 1, "q": "The Runespeaker's Sandals are a quest reward from Regal Remains.", "c": "m", "p": [], "s": "The Runespeaker's Sandals are a quest reward from Regal Remains."}
+{"id": "world-of-warcraft|174857", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Greaves", "t": "Runesworn Greaves", "b": 2, "k": "armor", "n": "Runesworn Greaves", "m": 1, "q": "The Runesworn Greaves are a quest reward from Regal Remains.", "c": "m", "p": [], "s": "The Runesworn Greaves are a quest reward from Regal Remains."}
+{"id": "world-of-warcraft|174858", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Trousers", "t": "Runespeaker's Trousers", "b": 2, "k": "armor", "n": "Runespeaker's Trousers", "m": 1, "q": "The Runespeaker's Trousers are a quest reward from Regal Remains.", "c": "m", "p": [], "s": "The Runespeaker's Trousers are a quest reward from Regal Remains."}
+{"id": "world-of-warcraft|174860", "u": "https://wowpedia.fandom.com/wiki/Runesworn_Tunic", "t": "Runesworn Tunic", "b": 2, "k": "armor", "n": "Runesworn Tunic", "m": 1, "q": "The Runesworn Tunic is a quest reward from What the Bonespeakers Buried.", "c": "m", "p": [], "s": "The Runesworn Tunic is a quest reward from What the Bonespeakers Buried."}
+{"id": "world-of-warcraft|174861", "u": "https://wowpedia.fandom.com/wiki/Runespeaker%27s_Vestments", "t": "Runespeaker's Vestments", "b": 2, "k": "armor", "n": "Runespeaker's Vestments", "m": 1, "q": "The Runespeaker's Vestments is a quest reward from What the Bonespeakers Buried.", "c": "m", "p": [], "s": "The Runespeaker's Vestments is a quest reward from What the Bonespeakers Buried."}
 {"id": "world-of-warcraft|174863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Running_Bomb", "t": "Running Bomb"}
 {"id": "world-of-warcraft|174875", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Runestag", "t": "Runestag"}
 {"id": "world-of-warcraft|174877", "u": "https://wowpedia.fandom.com/wiki/Runts", "t": "Runts", "b": 1, "n": "Runts", "p": [], "x": ["smash survival", "horn attack", "trample", "trumpet strike", "stampede", "prince charming"], "f": [], "z": "", "st": "game", "s": "Lunarfall Runts is a clefthoof located on Lunarfall's Menagerie.", "fq": ""}

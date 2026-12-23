@@ -31,8 +31,8 @@
 {"id": "world-of-warcraft|169466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resonating_Anima_Mote", "t": "Resonating Anima Mote"}
 {"id": "world-of-warcraft|169467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resolute_Cypher", "t": "Resolute Cypher"}
 {"id": "world-of-warcraft|169469", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resilient_Outcast%27s_Coif", "t": "Resilient Outcast's Coif"}
-{"id": "world-of-warcraft|169471", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resilient_Outcast%27s_Spaulders", "t": "Resilient Outcast's Spaulders"}
-{"id": "world-of-warcraft|169472", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resilient_Outcast%27s_Hauberk", "t": "Resilient Outcast's Hauberk"}
+{"id": "world-of-warcraft|169471", "u": "https://wowpedia.fandom.com/wiki/Resilient_Outcast%27s_Spaulders", "t": "Resilient Outcast's Spaulders", "b": 2, "k": "armor", "n": "Resilient Outcast's Spaulders", "m": 1, "q": "Resilient Outcast's Spaulders are a quest reward from Defeat Jakra'zet.", "c": "m", "p": [], "s": "Resilient Outcast's Spaulders are a quest reward from Defeat Jakra'zet."}
+{"id": "world-of-warcraft|169472", "u": "https://wowpedia.fandom.com/wiki/Resilient_Outcast%27s_Hauberk", "t": "Resilient Outcast's Hauberk", "b": 2, "k": "armor", "n": "Resilient Outcast's Hauberk", "m": 1, "q": "Resilient Outcast's Hauberk is a quest reward from Ending the Madness.", "c": "m", "p": [], "s": "Resilient Outcast's Hauberk is a quest reward from Ending the Madness."}
 {"id": "world-of-warcraft|169474", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resolute_Defender_%28conduit%29", "t": "Resolute Defender (conduit)"}
 {"id": "world-of-warcraft|169475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resonant_Reservoir", "t": "Resonant Reservoir"}
 {"id": "world-of-warcraft|169476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resonant_Echoism", "t": "Resonant Echoism"}
@@ -85,7 +85,7 @@
 {"id": "world-of-warcraft|169549", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Return_to_Denalan", "t": "Return to Denalan"}
 {"id": "world-of-warcraft|169550", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Restorative_Potion", "t": "Restorative Potion"}
 {"id": "world-of-warcraft|169551", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resurrection_Sickness", "t": "Resurrection Sickness"}
-{"id": "world-of-warcraft|169562", "u": "https://wowpedia.fandom.com/wiki/Ressan_the_Needler", "t": "Ressan the Needler", "b": 1, "n": "Ressan the Needler", "p": [{"id": "flight", "m": 1, "q": "It is white with pink wings", "c": "l"}], "x": ["sonic blast", "spell silence"], "f": [], "z": "", "st": "game", "s": "Ressan the Needler is a rare mob bat found roaming the field near Cold Hearth Manor in Tirisfal Glades.", "fq": ""}
+{"id": "world-of-warcraft|169562", "u": "https://wowpedia.fandom.com/wiki/Ressan_the_Needler", "t": "Ressan the Needler", "b": 1, "n": "Ressan the Needler", "p": [{"id": "flight", "m": 1, "q": "It is white with pink wings", "c": "l"}], "x": ["sonic blast", "spell silence"], "f": [], "z": "", "st": "game", "s": "Ressan the Needler is a rare mob bat found roaming the field near Cold Hearth Manor in Tirisfal Glades.", "fq": "", "rv": ["flight"]}
 {"id": "world-of-warcraft|169564", "u": "https://wowpedia.fandom.com/wiki/Rethilgore", "t": "Rethilgore", "b": 1, "n": "Rethilgore", "p": [], "x": ["life drain", "ghost"], "f": [], "z": "", "st": "game", "s": "Rethilgore (Classic), when he was a full boss.", "fq": ""}
 {"id": "world-of-warcraft|169565", "u": "https://wowpedia.fandom.com/wiki/Rethiel_the_Greenwarden", "t": "Rethiel the Greenwarden", "b": 1, "n": "Rethiel the Greenwarden", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Rethiel the Greenwarden is a bog beast quest giver located at Greenwarden's Grove in the Wetlands.", "fq": ""}
 {"id": "world-of-warcraft|169566", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Brother_Carlin", "t": "Brother Carlin"}
@@ -93,7 +93,7 @@
 {"id": "world-of-warcraft|169571", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rethress_Sanctum", "t": "Rethress Sanctum"}
 {"id": "world-of-warcraft|169572", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Restless_Shade", "t": "Restless Shade"}
 {"id": "world-of-warcraft|169573", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Restless_Activity", "t": "Restless Activity"}
-{"id": "world-of-warcraft|169576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reticulated_Bone_Gauntlets", "t": "Reticulated Bone Gauntlets"}
+{"id": "world-of-warcraft|169576", "u": "https://wowpedia.fandom.com/wiki/Reticulated_Bone_Gauntlets", "t": "Reticulated Bone Gauntlets", "b": 2, "k": "armor", "n": "Reticulated Bone Gauntlets", "m": 1, "q": "Reticulated Bone Gauntlets are a world drop from level 29 - 38 mobs.", "c": "m", "p": [], "s": "Reticulated Bone Gauntlets are a world drop from level 29 - 38 mobs."}
 {"id": "world-of-warcraft|169578", "u": "https://wowpedia.fandom.com/wiki/Restalaan", "t": "Restalaan", "b": 1, "n": "Restalaan", "p": [], "x": [], "f": [], "z": "none stated: captain of the guard, no ability stated", "st": "game", "s": "__NOTOC__ Restalaan was a long-time friend and second-in-command of the Prophet Velen.", "fq": ""}
 {"id": "world-of-warcraft|169579", "u": "https://wowpedia.fandom.com/wiki/Reth%27hedron_the_Subduer", "t": "Reth'hedron the Subduer", "b": 1, "n": "Reth'hedron the Subduer", "p": [], "x": ["cripple", "shadow magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Reth'hedron the Subduer is an eredar found in Twilight Ridge in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|169580", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Return_to_Andormu", "t": "Return to Andormu"}
@@ -170,7 +170,7 @@
 {"id": "world-of-warcraft|169819", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Resting_Hole", "t": "Resting Hole"}
 {"id": "world-of-warcraft|169821", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Restless_Etherwyrm", "t": "Restless Etherwyrm"}
 {"id": "world-of-warcraft|169822", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Retained_Lookout", "t": "Retained Lookout"}
-{"id": "world-of-warcraft|169824", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Retired_Linked_Pants", "t": "Retired Linked Pants"}
+{"id": "world-of-warcraft|169824", "u": "https://wowpedia.fandom.com/wiki/Retired_Linked_Pants", "t": "Retired Linked Pants", "b": 2, "k": "armor", "n": "Retired Linked Pants", "m": 1, "q": "The Retired Linked Pants are a quest reward from Juice Delivery.", "c": "m", "p": [], "s": "The Retired Linked Pants are a quest reward from Juice Delivery."}
 {"id": "world-of-warcraft|169826", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Restless_Guardian", "t": "Restless Guardian"}
 {"id": "world-of-warcraft|169828", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Return_Lost_Souls_%28Kyrian%29", "t": "Return Lost Souls (Kyrian)"}
 {"id": "world-of-warcraft|169829", "u": "https://wowpedia.fandom.com/wiki/Retriever_Au%27prin", "t": "Retriever Au'prin", "b": 1, "n": "Retriever Au'prin", "p": [], "x": [], "f": [], "z": "none stated: broker in Oribos, no ability stated", "st": "game", "s": "Retriever Au'prin is a broker located in the Hall of Shapes in Oribos.", "fq": ""}
@@ -234,8 +234,8 @@
 {"id": "world-of-warcraft|170024", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Revelations comic row has no page"}
 {"id": "world-of-warcraft|170026", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Return_to_the_Crossroads.", "t": "Return to the Crossroads."}
 {"id": "world-of-warcraft|170032", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reunited", "t": "Reunited"}
-{"id": "world-of-warcraft|170037", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Revenant%27s_Treads", "t": "Revenant's Treads"}
-{"id": "world-of-warcraft|170038", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Revenant%27s_Breastplate", "t": "Revenant's Breastplate"}
+{"id": "world-of-warcraft|170037", "u": "https://wowpedia.fandom.com/wiki/Revenant%27s_Treads", "t": "Revenant's Treads", "b": 2, "k": "armor", "n": "Revenant's Treads", "m": 1, "q": "Revenant's Treads are crafted with Northrend Leatherworking (75); Taught by Pattern: Revenant's Treads.", "c": "m", "p": [], "s": "Revenant's Treads are crafted with Northrend Leatherworking (75); Taught by Pattern: Revenant's Treads."}
+{"id": "world-of-warcraft|170038", "u": "https://wowpedia.fandom.com/wiki/Revenant%27s_Breastplate", "t": "Revenant's Breastplate", "b": 2, "k": "armor", "n": "Revenant's Breastplate", "m": 1, "q": "The Revenant's Breastplate is crafted with Northrend Leatherworking (75); Taught by Pattern: Revenant's Breastplate.", "c": "m", "p": [], "s": "The Revenant's Breastplate is crafted with Northrend Leatherworking (75); Taught by Pattern: Revenant's Breastplate."}
 {"id": "world-of-warcraft|170042", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Revitalize_%28druid_talent%29", "t": "Revitalize (druid talent)"}
 {"id": "world-of-warcraft|170060", "u": "https://wowpedia.fandom.com/wiki/Revi_Ramrod", "t": "Revi Ramrod", "b": 1, "n": "Revi Ramrod", "p": [], "x": [], "f": [], "z": "none stated: goblin riding trainer, no ability stated", "st": "game", "s": "Revi Ramrod is a goblin riding trainer located in the Orgrimmar Embassy of Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|170061", "b": 2, "k": "weapon", "n": "Revilgaz's Cutlass", "m": 1, "q": "Revilgaz's Cutlass is a quest reward", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Revilgaz%27s_Cutlass", "s": "Revilgaz's Cutlass is a quest reward from Turning the Brashtide.", "t": "Revilgaz's Cutlass"}

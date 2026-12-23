@@ -144,7 +144,7 @@
 {"id": "world-of-warcraft|196107", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spike_of_Immortal_Command", "t": "Spike of Immortal Command"}
 {"id": "world-of-warcraft|196132", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Drain", "t": "Spirit Drain"}
 {"id": "world-of-warcraft|196133", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Attunement", "t": "Spirit Attunement"}
-{"id": "world-of-warcraft|196146", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spinebarb_Legplates", "t": "Spinebarb Legplates"}
+{"id": "world-of-warcraft|196146", "u": "https://wowpedia.fandom.com/wiki/Spinebarb_Legplates", "t": "Spinebarb Legplates", "b": 2, "k": "armor", "n": "Spinebarb Legplates", "m": 1, "q": "Spinebarb Legplates drop from Drest'agath in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Spinebarb Legplates drop from Drest'agath in Ny'alotha, the Waking City."}
 {"id": "world-of-warcraft|196148", "u": "https://wowpedia.fandom.com/wiki/Spinebender_Kuntai", "t": "Spinebender Kuntai", "b": 1, "n": "Spinebender Kuntai", "p": [], "x": ["slam", "strike"], "f": [], "z": "", "st": "game", "s": "Island Expedition __NOTOC__ Spinebender Kuntai is a mogu located in Island Expeditions.", "fq": ""}
 {"id": "world-of-warcraft|196149", "u": "https://wowpedia.fandom.com/wiki/Spineripper_Ku-Kon", "t": "Spineripper Ku-Kon", "b": 1, "n": "Spineripper Ku-Kon", "p": [], "x": ["clobber"], "f": [], "z": "", "st": "game", "s": "Island Expedition __NOTOC__ Spineripper Ku-Kon is a mogu located in Island Expeditions.", "fq": ""}
 {"id": "world-of-warcraft|196150", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spike_Tentacle", "t": "Spike Tentacle"}

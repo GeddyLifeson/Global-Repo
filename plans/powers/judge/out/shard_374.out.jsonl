@@ -1,11 +1,11 @@
 {"id": "world-of-warcraft|95219", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravitational_Condensate", "t": "Gravitational Condensate"}
 {"id": "world-of-warcraft|95220", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grazing_Battle-Piglet", "t": "Grazing Battle-Piglet"}
 {"id": "world-of-warcraft|95221", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Graven_Image", "t": "Graven Image"}
-{"id": "world-of-warcraft|95224", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasping_Greatstaff", "t": "Grasping Greatstaff"}
+{"id": "world-of-warcraft|95224", "u": "https://wowpedia.fandom.com/wiki/Grasping_Greatstaff", "t": "Grasping Greatstaff", "b": 2, "k": "weapon", "n": "Grasping Greatstaff", "m": 1, "q": "The Grasping Greatstaff is a quest reward from In Death We Are Truly Tested.", "c": "m", "p": [], "s": "The Grasping Greatstaff is a quest reward from In Death We Are Truly Tested."}
 {"id": "world-of-warcraft|95225", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Granule_of_Stygia", "t": "Granule of Stygia"}
 {"id": "world-of-warcraft|95228", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grazer_Bones", "t": "Grazer Bones"}
 {"id": "world-of-warcraft|95230", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravestone_Battle_Armor", "t": "Gravestone Battle Armor"}
-{"id": "world-of-warcraft|95233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grash%27s_Fireproof_Handguards", "t": "Grash's Fireproof Handguards"}
+{"id": "world-of-warcraft|95233", "u": "https://wowpedia.fandom.com/wiki/Grash%27s_Fireproof_Handguards", "t": "Grash's Fireproof Handguards", "b": 2, "k": "armor", "n": "Grash's Fireproof Handguards", "m": 1, "q": "Grash's Fireproof Handguards drop from Firestarter Grash at the Everbloom Wilds in Gorgrond.", "c": "m", "p": [], "s": "Grash's Fireproof Handguards drop from Firestarter Grash at the Everbloom Wilds in Gorgrond."}
 {"id": "world-of-warcraft|95234", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravimetric_Scrambler_Cannon", "t": "Gravimetric Scrambler Cannon"}
 {"id": "world-of-warcraft|95235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasping_Tendril", "t": "Grasping Tendril"}
 {"id": "world-of-warcraft|95236", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grappling_Growth", "t": "Grappling Growth"}
@@ -16,7 +16,7 @@
 {"id": "world-of-warcraft|95242", "u": "https://wowpedia.fandom.com/wiki/Grathalax", "t": "Grathalax", "b": 1, "n": "Grathalax", "p": [], "x": ["harrow", "pain spike", "wracking torment", "shadow magic", "necrotic magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Grathalax is a Maw caster located in the Extractor's Sanatorium in the Maw.", "fq": ""}
 {"id": "world-of-warcraft|95246", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grapple_Point", "t": "Grapple Point"}
 {"id": "world-of-warcraft|95247", "u": "https://wowpedia.fandom.com/wiki/Gravestalker", "t": "Gravestalker", "b": 1, "n": "Gravestalker", "p": [], "x": ["necromancy", "bind the fallen", "mass debilitate", "unnatural power", "wave of suffering"], "f": [], "z": "", "st": "game", "s": "Torghast, Tower of the Damned Gravestalker is a maw necromancer located in Torghast, Tower of the Damned.", "fq": ""}
-{"id": "world-of-warcraft|95249", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grappling_Handwraps", "t": "Grappling Handwraps"}
+{"id": "world-of-warcraft|95249", "u": "https://wowpedia.fandom.com/wiki/Grappling_Handwraps", "t": "Grappling Handwraps", "b": 2, "k": "armor", "n": "Grappling Handwraps", "m": 1, "q": "The Grappling Handwraps are sold by Master Tan at the Peak of Serenity in Kun-Lai Summit.", "c": "m", "p": [], "s": "The Grappling Handwraps are sold by Master Tan at the Peak of Serenity in Kun-Lai Summit."}
 {"id": "world-of-warcraft|95251", "u": "https://wowpedia.fandom.com/wiki/Grayal", "t": "Grayal", "b": 1, "n": "Grayal", "p": [], "x": [], "f": [], "z": "none stated: dead Zandalari troll, no ability stated", "st": "game", "s": "bfa Grayal was a Zandalari troll.", "fq": ""}
 {"id": "world-of-warcraft|95252", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Granitefur", "t": "Great Granitefur"}
 {"id": "world-of-warcraft|95254", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravid_Devourer_Mite", "t": "Gravid Devourer Mite"}
@@ -31,12 +31,12 @@
 {"id": "world-of-warcraft|95265", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravenscale_Leggings", "t": "Gravenscale Leggings"}
 {"id": "world-of-warcraft|95266", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravenscale_Spaulders", "t": "Gravenscale Spaulders"}
 {"id": "world-of-warcraft|95267", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravenscale_Treads", "t": "Gravenscale Treads"}
-{"id": "world-of-warcraft|95268", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grave-Dredged_Pauldrons", "t": "Grave-Dredged Pauldrons"}
+{"id": "world-of-warcraft|95268", "u": "https://wowpedia.fandom.com/wiki/Grave-Dredged_Pauldrons", "t": "Grave-Dredged Pauldrons", "b": 2, "k": "armor", "n": "Grave-Dredged Pauldrons", "m": 1, "q": "Grave-Dredged Pauldrons drop from The Desolate Host in the Tomb of Sargeras.", "c": "m", "p": [], "s": "Grave-Dredged Pauldrons drop from The Desolate Host in the Tomb of Sargeras."}
 {"id": "world-of-warcraft|95269", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasp_from_the_Grave", "t": "Grasp from the Grave"}
-{"id": "world-of-warcraft|95270", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grass-Stained_Stompers", "t": "Grass-Stained Stompers"}
-{"id": "world-of-warcraft|95271", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grease-Covered_Footguards", "t": "Grease-Covered Footguards"}
+{"id": "world-of-warcraft|95270", "u": "https://wowpedia.fandom.com/wiki/Grass-Stained_Stompers", "t": "Grass-Stained Stompers", "b": 2, "k": "armor", "n": "Grass-Stained Stompers", "m": 1, "q": "Grass-Stained Stompers are a quest reward from Twice Removed.", "c": "m", "p": [], "s": "Grass-Stained Stompers are a quest reward from Twice Removed."}
+{"id": "world-of-warcraft|95271", "u": "https://wowpedia.fandom.com/wiki/Grease-Covered_Footguards", "t": "Grease-Covered Footguards", "b": 2, "k": "armor", "n": "Grease-Covered Footguards", "m": 1, "q": "Grease-Covered Footguards are a quest reward from Siegebreaker (quest).", "c": "m", "p": [], "s": "Grease-Covered Footguards are a quest reward from Siegebreaker (quest)."}
 {"id": "world-of-warcraft|95272", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasps_of_the_Survivor", "t": "Grasps of the Survivor"}
-{"id": "world-of-warcraft|95273", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grassy_Bracers", "t": "Grassy Bracers"}
+{"id": "world-of-warcraft|95273", "u": "https://wowpedia.fandom.com/wiki/Grassy_Bracers", "t": "Grassy Bracers", "b": 2, "k": "armor", "n": "Grassy Bracers", "m": 1, "q": "Grassy Bracers are a quest reward from The Waters of Teldrassil.", "c": "m", "p": [], "s": "Grassy Bracers are a quest reward from The Waters of Teldrassil."}
 {"id": "world-of-warcraft|95274", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasp_of_the_Insatiable_Maw", "t": "Grasp of the Insatiable Maw"}
 {"id": "world-of-warcraft|95276", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grannok%27s_Lidless_Eye", "t": "Grannok's Lidless Eye"}
 {"id": "world-of-warcraft|95277", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Cliff_Hawk", "t": "Great Cliff Hawk"}
@@ -68,11 +68,11 @@
 {"id": "world-of-warcraft|95316", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Divide_Dive_Reverse%3A_Gold", "t": "Great Divide Dive Reverse: Gold"}
 {"id": "world-of-warcraft|95317", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Divide_Dive_Reverse%3A_Silver", "t": "Great Divide Dive Reverse: Silver"}
 {"id": "world-of-warcraft|95318", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasp_of_the_Furnace_Seraph", "t": "Grasp of the Furnace Seraph"}
-{"id": "world-of-warcraft|95320", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Graniteclaw%27s_Vest", "t": "Graniteclaw's Vest"}
+{"id": "world-of-warcraft|95320", "u": "https://wowpedia.fandom.com/wiki/Graniteclaw%27s_Vest", "t": "Graniteclaw's Vest", "b": 2, "k": "armor", "n": "Graniteclaw's Vest", "m": 1, "q": "Graniteclaw's Vest drops from Graniteclaw in the Azure Span.", "c": "m", "p": [], "s": "Graniteclaw's Vest drops from Graniteclaw in the Azure Span."}
 {"id": "world-of-warcraft|95323", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grasp_of_the_Weeping_Widow", "t": "Grasp of the Weeping Widow"}
 {"id": "world-of-warcraft|95324", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Granny%27s_Old_Hat", "t": "Granny's Old Hat"}
 {"id": "world-of-warcraft|95325", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Glorious_Alliance", "t": "Great Glorious Alliance"}
-{"id": "world-of-warcraft|95327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gravitational_Reduction_Slippers", "t": "Gravitational Reduction Slippers"}
+{"id": "world-of-warcraft|95327", "u": "https://wowpedia.fandom.com/wiki/Gravitational_Reduction_Slippers", "t": "Gravitational Reduction Slippers", "b": 2, "k": "armor", "n": "Gravitational Reduction Slippers", "m": 1, "q": "Gravitational Reduction Slippers is created with Legion Engineering (1); taught by Schematic: Gravitational Reduction Slippers.", "c": "m", "p": [], "s": "Gravitational Reduction Slippers is created with Legion Engineering (1); taught by Schematic: Gravitational Reduction Slippers."}
 {"id": "world-of-warcraft|95330", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Healing_Potion", "t": "Greater Healing Potion"}
 {"id": "world-of-warcraft|95331", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Rage_Potion", "t": "Great Rage Potion"}
 {"id": "world-of-warcraft|95332", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Mana_Potion", "t": "Greater Mana Potion"}
@@ -87,7 +87,7 @@
 {"id": "world-of-warcraft|95345", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Stoneshield_Potion", "t": "Greater Stoneshield Potion"}
 {"id": "world-of-warcraft|95347", "u": "https://wowpedia.fandom.com/wiki/Greatmother_Hawkwind", "t": "Greatmother Hawkwind", "b": 1, "n": "Greatmother Hawkwind", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Greatmother Unaya Hawkwind was a tauren quest giver located at the well on Red Cloud Mesa in Mulgore.", "fq": ""}
 {"id": "world-of-warcraft|95349", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Stats_%28chest_enchant%29", "t": "Greater Stats (chest enchant)"}
-{"id": "world-of-warcraft|95355", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Mystic_Wand", "t": "Greater Mystic Wand"}
+{"id": "world-of-warcraft|95355", "u": "https://wowpedia.fandom.com/wiki/Greater_Mystic_Wand", "t": "Greater Mystic Wand", "b": 2, "k": "weapon", "n": "Greater Mystic Wand", "m": 1, "q": "The Greater Mystic Wand is crafted with Enchanting (175); taught by trainers.", "c": "m", "p": [], "s": "The Greater Mystic Wand is crafted with Enchanting (175); taught by trainers."}
 {"id": "world-of-warcraft|95360", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Impact", "t": "Greater Impact"}
 {"id": "world-of-warcraft|95361", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Striking", "t": "Greater Striking"}
 {"id": "world-of-warcraft|95364", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Blessing_of_Sanctuary", "t": "Greater Blessing of Sanctuary"}
@@ -111,7 +111,7 @@
 {"id": "world-of-warcraft|95408", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Mark_of_the_Dawn", "t": "Greater Mark of the Dawn"}
 {"id": "world-of-warcraft|95409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Silithid_Flayer", "t": "Greater Silithid Flayer"}
 {"id": "world-of-warcraft|95411", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Scarab_Coffer_Key", "t": "Greater Scarab Coffer Key"}
-{"id": "world-of-warcraft|95412", "b": 2, "k": "weapon", "n": "Great Royal Sword", "m": 2, "q": "a massive, two-handed runeblade", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Great_Royal_Sword", "s": "The Great Royal Sword (or the \"blade of Stormwind\") was a massive, two-handed runeblade pledged to defend the Kingdom of Stormwind, formerly wielded by Anduin Lothar.", "t": "Great Royal Sword"}
+{"id": "world-of-warcraft|95412", "b": 2, "k": "weapon", "n": "Great Royal Sword", "m": 1, "q": "a massive, two-handed runeblade", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Great_Royal_Sword", "s": "The Great Royal Sword (or the \"blade of Stormwind\") was a massive, two-handed runeblade pledged to defend the Kingdom of Stormwind, formerly wielded by Anduin Lothar.", "t": "Great Royal Sword"}
 {"id": "world-of-warcraft|95413", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greatfather%27s_Winter_Ale", "t": "Greatfather's Winter Ale"}
 {"id": "world-of-warcraft|95414", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Spellstone", "t": "Greater Spellstone"}
 {"id": "world-of-warcraft|95415", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Healthstone", "t": "Greater Healthstone"}
@@ -220,7 +220,7 @@
 {"id": "world-of-warcraft|95643", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Pyroclasmic_Arcanocrystal", "t": "Greater Pyroclasmic Arcanocrystal"}
 {"id": "world-of-warcraft|95644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Lithic_Arcanocrystal", "t": "Greater Lithic Arcanocrystal"}
 {"id": "world-of-warcraft|95645", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Benthic_Arcanocrystal", "t": "Greater Benthic Arcanocrystal"}
-{"id": "world-of-warcraft|95648", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Sea_Buckler", "t": "Great Sea Buckler"}
+{"id": "world-of-warcraft|95648", "u": "https://wowpedia.fandom.com/wiki/Great_Sea_Buckler", "t": "Great Sea Buckler", "b": 2, "k": "armor", "n": "Great Sea Buckler", "m": 1, "q": "Great Sea Buckler is a quest reward from Recruiting Efforts.", "c": "m", "p": [], "s": "Great Sea Buckler is a quest reward from Recruiting Efforts."}
 {"id": "world-of-warcraft|95650", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Fire_Elemental_%28Kelp%27thar_Forest%29", "t": "Greater Fire Elemental (Kelp'thar Forest)"}
 {"id": "world-of-warcraft|95651", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Earth_Elemental_%28Shimmering_Expanse%29", "t": "Greater Earth Elemental (Shimmering Expanse)"}
 {"id": "world-of-warcraft|95652", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greathelm_of_the_Tender", "t": "Greathelm of the Tender"}

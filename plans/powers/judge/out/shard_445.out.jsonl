@@ -1,10 +1,10 @@
 {"id": "world-of-warcraft|132058", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manifestation_of_Dread", "t": "Manifestation of Dread"}
 {"id": "world-of-warcraft|132059", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manifestation_of_Fatigue", "t": "Manifestation of Fatigue"}
-{"id": "world-of-warcraft|132060", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana-Stalker_Shoulderpads", "t": "Mana-Stalker Shoulderpads"}
+{"id": "world-of-warcraft|132060", "u": "https://wowpedia.fandom.com/wiki/Mana-Stalker_Shoulderpads", "t": "Mana-Stalker Shoulderpads", "b": 2, "k": "armor", "n": "Mana-Stalker Shoulderpads", "m": 1, "q": "Mana-Stalker Shoulderpads are a quest reward from Runas the Shamed (quest).", "c": "m", "p": [], "s": "Mana-Stalker Shoulderpads are a quest reward from Runas the Shamed (quest)."}
 {"id": "world-of-warcraft|132083", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manifestation_of_Avarice", "t": "Manifestation of Avarice"}
 {"id": "world-of-warcraft|132084", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manifestation_of_Desire", "t": "Manifestation of Desire"}
 {"id": "world-of-warcraft|132087", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manifestation_of_Hate", "t": "Manifestation of Hate"}
-{"id": "world-of-warcraft|132089", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manacrystal-Adorned_Helmet", "t": "Manacrystal-Adorned Helmet"}
+{"id": "world-of-warcraft|132089", "u": "https://wowpedia.fandom.com/wiki/Manacrystal-Adorned_Helmet", "t": "Manacrystal-Adorned Helmet", "b": 2, "k": "armor", "n": "Manacrystal-Adorned Helmet", "m": 1, "q": "Manacrystal-Adorned Helmet drops from Withered J'im in Azsuna.", "c": "m", "p": [], "s": "Manacrystal-Adorned Helmet drops from Withered J'im in Azsuna."}
 {"id": "world-of-warcraft|132090", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana-Cord_of_Deception", "t": "Mana-Cord of Deception"}
 {"id": "world-of-warcraft|132092", "b": 0, "u": "", "t": "", "z": "no source page: no source page found"}
 {"id": "world-of-warcraft|132093", "b": 0, "u": "", "t": "", "z": "no source page: no source page found"}
@@ -18,8 +18,8 @@
 {"id": "world-of-warcraft|132118", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mangled_Journal", "t": "Mangled Journal"}
 {"id": "world-of-warcraft|132119", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manacles_of_Cruel_Progress", "t": "Manacles of Cruel Progress"}
 {"id": "world-of-warcraft|132121", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana-Tombs_Stasis_Chamber", "t": "Mana-Tombs Stasis Chamber"}
-{"id": "world-of-warcraft|132122", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mammothbone_Knife", "t": "Mammothbone Knife"}
-{"id": "world-of-warcraft|132123", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mammoth_Tusk_Wraps", "t": "Mammoth Tusk Wraps"}
+{"id": "world-of-warcraft|132122", "u": "https://wowpedia.fandom.com/wiki/Mammothbone_Knife", "t": "Mammothbone Knife", "b": 2, "k": "weapon", "n": "Mammothbone Knife", "m": 1, "q": "Mammothbone Knife is sold by Weaponmaster Aloom and Quartermaster Huseng in the Ohn'ahran Plains for 600 1 Large Sturdy Femur.", "c": "m", "p": [], "s": "Mammothbone Knife is sold by Weaponmaster Aloom and Quartermaster Huseng in the Ohn'ahran Plains for 600 1 Large Sturdy Femur."}
+{"id": "world-of-warcraft|132123", "u": "https://wowpedia.fandom.com/wiki/Mammoth_Tusk_Wraps", "t": "Mammoth Tusk Wraps", "b": 2, "k": "armor", "n": "Mammoth Tusk Wraps", "m": 1, "q": "Mammoth Tusk Wraps drops from Blitztusk in the Ohn'ahran Plains.", "c": "m", "p": [], "s": "Mammoth Tusk Wraps drops from Blitztusk in the Ohn'ahran Plains."}
 {"id": "world-of-warcraft|132126", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manaheart_Bloom", "t": "Manaheart Bloom"}
 {"id": "world-of-warcraft|132131", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manual_of_Monsters", "t": "Manual of Monsters"}
 {"id": "world-of-warcraft|132133", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Maple_Seed", "t": "Maple Seed"}
@@ -76,7 +76,7 @@
 {"id": "world-of-warcraft|132215", "u": "https://wowpedia.fandom.com/wiki/Mannuth", "t": "Mannuth", "b": 1, "n": "Mannuth", "p": [], "x": [], "f": [], "z": "none stated: Cheering NPC, no ability stated", "st": "game", "s": "Mannuth was one of the NPCs that could spawn by using an Amani Hex Stick on one of the wandering Forest Frogs within the old version of Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|132216", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manticron_Cube", "t": "Manticron Cube"}
 {"id": "world-of-warcraft|132217", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mansion", "t": "Mansion"}
-{"id": "world-of-warcraft|132219", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Many-Pocketed_Belt", "t": "Many-Pocketed Belt"}
+{"id": "world-of-warcraft|132219", "u": "https://wowpedia.fandom.com/wiki/Many-Pocketed_Belt", "t": "Many-Pocketed Belt", "b": 2, "k": "armor", "n": "Many-Pocketed Belt", "m": 1, "q": "The Many-Pocketed Belt is a world drop from Northrend mobs and treasure chests.", "c": "m", "p": [], "s": "The Many-Pocketed Belt is a world drop from Northrend mobs and treasure chests."}
 {"id": "world-of-warcraft|132221", "b": 0, "u": "", "t": "", "z": "no source page: no source page found"}
 {"id": "world-of-warcraft|132222", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manual%3A_Heavy_Frostweave_Bandage", "t": "Manual: Heavy Frostweave Bandage"}
 {"id": "world-of-warcraft|132223", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manual%3A_Dense_Frostweave_Bandage", "t": "Manual: Dense Frostweave Bandage"}
@@ -95,11 +95,11 @@
 {"id": "world-of-warcraft|132269", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Many_Whelps%21_Handle_It%21_%2810_player%29", "t": "Many Whelps! Handle It! (10 player)"}
 {"id": "world-of-warcraft|132271", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mar%27at", "t": "Mar'at"}
 {"id": "world-of-warcraft|132286", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mankrik%27s_Old_Wedding_Garments", "t": "Mankrik's Old Wedding Garments"}
-{"id": "world-of-warcraft|132287", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mankrik%27s_Boar_Slicer", "t": "Mankrik's Boar Slicer"}
+{"id": "world-of-warcraft|132287", "u": "https://wowpedia.fandom.com/wiki/Mankrik%27s_Boar_Slicer", "t": "Mankrik's Boar Slicer", "b": 2, "k": "weapon", "n": "Mankrik's Boar Slicer", "m": 1, "q": "Mankrik's Boar Slicer is a quest reward from Consumed by Hatred.", "c": "m", "p": [], "s": "Mankrik's Boar Slicer is a quest reward from Consumed by Hatred."}
 {"id": "world-of-warcraft|132290", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Ironforge", "t": "Mantle of Ironforge"}
 {"id": "world-of-warcraft|132291", "u": "https://wowpedia.fandom.com/wiki/Manus_Swiftneedle", "t": "Manus Swiftneedle", "b": 1, "n": "Manus Swiftneedle", "p": [], "x": [], "f": [], "z": "none stated: Armor vendor, no ability stated", "st": "game", "s": "Manus Swiftneedle is a gnome cloth and leather armor vendor located in New Tinkertown.", "fq": ""}
 {"id": "world-of-warcraft|132296", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Wild_Feathers", "t": "Mantle of Wild Feathers"}
-{"id": "world-of-warcraft|132301", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manly_Pauldrons", "t": "Manly Pauldrons"}
+{"id": "world-of-warcraft|132301", "u": "https://wowpedia.fandom.com/wiki/Manly_Pauldrons", "t": "Manly Pauldrons", "b": 2, "k": "armor", "n": "Manly Pauldrons", "m": 1, "q": "Manly Pauldrons is a quest reward from Circle the Wagons... er, Boats (Horde).", "c": "m", "p": [], "s": "Manly Pauldrons is a quest reward from Circle the Wagons..."}
 {"id": "world-of-warcraft|132302", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Invocation", "t": "Mantle of Invocation"}
 {"id": "world-of-warcraft|132305", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Desire", "t": "Mantle of Desire"}
 {"id": "world-of-warcraft|132308", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Map_of_the_Architects", "t": "Map of the Architects"}
@@ -118,7 +118,7 @@
 {"id": "world-of-warcraft|132357", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Looming_Darkness", "t": "Mantle of Looming Darkness"}
 {"id": "world-of-warcraft|132358", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantid_Swarm", "t": "Mantid Swarm"}
 {"id": "world-of-warcraft|132359", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantid_Carapace_Augments", "t": "Mantid Carapace Augments"}
-{"id": "world-of-warcraft|132360", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantid_Vizier%27s_Robes", "t": "Mantid Vizier's Robes"}
+{"id": "world-of-warcraft|132360", "u": "https://wowpedia.fandom.com/wiki/Mantid_Vizier%27s_Robes", "t": "Mantid Vizier's Robes", "b": 2, "k": "armor", "n": "Mantid Vizier's Robes", "m": 1, "q": "Mantid Vizier's Robes drop from Spoils of Pandaria in the Siege of Orgrimmar.", "c": "m", "p": [], "s": "__NOTOC__ Mantid Vizier's Robes drop from Spoils of Pandaria in the Siege of Orgrimmar."}
 {"id": "world-of-warcraft|132368", "u": "https://wowpedia.fandom.com/wiki/Maragor", "t": "Maragor", "b": 1, "n": "Maragor", "p": [], "x": [], "f": [], "z": "none stated: Scenario mogu, no ability stated", "st": "game", "s": "Scenario Maragor is a mogu in the Crypt of Forgotten Kings scenario on heroic only.", "fq": ""}
 {"id": "world-of-warcraft|132369", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_the_Talon_King", "t": "Mantle of the Talon King"}
 {"id": "world-of-warcraft|132370", "u": "https://wowpedia.fandom.com/wiki/Maolin_Edgewater", "t": "Maolin Edgewater", "b": 1, "n": "Maolin Edgewater", "p": [], "x": [], "f": [], "z": "none stated: Pandaren NPC, no ability stated", "st": "game", "s": "Maolin Edgewater is a pandaren located in the Krasarang Wilds.", "fq": ""}
@@ -138,7 +138,7 @@
 {"id": "world-of-warcraft|132405", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Conflicted_Loyalties", "t": "Mantle of Conflicted Loyalties"}
 {"id": "world-of-warcraft|132406", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_the_Victorious_Dead", "t": "Mantle of the Victorious Dead"}
 {"id": "world-of-warcraft|132411", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mar%27alith%27s_Speaking_Shard", "t": "Mar'alith's Speaking Shard"}
-{"id": "world-of-warcraft|132413", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Many-Pocketed_Leather_Pants", "t": "Many-Pocketed Leather Pants"}
+{"id": "world-of-warcraft|132413", "u": "https://wowpedia.fandom.com/wiki/Many-Pocketed_Leather_Pants", "t": "Many-Pocketed Leather Pants", "b": 2, "k": "armor", "n": "Many-Pocketed Leather Pants", "m": 1, "q": "The Many-Pocketed Leather Pants is a world drop in the Broken Isles.", "c": "m", "p": [], "s": "The Many-Pocketed Leather Pants is a world drop in the Broken Isles."}
 {"id": "world-of-warcraft|132417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manifestation_of_the_Sea_Witch", "t": "Manifestation of the Sea Witch"}
 {"id": "world-of-warcraft|132419", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mannoroth%27s_Blood_Red_Ale", "t": "Mannoroth's Blood Red Ale"}
 {"id": "world-of-warcraft|132420", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mara_Junot", "t": "Mara Junot"}
@@ -175,7 +175,7 @@
 {"id": "world-of-warcraft|132473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_the_Tidesages", "t": "Mantle of the Tidesages"}
 {"id": "world-of-warcraft|132475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manual_of_Bonebending_Methods", "t": "Manual of Bonebending Methods"}
 {"id": "world-of-warcraft|132476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_the_Soulbinder%27s_Caress", "t": "Mantle of the Soulbinder's Caress"}
-{"id": "world-of-warcraft|132478", "u": "https://wowpedia.fandom.com/wiki/Marasmius", "t": "Marasmius", "b": 1, "n": "Marasmius", "p": [{"id": "blink", "m": 1, "q": "Traveling in my filaments is painless and quick. If you haven't lost your mind, I can give you a ride.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Marasmius is a sentient mushroom whose heart is in the Fungal Terminus that extends throughout Ardenweald through the roots of each dream tree, serving as the transport network for the Night Fae Covenant.", "fq": ""}
+{"id": "world-of-warcraft|132478", "u": "https://wowpedia.fandom.com/wiki/Marasmius", "t": "Marasmius", "b": 1, "n": "Marasmius", "p": [{"id": "blink", "m": 1, "q": "Traveling in my filaments is painless and quick. If you haven't lost your mind, I can give you a ride.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Marasmius is a sentient mushroom whose heart is in the Fungal Terminus that extends throughout Ardenweald through the roots of each dream tree, serving as the transport network for the Night Fae Covenant.", "fq": "", "rv": ["blink"]}
 {"id": "world-of-warcraft|132480", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Manual_Metal_Shaper", "t": "Manual Metal Shaper"}
 {"id": "world-of-warcraft|132481", "u": "https://wowpedia.fandom.com/wiki/Mar%27lan", "t": "Mar'lan", "b": 1, "n": "Mar'lan", "p": [], "x": [], "f": [], "z": "none stated: sylvar vendor, no ability stated", "st": "game", "s": "Mar'lan is a sylvar located at the Heart of the Forest in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|132482", "u": "https://wowpedia.fandom.com/wiki/Mantaraganak", "t": "Mantaraganak", "b": 1, "n": "Mantaraganak", "p": [], "x": ["spine eruption", "knockup", "damage debuff"], "f": [], "z": "", "st": "game", "s": "Mantaraganak is an abomination located in the Butchers Block in Maldraxxus.", "fq": ""}
@@ -183,9 +183,9 @@
 {"id": "world-of-warcraft|132488", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_the_Forgemaster%27s_Dark_Blades", "t": "Mantle of the Forgemaster's Dark Blades"}
 {"id": "world-of-warcraft|132489", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Volatile_Ice", "t": "Mantle of Volatile Ice"}
 {"id": "world-of-warcraft|132491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Hooded_Nightmares", "t": "Mantle of Hooded Nightmares"}
-{"id": "world-of-warcraft|132493", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantisweave_Gloves", "t": "Mantisweave Gloves"}
-{"id": "world-of-warcraft|132494", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantisweave_Trousers", "t": "Mantisweave Trousers"}
-{"id": "world-of-warcraft|132495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantisweave_Mantle", "t": "Mantisweave Mantle"}
+{"id": "world-of-warcraft|132493", "u": "https://wowpedia.fandom.com/wiki/Mantisweave_Gloves", "t": "Mantisweave Gloves", "b": 2, "k": "armor", "n": "Mantisweave Gloves", "m": 1, "q": "The Mantisweave Gloves are created with Tormented Gauntlets.", "c": "m", "p": [], "s": "The Mantisweave Gloves are created with Tormented Gauntlets."}
+{"id": "world-of-warcraft|132494", "u": "https://wowpedia.fandom.com/wiki/Mantisweave_Trousers", "t": "Mantisweave Trousers", "b": 2, "k": "armor", "n": "Mantisweave Trousers", "m": 1, "q": "The Mantisweave Trousers are created with Tormented Leggings.", "c": "m", "p": [], "s": "The Mantisweave Trousers are created with Tormented Leggings."}
+{"id": "world-of-warcraft|132495", "u": "https://wowpedia.fandom.com/wiki/Mantisweave_Mantle", "t": "Mantisweave Mantle", "b": 2, "k": "armor", "n": "Mantisweave Mantle", "m": 1, "q": "The Mantisweave Mantle are created with Tormented Spaulders.", "c": "m", "p": [], "s": "The Mantisweave Mantle are created with Tormented Spaulders."}
 {"id": "world-of-warcraft|132497", "u": "https://wowpedia.fandom.com/wiki/Mantid_Warrior", "t": "Mantid Warrior", "b": 1, "n": "Mantid Warrior", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Bastion Mantid Warrior is a mantid ghost located in the Temple of Humility in Bastion during Limbo (quest).", "fq": ""}
 {"id": "world-of-warcraft|132499", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Crimson_Blades", "t": "Mantle of Crimson Blades"}
 {"id": "world-of-warcraft|132500", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mantle_of_Death%27s_Advance", "t": "Mantle of Death's Advance"}

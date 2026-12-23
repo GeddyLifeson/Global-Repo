@@ -48,7 +48,7 @@
 {"id": "world-of-warcraft|110907", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inebriate", "t": "Inebriate"}
 {"id": "world-of-warcraft|110916", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested", "t": "Infested"}
 {"id": "world-of-warcraft|110933", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Herding", "t": "Inferno Herding"}
-{"id": "world-of-warcraft|110947", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Breastplate", "t": "Inferno Breastplate"}
+{"id": "world-of-warcraft|110947", "u": "https://wowpedia.fandom.com/wiki/Inferno_Breastplate", "t": "Inferno Breastplate", "b": 2, "k": "armor", "n": "Inferno Breastplate", "m": 1, "q": "Inferno Breastplate drops from Talixae Flamewreath in the Court of Stars.", "c": "m", "p": [], "s": "Inferno Breastplate drops from Talixae Flamewreath in the Court of Stars."}
 {"id": "world-of-warcraft|110950", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Strike", "t": "Infernal Strike"}
 {"id": "world-of-warcraft|110953", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Soul", "t": "Infernal Soul"}
 {"id": "world-of-warcraft|110997", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Chaosbringer", "t": "Infernal Chaosbringer"}
@@ -127,7 +127,7 @@
 {"id": "world-of-warcraft|111850", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inquisitor%27s_Menacing_Eye", "t": "Inquisitor's Menacing Eye"}
 {"id": "world-of-warcraft|111918", "u": "https://wowpedia.fandom.com/wiki/Inquisitor_Vilhelm", "t": "Inquisitor Vilhelm", "b": 1, "n": "Inquisitor Vilhelm", "p": [{"id": "invulnerability", "m": 1, "q": "Inquisitor's Immunity — Immune.", "c": "h"}], "x": ["heart strike"], "f": [], "z": "", "st": "game", "s": "Sir Vilhelm __NOTOC__ Inquisitor Vilhelm (known as Moongo the Sun King in life) is a venthyr located in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|111927", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Innert_Accolade", "t": "Innert Accolade"}
-{"id": "world-of-warcraft|111938", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Insidious_Writhing_Longbow", "t": "Insidious Writhing Longbow"}
+{"id": "world-of-warcraft|111938", "u": "https://wowpedia.fandom.com/wiki/Insidious_Writhing_Longbow", "t": "Insidious Writhing Longbow", "b": 2, "k": "weapon", "n": "Insidious Writhing Longbow", "m": 1, "q": "Insidious Writhing Longbow drops from Shad'har the Insatiable in Ny'alotha, the Waking City.", "c": "m", "p": [], "s": "Insidious Writhing Longbow drops from Shad'har the Insatiable in Ny'alotha, the Waking City."}
 {"id": "world-of-warcraft|111941", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inside_the_Park_Home_Run", "t": "Inside the Park Home Run"}
 {"id": "world-of-warcraft|111959", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inner_Child", "t": "Inner Child"}
 {"id": "world-of-warcraft|111976", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inscrutable_Phrase", "t": "Inscrutable Phrase"}
@@ -179,7 +179,7 @@
 {"id": "world-of-warcraft|112394", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invasion_of_Kalimdor", "t": "Invasion of Kalimdor"}
 {"id": "world-of-warcraft|112407", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invading_Infernal", "t": "Invading Infernal"}
 {"id": "world-of-warcraft|112409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invasion_Point%3A_Destroyer", "t": "Invasion Point: Destroyer"}
-{"id": "world-of-warcraft|112442", "b": 2, "k": "vehicle", "n": "Intrepid", "m": 2, "q": "Intrepid is one of the frigates that belonged to the Third Fleet of Kul Tiras.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Intrepid", "s": "Intrepid is one of the frigates that belonged to the Third Fleet of Kul Tiras.", "t": "Intrepid"}
+{"id": "world-of-warcraft|112442", "b": 2, "k": "vehicle", "n": "Intrepid", "m": 1, "q": "Intrepid is one of the frigates that belonged to the Third Fleet of Kul Tiras.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Intrepid", "s": "Intrepid is one of the frigates that belonged to the Third Fleet of Kul Tiras.", "t": "Intrepid"}
 {"id": "world-of-warcraft|112465", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Intricate_Eye_of_Zul", "t": "Intricate Eye of Zul"}
 {"id": "world-of-warcraft|112467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invigoration", "t": "Invigoration"}
 {"id": "world-of-warcraft|112475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invincible%27s_Reins", "t": "Invincible's Reins"}
@@ -210,7 +210,7 @@
 {"id": "world-of-warcraft|112893", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Iron Horde Tribute chest"}
 {"id": "world-of-warcraft|112911", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Incursion", "t": "Iron Horde Incursion"}
 {"id": "world-of-warcraft|112912", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Demolisher", "t": "Iron Demolisher"}
-{"id": "world-of-warcraft|112927", "b": 2, "k": "vehicle", "n": "Iron Reaver", "m": 3, "q": "the apex of the goblin-influenced siege vehicle that Garrosh brought to the Iron Horde", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Reaver", "s": "Iron Reaver is a boss in the in Tanaan Jungle.", "t": "Iron Reaver"}
+{"id": "world-of-warcraft|112927", "b": 2, "k": "vehicle", "n": "Iron Reaver", "m": 1, "q": "the apex of the goblin-influenced siege vehicle that Garrosh brought to the Iron Horde", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Reaver", "s": "Iron Reaver is a boss in the in Tanaan Jungle.", "t": "Iron Reaver"}
 {"id": "world-of-warcraft|112947", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Front", "t": "Iron Front"}
 {"id": "world-of-warcraft|112961", "u": "https://wowpedia.fandom.com/wiki/Iphisil", "t": "Iphisil", "b": 1, "n": "Iphisil", "p": [], "x": [], "f": [], "z": "none stated: succubus, no ability stated beyond brief attacks", "st": "game", "s": "Iphisil is a succubus that briefly attacks adventurers, upstairs in the Legerdemain Lounge in Dalaran during the quest The Folly of Levia Laurence.", "fq": ""}
 {"id": "world-of-warcraft|112965", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Scout", "t": "Iron Horde Scout"}
@@ -223,7 +223,7 @@
 {"id": "world-of-warcraft|113113", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron-Willed_Enforcer", "t": "Iron-Willed Enforcer"}
 {"id": "world-of-warcraft|113158", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Explosive", "t": "Iron Explosive"}
 {"id": "world-of-warcraft|113186", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_-_the_Awakening_of_the_Dwarves", "t": "Ironforge - the Awakening of the Dwarves"}
-{"id": "world-of-warcraft|113195", "b": 2, "k": "weapon", "n": "Ironfoe", "m": 2, "q": "Ironfoe, the legendary orc-slaying hammer, was forged by Franclorn Forgewright.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironfoe", "s": "Ironfoe is a level 51 quality one-handed mace.", "t": "Ironfoe"}
+{"id": "world-of-warcraft|113195", "b": 2, "k": "weapon", "n": "Ironfoe", "m": 1, "q": "Ironfoe, the legendary orc-slaying hammer, was forged by Franclorn Forgewright.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironfoe", "s": "Ironfoe is a level 51 quality one-handed mace.", "t": "Ironfoe"}
 {"id": "world-of-warcraft|113201", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Guard", "t": "Ironforge Guard"}
 {"id": "world-of-warcraft|113227", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironstar_Repeater", "t": "Ironstar Repeater"}
 {"id": "world-of-warcraft|113235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_market", "t": "Ironforge market"}

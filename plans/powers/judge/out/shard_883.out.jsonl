@@ -67,7 +67,7 @@
 {"id": "xenoblade|17206", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sleeping_Amaryllis", "t": "Sleeping Amaryllis"}
 {"id": "xenoblade|17207", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Papil", "t": "Silver Papil"}
 {"id": "xenoblade|17208", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sneaking_Blatta", "t": "Sneaking Blatta"}
-{"id": "xenoblade|17210", "u": "https://xenoblade.fandom.com/wiki/Silvestre%2C_the_Morning_Light", "t": "Silvestre, the Morning Light", "b": 1, "n": "Silvestre, the Morning Light", "p": [{"id": "flight", "m": 1, "q": "Tyrant Ether Wing Ether Ranged 4 per target Multiple Slow", "c": "l"}, {"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged Single - - -", "c": "m"}], "x": ["ether shot", "ether bomber", "tail twirl"], "f": [], "z": "", "st": "game", "s": "Silvestre, the Morning Light (Japanese: , Gyōkō no Shiruvesutoru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|17210", "u": "https://xenoblade.fandom.com/wiki/Silvestre%2C_the_Morning_Light", "t": "Silvestre, the Morning Light", "b": 1, "n": "Silvestre, the Morning Light", "p": [{"id": "flight", "m": 1, "q": "Tyrant Ether Wing Ether Ranged 4 per target Multiple Slow", "c": "l"}, {"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged Single - - -", "c": "m"}], "x": ["ether shot", "ether bomber", "tail twirl"], "f": [], "z": "", "st": "game", "s": "Silvestre, the Morning Light (Japanese: , Gyōkō no Shiruvesutoru) is a Tyrant in Xenoblade Chronicles X.", "fq": "", "rv": ["flight"]}
 {"id": "xenoblade|17211", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Simius_Snack_Stash", "t": "Simius Snack Stash"}
 {"id": "xenoblade|17213", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sluggish_Saltat", "t": "Sluggish Saltat"}
 {"id": "xenoblade|17214", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Smalt_Arenatect", "t": "Smalt Arenatect"}
@@ -102,7 +102,7 @@
 {"id": "xenoblade|17244", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skell_Repair%3A_Optics", "t": "Skell Repair: Optics"}
 {"id": "xenoblade|17245", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skell_Repair%3A_Plunger", "t": "Skell Repair: Plunger"}
 {"id": "xenoblade|17246", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skell_Repair%3A_Thruster", "t": "Skell Repair: Thruster"}
-{"id": "xenoblade|17249", "b": 2, "k": "weapon", "n": "Signature Glaive: Allegiance", "m": 2, "q": "The Signature Glaive: Allegiance is a melee weapon in Xenoblade Chronicles X", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Signature_Glaive%3A_Allegiance", "s": "The Signature Glaive: Allegiance is a melee weapon in Xenoblade Chronicles X.", "t": "Signature Glaive: Allegiance"}
+{"id": "xenoblade|17249", "b": 2, "k": "weapon", "n": "Signature Glaive: Allegiance", "m": 1, "q": "The Signature Glaive: Allegiance is a melee weapon in Xenoblade Chronicles X", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Signature_Glaive%3A_Allegiance", "s": "The Signature Glaive: Allegiance is a melee weapon in Xenoblade Chronicles X.", "t": "Signature Glaive: Allegiance"}
 {"id": "xenoblade|17250", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Blatta_Wing", "t": "Silver Blatta Wing"}
 {"id": "xenoblade|17252", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Petramand_Silk", "t": "Silver Petramand Silk"}
 {"id": "xenoblade|17253", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Progen_Wing", "t": "Silver Progen Wing"}
@@ -117,14 +117,14 @@
 {"id": "xenoblade|17269", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Side_Attack_Plus", "t": "Side Attack Plus"}
 {"id": "xenoblade|17270", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slayer.THEROID", "t": "Slayer.THEROID"}
 {"id": "xenoblade|17271", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slow_Arts", "t": "Slow Arts"}
-{"id": "xenoblade|17276", "b": 2, "k": "weapon", "n": "Signature Glaive: Four Virtues", "m": 2, "q": "The Signature Glaive: Four Virtues is a unique melee weapon in Xenoblade Chronicles X", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Signature_Glaive%3A_Four_Virtues", "s": "The Signature Glaive: Four Virtues is a unique melee weapon in Xenoblade Chronicles X.", "t": "Signature Glaive: Four Virtues"}
+{"id": "xenoblade|17276", "b": 2, "k": "weapon", "n": "Signature Glaive: Four Virtues", "m": 1, "q": "The Signature Glaive: Four Virtues is a unique melee weapon in Xenoblade Chronicles X", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Signature_Glaive%3A_Four_Virtues", "s": "The Signature Glaive: Four Virtues is a unique melee weapon in Xenoblade Chronicles X.", "t": "Signature Glaive: Four Virtues"}
 {"id": "xenoblade|17277", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slayer.ULTRAFAUNA", "t": "Slayer.ULTRAFAUNA"}
 {"id": "xenoblade|17278", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slayer.INSECTOID", "t": "Slayer.INSECTOID"}
 {"id": "xenoblade|17279", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slayer.PISCINOID", "t": "Slayer.PISCINOID"}
 {"id": "xenoblade|17280", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slayer.HUMANOID", "t": "Slayer.HUMANOID"}
 {"id": "xenoblade|17281", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slayer.MECHANOID", "t": "Slayer.MECHANOID"}
 {"id": "xenoblade|17282", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slayer.CHIMEROID", "t": "Slayer.CHIMEROID"}
-{"id": "xenoblade|17283", "b": 2, "k": "weapon", "n": "Signature Glaive: Fledgling", "m": 2, "q": "The Signature Glaive: Fledgling is a one-of-a-kind melee weapon in Xenoblade Chronicles X", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Signature_Glaive%3A_Fledgling", "s": "The Signature Glaive: Fledgling is a one-of-a-kind melee weapon in Xenoblade Chronicles X.", "t": "Signature Glaive: Fledgling"}
+{"id": "xenoblade|17283", "b": 2, "k": "weapon", "n": "Signature Glaive: Fledgling", "m": 1, "q": "The Signature Glaive: Fledgling is a one-of-a-kind melee weapon in Xenoblade Chronicles X", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Signature_Glaive%3A_Fledgling", "s": "The Signature Glaive: Fledgling is a one-of-a-kind melee weapon in Xenoblade Chronicles X.", "t": "Signature Glaive: Fledgling"}
 {"id": "xenoblade|17284", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sky_Jewel_%28XC1%29", "t": "Sky Jewel (XC1)"}
 {"id": "xenoblade|17286", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slender_Horn_%28XC1%29", "t": "Slender Horn (XC1)"}
 {"id": "xenoblade|17287", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Slimy_Epithelium_%28XC1%29", "t": "Slimy Epithelium (XC1)"}

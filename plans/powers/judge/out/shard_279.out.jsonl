@@ -21,7 +21,7 @@
 {"id": "world-of-warcraft|223125", "u": "https://wowpedia.fandom.com/wiki/Tyrus_Blackhorn", "t": "Tyrus Blackhorn", "b": 1, "n": "Tyrus Blackhorn", "p": [{"id": "blink", "m": 1, "q": "Tyrus then teleports away.", "c": "h"}], "x": ["ritual magic", "transformation", "demonic corruption"], "f": [], "z": "", "st": "game", "s": "Warmaster Blackhorn Tyrus Blackhorn is a satyr who has been imprisoned at Blackhorn's Penance in Mount Hyjal since Archimonde's defeat at the Battle of Mount Hyjal.", "fq": ""}
 {"id": "world-of-warcraft|223133", "b": 0, "u": "https://wowpedia.fandom.com/wiki/U-238_Rounds", "t": "U-238 Rounds"}
 {"id": "world-of-warcraft|223320", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UNIT_DISPLAYPOWER", "t": "UNIT DISPLAYPOWER"}
-{"id": "world-of-warcraft|223384", "u": "https://wowpedia.fandom.com/wiki/Tyrantion", "t": "Tyrantion", "b": 1, "n": "Tyrantion", "p": [{"id": "dragon_form", "m": 1, "q": "Tyrantion is a black dragon that can be encountered on Island Expeditions.", "c": "l"}], "x": ["fire breath", "meteor", "wing blast"], "f": [], "z": "", "st": "game", "s": "Island Expedition __NOTOC__ Tyrantion is a black dragon that can be encountered on Island Expeditions.", "fq": ""}
+{"id": "world-of-warcraft|223384", "u": "https://wowpedia.fandom.com/wiki/Tyrantion", "t": "Tyrantion", "b": 1, "n": "Tyrantion", "p": [{"id": "dragon_form", "m": 1, "q": "Tyrantion is a black dragon that can be encountered on Island Expeditions.", "c": "l"}], "x": ["fire breath", "meteor", "wing blast"], "f": [], "z": "", "st": "game", "s": "Island Expedition __NOTOC__ Tyrantion is a black dragon that can be encountered on Island Expeditions.", "fq": "", "rv": ["dragon_form"]}
 {"id": "world-of-warcraft|223405", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UNIT_POWER_POINT_CHARGE", "t": "UNIT POWER POINT CHARGE"}
 {"id": "world-of-warcraft|223446", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tyrhold_Conduit", "t": "Tyrhold Conduit"}
 {"id": "world-of-warcraft|223480", "u": "https://wowpedia.fandom.com/wiki/Tyrilla", "t": "Tyrilla", "b": 1, "n": "Tyrilla", "p": [], "x": [], "f": [], "z": "none stated: dryad, no ability stated", "st": "game", "s": "Tyrilla is a dryad found in the Haven Cascades in the Emerald Dream.", "fq": ""}
@@ -78,7 +78,7 @@
 {"id": "world-of-warcraft|224292", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbridled_Swarm_%28runecarving_power%29", "t": "Unbridled Swarm (runecarving power)"}
 {"id": "world-of-warcraft|224329", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Underworld_Minions", "t": "Underworld Minions"}
 {"id": "world-of-warcraft|224355", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Undead_Pillagers", "t": "Undead Pillagers"}
-{"id": "world-of-warcraft|224357", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Undercity_Reservist%27s_Cap", "t": "Undercity Reservist's Cap"}
+{"id": "world-of-warcraft|224357", "u": "https://wowpedia.fandom.com/wiki/Undercity_Reservist%27s_Cap", "t": "Undercity Reservist's Cap", "b": 2, "k": "armor", "n": "Undercity Reservist's Cap", "m": 1, "q": "Undercity Reservist's Cap is a quest reward from Oran's Gratitude.", "c": "m", "p": [], "s": "Undercity Reservist's Cap is a quest reward from Oran's Gratitude."}
 {"id": "world-of-warcraft|224364", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Undead_Ravager", "t": "Undead Ravager"}
 {"id": "world-of-warcraft|224378", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Underbelly_Whelp_Scale", "t": "Underbelly Whelp Scale"}
 {"id": "world-of-warcraft|224403", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Undeath_Deck", "t": "Undeath Deck"}
@@ -161,7 +161,7 @@
 {"id": "world-of-warcraft|225443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstoppable_Undead", "t": "Unstoppable Undead"}
 {"id": "world-of-warcraft|225446", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Untamed_Ferocity", "t": "Untamed Ferocity"}
 {"id": "world-of-warcraft|225454", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstable_Phantasma_Lure", "t": "Unstable Phantasma Lure"}
-{"id": "world-of-warcraft|225488", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstoppable_Zealot%27s_Legplates", "t": "Unstoppable Zealot's Legplates"}
+{"id": "world-of-warcraft|225488", "u": "https://wowpedia.fandom.com/wiki/Unstoppable_Zealot%27s_Legplates", "t": "Unstoppable Zealot's Legplates", "b": 2, "k": "armor", "n": "Unstoppable Zealot's Legplates", "m": 1, "q": "Unstoppable Zealot's Legplates drop from Sergeant Bainbridge in the Siege of Boralus.", "c": "m", "p": [], "s": "Unstoppable Zealot's Legplates drop from Sergeant Bainbridge in the Siege of Boralus."}
 {"id": "world-of-warcraft|225491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unnatural_Claws", "t": "Unnatural Claws"}
 {"id": "world-of-warcraft|225492", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstable_Containment_Crystal", "t": "Unstable Containment Crystal"}
 {"id": "world-of-warcraft|225494", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstable_Form", "t": "Unstable Form"}
@@ -230,7 +230,7 @@
 {"id": "world-of-warcraft|226304", "u": "https://wowpedia.fandom.com/wiki/Valdren", "t": "Valdren", "b": 1, "n": "Valdren", "p": [], "x": [], "f": [], "z": "none stated: flight master NPC, no ability stated", "st": "game", "s": "Valdren is a green drakonid flight master located at the Garden Shrine in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|226307", "u": "https://wowpedia.fandom.com/wiki/Vaknai", "t": "Vaknai", "b": 1, "n": "Vaknai", "p": [], "x": [], "f": [], "z": "none stated: flight master NPC, no ability stated", "st": "game", "s": "Vaknai is a red dragonspawn flight master located at the Ruby Lifeshrine in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|226324", "u": "https://wowpedia.fandom.com/wiki/Valandrus_Shadowstar", "t": "Valandrus Shadowstar", "b": 1, "n": "Valandrus Shadowstar", "p": [], "x": [], "f": [], "z": "none stated: nightborne, no ability stated", "st": "game", "s": "Azure Span Valandrus Shadowstar is a nightborne located in Theron's Watch in the Azure Span.", "fq": ""}
-{"id": "world-of-warcraft|226386", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Valdrakken_Accord_Tabard", "t": "Valdrakken Accord Tabard"}
+{"id": "world-of-warcraft|226386", "u": "https://wowpedia.fandom.com/wiki/Valdrakken_Accord_Tabard", "t": "Valdrakken Accord Tabard", "b": 2, "k": "armor", "n": "Valdrakken Accord Tabard", "m": 1, "q": "Valdrakken Accord Tabard is a quest reward from Flying with Our Colors.", "c": "m", "p": [], "s": "Valdrakken Accord Tabard is a quest reward from Flying with Our Colors."}
 {"id": "world-of-warcraft|226404", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Valley_of_Strength", "t": "Valley of Strength"}
 {"id": "world-of-warcraft|226406", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Valley_of_Spirits", "t": "Valley of Spirits"}
 {"id": "world-of-warcraft|226408", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Valgan%27s_Field", "t": "Valgan's Field"}
@@ -246,5 +246,5 @@
 {"id": "world-of-warcraft|226687", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Valley_of_the_Four_Winds", "t": "Valley of the Four Winds"}
 {"id": "world-of-warcraft|226695", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Valley_of_Emperors", "t": "Valley of Emperors"}
 {"id": "world-of-warcraft|226696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Vale_of_Eternal_Blossoms_storyline", "t": "Vale of Eternal Blossoms storyline"}
-{"id": "world-of-warcraft|226703", "b": 2, "k": "vehicle", "n": "Valor's Edge", "m": 2, "q": "Valor's Edge is an Alliance warship", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Valor%27s_Edge", "s": "]] Valor's Edge is an Alliance warship that took part in Operation: Shieldwall during the campaign in Pandaria.", "t": "Valor's Edge"}
+{"id": "world-of-warcraft|226703", "b": 2, "k": "vehicle", "n": "Valor's Edge", "m": 1, "q": "Valor's Edge is an Alliance warship", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Valor%27s_Edge", "s": "]] Valor's Edge is an Alliance warship that took part in Operation: Shieldwall during the campaign in Pandaria.", "t": "Valor's Edge"}
 {"id": "world-of-warcraft|226731", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Valkyra_Shieldmaidens", "t": "Valkyra Shieldmaidens"}

@@ -57,11 +57,11 @@
 {"id": "world-of-warcraft|83989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fort", "t": "Fort"}
 {"id": "world-of-warcraft|83990", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frames_per_second", "t": "Frames per second"}
 {"id": "world-of-warcraft|83991", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Free_Action_Potion", "t": "Free Action Potion"}
-{"id": "world-of-warcraft|83998", "u": "https://wowpedia.fandom.com/wiki/Frahun_Shadewhisper", "t": "Frahun Shadewhisper", "b": 1, "n": "Frahun Shadewhisper", "p": [{"id": "invisibility", "m": 1, "q": "We are but darkness and shadows. Eternal. Invisible.", "c": "l"}], "x": ["rogue"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frahun Shadewhisper is a night elf rogue trainer located in Aldrassil in Teldrassil.", "fq": ""}
+{"id": "world-of-warcraft|83998", "u": "https://wowpedia.fandom.com/wiki/Frahun_Shadewhisper", "t": "Frahun Shadewhisper", "b": 1, "n": "Frahun Shadewhisper", "p": [], "x": ["rogue"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frahun Shadewhisper is a night elf rogue trainer located in Aldrassil in Teldrassil.", "fq": ""}
 {"id": "world-of-warcraft|83999", "u": "https://wowpedia.fandom.com/wiki/Frang", "t": "Frang", "b": 1, "n": "Frang", "p": [], "x": ["warrior"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frang is an orc warrior trainer located in the Valley of Trials in Durotar.", "fq": ""}
 {"id": "world-of-warcraft|84000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/FrameXML", "t": "FrameXML"}
 {"id": "world-of-warcraft|84001", "u": "https://wowpedia.fandom.com/wiki/Fradd_Swiftgear", "t": "Fradd Swiftgear", "b": 1, "n": "Fradd Swiftgear", "p": [], "x": [], "f": [], "z": "none stated: Engineering vendor, no ability stated", "st": "game", "s": "Fradd Swiftgear is a gnome engineering vendor located by a mill in Sundown Marsh at what is now called Swiftgear Station in the Wetlands.", "fq": ""}
-{"id": "world-of-warcraft|84004", "b": 2, "k": "weapon", "n": "Frame of Atiesh", "m": 3, "q": "The Frame of Atiesh, Greatstaff of the Guardian, is one of the three essential pieces of the staff", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frame_of_Atiesh", "s": "__NOTOC__ The Frame of Atiesh, Greatstaff of the Guardian, is one of the three essential pieces of the staff (the others being the head and base).", "t": "Frame of Atiesh"}
+{"id": "world-of-warcraft|84004", "b": 2, "k": "weapon", "n": "Frame of Atiesh", "m": 1, "q": "The Frame of Atiesh, Greatstaff of the Guardian, is one of the three essential pieces of the staff", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frame_of_Atiesh", "s": "__NOTOC__ The Frame of Atiesh, Greatstaff of the Guardian, is one of the three essential pieces of the staff (the others being the head and base).", "t": "Frame of Atiesh"}
 {"id": "world-of-warcraft|84005", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frayfeather_Highlands", "t": "Frayfeather Highlands"}
 {"id": "world-of-warcraft|84006", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frank_Pearce", "t": "Frank Pearce"}
 {"id": "world-of-warcraft|84010", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frayfeather_Patriarch", "t": "Frayfeather Patriarch"}
@@ -87,7 +87,7 @@
 {"id": "world-of-warcraft|84044", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragment_of_the_Nightmare%27s_Corruption_%28Ashenvale%29", "t": "Fragment of the Nightmare's Corruption (Ashenvale)"}
 {"id": "world-of-warcraft|84045", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragment_of_Dimensius", "t": "Fragment of Dimensius"}
 {"id": "world-of-warcraft|84046", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frame%3AUnregisterEvents", "t": "Frame:UnregisterEvents"}
-{"id": "world-of-warcraft|84053", "u": "https://wowpedia.fandom.com/wiki/Fraweth_Whiteshield", "t": "Fraweth Whiteshield", "b": 1, "n": "Fraweth Whiteshield", "p": [], "x": ["greataxe"], "f": [], "z": "", "st": "game", "s": "Fraweth Whiteshield was a Knight of the Silver Hand.", "fq": ""}
+{"id": "world-of-warcraft|84053", "u": "https://wowpedia.fandom.com/wiki/Fraweth_Whiteshield", "t": "Fraweth Whiteshield", "b": 1, "n": "Fraweth Whiteshield", "p": [], "x": [], "f": [], "z": "none stated: no ability left after quote review", "st": "game", "s": "Fraweth Whiteshield was a Knight of the Silver Hand.", "fq": ""}
 {"id": "world-of-warcraft|84054", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freed_Sha%27tar_Warrior", "t": "Freed Sha'tar Warrior"}
 {"id": "world-of-warcraft|84056", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frail_Construct", "t": "Frail Construct"}
 {"id": "world-of-warcraft|84058", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freed_Shackles", "t": "Freed Shackles"}
@@ -214,7 +214,7 @@
 {"id": "world-of-warcraft|84323", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fracture_Chambers_%28achievement%29", "t": "Fracture Chambers (achievement)"}
 {"id": "world-of-warcraft|84324", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractured_Faerie_Tales", "t": "Fractured Faerie Tales"}
 {"id": "world-of-warcraft|84325", "b": 2, "k": "armor", "n": "Frayed Hunting Cowl", "m": 1, "q": "Frayed Hunting Cowl drops from The Goreclaw in the Raptor's Maw in Tanaan Jungle.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frayed_Hunting_Cowl", "s": "Frayed Hunting Cowl drops from The Goreclaw in the Raptor's Maw in Tanaan Jungle.", "t": "Frayed Hunting Cowl"}
-{"id": "world-of-warcraft|84326", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragment_of_Oshu%27gun", "t": "Fragment of Oshu'gun"}
+{"id": "world-of-warcraft|84326", "u": "https://wowpedia.fandom.com/wiki/Fragment_of_Oshu%27gun", "t": "Fragment of Oshu'gun", "b": 2, "k": "weapon", "n": "Fragment of Oshu'gun", "m": 1, "q": "Nagrand (alternate universe) The Fragment of Oshu'gun is looted from the same-named crystal in Nagrand.", "c": "m", "p": [], "s": "Nagrand (alternate universe) The Fragment of Oshu'gun is looted from the same-named crystal in Nagrand."}
 {"id": "world-of-warcraft|84333", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractal_Thoughtbinder", "t": "Fractal Thoughtbinder"}
 {"id": "world-of-warcraft|84334", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragmented_Voidling", "t": "Fragmented Voidling"}
 {"id": "world-of-warcraft|84335", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frazzlecraz_Explosives", "t": "Frazzlecraz Explosives"}

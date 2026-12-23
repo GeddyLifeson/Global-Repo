@@ -22,14 +22,14 @@
 {"id": "world-of-warcraft|69312", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emberwatch_%28quest%29", "t": "Emberwatch (quest)"}
 {"id": "world-of-warcraft|69313", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emblazoned_Parchment%3A_Top_Half", "t": "Emblazoned Parchment: Top Half"}
 {"id": "world-of-warcraft|69314", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emblazoned_Parchment%3A_Bottom_Half", "t": "Emblazoned Parchment: Bottom Half"}
-{"id": "world-of-warcraft|69315", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emboldened_Dracthyr%27s_Tabard", "t": "Emboldened Dracthyr's Tabard"}
+{"id": "world-of-warcraft|69315", "u": "https://wowpedia.fandom.com/wiki/Emboldened_Dracthyr%27s_Tabard", "t": "Emboldened Dracthyr's Tabard", "b": 2, "k": "armor", "n": "Emboldened Dracthyr's Tabard", "m": 1, "q": "Emboldened Dracthyr's Tabard is a quest reward from An Iconic, Draconic Look (Horde).", "c": "m", "p": [], "s": "Emboldened Dracthyr's Tabard is a quest reward from An Iconic, Draconic Look (Horde)."}
 {"id": "world-of-warcraft|69317", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embroidered_Broadhoof_Wristband", "t": "Embroidered Broadhoof Wristband"}
 {"id": "world-of-warcraft|69319", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Coach%27s_Whistle", "t": "Emerald Coach's Whistle"}
 {"id": "world-of-warcraft|69320", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Tear", "t": "Emerald Tear"}
-{"id": "world-of-warcraft|69321", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Tear_Necklace", "t": "Emerald Tear Necklace"}
+{"id": "world-of-warcraft|69321", "u": "https://wowpedia.fandom.com/wiki/Emerald_Tear_Necklace", "t": "Emerald Tear Necklace", "b": 2, "k": "armor", "n": "Emerald Tear Necklace", "m": 1, "q": "Emerald Tear Necklace is a quest reward from The Prize Inside.", "c": "m", "p": [], "s": "Emerald Tear Necklace is a quest reward from The Prize Inside."}
 {"id": "world-of-warcraft|69322", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Green_Apple", "t": "Emerald Green Apple"}
 {"id": "world-of-warcraft|69323", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Dreamtime", "t": "Emerald Dreamtime"}
-{"id": "world-of-warcraft|69326", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embroidered_Broadhoof_Footwraps", "t": "Embroidered Broadhoof Footwraps"}
+{"id": "world-of-warcraft|69326", "u": "https://wowpedia.fandom.com/wiki/Embroidered_Broadhoof_Footwraps", "t": "Embroidered Broadhoof Footwraps", "b": 2, "k": "armor", "n": "Embroidered Broadhoof Footwraps", "m": 1, "q": "Embroidered Broadhoof Footwraps are a quest reward from Sneaking In.", "c": "m", "p": [], "s": "Embroidered Broadhoof Footwraps are a quest reward from Sneaking In."}
 {"id": "world-of-warcraft|69327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embrace_of_the_Great_Dark_Beyond", "t": "Embrace of the Great Dark Beyond"}
 {"id": "world-of-warcraft|69331", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emergency_Rampless_Debarkation_Device", "t": "Emergency Rampless Debarkation Device"}
 {"id": "world-of-warcraft|69333", "u": "https://wowpedia.fandom.com/wiki/Emblazion", "t": "Emblazion", "b": 1, "n": "Emblazion", "p": [{"id": "fireball", "m": 1, "q": "Caster unleashes flame orbs in nearby locations.", "c": "l"}], "x": ["living inferno", "fire wave", "fire elemental"], "f": [], "z": "", "st": "game", "s": "Waking Shores __NOTOC__ Emblazion is a fire elemental located on the Dragon Isles during Primal Storms.", "fq": ""}
@@ -56,11 +56,11 @@
 {"id": "world-of-warcraft|69357", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Swoglet", "t": "Emerald Swoglet"}
 {"id": "world-of-warcraft|69366", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Tailbone", "t": "Emerald Tailbone"}
 {"id": "world-of-warcraft|69367", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Mace_of_Dreams", "t": "Emerald Mace of Dreams"}
-{"id": "world-of-warcraft|69368", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Dragonflame_Blade", "t": "Emerald Dragonflame Blade"}
-{"id": "world-of-warcraft|69369", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Jeweled_Shoulderpads", "t": "Emerald Jeweled Shoulderpads"}
+{"id": "world-of-warcraft|69368", "u": "https://wowpedia.fandom.com/wiki/Emerald_Dragonflame_Blade", "t": "Emerald Dragonflame Blade", "b": 2, "k": "weapon", "n": "Emerald Dragonflame Blade", "m": 1, "q": "Emerald Dragonflame Blade is sold by Unatos and Weaponsmith Koref in Valdrakken for 600 1 Glimmering Ysemerald Cluster5 Tallstrider Sinew.", "c": "m", "p": [], "s": "Emerald Dragonflame Blade is sold by Unatos and Weaponsmith Koref in Valdrakken for 600 1 Glimmering Ysemerald Cluster5 Tallstrider Sinew."}
+{"id": "world-of-warcraft|69369", "u": "https://wowpedia.fandom.com/wiki/Emerald_Jeweled_Shoulderpads", "t": "Emerald Jeweled Shoulderpads", "b": 2, "k": "armor", "n": "Emerald Jeweled Shoulderpads", "m": 1, "q": "Emerald Jeweled Shoulderpads are sold by Unatos and Armorsmith Terisk in Valdrakken for 250 10 Serevite Ore1 Vibrant Emerald.", "c": "m", "p": [], "s": "Emerald Jeweled Shoulderpads are sold by Unatos and Armorsmith Terisk in Valdrakken for 250 10 Serevite Ore1 Vibrant Emerald."}
 {"id": "world-of-warcraft|69372", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emblazoned_Orthogonal_Optics", "t": "Emblazoned Orthogonal Optics"}
 {"id": "world-of-warcraft|69373", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emblazoned_Bionic_Bifocals", "t": "Emblazoned Bionic Bifocals"}
-{"id": "world-of-warcraft|69374", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emblazoned_Gearspun_Goggles", "t": "Emblazoned Gearspun Goggles"}
+{"id": "world-of-warcraft|69374", "u": "https://wowpedia.fandom.com/wiki/Emblazoned_Gearspun_Goggles", "t": "Emblazoned Gearspun Goggles", "b": 2, "k": "armor", "n": "Emblazoned Gearspun Goggles", "m": 1, "q": "Emblazoned Gearspun Goggles are created with Kul Tiran Engineering or Zandalari Engineering (120); taught by Schematic: Emblazoned Gearspun Goggles.", "c": "m", "p": [], "s": "Emblazoned Gearspun Goggles are created with Kul Tiran Engineering or Zandalari Engineering (120); taught by Schematic: Emblazoned Gearspun Goggles."}
 {"id": "world-of-warcraft|69375", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emblazoned_Synthetic_Specs", "t": "Emblazoned Synthetic Specs"}
 {"id": "world-of-warcraft|69376", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Dream_Advanced%3A_Bronze", "t": "Emerald Dream Advanced: Bronze"}
 {"id": "world-of-warcraft|69377", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Dream_Advanced%3A_Gold", "t": "Emerald Dream Advanced: Gold"}
@@ -154,7 +154,7 @@
 {"id": "world-of-warcraft|69534", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emperor%27s_Shield", "t": "Emperor's Shield"}
 {"id": "world-of-warcraft|69536", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|69537", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Pedestal", "t": "Empty Pedestal"}
-{"id": "world-of-warcraft|69538", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emissary%27s_Chestpiece", "t": "Emissary's Chestpiece"}
+{"id": "world-of-warcraft|69538", "u": "https://wowpedia.fandom.com/wiki/Emissary%27s_Chestpiece", "t": "Emissary's Chestpiece", "b": 2, "k": "armor", "n": "Emissary's Chestpiece", "m": 1, "q": "The Emissary's Chestpiece is a quest reward from Time For Change.", "c": "m", "p": [], "s": "The Emissary's Chestpiece is a quest reward from Time For Change."}
 {"id": "world-of-warcraft|69539", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Supply_Crate", "t": "Empty Supply Crate"}
 {"id": "world-of-warcraft|69540", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emperor%27s_Rage", "t": "Emperor's Rage"}
 {"id": "world-of-warcraft|69542", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emperor%27s_Courage", "t": "Emperor's Courage"}
@@ -169,7 +169,7 @@
 {"id": "world-of-warcraft|69632", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Sampling_Tube", "t": "Empty Sampling Tube"}
 {"id": "world-of-warcraft|69634", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empyrean_Fel_Tome", "t": "Empyrean Fel Tome"}
 {"id": "world-of-warcraft|69636", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emperor_Cobra", "t": "Emperor Cobra"}
-{"id": "world-of-warcraft|69638", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Rocket-Propelled_Legplates", "t": "Empty Rocket-Propelled Legplates"}
+{"id": "world-of-warcraft|69638", "u": "https://wowpedia.fandom.com/wiki/Empty_Rocket-Propelled_Legplates", "t": "Empty Rocket-Propelled Legplates", "b": 2, "k": "armor", "n": "Empty Rocket-Propelled Legplates", "m": 1, "q": "The Empty Rocket-Propelled Legplates are a world drop in the Broken Isles.", "c": "m", "p": [], "s": "The Empty Rocket-Propelled Legplates are a world drop in the Broken Isles."}
 {"id": "world-of-warcraft|69639", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Kaja%27Cola_Can", "t": "Empty Kaja'Cola Can"}
 {"id": "world-of-warcraft|69640", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Green_Cabbage_Container", "t": "Empty Green Cabbage Container"}
 {"id": "world-of-warcraft|69641", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Green_Cabbage_Container", "t": "Empty Green Cabbage Container"}
@@ -240,8 +240,8 @@
 {"id": "world-of-warcraft|69767", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Kettle_of_Stone_Soup", "t": "Empty Kettle of Stone Soup"}
 {"id": "world-of-warcraft|69768", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Kettle", "t": "Empty Kettle"}
 {"id": "world-of-warcraft|69772", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empyreal_Horn", "t": "Empyreal Horn"}
-{"id": "world-of-warcraft|69774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empathic_Oracular_Mantle", "t": "Empathic Oracular Mantle"}
-{"id": "world-of-warcraft|69775", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empathic_Cryptic_Shoulderpads", "t": "Empathic Cryptic Shoulderpads"}
+{"id": "world-of-warcraft|69774", "u": "https://wowpedia.fandom.com/wiki/Empathic_Oracular_Mantle", "t": "Empathic Oracular Mantle", "b": 2, "k": "armor", "n": "Empathic Oracular Mantle", "m": 1, "q": "Empathic Oracular Mantle is a quest reward from Cyphers of the First Ones (quest).", "c": "m", "p": [], "s": "Empathic Oracular Mantle is a quest reward from Cyphers of the First Ones (quest)."}
+{"id": "world-of-warcraft|69775", "u": "https://wowpedia.fandom.com/wiki/Empathic_Cryptic_Shoulderpads", "t": "Empathic Cryptic Shoulderpads", "b": 2, "k": "armor", "n": "Empathic Cryptic Shoulderpads", "m": 1, "q": "Empathic Cryptic Shoulderpads are a quest reward from Cyphers of the First Ones (quest).", "c": "m", "p": [], "s": "Empathic Cryptic Shoulderpads are a quest reward from Cyphers of the First Ones (quest)."}
 {"id": "world-of-warcraft|69784", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Elixir", "t": "Empty Elixir"}
 {"id": "world-of-warcraft|69785", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emptied_Satchel", "t": "Emptied Satchel"}
 {"id": "world-of-warcraft|69790", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empath", "t": "Empath"}

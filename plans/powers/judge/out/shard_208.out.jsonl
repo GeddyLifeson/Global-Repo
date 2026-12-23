@@ -20,13 +20,13 @@
 {"id": "world-of-warcraft|66364", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eagle_Cage", "t": "Eagle Cage"}
 {"id": "world-of-warcraft|66399", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Wavebinder", "t": "Earthen Ring Wavebinder"}
 {"id": "world-of-warcraft|66495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthstrike", "t": "Earthstrike"}
-{"id": "world-of-warcraft|66500", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Headpiece", "t": "Earthshatter Headpiece"}
+{"id": "world-of-warcraft|66500", "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Headpiece", "t": "Earthshatter Headpiece", "b": 2, "k": "armor", "n": "Earthshatter Headpiece", "m": 1, "q": "The Earthshatter Headpiece is a quest reward from Earthshatter Headpiece (quest).", "c": "m", "p": [], "s": "The Earthshatter Headpiece is a quest reward from Earthshatter Headpiece (quest)."}
 {"id": "world-of-warcraft|66501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Spaulders", "t": "Earthshatter Spaulders"}
-{"id": "world-of-warcraft|66502", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Tunic", "t": "Earthshatter Tunic"}
+{"id": "world-of-warcraft|66502", "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Tunic", "t": "Earthshatter Tunic", "b": 2, "k": "armor", "n": "Earthshatter Tunic", "m": 1, "q": "The Earthshatter Tunic is a quest reward from Earthshatter Tunic (quest).", "c": "m", "p": [], "s": "The Earthshatter Tunic is a quest reward from Earthshatter Tunic (quest)."}
 {"id": "world-of-warcraft|66503", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Wristguards", "t": "Earthshatter Wristguards"}
-{"id": "world-of-warcraft|66504", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Handguards", "t": "Earthshatter Handguards"}
+{"id": "world-of-warcraft|66504", "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Handguards", "t": "Earthshatter Handguards", "b": 2, "k": "armor", "n": "Earthshatter Handguards", "m": 1, "q": "The Earthshatter Handguards are a quest reward from Earthshatter Handguards (quest).", "c": "m", "p": [], "s": "The Earthshatter Handguards are a quest reward from Earthshatter Handguards (quest)."}
 {"id": "world-of-warcraft|66513", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eastwall_Tower", "t": "Eastwall Tower", "z": ""}
-{"id": "world-of-warcraft|66519", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Boots", "t": "Earthshatter Boots"}
+{"id": "world-of-warcraft|66519", "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Boots", "t": "Earthshatter Boots", "b": 2, "k": "armor", "n": "Earthshatter Boots", "m": 1, "q": "Earthshatter Boots are a quest reward from Earthshatter Boots (quest).", "c": "m", "p": [], "s": "Earthshatter Boots are a quest reward from Earthshatter Boots (quest)."}
 {"id": "world-of-warcraft|66555", "b": 0, "u": "", "t": "", "z": "no source page: no source page: page gone from wiki"}
 {"id": "world-of-warcraft|66564", "u": "https://wowpedia.fandom.com/wiki/Earthmender_Splinthoof", "t": "Earthmender Splinthoof", "b": 1, "n": "Earthmender Splinthoof", "p": [], "x": [], "f": [], "z": "none stated: tauren NPC, no ability stated", "st": "game", "s": "Earthmender Splinthoof is a tauren found in Shadowmoon Village in Shadowmoon Valley.", "fq": ""}
 {"id": "world-of-warcraft|66574", "b": 0, "u": "https://wowpedia.fandom.com/wiki/East_Garrison", "t": "East Garrison"}
@@ -65,7 +65,7 @@
 {"id": "world-of-warcraft|68240", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elixir_of_Empowerment", "t": "Elixir of Empowerment"}
 {"id": "world-of-warcraft|68250", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elixir_of_Major_Frost_Power", "t": "Elixir of Major Frost Power"}
 {"id": "world-of-warcraft|68312", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elementium_Ore", "t": "Elementium Ore"}
-{"id": "world-of-warcraft|68331", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elementium_Destroyer%27s_Ring", "t": "Elementium Destroyer's Ring"}
+{"id": "world-of-warcraft|68331", "u": "https://wowpedia.fandom.com/wiki/Elementium_Destroyer%27s_Ring", "t": "Elementium Destroyer's Ring", "b": 2, "k": "armor", "n": "Elementium Destroyer's Ring", "m": 1, "q": "Elementium Destroyer's Ring is created with Cataclysm Jewelcrafting (75); taught by Design: Elementium Destroyer's Ring.", "c": "m", "p": [], "s": "Elementium Destroyer's Ring is created with Cataclysm Jewelcrafting (75); taught by Design: Elementium Destroyer's Ring."}
 {"id": "world-of-warcraft|68412", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elodor", "t": "Elodor"}
 {"id": "world-of-warcraft|68436", "u": "https://wowpedia.fandom.com/wiki/Ellias", "t": "Ellias", "b": 1, "n": "Ellias", "p": [], "x": ["archery", "multi-shot", "shoot"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ellias is a night elf quest giver and member of Hemet's Hunting Party found at Nesingwary's Retreat in Highmountain.", "fq": ""}
 {"id": "world-of-warcraft|68450", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elementalry%21", "t": "Elementalry!"}
@@ -224,7 +224,7 @@
 {"id": "world-of-warcraft|77196", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fel_Devastation", "t": "Fel Devastation"}
 {"id": "world-of-warcraft|77286", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fel_Devastator", "t": "Fel Devastator"}
 {"id": "world-of-warcraft|77292", "u": "https://wowpedia.fandom.com/wiki/Fel_Commander_Erixtol", "t": "Fel Commander Erixtol", "b": 1, "n": "Fel Commander Erixtol", "p": [], "x": ["fel infused", "infernal cleave", "rain of fire", "war stomp"], "f": [], "z": "", "st": "game", "s": "Fel Commander Erixtol is the doomguard in charge of the Assault on Highmountain.", "fq": ""}
-{"id": "world-of-warcraft|77391", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fel_Destroyer_Crossbow", "t": "Fel Destroyer Crossbow"}
+{"id": "world-of-warcraft|77391", "u": "https://wowpedia.fandom.com/wiki/Fel_Destroyer_Crossbow", "t": "Fel Destroyer Crossbow", "b": 2, "k": "weapon", "n": "Fel Destroyer Crossbow", "m": 1, "q": "Fel Destroyer Crossbow drops from Argosh the Destroyer at The Felblight in Tanaan Jungle.", "c": "m", "p": [], "s": "Fel Destroyer Crossbow drops from Argosh the Destroyer at The Felblight in Tanaan Jungle."}
 {"id": "world-of-warcraft|77527", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Feledis%27_Axes", "t": "Feledis' Axes"}
 {"id": "world-of-warcraft|77528", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fel_Orc_Convert", "t": "Fel Orc Convert"}
 {"id": "world-of-warcraft|77584", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Felborn_Revenant", "t": "Felborn Revenant"}

@@ -1,12 +1,12 @@
 {"id": "world-of-warcraft|265582", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fel_Summon", "t": "Fel Summon"}
 {"id": "world-of-warcraft|265583", "u": "https://warcraft.wiki.gg/wiki/Felore_Moonray", "t": "Felore Moonray", "b": 1, "n": "Felore Moonray", "p": [], "x": ["cleave"], "f": [], "z": "", "st": "game", "s": "discovery Felore Moonray is one of the Alliance leaders during the Battle for Ashenvale.", "fq": ""}
-{"id": "world-of-warcraft|265601", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Felguard_Sentinel%27s_Polearm", "t": "Felguard Sentinel's Polearm"}
+{"id": "world-of-warcraft|265601", "u": "https://warcraft.wiki.gg/wiki/Felguard_Sentinel%27s_Polearm", "t": "Felguard Sentinel's Polearm", "b": 2, "k": "weapon", "n": "Felguard Sentinel's Polearm", "m": 1, "q": "Felguard Sentinel's Polearm is sold by Cupri in Shattrath City for 1800.", "c": "m", "p": [], "s": "Felguard Sentinel's Polearm is sold by Cupri in Shattrath City for 1800."}
 {"id": "world-of-warcraft|265604", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Feldruid%27s_Scornwing_Idol", "t": "Feldruid's Scornwing Idol"}
 {"id": "world-of-warcraft|265649", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Felfire_Fiend", "t": "Felfire Fiend"}
 {"id": "world-of-warcraft|265661", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Felguard_Butcher", "t": "Felguard Butcher"}
 {"id": "world-of-warcraft|265662", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Felfueled_Memento_of_the_Abyss", "t": "Felfueled Memento of the Abyss"}
 {"id": "world-of-warcraft|265676", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fengus%27_Ferocity", "t": "Fengus' Ferocity"}
-{"id": "world-of-warcraft|265677", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Felsworn_Covenant_Crossbow", "t": "Felsworn Covenant Crossbow"}
+{"id": "world-of-warcraft|265677", "u": "https://warcraft.wiki.gg/wiki/Felsworn_Covenant_Crossbow", "t": "Felsworn Covenant Crossbow", "b": 2, "k": "weapon", "n": "Felsworn Covenant Crossbow", "m": 1, "q": "Felsworn Covenant Crossbow drops from Talixae Flamewreath in the Court of Stars.", "c": "m", "p": [], "s": "__NOTOC__ Felsworn Covenant Crossbow drops from Talixae Flamewreath in the Court of Stars."}
 {"id": "world-of-warcraft|265683", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Feral_Clawstorm", "t": "Feral Clawstorm"}
 {"id": "world-of-warcraft|265684", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Feral_Strike", "t": "Feral Strike"}
 {"id": "world-of-warcraft|265709", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fertile_Soil_Sample", "t": "Fertile Soil Sample"}
@@ -70,7 +70,7 @@
 {"id": "world-of-warcraft|266471", "u": "https://warcraft.wiki.gg/wiki/Flight_Observer_Viktorina", "t": "Flight Observer Viktorina", "b": 1, "n": "Flight Observer Viktorina", "p": [], "x": [], "f": [], "z": "none stated: flight observer, no ability stated", "st": "game", "s": "Flight Observer Viktorina is an Arathi located in Lightspark in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|266472", "u": "https://warcraft.wiki.gg/wiki/Flight_Captain_Waetson", "t": "Flight Captain Waetson", "b": 1, "n": "Flight Captain Waetson", "p": [], "x": [], "f": [], "z": "none stated: flight instructor, no ability stated", "st": "game", "s": "Flight Captain Waetson is an Arathi located in Lightspark in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|266473", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flayscale_Camp", "t": "Flayscale Camp"}
-{"id": "world-of-warcraft|266479", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flesh_Connector%27s_Epaulets", "t": "Flesh Connector's Epaulets"}
+{"id": "world-of-warcraft|266479", "u": "https://warcraft.wiki.gg/wiki/Flesh_Connector%27s_Epaulets", "t": "Flesh Connector's Epaulets", "b": 2, "k": "armor", "n": "Flesh Connector's Epaulets", "m": 1, "q": "Flesh Connector's Epaulets drop from Izo, the Grand Splicer in the City of Threads.", "c": "m", "p": [], "s": "Flesh Connector's Epaulets drop from Izo, the Grand Splicer in the City of Threads."}
 {"id": "world-of-warcraft|266486", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flickering_Spoils", "t": "Flickering Spoils"}
 {"id": "world-of-warcraft|266488", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flawless_Transaction", "t": "Flawless Transaction"}
 {"id": "world-of-warcraft|266489", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flight_of_the_Val%27kyr", "t": "Flight of the Val'kyr"}
@@ -102,7 +102,7 @@
 {"id": "world-of-warcraft|266684", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Focused_Heal", "t": "Focused Heal"}
 {"id": "world-of-warcraft|266715", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Focusing_Anchor", "t": "Focusing Anchor"}
 {"id": "world-of-warcraft|266717", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Focused_Dispel", "t": "Focused Dispel"}
-{"id": "world-of-warcraft|266776", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forest_Ranger%27s_Buckler", "t": "Forest Ranger's Buckler"}
+{"id": "world-of-warcraft|266776", "u": "https://warcraft.wiki.gg/wiki/Forest_Ranger%27s_Buckler", "t": "Forest Ranger's Buckler", "b": 2, "k": "armor", "n": "Forest Ranger's Buckler", "m": 1, "q": "The Forest Ranger's Buckler is sold by Kiatke in Stormwind City and Orgrimmar for .", "c": "m", "p": [], "s": "The Forest Ranger's Buckler is sold by Kiatke in Stormwind City and Orgrimmar for ."}
 {"id": "world-of-warcraft|266808", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Force_of_Earth", "t": "Force of Earth"}
 {"id": "world-of-warcraft|266818", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Gladiator%27s_Fel_Bat", "t": "Forged Gladiator's Fel Bat"}
 {"id": "world-of-warcraft|266874", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Gladiator%27s_Badge_of_Ferocity", "t": "Forged Gladiator's Badge of Ferocity"}
@@ -116,13 +116,13 @@
 {"id": "world-of-warcraft|266950", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Aspirant%27s_Morningstar", "t": "Forged Aspirant's Morningstar"}
 {"id": "world-of-warcraft|266977", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Aspirant%27s_Badge_of_Ferocity", "t": "Forged Aspirant's Badge of Ferocity"}
 {"id": "world-of-warcraft|267065", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Shawl", "t": "Forged Warmonger's Shawl"}
-{"id": "world-of-warcraft|267075", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Bracers", "t": "Forged Warmonger's Bracers"}
+{"id": "world-of-warcraft|267075", "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Bracers", "t": "Forged Warmonger's Bracers", "b": 2, "k": "armor", "n": "Forged Warmonger's Bracers", "m": 1, "q": "Forged Warmonger's Bracers is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars.", "c": "m", "p": [], "s": "Forged Warmonger's Bracers is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars."}
 {"id": "world-of-warcraft|267076", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Clasp", "t": "Forged Warmonger's Clasp"}
-{"id": "world-of-warcraft|267077", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Spaulders", "t": "Forged Warmonger's Spaulders"}
-{"id": "world-of-warcraft|267078", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Legguards", "t": "Forged Warmonger's Legguards"}
-{"id": "world-of-warcraft|267079", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Gauntlets", "t": "Forged Warmonger's Gauntlets"}
-{"id": "world-of-warcraft|267080", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Sabatons", "t": "Forged Warmonger's Sabatons"}
-{"id": "world-of-warcraft|267081", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Cuirass", "t": "Forged Warmonger's Cuirass"}
+{"id": "world-of-warcraft|267077", "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Spaulders", "t": "Forged Warmonger's Spaulders", "b": 2, "k": "armor", "n": "Forged Warmonger's Spaulders", "m": 1, "q": "Forged Warmonger's Spaulders is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars.", "c": "m", "p": [], "s": "Forged Warmonger's Spaulders is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars."}
+{"id": "world-of-warcraft|267078", "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Legguards", "t": "Forged Warmonger's Legguards", "b": 2, "k": "armor", "n": "Forged Warmonger's Legguards", "m": 1, "q": "Forged Warmonger's Legguards is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars.", "c": "m", "p": [], "s": "Forged Warmonger's Legguards is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars."}
+{"id": "world-of-warcraft|267079", "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Gauntlets", "t": "Forged Warmonger's Gauntlets", "b": 2, "k": "armor", "n": "Forged Warmonger's Gauntlets", "m": 1, "q": "Forged Warmonger's Gauntlets is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars.", "c": "m", "p": [], "s": "Forged Warmonger's Gauntlets is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars."}
+{"id": "world-of-warcraft|267080", "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Sabatons", "t": "Forged Warmonger's Sabatons", "b": 2, "k": "armor", "n": "Forged Warmonger's Sabatons", "m": 1, "q": "Forged Warmonger's Sabatons is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars.", "c": "m", "p": [], "s": "Forged Warmonger's Sabatons is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars."}
+{"id": "world-of-warcraft|267081", "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Cuirass", "t": "Forged Warmonger's Cuirass", "b": 2, "k": "armor", "n": "Forged Warmonger's Cuirass", "m": 1, "q": "Forged Warmonger's Cuirass is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars.", "c": "m", "p": [], "s": "Forged Warmonger's Cuirass is an appearance unlocked through the use of Ensemble: Aegis of Hidden Stars."}
 {"id": "world-of-warcraft|267082", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warmonger%27s_Faceplate", "t": "Forged Warmonger's Faceplate"}
 {"id": "world-of-warcraft|267121", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Marshal", "t": "Forged Marshal"}
 {"id": "world-of-warcraft|267122", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Forged_Warlord", "t": "Forged Warlord"}
@@ -142,7 +142,7 @@
 {"id": "world-of-warcraft|267364", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Four_of_Serpents", "t": "Four of Serpents"}
 {"id": "world-of-warcraft|267373", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fount_of_Strength", "t": "Fount of Strength"}
 {"id": "world-of-warcraft|267375", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fortitude_of_Niuzao", "t": "Fortitude of Niuzao"}
-{"id": "world-of-warcraft|267398", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fort_Triumph_Longbow", "t": "Fort Triumph Longbow"}
+{"id": "world-of-warcraft|267398", "u": "https://warcraft.wiki.gg/wiki/Fort_Triumph_Longbow", "t": "Fort Triumph Longbow", "b": 2, "k": "weapon", "n": "Fort Triumph Longbow", "m": 1, "q": "The Fort Triumph Longbow is sold by Kiatke in Stormwind City and Orgrimmar for .", "c": "m", "p": [], "s": "The Fort Triumph Longbow is sold by Kiatke in Stormwind City and Orgrimmar for ."}
 {"id": "world-of-warcraft|267411", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fortified_Alliance_Banner", "t": "Fortified Alliance Banner"}
 {"id": "world-of-warcraft|267417", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Four_of_Blood", "t": "Four of Blood"}
 {"id": "world-of-warcraft|267418", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Four_of_Rot", "t": "Four of Rot"}
@@ -150,7 +150,7 @@
 {"id": "world-of-warcraft|267462", "u": "https://warcraft.wiki.gg/wiki/Four-Legs", "t": "Four-Legs", "b": 1, "n": "Four-Legs", "p": [], "x": ["sticky web", "consume", "spiderling swarm"], "f": [], "z": "", "st": "game", "s": "Four-Legs is a threadling located next to Ziriak in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|267469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fortified_Defenses", "t": "Fortified Defenses"}
 {"id": "world-of-warcraft|267487", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fragments_of_Memories", "t": "Fragments of Memories"}
-{"id": "world-of-warcraft|267488", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fractured_Mind_Pauldrons", "t": "Fractured Mind Pauldrons"}
+{"id": "world-of-warcraft|267488", "u": "https://warcraft.wiki.gg/wiki/Fractured_Mind_Pauldrons", "t": "Fractured Mind Pauldrons", "b": 2, "k": "armor", "n": "Fractured Mind Pauldrons", "m": 1, "q": "discovery Fractured Mind Pauldrons are crafted by Tailoring (250); learned from speaking with the Shadowy Figure in Moonglade after completing Waking the Nightmare.", "c": "m", "p": [], "s": "discovery Fractured Mind Pauldrons are crafted by Tailoring (250); learned from speaking with the Shadowy Figure in Moonglade after completing Waking the Nightmare."}
 {"id": "world-of-warcraft|267500", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fragrant_Fangpetal", "t": "Fragrant Fangpetal"}
 {"id": "world-of-warcraft|267526", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fragmented_Memento_of_Epoch_Challenges", "t": "Fragmented Memento of Epoch Challenges"}
 {"id": "world-of-warcraft|267529", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fox_Friends", "t": "Fox Friends"}
@@ -231,7 +231,7 @@
 {"id": "world-of-warcraft|268332", "u": "https://warcraft.wiki.gg/wiki/Gas_Grimeshank", "t": "Gas Grimeshank", "b": 1, "n": "Gas Grimeshank", "p": [], "x": [], "f": [], "z": "none stated: goblin NPC in Undermine, no ability stated", "st": "game", "s": "Gas Grimeshank is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|268342", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gas-Powered_Chainblade", "t": "Gas-Powered Chainblade"}
 {"id": "world-of-warcraft|268343", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gastalt", "t": "Gastalt"}
-{"id": "world-of-warcraft|268403", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gauzewoven_Legguards", "t": "Gauzewoven Legguards"}
+{"id": "world-of-warcraft|268403", "u": "https://warcraft.wiki.gg/wiki/Gauzewoven_Legguards", "t": "Gauzewoven Legguards", "b": 2, "k": "armor", "n": "Gauzewoven Legguards", "m": 1, "q": "Gauzewoven Legguards drop from Avanoxx in Ara-Kara, City of Echoes.", "c": "m", "p": [], "s": "Gauzewoven Legguards drop from Avanoxx in Ara-Kara, City of Echoes."}
 {"id": "world-of-warcraft|268426", "u": "https://warcraft.wiki.gg/wiki/Gee_G._G%27mazund", "t": "Gee G. G'mazund", "b": 1, "n": "Gee G. G'mazund", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "Gee G. G'mazund is a nerubian vendor located in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|268500", "u": "https://warcraft.wiki.gg/wiki/Gerry_Clogcraw", "t": "Gerry Clogcraw", "b": 1, "n": "Gerry Clogcraw", "p": [], "x": [], "f": [], "z": "none stated: goblin employee, no ability stated", "st": "game", "s": "Gerry Clogcraw is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|268506", "b": 0, "u": "https://warcraft.wiki.gg/wiki/General%27s_Insight", "t": "General's Insight"}

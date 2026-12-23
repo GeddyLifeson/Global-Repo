@@ -16,9 +16,9 @@
 {"id": "world-of-warcraft|144054", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nerub%27ar_Sky_Darkener", "t": "Nerub'ar Sky Darkener"}
 {"id": "world-of-warcraft|144100", "u": "https://wowpedia.fandom.com/wiki/Nestmother_Acada", "t": "Nestmother Acada", "b": 1, "n": "Nestmother Acada", "p": [{"id": "flight", "m": 1, "q": "found flying around Shepherd's Bluff in Stormsong Valley", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Nestmother Acada is a vulture found flying around Shepherd's Bluff in Stormsong Valley with two Brinebeak Albatrosses.", "fq": ""}
 {"id": "world-of-warcraft|144107", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nerubian_Cocoon", "t": "Nerubian Cocoon"}
-{"id": "world-of-warcraft|144118", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nethercaller_Cloak", "t": "Nethercaller Cloak"}
+{"id": "world-of-warcraft|144118", "u": "https://wowpedia.fandom.com/wiki/Nethercaller_Cloak", "t": "Nethercaller Cloak", "b": 2, "k": "armor", "n": "Nethercaller Cloak", "m": 1, "q": "Nethercaller Cloak drops from Lord Commander Alexius and Fel Commander Erixtol in Highmountain.", "c": "m", "p": [], "s": "Nethercaller Cloak drops from Lord Commander Alexius and Fel Commander Erixtol in Highmountain."}
 {"id": "world-of-warcraft|144119", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Netherfiend_Armbands", "t": "Netherfiend Armbands"}
-{"id": "world-of-warcraft|144121", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Netherfiend_Trousers", "t": "Netherfiend Trousers"}
+{"id": "world-of-warcraft|144121", "u": "https://wowpedia.fandom.com/wiki/Netherfiend_Trousers", "t": "Netherfiend Trousers", "b": 2, "k": "armor", "n": "Netherfiend Trousers", "m": 1, "q": "Netherfiend Trousers drop from Lord Commander Alexius and Fel Commander Erixtol in Highmountain.", "c": "m", "p": [], "s": "Netherfiend Trousers drop from Lord Commander Alexius and Fel Commander Erixtol in Highmountain."}
 {"id": "world-of-warcraft|144141", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nesingwary%27s_Trapping_Apparatus", "t": "Nesingwary's Trapping Apparatus"}
 {"id": "world-of-warcraft|144148", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether-Gorged_Greatwyrm", "t": "Nether-Gorged Greatwyrm"}
 {"id": "world-of-warcraft|144173", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nether_Energy", "t": "Nether Energy"}
@@ -117,8 +117,8 @@
 {"id": "world-of-warcraft|145163", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightborne_Trainee", "t": "Nightborne Trainee"}
 {"id": "world-of-warcraft|145165", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightguard_Arcanist", "t": "Nightguard Arcanist"}
 {"id": "world-of-warcraft|145200", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nighthaven_Defender", "t": "Nighthaven Defender"}
-{"id": "world-of-warcraft|145207", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightvale_Sandals", "t": "Nightvale Sandals"}
-{"id": "world-of-warcraft|145208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightvale_Leggings", "t": "Nightvale Leggings"}
+{"id": "world-of-warcraft|145207", "u": "https://wowpedia.fandom.com/wiki/Nightvale_Sandals", "t": "Nightvale Sandals", "b": 2, "k": "armor", "n": "Nightvale Sandals", "m": 1, "q": "Nightvale Sandals is a quest reward from Spread Your Lunarwings and Fly.", "c": "m", "p": [], "s": "Nightvale Sandals is a quest reward from Spread Your Lunarwings and Fly."}
+{"id": "world-of-warcraft|145208", "u": "https://wowpedia.fandom.com/wiki/Nightvale_Leggings", "t": "Nightvale Leggings", "b": 2, "k": "armor", "n": "Nightvale Leggings", "m": 1, "q": "Nightvale Leggings is a quest reward from Spread Your Lunarwings and Fly.", "c": "m", "p": [], "s": "Nightvale Leggings is a quest reward from Spread Your Lunarwings and Fly."}
 {"id": "world-of-warcraft|145239", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightmarish_Chain_Shackles", "t": "Nightmarish Chain Shackles"}
 {"id": "world-of-warcraft|145243", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightborne_Vat", "t": "Nightborne Vat"}
 {"id": "world-of-warcraft|145246", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightborne_Teleporter", "t": "Nightborne Teleporter"}
@@ -132,9 +132,9 @@
 {"id": "world-of-warcraft|145360", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightscale_Coilfang", "t": "Nightscale Coilfang"}
 {"id": "world-of-warcraft|145370", "u": "https://wowpedia.fandom.com/wiki/Nilith_Lokrav", "t": "Nilith Lokrav", "b": 1, "n": "Nilith Lokrav", "p": [], "x": [], "f": [], "z": "none stated: Human quest giver, no ability stated", "st": "game", "s": "Nilith Lokrav is a human quest giver located in a small camp northeast of the entrance to Blackrock Mountain in the Searing Gorge.", "fq": ""}
 {"id": "world-of-warcraft|145377", "u": "https://wowpedia.fandom.com/wiki/Noarm", "t": "Noarm", "b": 1, "n": "Noarm", "p": [], "x": [], "f": [], "z": "none stated: Squirrel colleague of Doc Mixilpixil, no ability stated", "st": "game", "s": "Noarm is a squirrel found in SI:7, Stormwind City, and is a colleague of Doc Mixilpixil.", "fq": ""}
-{"id": "world-of-warcraft|145394", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nimble-Foot_Treads", "t": "Nimble-Foot Treads"}
+{"id": "world-of-warcraft|145394", "u": "https://wowpedia.fandom.com/wiki/Nimble-Foot_Treads", "t": "Nimble-Foot Treads", "b": 2, "k": "armor", "n": "Nimble-Foot Treads", "m": 1, "q": "Nimble-Foot Treads drop from Blood Guard Porung in the Shattered Halls wing in Hellfire Citadel.", "c": "m", "p": [], "s": "Nimble-Foot Treads drop from Blood Guard Porung in the Shattered Halls wing in Hellfire Citadel."}
 {"id": "world-of-warcraft|145407", "u": "https://wowpedia.fandom.com/wiki/Nizzle", "t": "Nizzle", "b": 1, "n": "Nizzle", "p": [], "x": [], "f": [], "z": "none stated: Goblin gryphon flight master, no ability stated", "st": "game", "s": "Nizzle was a goblin gryphon flight master located in the Rebel Camp in Stranglethorn Vale.", "fq": ""}
-{"id": "world-of-warcraft|145416", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noble%27s_Elementium_Signet", "t": "Noble's Elementium Signet"}
+{"id": "world-of-warcraft|145416", "u": "https://wowpedia.fandom.com/wiki/Noble%27s_Elementium_Signet", "t": "Noble's Elementium Signet", "b": 2, "k": "armor", "n": "Noble's Elementium Signet", "m": 1, "q": "Noble's Elementium Signet is sold by Haris Pilton in Shattrath City and by Qixdi Goodstitch in Booty Bay.", "c": "m", "p": [], "s": "Noble's Elementium Signet is sold by Haris Pilton in Shattrath City and by Qixdi Goodstitch in Booty Bay."}
 {"id": "world-of-warcraft|145417", "u": "https://wowpedia.fandom.com/wiki/Nimaasus_the_Implacable", "t": "Nimaasus the Implacable", "b": 1, "n": "Nimaasus the Implacable", "p": [], "x": ["paladin"], "f": [], "z": "", "st": "game", "s": "\"The tide has begun to turn.", "fq": ""}
 {"id": "world-of-warcraft|145433", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nobles_Deck", "t": "Nobles Deck"}
 {"id": "world-of-warcraft|145440", "b": 0, "u": "", "t": "", "z": "no source page: page title NO-SOURCE, Noblegarden Eggs text, no resolvable page"}
@@ -149,7 +149,7 @@
 {"id": "world-of-warcraft|145532", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nimbus", "t": "Nimbus"}
 {"id": "world-of-warcraft|145564", "b": 0, "u": "https://wowpedia.fandom.com/wiki/No_Ticket", "t": "No Ticket"}
 {"id": "world-of-warcraft|145571", "u": "https://wowpedia.fandom.com/wiki/Nina_Dingzap", "t": "Nina Dingzap", "b": 1, "n": "Nina Dingzap", "p": [], "x": [], "f": [], "z": "none stated: Goblin found on an island, no ability stated", "st": "game", "s": "Nina Dingzap is a goblin found on an island with Brix Rocketcast in Warspear in Ashran.", "fq": ""}
-{"id": "world-of-warcraft|145580", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noble%27s_Eternal_Elementium_Signet", "t": "Noble's Eternal Elementium Signet"}
+{"id": "world-of-warcraft|145580", "u": "https://wowpedia.fandom.com/wiki/Noble%27s_Eternal_Elementium_Signet", "t": "Noble's Eternal Elementium Signet", "b": 2, "k": "armor", "n": "Noble's Eternal Elementium Signet", "m": 1, "q": "Noble's Eternal Elementium Signet is sold by Haris Pilton in Shattrath City for 3000.", "c": "m", "p": [], "s": "Noble's Eternal Elementium Signet is sold by Haris Pilton in Shattrath City for 3000."}
 {"id": "world-of-warcraft|145584", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Niskara", "t": "Niskara"}
 {"id": "world-of-warcraft|145594", "u": "https://wowpedia.fandom.com/wiki/Nithogg", "t": "Nithogg", "b": 1, "n": "Nithogg", "p": [{"id": "flight", "m": 1, "q": "Nithogg, apparently unimpressed, incinerates the entire tribe with a single breath before flying off.", "c": "h"}], "x": ["storm breath", "crackling jolt", "tail lash", "electrical storm", "static charge", "lightning rod", "unstable explosion", "lightning magic"], "f": [], "z": "", "st": "game", "s": "Nithogg is a storm drake world boss located atop Nastrondir in Stormheim while Scourge of the Skies is available.", "fq": ""}
 {"id": "world-of-warcraft|145598", "b": 0, "u": "https://wowpedia.fandom.com/wiki/No_Shellfish_Endeavor", "t": "No Shellfish Endeavor"}
@@ -175,7 +175,7 @@
 {"id": "world-of-warcraft|145817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Normalization", "t": "Normalization"}
 {"id": "world-of-warcraft|145820", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Node", "t": "Node"}
 {"id": "world-of-warcraft|145824", "b": 0, "u": "https://wowpedia.fandom.com/wiki/North_Sea", "t": "North Sea"}
-{"id": "world-of-warcraft|145872", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noosegrip_Gauntlets", "t": "Noosegrip Gauntlets"}
+{"id": "world-of-warcraft|145872", "u": "https://wowpedia.fandom.com/wiki/Noosegrip_Gauntlets", "t": "Noosegrip Gauntlets", "b": 2, "k": "armor", "n": "Noosegrip Gauntlets", "m": 1, "q": "Noosegrip Gauntlets are a quest reward from Deep Ocean, Vast Sea.", "c": "m", "p": [], "s": "Noosegrip Gauntlets are a quest reward from Deep Ocean, Vast Sea."}
 {"id": "world-of-warcraft|145902", "u": "https://wowpedia.fandom.com/wiki/Nolkai", "t": "Nolkai", "b": 1, "n": "Nolkai", "p": [], "x": [], "f": [], "z": "none stated: night elf survivor, no ability stated", "st": "game", "s": "Nolkai is likely to have been one of the night elf citizens of Loreth'Aran in Bloodmyst Isle.", "fq": ""}
 {"id": "world-of-warcraft|145909", "u": "https://wowpedia.fandom.com/wiki/Nori_Blackfinger", "t": "Nori Blackfinger", "b": 1, "n": "Nori Blackfinger", "p": [], "x": [], "f": [], "z": "none stated: master weaponsmith turned killer, no ability stated", "st": "game", "s": "Nori Blackfinger was once a Master Weaponsmith living in the Searing Gorge, specifically at Thorium Point.", "fq": ""}
 {"id": "world-of-warcraft|145953", "u": "https://wowpedia.fandom.com/wiki/Nordu", "t": "Nordu", "b": 1, "n": "Nordu", "p": [], "x": [], "f": [], "z": "none stated: ancient tree of lore, no ability stated", "st": "game", "s": "Nordu is an Ancient of Lore located in the Flamewake on Mount Hyjal.", "fq": ""}
@@ -223,7 +223,7 @@
 {"id": "world-of-warcraft|146486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notorious_Gladiator%3A_Battle_for_Azeroth_Season_3", "t": "Notorious Gladiator: Battle for Azeroth Season 3"}
 {"id": "world-of-warcraft|146487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notorious_Gladiator%27s_Proto-Drake", "t": "Notorious Gladiator's Proto-Drake"}
 {"id": "world-of-warcraft|146498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrend_Adventurer", "t": "Northrend Adventurer"}
-{"id": "world-of-warcraft|146521", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Not-Scratchy_Faceguard", "t": "Not-Scratchy Faceguard"}
+{"id": "world-of-warcraft|146521", "u": "https://wowpedia.fandom.com/wiki/Not-Scratchy_Faceguard", "t": "Not-Scratchy Faceguard", "b": 2, "k": "armor", "n": "Not-Scratchy Faceguard", "m": 1, "q": "Not-Scratchy Faceguard is a quest reward from Primal Reagents of Power.", "c": "m", "p": [], "s": "Not-Scratchy Faceguard is a quest reward from Primal Reagents of Power."}
 {"id": "world-of-warcraft|146526", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northwatch_Gryphon", "t": "Northwatch Gryphon"}
 {"id": "world-of-warcraft|146550", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notes_on_Dragonkin_Equality", "t": "Notes on Dragonkin Equality"}
 {"id": "world-of-warcraft|146594", "b": 0, "u": "https://wowpedia.fandom.com/wiki/OP", "t": "OP"}

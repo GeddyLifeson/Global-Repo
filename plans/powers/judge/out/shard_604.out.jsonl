@@ -30,7 +30,7 @@
 {"id": "world-of-warcraft|217629", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tito%27s_Basket", "t": "Tito's Basket"}
 {"id": "world-of-warcraft|217630", "u": "https://wowpedia.fandom.com/wiki/Titanic_Corruption", "t": "Titanic Corruption", "b": 1, "n": "Titanic Corruption", "p": [], "x": ["titanic smash", "corruption stacks", "hurl corruption", "burst of corruption", "piercing corruption"], "f": [], "z": "", "st": "game", "s": "Titanic Corruption is a sha found during the Siege of Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|217631", "u": "https://wowpedia.fandom.com/wiki/Tix", "t": "Tix", "b": 1, "n": "Tix", "p": [], "x": ["trample"], "f": [], "z": "", "st": "game", "s": "Tix is a rare silithid reaver that can be found just north of the Ruins of Ahn'Qiraj instance portal in Ahn'Qiraj: The Fallen Kingdom.", "fq": ""}
-{"id": "world-of-warcraft|217644", "b": 2, "k": "weapon", "n": "Titanstrike", "m": 2, "q": "harnessing the essence of storms and focusing it into concentrated blasts of energy", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Titanstrike", "s": "Titanstrike is the artifact used by beast mastery hunters in World of Warcraft: Legion.", "t": "Titanstrike"}
+{"id": "world-of-warcraft|217644", "b": 2, "k": "weapon", "n": "Titanstrike", "m": 1, "q": "harnessing the essence of storms and focusing it into concentrated blasts of energy", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Titanstrike", "s": "Titanstrike is the artifact used by beast mastery hunters in World of Warcraft: Legion.", "t": "Titanstrike"}
 {"id": "world-of-warcraft|217645", "u": "https://wowpedia.fandom.com/wiki/Tizare", "t": "Tizare", "b": 1, "n": "Tizare", "p": [], "x": [], "f": [], "z": "none stated: jungle troll follower, no ability stated", "st": "game", "s": "Frostfire Ridge Tizare is a jungle troll follower located at Frostwall in Frostfire Ridge.", "fq": ""}
 {"id": "world-of-warcraft|217653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan-forged", "t": "Titan-forged"}
 {"id": "world-of-warcraft|217657", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan-Forged_Locket", "t": "Titan-Forged Locket"}
@@ -46,7 +46,7 @@
 {"id": "world-of-warcraft|217706", "u": "https://wowpedia.fandom.com/wiki/Tizzy_Gearjolt", "t": "Tizzy Gearjolt", "b": 1, "n": "Tizzy Gearjolt", "p": [], "x": [], "f": [], "z": "none stated: gnome quest giver, no ability stated", "st": "game", "s": "Tizzy Gearjolt is a gnome located just outside Ruff Waters in Hook Point in Boralus.", "fq": ""}
 {"id": "world-of-warcraft|217709", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Plating", "t": "Titan Plating"}
 {"id": "world-of-warcraft|217715", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan%27s_Blood", "t": "Titan's Blood"}
-{"id": "world-of-warcraft|217716", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titanic_Stone_Legguards", "t": "Titanic Stone Legguards"}
+{"id": "world-of-warcraft|217716", "u": "https://wowpedia.fandom.com/wiki/Titanic_Stone_Legguards", "t": "Titanic Stone Legguards", "b": 2, "k": "armor", "n": "Titanic Stone Legguards", "m": 1, "q": "The Titanic Stone Legguards drop from the Ancient Stone Keeper in the Temple Hall in Uldaman.", "c": "m", "p": [], "s": "The Titanic Stone Legguards drop from the Ancient Stone Keeper in the Temple Hall in Uldaman."}
 {"id": "world-of-warcraft|217719", "u": "https://wowpedia.fandom.com/wiki/Titanic_Guardian", "t": "Titanic Guardian", "b": 1, "n": "Titanic Guardian", "p": [{"id": "energy_beam", "m": 1, "q": "Channeling fiery rays of destruction.", "c": "l"}], "x": ["blazing eruption", "decrepit ruin", "summon meteor"], "f": [], "z": "", "st": "game", "s": "The Titanic Guardian can be found on the ground level of the Chamber of the Sun in Uldum.", "fq": ""}
 {"id": "world-of-warcraft|217722", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Artifact", "t": "Titan Artifact"}
 {"id": "world-of-warcraft|217723", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titanic_Research_Archive", "t": "Titanic Research Archive"}
@@ -84,10 +84,10 @@
 {"id": "world-of-warcraft|217804", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titanic_Shouldersparks", "t": "Titanic Shouldersparks"}
 {"id": "world-of-warcraft|217806", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Watcher_Replica", "t": "Titan Watcher Replica"}
 {"id": "world-of-warcraft|217808", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titanic_Scholar%27s_Finery", "t": "Titanic Scholar's Finery"}
-{"id": "world-of-warcraft|217809", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Watcher%27s_Broadsword", "t": "Titan Watcher's Broadsword"}
+{"id": "world-of-warcraft|217809", "u": "https://wowpedia.fandom.com/wiki/Titan_Watcher%27s_Broadsword", "t": "Titan Watcher's Broadsword", "b": 2, "k": "weapon", "n": "Titan Watcher's Broadsword", "m": 1, "q": "Titan Watcher's Broadsword is sold by Unatos and Sorotis in Valdrakken for 600 20 Tattered Wildercloth1 Eternity Amber.", "c": "m", "p": [], "s": "Titan Watcher's Broadsword is sold by Unatos and Sorotis in Valdrakken for 600 20 Tattered Wildercloth1 Eternity Amber."}
 {"id": "world-of-warcraft|217810", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Keeper%27s_Gladius", "t": "Titan Keeper's Gladius"}
 {"id": "world-of-warcraft|217811", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Watcher%27s_Scepter", "t": "Titan Watcher's Scepter"}
-{"id": "world-of-warcraft|217812", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Gatekeeper%27s_Shield", "t": "Titan Gatekeeper's Shield"}
+{"id": "world-of-warcraft|217812", "u": "https://wowpedia.fandom.com/wiki/Titan_Gatekeeper%27s_Shield", "t": "Titan Gatekeeper's Shield", "b": 2, "k": "armor", "n": "Titan Gatekeeper's Shield", "m": 1, "q": "Titan Gatekeeper's Shield is sold by Unatos and Sorotis in Valdrakken for 600 10 Serevite Ore1 Glowing Titan Orb.", "c": "m", "p": [], "s": "Titan Gatekeeper's Shield is sold by Unatos and Sorotis in Valdrakken for 600 10 Serevite Ore1 Glowing Titan Orb."}
 {"id": "world-of-warcraft|217814", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titled_Story", "t": "Titled Story"}
 {"id": "world-of-warcraft|217815", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Key_Mold", "t": "Titan Key Mold"}
 {"id": "world-of-warcraft|217816", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Titan_Key_Materials_List", "t": "Titan Key Materials List"}
@@ -141,7 +141,7 @@
 {"id": "world-of-warcraft|217930", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tomb_of_the_Sun_King", "t": "Tomb of the Sun King"}
 {"id": "world-of-warcraft|217932", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tol_Barad_Commendation", "t": "Tol Barad Commendation"}
 {"id": "world-of-warcraft|217933", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tol_Barad_Coconut_Rum", "t": "Tol Barad Coconut Rum"}
-{"id": "world-of-warcraft|217934", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Togrik%27s_Legguards", "t": "Togrik's Legguards"}
+{"id": "world-of-warcraft|217934", "u": "https://wowpedia.fandom.com/wiki/Togrik%27s_Legguards", "t": "Togrik's Legguards", "b": 2, "k": "armor", "n": "Togrik's Legguards", "m": 1, "q": "Togrik's Legguards are a quest reward from The Tortusk Takedown.", "c": "m", "p": [], "s": "Togrik's Legguards are a quest reward from The Tortusk Takedown."}
 {"id": "world-of-warcraft|217939", "u": "https://wowpedia.fandom.com/wiki/Tock_Sprysprocket", "t": "Tock Sprysprocket", "b": 1, "n": "Tock Sprysprocket", "p": [], "x": [], "f": [], "z": "none stated: gnome quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Tock Sprysprocket is a gnome quest giver found in New Tinkertown.", "fq": ""}
 {"id": "world-of-warcraft|217962", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tomb_of_the_Earthrager", "t": "Tomb of the Earthrager"}
 {"id": "world-of-warcraft|217967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tol%27viron_Arena", "t": "Tol'viron Arena"}
@@ -220,7 +220,7 @@
 {"id": "world-of-warcraft|218159", "b": 0, "u": "https://wowpedia.fandom.com/wiki/To_the_Nines", "t": "To the Nines"}
 {"id": "world-of-warcraft|218160", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Together_Forever", "t": "Together Forever"}
 {"id": "world-of-warcraft|218162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tomalin%27s_Seasoning_Crystal", "t": "Tomalin's Seasoning Crystal"}
-{"id": "world-of-warcraft|218165", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tombbreaker_Gavel", "t": "Tombbreaker Gavel"}
+{"id": "world-of-warcraft|218165", "u": "https://wowpedia.fandom.com/wiki/Tombbreaker_Gavel", "t": "Tombbreaker Gavel", "b": 2, "k": "weapon", "n": "Tombbreaker Gavel", "m": 1, "q": "Tombbreaker Gavel is a quest reward from The Curse of the Tombs.", "c": "m", "p": [], "s": "Tombbreaker Gavel is a quest reward from The Curse of the Tombs."}
 {"id": "world-of-warcraft|218166", "u": "https://wowpedia.fandom.com/wiki/Tollkeeper_Varaboss", "t": "Tollkeeper Varaboss", "b": 1, "n": "Tollkeeper Varaboss", "p": [], "x": ["exact toll", "heart strike"], "f": [], "z": "", "st": "game", "s": "Tollkeeper Varaboss is a venthyr located in a building in Pridefall Hamlet, accessed from the Decimated Crossroad, in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|218170", "u": "https://wowpedia.fandom.com/wiki/Toadious", "t": "Toadious", "b": 1, "n": "Toadious", "p": [{"id": "regeneration", "m": 1, "q": "The bufonid begins to Play Dead to fool its attackers, recovering 5% of its health every 1 sec for 5 sec.", "c": "m"}], "x": ["hop", "play dead", "tongue lash"], "f": [], "z": "", "st": "game", "s": "Toadious is a bufonid located in the Untamed Verdure in Zereth Mortis.", "fq": ""}
 {"id": "world-of-warcraft|218176", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tomalin%27s_Cleaver", "t": "Tomalin's Cleaver"}

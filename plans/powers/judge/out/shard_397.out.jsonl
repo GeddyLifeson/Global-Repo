@@ -6,7 +6,7 @@
 {"id": "world-of-warcraft|106872", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Fur_Fuse", "t": "Hozen-Fur Fuse"}
 {"id": "world-of-warcraft|106877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/How_To_Strain_Your_Dragon", "t": "How To Strain Your Dragon"}
 {"id": "world-of-warcraft|106878", "b": 0, "u": "https://wowpedia.fandom.com/wiki/How_Did_He_Get_Up_There%3F", "t": "How Did He Get Up There?"}
-{"id": "world-of-warcraft|106885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hot-Rolled_Iron_Bracers", "t": "Hot-Rolled Iron Bracers"}
+{"id": "world-of-warcraft|106885", "u": "https://wowpedia.fandom.com/wiki/Hot-Rolled_Iron_Bracers", "t": "Hot-Rolled Iron Bracers", "b": 2, "k": "armor", "n": "Hot-Rolled Iron Bracers", "m": 1, "q": "Hot-Rolled Iron Bracers drop from Iron Reaver in Hellfire Citadel.", "c": "m", "p": [], "s": "__NOTOC__ Hot-Rolled Iron Bracers drop from Iron Reaver in Hellfire Citadel."}
 {"id": "world-of-warcraft|106888", "u": "https://wowpedia.fandom.com/wiki/Hostus", "t": "Hostus", "b": 1, "n": "Hostus", "p": [], "x": [], "f": [], "z": "none stated: draenei NPC with dialogue only, no ability stated", "st": "game", "s": "Hostus is a draenei located at Light's Rest in Talador.", "fq": ""}
 {"id": "world-of-warcraft|106890", "u": "https://wowpedia.fandom.com/wiki/Houndmaster_Elaani", "t": "Houndmaster Elaani", "b": 1, "n": "Houndmaster Elaani", "p": [], "x": [], "f": [], "z": "none stated: draenei NPC, no ability stated", "st": "game", "s": "Houndmaster Elaani is a draenei located at the Rangari Refuge in Tanaan Jungle.", "fq": ""}
 {"id": "world-of-warcraft|106891", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Howling_Crag", "t": "Howling Crag"}
@@ -33,7 +33,7 @@
 {"id": "world-of-warcraft|106949", "u": "https://wowpedia.fandom.com/wiki/Hotshot", "t": "Hotshot", "b": 1, "n": "Hotshot", "p": [], "x": [], "f": [], "z": "none stated: named horse, no ability stated", "st": "game", "s": "Tiragarde Sound Hotshot is a horse located in Foxhollow Woods in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|106950", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hour_of_Reckoning_%28Alliance%29", "t": "Hour of Reckoning (Alliance)"}
 {"id": "world-of-warcraft|106952", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hour_of_Twilight_trailer", "t": "Hour of Twilight trailer"}
-{"id": "world-of-warcraft|106954", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hound-Jowl_Waistband", "t": "Hound-Jowl Waistband"}
+{"id": "world-of-warcraft|106954", "u": "https://wowpedia.fandom.com/wiki/Hound-Jowl_Waistband", "t": "Hound-Jowl Waistband", "b": 2, "k": "armor", "n": "Hound-Jowl Waistband", "m": 1, "q": "Hound-Jowl Waistband drops from the Soulbound Goliath in Waycrest Manor.", "c": "m", "p": [], "s": "Hound-Jowl Waistband drops from the Soulbound Goliath in Waycrest Manor."}
 {"id": "world-of-warcraft|106955", "b": 0, "u": "https://wowpedia.fandom.com/wiki/House_of_Pa%27ku", "t": "House of Pa'ku"}
 {"id": "world-of-warcraft|106958", "b": 0, "u": "https://wowpedia.fandom.com/wiki/House_of_the_Fallen_Tribes", "t": "House of the Fallen Tribes"}
 {"id": "world-of-warcraft|106963", "b": 0, "u": "https://wowpedia.fandom.com/wiki/How_to_Make_Money_and_Influence_Subordinates", "t": "How to Make Money and Influence Subordinates"}
@@ -81,21 +81,21 @@
 {"id": "world-of-warcraft|107040", "u": "https://wowpedia.fandom.com/wiki/Houndshand_Arlin", "t": "Houndshand Arlin", "b": 1, "n": "Houndshand Arlin", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Houndshand Arlin is a Maldraxxi skeleton located in Unfallen's Sanctum in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|107041", "u": "https://wowpedia.fandom.com/wiki/Houndskeep_Merrin", "t": "Houndskeep Merrin", "b": 1, "n": "Houndskeep Merrin", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Houndskeep Merrin is a skeleton stable master located in Unfallen's Sanctum in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|107043", "b": 0, "u": "https://wowpedia.fandom.com/wiki/House_Grinchin", "t": "House Grinchin"}
-{"id": "world-of-warcraft|107046", "b": 0, "u": "https://wowpedia.fandom.com/wiki/House_Wrynn_Gavel", "t": "House Wrynn Gavel"}
+{"id": "world-of-warcraft|107046", "u": "https://wowpedia.fandom.com/wiki/House_Wrynn_Gavel", "t": "House Wrynn Gavel", "b": 2, "k": "weapon", "n": "House Wrynn Gavel", "m": 1, "q": "House Wrynn Gavel is a quest reward from Rise of the Brotherhood.", "c": "m", "p": [], "s": "House Wrynn Gavel is a quest reward from Rise of the Brotherhood."}
 {"id": "world-of-warcraft|107049", "b": 0, "u": "https://wowpedia.fandom.com/wiki/How_Not_To_Lose", "t": "How Not To Lose"}
 {"id": "world-of-warcraft|107052", "b": 0, "u": "https://wowpedia.fandom.com/wiki/House_Iremoore_Assassin", "t": "House Iremoore Assassin"}
 {"id": "world-of-warcraft|107053", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Howling_Spectre", "t": "Howling Spectre"}
 {"id": "world-of-warcraft|107055", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hot_Hot_Hot_Streak", "t": "Hot Hot Hot Streak"}
-{"id": "world-of-warcraft|107056", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horror_Fiend-Scale_Breastplate", "t": "Horror Fiend-Scale Breastplate"}
-{"id": "world-of-warcraft|107059", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Crafted_Shoulders", "t": "Hozen-Crafted Shoulders"}
-{"id": "world-of-warcraft|107061", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Waistband", "t": "Hozen-Speed Waistband"}
-{"id": "world-of-warcraft|107062", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Shoulders", "t": "Hozen-Speed Shoulders"}
-{"id": "world-of-warcraft|107063", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Jerkin", "t": "Hozen-Speed Jerkin"}
-{"id": "world-of-warcraft|107065", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Gloves", "t": "Hozen-Speed Gloves"}
+{"id": "world-of-warcraft|107056", "u": "https://wowpedia.fandom.com/wiki/Horror_Fiend-Scale_Breastplate", "t": "Horror Fiend-Scale Breastplate", "b": 2, "k": "armor", "n": "Horror Fiend-Scale Breastplate", "m": 1, "q": "Horror Fiend-Scale Breastplate drops from Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Horror Fiend-Scale Breastplate drops from Antorus, the Burning Throne."}
+{"id": "world-of-warcraft|107059", "u": "https://wowpedia.fandom.com/wiki/Hozen-Crafted_Shoulders", "t": "Hozen-Crafted Shoulders", "b": 2, "k": "armor", "n": "Hozen-Crafted Shoulders", "m": 1, "q": "Hozen-Crafted Shoulders were looted from Cache of Treasures.", "c": "m", "p": [], "s": "Hozen-Crafted Shoulders were looted from Cache of Treasures."}
+{"id": "world-of-warcraft|107061", "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Waistband", "t": "Hozen-Speed Waistband", "b": 2, "k": "armor", "n": "Hozen-Speed Waistband", "m": 1, "q": "Hozen-Speed Waistband is looted from Greater Cache of Treasures.", "c": "m", "p": [], "s": "Hozen-Speed Waistband is looted from Greater Cache of Treasures."}
+{"id": "world-of-warcraft|107062", "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Shoulders", "t": "Hozen-Speed Shoulders", "b": 2, "k": "armor", "n": "Hozen-Speed Shoulders", "m": 1, "q": "Hozen-Speed Shoulders are looted from Greater Cache of Treasures.", "c": "m", "p": [], "s": "Hozen-Speed Shoulders are looted from Greater Cache of Treasures."}
+{"id": "world-of-warcraft|107063", "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Jerkin", "t": "Hozen-Speed Jerkin", "b": 2, "k": "armor", "n": "Hozen-Speed Jerkin", "m": 1, "q": "Hozen-Speed Jerkin is looted from Greater Cache of Treasures.", "c": "m", "p": [], "s": "Hozen-Speed Jerkin is looted from Greater Cache of Treasures."}
+{"id": "world-of-warcraft|107065", "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Gloves", "t": "Hozen-Speed Gloves", "b": 2, "k": "armor", "n": "Hozen-Speed Gloves", "m": 1, "q": "Hozen-Speed Gloves are looted from Greater Cache of Treasures.", "c": "m", "p": [], "s": "Hozen-Speed Gloves are looted from Greater Cache of Treasures."}
 {"id": "world-of-warcraft|107066", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Britches", "t": "Hozen-Speed Britches"}
-{"id": "world-of-warcraft|107067", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Boots", "t": "Hozen-Speed Boots"}
-{"id": "world-of-warcraft|107068", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Bindings", "t": "Hozen-Speed Bindings"}
-{"id": "world-of-warcraft|107076", "b": 0, "u": "https://wowpedia.fandom.com/wiki/House_Renathal_Ceremonial_Dagger", "t": "House Renathal Ceremonial Dagger"}
+{"id": "world-of-warcraft|107067", "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Boots", "t": "Hozen-Speed Boots", "b": 2, "k": "armor", "n": "Hozen-Speed Boots", "m": 1, "q": "Hozen-Speed Boots are looted from Greater Cache of Treasures.", "c": "m", "p": [], "s": "Hozen-Speed Boots are looted from Greater Cache of Treasures."}
+{"id": "world-of-warcraft|107068", "u": "https://wowpedia.fandom.com/wiki/Hozen-Speed_Bindings", "t": "Hozen-Speed Bindings", "b": 2, "k": "armor", "n": "Hozen-Speed Bindings", "m": 1, "q": "Hozen-Speed Bindings are looted from Greater Cache of Treasures.", "c": "m", "p": [], "s": "Hozen-Speed Bindings are looted from Greater Cache of Treasures."}
+{"id": "world-of-warcraft|107076", "u": "https://wowpedia.fandom.com/wiki/House_Renathal_Ceremonial_Dagger", "t": "House Renathal Ceremonial Dagger", "b": 2, "k": "weapon", "n": "House Renathal Ceremonial Dagger", "m": 1, "q": "House Renathal Ceremonial Dagger is sold by Ta'rmoro in Revendreth for 1750.", "c": "m", "p": [], "s": "House Renathal Ceremonial Dagger is sold by Ta'rmoro in Revendreth for 1750."}
 {"id": "world-of-warcraft|107077", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hostile_Memory", "t": "Hostile Memory"}
 {"id": "world-of-warcraft|107078", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horse_Documentation", "t": "Horse Documentation"}
 {"id": "world-of-warcraft|107079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Howling_Shade", "t": "Howling Shade"}
@@ -126,14 +126,14 @@
 {"id": "world-of-warcraft|107125", "u": "https://wowpedia.fandom.com/wiki/Hukku", "t": "Hukku", "b": 1, "n": "Hukku", "p": [], "x": ["undead", "warlock", "shadow magic", "curse of blood", "hukku's guardians", "shadow bolt", "shadow bolt volley"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hukku was an undead troll warlock once found in the Temple of Atal'Hakkar.", "fq": ""}
 {"id": "world-of-warcraft|107126", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humbert%27s_Sword_%28quest%29", "t": "Humbert's Sword (quest)"}
 {"id": "world-of-warcraft|107128", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huge_Toad", "t": "Huge Toad"}
-{"id": "world-of-warcraft|107130", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungering_Bone_Cudgel", "t": "Hungering Bone Cudgel"}
+{"id": "world-of-warcraft|107130", "u": "https://wowpedia.fandom.com/wiki/Hungering_Bone_Cudgel", "t": "Hungering Bone Cudgel", "b": 2, "k": "weapon", "n": "Hungering Bone Cudgel", "m": 1, "q": "Hungering Bone Cudgel is a reward from the quest WANTED: Durn the Hungerer.", "c": "m", "p": [], "s": "Hungering Bone Cudgel is a reward from the quest WANTED: Durn the Hungerer."}
 {"id": "world-of-warcraft|107131", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungering_Spineripper", "t": "Hungering Spineripper"}
 {"id": "world-of-warcraft|107132", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Helboar", "t": "Hulking Helboar"}
 {"id": "world-of-warcraft|107133", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huge_Spotted_Feltail", "t": "Huge Spotted Feltail"}
-{"id": "world-of-warcraft|107134", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungarhide_Gauntlets", "t": "Hungarhide Gauntlets"}
+{"id": "world-of-warcraft|107134", "u": "https://wowpedia.fandom.com/wiki/Hungarhide_Gauntlets", "t": "Hungarhide Gauntlets", "b": 2, "k": "armor", "n": "Hungarhide Gauntlets", "m": 1, "q": "Hungarhide Gauntlets drop from Hungarfen in the Underbog.", "c": "m", "p": [], "s": "__NOTOC__ Hungarhide Gauntlets drop from Hungarfen in the Underbog."}
 {"id": "world-of-warcraft|107135", "u": "https://wowpedia.fandom.com/wiki/Huffer", "t": "Huffer", "b": 1, "n": "Huffer", "p": [], "x": ["charge", "quake"], "f": [], "z": "", "st": "game", "s": "Huffer is a boar companion of Rexxar.", "fq": ""}
 {"id": "world-of-warcraft|107136", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huge_Stone_Club", "t": "Huge Stone Club"}
-{"id": "world-of-warcraft|107137", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humbert%27s_Pants", "t": "Humbert's Pants"}
+{"id": "world-of-warcraft|107137", "u": "https://wowpedia.fandom.com/wiki/Humbert%27s_Pants", "t": "Humbert's Pants", "b": 2, "k": "armor", "n": "Humbert's Pants", "m": 1, "q": "Humbert's Pants drop from dwarves in Dun Garok in the Hillsbrad Foothills.", "c": "m", "p": [], "s": "Humbert's Pants drop from dwarves in Dun Garok in the Hillsbrad Foothills."}
 {"id": "world-of-warcraft|107149", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Human_Head_of_Ras_Frostwhisper", "t": "Human Head of Ras Frostwhisper"}
 {"id": "world-of-warcraft|107150", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huffer%27s_Whistle", "t": "Huffer's Whistle"}
 {"id": "world-of-warcraft|107152", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Human_Bone_Chip", "t": "Human Bone Chip"}
@@ -161,7 +161,7 @@
 {"id": "world-of-warcraft|107192", "u": "https://wowpedia.fandom.com/wiki/Hunaka_Greenhoof", "t": "Hunaka Greenhoof", "b": 1, "n": "Hunaka Greenhoof", "p": [], "x": ["druid magic", "shapeshifting"], "f": [], "z": "", "st": "game", "s": "Hunaka Greenhoof is a tauren druid who wanders around Dalaran and acts like a player (using Hearthstone, training professions, checking the bank, etc.).", "fq": ""}
 {"id": "world-of-warcraft|107194", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hukku%27s_Succubus", "t": "Hukku's Succubus"}
 {"id": "world-of-warcraft|107195", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hukku%27s_Voidwalker", "t": "Hukku's Voidwalker"}
-{"id": "world-of-warcraft|107196", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Abomination_Hide_Cloak", "t": "Hulking Abomination Hide Cloak"}
+{"id": "world-of-warcraft|107196", "u": "https://wowpedia.fandom.com/wiki/Hulking_Abomination_Hide_Cloak", "t": "Hulking Abomination Hide Cloak", "b": 2, "k": "armor", "n": "Hulking Abomination Hide Cloak", "m": 1, "q": "Hulking Abomination Hide Cloak is a quest reward from Poke and Prod (Alliance) Poke and Prod (Horde)", "c": "m", "p": [], "s": "Hulking Abomination Hide Cloak is a quest reward from Poke and Prod (Alliance) Poke and Prod (Horde) == External links == 43889"}
 {"id": "world-of-warcraft|107197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Abomination", "t": "Hulking Abomination"}
 {"id": "world-of-warcraft|107198", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungering_Ghoul", "t": "Hungering Ghoul"}
 {"id": "world-of-warcraft|107199", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humbert%27s_Chestpiece", "t": "Humbert's Chestpiece"}
@@ -229,7 +229,7 @@
 {"id": "world-of-warcraft|107330", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huge_Fever_of_Stormrays", "t": "Huge Fever of Stormrays"}
 {"id": "world-of-warcraft|107331", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungering_Claw", "t": "Hungering Claw"}
 {"id": "world-of-warcraft|107334", "u": "https://wowpedia.fandom.com/wiki/Hudson_%28hozen%29", "t": "Hudson (hozen)", "b": 1, "n": "Hudson", "p": [], "x": [], "f": [], "z": "none stated: hozen at Brawl'gar Arena, no ability stated", "st": "game", "s": "Brawler's Guild Hudson is a hozen located in Brawl'gar Arena and Bizmo's Brawlpub.", "fq": ""}
-{"id": "world-of-warcraft|107335", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huge_Blacksmith%27s_Hammer", "t": "Huge Blacksmith's Hammer"}
+{"id": "world-of-warcraft|107335", "u": "https://wowpedia.fandom.com/wiki/Huge_Blacksmith%27s_Hammer", "t": "Huge Blacksmith's Hammer", "b": 2, "k": "weapon", "n": "Huge Blacksmith's Hammer", "m": 1, "q": "The Huge Blacksmith's Hammer is a reward from Tracking the Tideskorn: The Gates of Valor.", "c": "m", "p": [], "s": "The Huge Blacksmith's Hammer is a reward from Tracking the Tideskorn: The Gates of Valor."}
 {"id": "world-of-warcraft|107336", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hroardane", "t": "Hroardane"}
 {"id": "world-of-warcraft|107337", "u": "https://wowpedia.fandom.com/wiki/Hucklemuck", "t": "Hucklemuck", "b": 1, "n": "Hucklemuck", "p": [], "x": [], "f": [], "z": "none stated: kobold servant of King Togwaggle, no ability stated", "st": "game", "s": "Hucklemuck is a kobold who works for King Togwaggle.", "fq": ""}
 {"id": "world-of-warcraft|107338", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Human_Priest", "t": "Human Priest"}

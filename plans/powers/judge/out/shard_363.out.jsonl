@@ -38,7 +38,7 @@
 {"id": "world-of-warcraft|89261", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Glimmerfly", "t": "Giant Glimmerfly"}
 {"id": "world-of-warcraft|89262", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghostlands_storyline", "t": "Ghostlands storyline"}
 {"id": "world-of-warcraft|89263", "u": "https://wowpedia.fandom.com/wiki/Gherus_the_Chained", "t": "Gherus the Chained", "b": 1, "n": "Gherus the Chained", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Torghast, Tower of the Damned Gherus the Chained is a ghost located in Torghast, Tower of the Damned.", "fq": ""}
-{"id": "world-of-warcraft|89265", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghoul-Tooth_Resistant_Grips", "t": "Ghoul-Tooth Resistant Grips"}
+{"id": "world-of-warcraft|89265", "u": "https://wowpedia.fandom.com/wiki/Ghoul-Tooth_Resistant_Grips", "t": "Ghoul-Tooth Resistant Grips", "b": 2, "k": "armor", "n": "Ghoul-Tooth Resistant Grips", "m": 1, "q": "Ghoul-Tooth Resistant Grips are a quest reward from My Terrible Morning.", "c": "m", "p": [], "s": "Ghoul-Tooth Resistant Grips are a quest reward from My Terrible Morning."}
 {"id": "world-of-warcraft|89267", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghostly_Pocket_Stone", "t": "Ghostly Pocket Stone"}
 {"id": "world-of-warcraft|89268", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghost_Tracks%3A_A_Treatise_on_the_Unseen_Trails", "t": "Ghost Tracks: A Treatise on the Unseen Trails"}
 {"id": "world-of-warcraft|89269", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Pearl", "t": "Giant Pearl"}
@@ -51,18 +51,18 @@
 {"id": "world-of-warcraft|89281", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Mawrat", "t": "Giant Mawrat"}
 {"id": "world-of-warcraft|89282", "u": "https://wowpedia.fandom.com/wiki/Ghelak_the_Incarcerator", "t": "Ghelak the Incarcerator", "b": 1, "n": "Ghelak the Incarcerator", "p": [], "x": ["crippling blow", "shackles"], "f": [], "z": "", "st": "game", "s": "Maw __NOTOC__ Ghelak the Incarcerator is a Maw guard located in the Planes of Torment in the Maw.", "fq": ""}
 {"id": "world-of-warcraft|89283", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghastly_Willbreaker", "t": "Ghastly Willbreaker"}
-{"id": "world-of-warcraft|89284", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghoulskin_Vestments", "t": "Ghoulskin Vestments"}
-{"id": "world-of-warcraft|89288", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghastly_Crown", "t": "Ghastly Crown"}
+{"id": "world-of-warcraft|89284", "u": "https://wowpedia.fandom.com/wiki/Ghoulskin_Vestments", "t": "Ghoulskin Vestments", "b": 2, "k": "armor", "n": "Ghoulskin Vestments", "m": 1, "q": "Ghoulskin Vestments are a quest reward from the heroic version of An End to the Suffering (Scholomance).", "c": "m", "p": [], "s": "Ghoulskin Vestments are a quest reward from the heroic version of An End to the Suffering (Scholomance)."}
+{"id": "world-of-warcraft|89288", "u": "https://wowpedia.fandom.com/wiki/Ghastly_Crown", "t": "Ghastly Crown", "b": 2, "k": "armor", "n": "Ghastly Crown", "m": 1, "q": "Ghastly Crowns drop from Ghastly Willbreakers in the Tremaculum for Weapons of the Tremaculum during the Venthyr Assault on the Maw.", "c": "m", "p": [], "s": "Ghastly Crowns drop from Ghastly Willbreakers in the Tremaculum for Weapons of the Tremaculum during the Venthyr Assault on the Maw."}
 {"id": "world-of-warcraft|89290", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghastly_Dockhand", "t": "Ghastly Dockhand"}
 {"id": "world-of-warcraft|89291", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Siftworm", "t": "Giant Siftworm"}
 {"id": "world-of-warcraft|89293", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Marrowgrub", "t": "Giant Marrowgrub"}
-{"id": "world-of-warcraft|89294", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghoul-Slayer_Greaves", "t": "Ghoul-Slayer Greaves"}
-{"id": "world-of-warcraft|89296", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghrino_Belt", "t": "Ghrino Belt", "z": ""}
-{"id": "world-of-warcraft|89298", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghrino_Vest", "t": "Ghrino Vest", "z": ""}
-{"id": "world-of-warcraft|89299", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghrino_Gloves", "t": "Ghrino Gloves", "z": ""}
+{"id": "world-of-warcraft|89294", "u": "https://wowpedia.fandom.com/wiki/Ghoul-Slayer_Greaves", "t": "Ghoul-Slayer Greaves", "b": 2, "k": "armor", "n": "Ghoul-Slayer Greaves", "m": 1, "q": "Ghoul-Slayer Greaves are a quest reward from The Cries of the Dead.", "c": "m", "p": [], "s": "Ghoul-Slayer Greaves are a quest reward from The Cries of the Dead."}
+{"id": "world-of-warcraft|89296", "u": "https://wowpedia.fandom.com/wiki/Ghrino_Belt", "t": "Ghrino Belt", "b": 2, "k": "armor", "n": "Ghrino Belt", "m": 1, "q": "Ghrino Belt is a Wrath of the Lich King world drop and is looted from [Titanium Lockbox].", "c": "m", "p": [], "s": "Ghrino Belt is a Wrath of the Lich King world drop and is looted from [Titanium Lockbox]."}
+{"id": "world-of-warcraft|89298", "u": "https://wowpedia.fandom.com/wiki/Ghrino_Vest", "t": "Ghrino Vest", "b": 2, "k": "armor", "n": "Ghrino Vest", "m": 1, "q": "Ghrino Vest is a Wrath of the Lich King world drop and is looted from [Titanium Lockbox].", "c": "m", "p": [], "s": "Ghrino Vest is a Wrath of the Lich King world drop and is looted from [Titanium Lockbox]."}
+{"id": "world-of-warcraft|89299", "u": "https://wowpedia.fandom.com/wiki/Ghrino_Gloves", "t": "Ghrino Gloves", "b": 2, "k": "armor", "n": "Ghrino Gloves", "m": 1, "q": "Ghrino Gloves are a Wrath of the Lich King world drop and are looted from Dark Runed Chest.", "c": "m", "p": [], "s": "Ghrino Gloves are a Wrath of the Lich King world drop and are looted from Dark Runed Chest."}
 {"id": "world-of-warcraft|89300", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghrino_Cover", "t": "Ghrino Cover", "z": ""}
 {"id": "world-of-warcraft|89301", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghrino_Britches", "t": "Ghrino Britches", "z": ""}
-{"id": "world-of-warcraft|89302", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghrino_Pauldrons", "t": "Ghrino Pauldrons", "z": ""}
+{"id": "world-of-warcraft|89302", "u": "https://wowpedia.fandom.com/wiki/Ghrino_Pauldrons", "t": "Ghrino Pauldrons", "b": 2, "k": "armor", "n": "Ghrino Pauldrons", "m": 1, "q": "Ghrino Pauldrons are a Wrath of the Lich King world drop and are looted from [Titanium Lockbox].", "c": "m", "p": [], "s": "Ghrino Pauldrons are a Wrath of the Lich King world drop and are looted from [Titanium Lockbox]."}
 {"id": "world-of-warcraft|89306", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghostly_Spectator", "t": "Ghostly Spectator"}
 {"id": "world-of-warcraft|89307", "u": "https://wowpedia.fandom.com/wiki/Giannakis", "t": "Giannakis", "b": 1, "n": "Giannakis", "p": [], "x": [], "f": [], "z": "none stated: Steward; quotes only, no ability stated", "st": "game", "s": "Giannakis is a steward located in the Temple of Humility in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|89310", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghost_Iron_Key", "t": "Ghost Iron Key"}
@@ -90,7 +90,7 @@
 {"id": "world-of-warcraft|89343", "u": "https://wowpedia.fandom.com/wiki/Gigget_Zipcoil", "t": "Gigget Zipcoil", "b": 1, "n": "Gigget Zipcoil", "p": [], "x": [], "f": [], "z": "none stated: Trade goods vendor; no ability stated", "st": "game", "s": "Gigget Zipcoil is a gnome trade goods vendor located in a small camp northeast of Quel'Danil Lodge in the Hinterlands.", "fq": ""}
 {"id": "world-of-warcraft|89344", "u": "https://wowpedia.fandom.com/wiki/Gibbert", "t": "Gibbert", "b": 1, "n": "Gibbert", "p": [], "x": [], "f": [], "z": "none stated: Goblin weapon vendor; no ability stated", "st": "game", "s": "Gibbert is a goblin weapon vendor located at Marshal's Stand in the Un'Goro Crater.", "fq": ""}
 {"id": "world-of-warcraft|89356", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Yeti", "t": "Giant Yeti"}
-{"id": "world-of-warcraft|89357", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilded_Crimson_Chestplate", "t": "Gilded Crimson Chestplate"}
+{"id": "world-of-warcraft|89357", "u": "https://wowpedia.fandom.com/wiki/Gilded_Crimson_Chestplate", "t": "Gilded Crimson Chestplate", "b": 2, "k": "armor", "n": "Gilded Crimson Chestplate", "m": 1, "q": "Gilded Crimson Chestplate is a quest reward from Grillok \"Darkeye\" (quest) and Zeth'Gor Must Burn! (Alliance).", "c": "m", "p": [], "s": "Gilded Crimson Chestplate is a quest reward from Grillok \"Darkeye\" (quest) and Zeth'Gor Must Burn!"}
 {"id": "world-of-warcraft|89358", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilneas_Brigade", "t": "Gilneas Brigade"}
 {"id": "world-of-warcraft|89363", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_the_Talonpriests", "t": "Gift of the Talonpriests"}
 {"id": "world-of-warcraft|89364", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_Adoration%3A_Thunder_Bluff", "t": "Gift of Adoration: Thunder Bluff"}
@@ -108,12 +108,12 @@
 {"id": "world-of-warcraft|89379", "u": "https://wowpedia.fandom.com/wiki/Gigantaur", "t": "Gigantaur", "b": 1, "n": "Gigantaur", "p": [], "x": ["gigantic blow", "hamstring"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gigantaur is a the magnataur lord found in the Snowfall Glade in the Dragonblight.", "fq": ""}
 {"id": "world-of-warcraft|89380", "u": "https://wowpedia.fandom.com/wiki/Gibbergill", "t": "Gibbergill", "b": 1, "n": "Gibbergill", "p": [], "x": [], "f": [], "z": "none stated: murloc figure character, no ability stated", "st": "game", "s": "Gibbergill is a murloc appearing in series 4 of DC Direct's World of Warcraft action figures.", "fq": ""}
 {"id": "world-of-warcraft|89382", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_Friendship%3A_Orgrimmar", "t": "Gift of Friendship: Orgrimmar"}
-{"id": "world-of-warcraft|89383", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giantmaim_Bracers", "t": "Giantmaim Bracers"}
+{"id": "world-of-warcraft|89383", "u": "https://wowpedia.fandom.com/wiki/Giantmaim_Bracers", "t": "Giantmaim Bracers", "b": 2, "k": "armor", "n": "Giantmaim Bracers", "m": 1, "q": "Giantmaim Bracers are crafted with Northrend Leatherworking (75); Taught by Pattern: Giantmaim Bracers.", "c": "m", "p": [], "s": "Giantmaim Bracers are crafted with Northrend Leatherworking (75); Taught by Pattern: Giantmaim Bracers."}
 {"id": "world-of-warcraft|89384", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_Friendship%3A_Thunder_Bluff", "t": "Gift of Friendship: Thunder Bluff"}
 {"id": "world-of-warcraft|89385", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gigantic_Feast", "t": "Gigantic Feast"}
 {"id": "world-of-warcraft|89386", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilded_Gate", "t": "Gilded Gate"}
 {"id": "world-of-warcraft|89387", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_the_Earthmother", "t": "Gift of the Earthmother"}
-{"id": "world-of-warcraft|89388", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giantmaim_Legguards", "t": "Giantmaim Legguards"}
+{"id": "world-of-warcraft|89388", "u": "https://wowpedia.fandom.com/wiki/Giantmaim_Legguards", "t": "Giantmaim Legguards", "b": 2, "k": "armor", "n": "Giantmaim Legguards", "m": 1, "q": "Giantmaim Legguards are crafted with Northrend Leatherworking (75); Taught by Pattern: Giantmaim Legguards.", "c": "m", "p": [], "s": "Giantmaim Legguards are crafted with Northrend Leatherworking (75); Taught by Pattern: Giantmaim Legguards."}
 {"id": "world-of-warcraft|89390", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_Friendship%3A_Darnassus", "t": "Gift of Friendship: Darnassus"}
 {"id": "world-of-warcraft|89391", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_Friendship%3A_Stormwind", "t": "Gift of Friendship: Stormwind"}
 {"id": "world-of-warcraft|89396", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giddy_Up%21", "t": "Giddy Up!"}
@@ -121,8 +121,8 @@
 {"id": "world-of-warcraft|89401", "u": "https://wowpedia.fandom.com/wiki/Karlee_Chaddis", "t": "Karlee Chaddis", "b": 1, "n": "Karlee Chaddis", "p": [], "x": [], "f": [], "z": "none stated: Stormwind mother shopping, no ability stated", "st": "game", "s": "Karlee Chaddis and her children Gil and Paige Chaddis take an extended tour of Stormwind.", "fq": ""}
 {"id": "world-of-warcraft|89403", "u": "https://wowpedia.fandom.com/wiki/Gibzz_Sparklighter", "t": "Gibzz Sparklighter", "b": 1, "n": "Gibzz Sparklighter", "p": [], "x": [], "f": [], "z": "none stated: goblin tinker, no ability stated", "st": "game", "s": "Gibzz Sparklighter is a goblin tinker featured in DC Unlimited's World of Warcraft: Series 6 action figure set.", "fq": ""}
 {"id": "world-of-warcraft|89405", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Mastiff_Collar", "t": "Gilnean Mastiff Collar"}
-{"id": "world-of-warcraft|89406", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilded_Leggings", "t": "Gilded Leggings"}
-{"id": "world-of-warcraft|89407", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Soldier%27s_Waistband", "t": "Gilnean Soldier's Waistband"}
+{"id": "world-of-warcraft|89406", "u": "https://wowpedia.fandom.com/wiki/Gilded_Leggings", "t": "Gilded Leggings", "b": 2, "k": "armor", "n": "Gilded Leggings", "m": 1, "q": "Gilded Leggings are a quest reward from Unleash the Beast (quest).", "c": "m", "p": [], "s": "Gilded Leggings are a quest reward from Unleash the Beast (quest)."}
+{"id": "world-of-warcraft|89407", "u": "https://wowpedia.fandom.com/wiki/Gilnean_Soldier%27s_Waistband", "t": "Gilnean Soldier's Waistband", "b": 2, "k": "armor", "n": "Gilnean Soldier's Waistband", "m": 1, "q": "Gilnean Soldier's Waistband is a quest reward from Hold the Line (quest).", "c": "m", "p": [], "s": "Gilnean Soldier's Waistband is a quest reward from Hold the Line (quest)."}
 {"id": "world-of-warcraft|89411", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_the_Banshee_Queen", "t": "Gift of the Banshee Queen"}
 {"id": "world-of-warcraft|89413", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gidwin%27s_Medallion", "t": "Gidwin's Medallion"}
 {"id": "world-of-warcraft|89414", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gidwin%27s_Hearthstone", "t": "Gidwin's Hearthstone"}
@@ -151,7 +151,7 @@
 {"id": "world-of-warcraft|89441", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Apprentice%27s_Robe", "t": "Gilnean Apprentice's Robe"}
 {"id": "world-of-warcraft|89442", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Trapper%27s_Tunic", "t": "Gilnean Trapper's Tunic"}
 {"id": "world-of-warcraft|89443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Acolyte%27s_Robe", "t": "Gilnean Acolyte's Robe"}
-{"id": "world-of-warcraft|89444", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Slicer", "t": "Gilnean Slicer"}
+{"id": "world-of-warcraft|89444", "u": "https://wowpedia.fandom.com/wiki/Gilnean_Slicer", "t": "Gilnean Slicer", "b": 2, "k": "weapon", "n": "Gilnean Slicer", "m": 1, "q": "The Gilnean Slicer is a quest reward from Prisoners (Alliance).", "c": "m", "p": [], "s": "The Gilnean Slicer is a quest reward from Prisoners (Alliance)."}
 {"id": "world-of-warcraft|89449", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Turtle_Tongue", "t": "Giant Turtle Tongue"}
 {"id": "world-of-warcraft|89450", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Ring_of_Ruination", "t": "Gilnean Ring of Ruination"}
 {"id": "world-of-warcraft|89454", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilnean_Royal_Guard_%28Gilneas%29", "t": "Gilnean Royal Guard (Gilneas)"}
@@ -247,4 +247,4 @@
 {"id": "world-of-warcraft|89614", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_Research_Facility%3A_Iota", "t": "Gift Research Facility: Iota"}
 {"id": "world-of-warcraft|89615", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilded_Triumvirate_Chest", "t": "Gilded Triumvirate Chest"}
 {"id": "world-of-warcraft|89616", "u": "https://wowpedia.fandom.com/wiki/Gillvanas", "t": "Gillvanas", "b": 1, "n": "Gillvanas", "p": [], "x": ["archery", "haunting", "unholy magic", "shrieking", "shadow magic", "necromancy", "summoning"], "f": [], "z": "", "st": "game", "s": "Gillvanas is the Horde murloc companion given out to attendees for BlizzCon 2019.", "fq": ""}
-{"id": "world-of-warcraft|89619", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gilded-Wing_Shoulderguards", "t": "Gilded-Wing Shoulderguards"}
+{"id": "world-of-warcraft|89619", "u": "https://wowpedia.fandom.com/wiki/Gilded-Wing_Shoulderguards", "t": "Gilded-Wing Shoulderguards", "b": 2, "k": "armor", "n": "Gilded-Wing Shoulderguards", "m": 1, "q": "Gilded-Wing Shoulderguards drop from Doom's Howl in the Arathi Highlands.", "c": "m", "p": [], "s": "Gilded-Wing Shoulderguards drop from Doom's Howl in the Arathi Highlands."}

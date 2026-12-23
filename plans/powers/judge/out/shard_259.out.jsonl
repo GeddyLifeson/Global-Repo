@@ -33,7 +33,7 @@
 {"id": "world-of-warcraft|154515", "u": "https://wowpedia.fandom.com/wiki/Pelagosa", "t": "Pelagosa", "b": 1, "n": "Pelagosa", "p": [], "x": ["magic"], "f": [], "z": "", "st": "game", "s": "Pelagos Pelagosa was one of the blue dragons charged with moving the Focusing Iris to a secure location.", "fq": ""}
 {"id": "world-of-warcraft|154524", "u": "https://wowpedia.fandom.com/wiki/Penni_Whitepetal", "t": "Penni Whitepetal", "b": 1, "n": "Penni Whitepetal", "p": [], "x": [], "f": [], "z": "none stated: pandaren NPC, no ability stated", "st": "game", "s": "Penni Whitepetal is a pandaren that briefly appears in Mogujia in Kun-Lai Summit.", "fq": ""}
 {"id": "world-of-warcraft|154542", "u": "https://wowpedia.fandom.com/wiki/Peeps", "t": "Peeps", "b": 1, "n": "Peeps", "p": [], "x": [], "f": [], "z": "none stated: named cat, no ability stated", "st": "game", "s": "Peeps is a cat located at the Cathedral Square in Stormwind City.", "fq": ""}
-{"id": "world-of-warcraft|154551", "u": "https://wowpedia.fandom.com/wiki/Penny_Clobberbottom", "t": "Penny Clobberbottom", "b": 1, "n": "Penny Clobberbottom", "p": [], "x": ["rocket launcher", "arcane shot", "hunter abilities", "traps", "archery", "stun", "wounded state"], "f": [], "z": "", "st": "game", "s": ".]] Penny Clobberbottom is a goblin quest giver located at the Beastwatch in Gorgrond.", "fq": ""}
+{"id": "world-of-warcraft|154551", "u": "https://wowpedia.fandom.com/wiki/Penny_Clobberbottom", "t": "Penny Clobberbottom", "b": 1, "n": "Penny Clobberbottom", "p": [], "x": ["arcane shot", "hunter abilities", "traps", "archery", "stun", "wounded state"], "f": [], "z": "", "st": "game", "s": ".]] Penny Clobberbottom is a goblin quest giver located at the Beastwatch in Gorgrond.", "fq": ""}
 {"id": "world-of-warcraft|154566", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Penned_%27Monohorn%27", "t": "Penned 'Monohorn'"}
 {"id": "world-of-warcraft|154567", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Penned_Murloc", "t": "Penned Murloc"}
 {"id": "world-of-warcraft|154568", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Penned_Turtle", "t": "Penned Turtle"}
@@ -157,7 +157,7 @@
 {"id": "world-of-warcraft|156003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plans%3A_Adamantite_Rod", "t": "Plans: Adamantite Rod"}
 {"id": "world-of-warcraft|156017", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plains_of_Nasam", "t": "Plains of Nasam"}
 {"id": "world-of-warcraft|156032", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plagued_Vermin", "t": "Plagued Vermin"}
-{"id": "world-of-warcraft|156033", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Planetary_Helm", "t": "Planetary Helm"}
+{"id": "world-of-warcraft|156033", "u": "https://wowpedia.fandom.com/wiki/Planetary_Helm", "t": "Planetary Helm", "b": 2, "k": "armor", "n": "Planetary Helm", "m": 1, "q": "The Planetary Helm drops from Loken in Halls of Lightning on heroic mode.", "c": "m", "p": [], "s": "The Planetary Helm drops from Loken in Halls of Lightning on heroic mode."}
 {"id": "world-of-warcraft|156089", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plague_Leech", "t": "Plague Leech"}
 {"id": "world-of-warcraft|156092", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plagued_Blood", "t": "Plagued Blood"}
 {"id": "world-of-warcraft|156115", "u": "https://wowpedia.fandom.com/wiki/Plainsmender_Darragh", "t": "Plainsmender Darragh", "b": 1, "n": "Plainsmender Darragh", "p": [], "x": [], "f": [], "z": "none stated: tauren fighter, no ability stated", "st": "game", "s": "Plainsmender Darragh is a tauren fighting Iron Horde Grunts alongside many others at the Dark Portal in Blasted Lands and Tanaan Jungle.", "fq": ""}
@@ -189,7 +189,7 @@
 {"id": "world-of-warcraft|156979", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plot_Twist", "t": "Plot Twist"}
 {"id": "world-of-warcraft|157015", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plume_of_the_Great_Eagle", "t": "Plume of the Great Eagle"}
 {"id": "world-of-warcraft|157032", "u": "https://wowpedia.fandom.com/wiki/Plucky", "t": "Plucky", "b": 1, "n": "Plucky", "p": [], "x": [], "f": [], "z": "none stated: mechanical chicken companion, no ability stated", "st": "game", "s": "Plucky is the mechanical chicken companion of Addie Fizzlebog.", "fq": ""}
-{"id": "world-of-warcraft|157055", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plundered_Crimson_Captain%27s_Hat", "t": "Plundered Crimson Captain's Hat"}
+{"id": "world-of-warcraft|157055", "u": "https://wowpedia.fandom.com/wiki/Plundered_Crimson_Captain%27s_Hat", "t": "Plundered Crimson Captain's Hat", "b": 2, "k": "armor", "n": "Plundered Crimson Captain's Hat", "m": 1, "q": "Plundered Crimson Captain's Hat is a random reward from Island Expeditions that feature pirates for the week.", "c": "m", "p": [], "s": "Plundered Crimson Captain's Hat is a random reward from Island Expeditions that feature pirates for the week."}
 {"id": "world-of-warcraft|157065", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plundered_Dragonfist_Wand", "t": "Plundered Dragonfist Wand"}
 {"id": "world-of-warcraft|157072", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Plans%3A_Windforged_Rapier", "t": "Plans: Windforged Rapier"}
 {"id": "world-of-warcraft|157106", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Playful_Larion", "t": "Playful Larion"}

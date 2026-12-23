@@ -129,7 +129,7 @@
 {"id": "world-of-warcraft|221812", "b": 2, "k": "armor", "n": "Trousers of Desperate Measures", "m": 1, "q": "Trousers of Desperate Measures are a quest reward from Nowhere to Run.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Trousers_of_Desperate_Measures", "s": "Trousers of Desperate Measures are a quest reward from Nowhere to Run.", "t": "Trousers of Desperate Measures"}
 {"id": "world-of-warcraft|221813", "b": 2, "k": "armor", "n": "Tunnel Worm Chestguard", "m": 1, "q": "Tunnel Worm Chestguard is a quest reward from Trouble in the Mines.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Tunnel_Worm_Chestguard", "s": "Tunnel Worm Chestguard is a quest reward from Trouble in the Mines.", "t": "Tunnel Worm Chestguard"}
 {"id": "world-of-warcraft|221814", "b": 2, "k": "armor", "n": "Trueaim Grips", "m": 1, "q": "Trueaim Grips dropped from Kyrak in Upper Blackrock Spire during the Iron Horde Incursion.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Trueaim_Grips", "s": "Trueaim Grips dropped from Kyrak in Upper Blackrock Spire during the Iron Horde Incursion.", "t": "Trueaim Grips"}
-{"id": "world-of-warcraft|221815", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tundra_Ring", "t": "Tundra Ring"}
+{"id": "world-of-warcraft|221815", "u": "https://wowpedia.fandom.com/wiki/Tundra_Ring", "t": "Tundra Ring", "b": 2, "k": "armor", "n": "Tundra Ring", "m": 1, "q": "Tundra Ring is a world drop and is looted from Iron Lockbox and Bloated Trout.", "c": "m", "p": [], "s": "Tundra Ring is a world drop and is looted from Iron Lockbox and Bloated Trout."}
 {"id": "world-of-warcraft|221821", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Tundra's Edge"}
 {"id": "world-of-warcraft|221822", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tubbins%27s_Lucky_Teapot", "t": "Tubbins's Lucky Teapot"}
 {"id": "world-of-warcraft|221823", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tubbins%27s_Bucket", "t": "Tubbins's Bucket"}
@@ -177,9 +177,9 @@
 {"id": "world-of-warcraft|221905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tuxedo", "t": "Tuxedo"}
 {"id": "world-of-warcraft|221910", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Twig_of_the_World_Tree", "t": "Twig of the World Tree"}
 {"id": "world-of-warcraft|221912", "b": 2, "k": "armor", "n": "Turquoise Sash", "m": 1, "q": "Turquoise Sash was a quest reward from The Crystal of Zin-Malor.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Turquoise_Sash", "s": "Turquoise Sash was a quest reward from The Crystal of Zin-Malor.", "t": "Turquoise Sash"}
-{"id": "world-of-warcraft|221913", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tuxedo_Pants", "t": "Tuxedo Pants"}
-{"id": "world-of-warcraft|221914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tuxedo_Shirt", "t": "Tuxedo Shirt"}
-{"id": "world-of-warcraft|221915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tuxedo_Jacket", "t": "Tuxedo Jacket"}
+{"id": "world-of-warcraft|221913", "u": "https://wowpedia.fandom.com/wiki/Tuxedo_Pants", "t": "Tuxedo Pants", "b": 2, "k": "armor", "n": "Tuxedo Pants", "m": 1, "q": "Tuxedo Pants are created with Tailoring (245); taught by Pattern: Tuxedo Pants.", "c": "m", "p": [], "s": "Tuxedo Pants are created with Tailoring (245); taught by Pattern: Tuxedo Pants."}
+{"id": "world-of-warcraft|221914", "u": "https://wowpedia.fandom.com/wiki/Tuxedo_Shirt", "t": "Tuxedo Shirt", "b": 2, "k": "armor", "n": "Tuxedo Shirt", "m": 1, "q": "Tuxedo Shirt is crafted with Tailoring (240); taught by Pattern: Tuxedo Shirt.", "c": "m", "p": [], "s": "Tuxedo Shirt is crafted with Tailoring (240); taught by Pattern: Tuxedo Shirt."}
+{"id": "world-of-warcraft|221915", "u": "https://wowpedia.fandom.com/wiki/Tuxedo_Jacket", "t": "Tuxedo Jacket", "b": 2, "k": "armor", "n": "Tuxedo Jacket", "m": 1, "q": "Tuxedo Jacket is created with Tailoring (250); taught by Pattern: Tuxedo Jacket.", "c": "m", "p": [], "s": "Tuxedo Jacket is created with Tailoring (250); taught by Pattern: Tuxedo Jacket."}
 {"id": "world-of-warcraft|221918", "u": "https://wowpedia.fandom.com/wiki/Tusker", "t": "Tusker", "b": 1, "n": "Tusker", "p": [], "x": ["gore", "stomp", "trample"], "f": [], "z": "", "st": "game", "s": "Tuskarr Tusker (boar) __NOTOC__ Tusker is a large elekk located in Nagrand, west of Telaar, and northeast of Oshu'gun.", "fq": ""}
 {"id": "world-of-warcraft|221924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Twilight%27s_Hammer_Ambassador", "t": "Twilight's Hammer Ambassador"}
 {"id": "world-of-warcraft|221925", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Twilight%27s_Hammer_Torturer", "t": "Twilight's Hammer Torturer"}
@@ -247,4 +247,4 @@
 {"id": "world-of-warcraft|222061", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Turgall's Den"}
 {"id": "world-of-warcraft|222064", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Turbo_Survey_Bot", "t": "Turbo Survey Bot"}
 {"id": "world-of-warcraft|222068", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tuskarr_Fishing_Net", "t": "Tuskarr Fishing Net"}
-{"id": "world-of-warcraft|222073", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tuxedo-Like_Shirt", "t": "Tuxedo-Like Shirt"}
+{"id": "world-of-warcraft|222073", "u": "https://wowpedia.fandom.com/wiki/Tuxedo-Like_Shirt", "t": "Tuxedo-Like Shirt", "b": 2, "k": "armor", "n": "Tuxedo-Like Shirt", "m": 1, "q": "Tuxedo-Like Shirt is a quest reward from Dippy and Doopy.", "c": "m", "p": [], "s": "Tuxedo-Like Shirt is a quest reward from Dippy and Doopy."}

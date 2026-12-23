@@ -70,7 +70,7 @@
 {"id": "xenoblade|6559", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fair_Piranhax", "t": "Fair Piranhax"}
 {"id": "xenoblade|6560", "b": 0, "u": "https://xenoblade.fandom.com/wiki/First_Attack_Plus", "t": "First Attack Plus"}
 {"id": "xenoblade|6561", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fall_Defence", "t": "Fall Defence"}
-{"id": "xenoblade|6562", "u": "https://xenoblade.fandom.com/wiki/Field_Altrich", "t": "Field Altrich", "b": 1, "n": "Field Altrich", "p": [{"id": "flight", "m": 1, "q": "Winged Awakening Status - - - Awakening", "c": "l"}], "x": ["swipe attacks"], "f": [], "z": "", "st": "game", "s": "Field Altrich (Japanese: , Nakahara no Orutoritchi) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|6562", "u": "https://xenoblade.fandom.com/wiki/Field_Altrich", "t": "Field Altrich", "b": 1, "n": "Field Altrich", "p": [{"id": "flight", "m": 1, "q": "Winged Awakening Status - - - Awakening", "c": "l"}], "x": ["swipe attacks"], "f": [], "z": "", "st": "game", "s": "Field Altrich (Japanese: , Nakahara no Orutoritchi) is a Unique Monster in .", "fq": "", "rv": ["flight"]}
 {"id": "xenoblade|6563", "u": "https://xenoblade.fandom.com/wiki/Faithful_Lancelot", "t": "Faithful Lancelot", "b": 1, "n": "Faithful Lancelot", "p": [{"id": "energy_beam", "m": 1, "q": "Laser Ether 1.8 - 2.0 Frontal Line", "c": "m"}], "x": ["ether attacks", "melee attacks"], "f": [], "z": "", "st": "game", "s": "Faithful Lancelot (Japanese: , Shinkō no Ransurotto) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|6564", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Feris", "t": "Feris"}
 {"id": "xenoblade|6565", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Final_Flicker", "t": "Final Flicker"}

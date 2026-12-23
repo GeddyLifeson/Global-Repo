@@ -190,7 +190,7 @@
 {"id": "world-of-warcraft|166123", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Transmute_Water_to_Undeath", "t": "Recipe: Transmute Water to Undeath"}
 {"id": "world-of-warcraft|166124", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Transmute_Life_to_Earth", "t": "Recipe: Transmute Life to Earth"}
 {"id": "world-of-warcraft|166126", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Thistle_Tea", "t": "Recipe: Thistle Tea"}
-{"id": "world-of-warcraft|166129", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reconnaissance_Boots", "t": "Reconnaissance Boots"}
+{"id": "world-of-warcraft|166129", "u": "https://wowpedia.fandom.com/wiki/Reconnaissance_Boots", "t": "Reconnaissance Boots", "b": 2, "k": "armor", "n": "Reconnaissance Boots", "m": 1, "q": "Reconnaissance Boots are a quest reward from The Dead Fields (quest).", "c": "m", "p": [], "s": "Reconnaissance Boots are a quest reward from The Dead Fields (quest)."}
 {"id": "world-of-warcraft|166134", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Sporeling_Snack", "t": "Recipe: Sporeling Snack"}
 {"id": "world-of-warcraft|166135", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Soothing_Turtle_Bisque", "t": "Recipe: Soothing Turtle Bisque"}
 {"id": "world-of-warcraft|166136", "b": 2, "k": "armor", "n": "Recruit's Pants", "m": 1, "q": "Recruit's Pants are the starting legs for human, dwarf, gnome", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Recruit%27s_Pants", "s": "Recruit's Pants are the starting legs for human, dwarf, gnome, night elf, draenei, and blood elf warriors.", "t": "Recruit's Pants"}
@@ -224,7 +224,7 @@
 {"id": "world-of-warcraft|166197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Worg_Tartare", "t": "Recipe: Worg Tartare"}
 {"id": "world-of-warcraft|166201", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Spice_Bread_Stuffing", "t": "Recipe: Spice Bread Stuffing"}
 {"id": "world-of-warcraft|166202", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Slow-Roasted_Turkey", "t": "Recipe: Slow-Roasted Turkey"}
-{"id": "world-of-warcraft|166204", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recovered_Reliquary_Boots", "t": "Recovered Reliquary Boots"}
+{"id": "world-of-warcraft|166204", "u": "https://wowpedia.fandom.com/wiki/Recovered_Reliquary_Boots", "t": "Recovered Reliquary Boots", "b": 2, "k": "armor", "n": "Recovered Reliquary Boots", "m": 1, "q": "Recovered Reliquary Boots drop from Devourer of Souls in the heroic version of Forge of Souls.", "c": "m", "p": [], "s": "__NOTOC__ Recovered Reliquary Boots drop from Devourer of Souls in the heroic version of Forge of Souls."}
 {"id": "world-of-warcraft|166205", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recovered_Artifacts", "t": "Recovered Artifacts"}
 {"id": "world-of-warcraft|166209", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reckless_Ember_Topaz", "t": "Reckless Ember Topaz"}
 {"id": "world-of-warcraft|166210", "b": 2, "k": "weapon", "n": "Recruit's Shortsword", "m": 1, "q": "Recruit's Shortsword is sold by several weapon vendors", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Recruit%27s_Shortsword", "s": "Recruit's Shortsword is sold by several weapon vendors.", "t": "Recruit's Shortsword"}

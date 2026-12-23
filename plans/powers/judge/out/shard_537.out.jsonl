@@ -1,5 +1,5 @@
 {"id": "world-of-warcraft|180862", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seaborne_Spore", "t": "Seaborne Spore"}
-{"id": "world-of-warcraft|180874", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Fan_Pendant", "t": "Sea Fan Pendant"}
+{"id": "world-of-warcraft|180874", "u": "https://wowpedia.fandom.com/wiki/Sea_Fan_Pendant", "t": "Sea Fan Pendant", "b": 2, "k": "armor", "n": "Sea Fan Pendant", "m": 1, "q": "__NOTOC__ Sea Fan Pendant drops from Helya in Trial of Valor.", "c": "m", "p": [], "s": "__NOTOC__ Sea Fan Pendant drops from Helya in Trial of Valor."}
 {"id": "world-of-warcraft|180875", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sculpted_Eaglebone_Ring", "t": "Sculpted Eaglebone Ring"}
 {"id": "world-of-warcraft|180877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seacursed_Soulkeeper", "t": "Seacursed Soulkeeper"}
 {"id": "world-of-warcraft|180879", "u": "https://wowpedia.fandom.com/wiki/Sea_King_Tidross", "t": "Sea King Tidross", "b": 1, "n": "Sea King Tidross", "p": [], "x": ["summoning", "kick knockback", "ground slam"], "f": [], "z": "", "st": "game", "s": "Sea King Tidross is a sea giant found on the Isle of the Watchers in Azsuna.", "fq": ""}
@@ -20,7 +20,7 @@
 {"id": "world-of-warcraft|180917", "u": "https://wowpedia.fandom.com/wiki/Scrollsage_Nola", "t": "Scrollsage Nola", "b": 1, "n": "Scrollsage Nola", "p": [], "x": [], "f": [], "z": "none stated: tortollan quest giver, no ability stated", "st": "game", "s": "Scrollsage Nola is a tortollan located in the Eventide Delta in Stormsong Valley and in Little Tortolla in Dazar'alor, as well as in various other areas of Kul Tiras and Zandalar.", "fq": ""}
 {"id": "world-of-warcraft|180918", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seabreeze_Gull", "t": "Seabreeze Gull"}
 {"id": "world-of-warcraft|180919", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scruffy_Worg_Pup", "t": "Scruffy Worg Pup"}
-{"id": "world-of-warcraft|180920", "b": 2, "k": "weapon", "n": "Scythe of the Unmaker", "m": 2, "q": "It is the personal weapon of the titan.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Scythe_of_the_Unmaker", "s": "The Scythe of the Unmaker can be obtained by defeating Argus the Unmaker in Antorus, the Burning Throne.", "t": "Scythe of the Unmaker"}
+{"id": "world-of-warcraft|180920", "b": 2, "k": "weapon", "n": "Scythe of the Unmaker", "m": 1, "q": "It is the personal weapon of the titan.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Scythe_of_the_Unmaker", "s": "The Scythe of the Unmaker can be obtained by defeating Argus the Unmaker in Antorus, the Burning Throne.", "t": "Scythe of the Unmaker"}
 {"id": "world-of-warcraft|180922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Storm_Control", "t": "Scroll of Storm Control"}
 {"id": "world-of-warcraft|180923", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Purify", "t": "Scroll of Purify"}
 {"id": "world-of-warcraft|180924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Safe_Passage", "t": "Scroll of Safe Passage"}
@@ -42,15 +42,15 @@
 {"id": "world-of-warcraft|180960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Town_Portal%3A_Kal%27delar", "t": "Scroll of Town Portal: Kal'delar"}
 {"id": "world-of-warcraft|180961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Town_Portal%3A_Faronaar", "t": "Scroll of Town Portal: Faronaar"}
 {"id": "world-of-warcraft|180962", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Town_Portal%3A_Lian%27tril", "t": "Scroll of Town Portal: Lian'tril"}
-{"id": "world-of-warcraft|180963", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Footguards", "t": "Sea Raider's Footguards"}
-{"id": "world-of-warcraft|180964", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Legplates", "t": "Sea Raider's Legplates"}
+{"id": "world-of-warcraft|180963", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Footguards", "t": "Sea Raider's Footguards", "b": 2, "k": "armor", "n": "Sea Raider's Footguards", "m": 1, "q": "Sea Raider's Footguards are a quest reward from Roughneck Riders.", "c": "m", "p": [], "s": "Sea Raider's Footguards are a quest reward from Roughneck Riders."}
+{"id": "world-of-warcraft|180964", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Legplates", "t": "Sea Raider's Legplates", "b": 2, "k": "armor", "n": "Sea Raider's Legplates", "m": 1, "q": "Sea Raider's Legplates are a quest reward from WANTED: Ol' Frostclaw.", "c": "m", "p": [], "s": "Sea Raider's Legplates are a quest reward from WANTED: Ol' Frostclaw."}
 {"id": "world-of-warcraft|180965", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Armplates", "t": "Sea Raider's Armplates"}
-{"id": "world-of-warcraft|180966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Belt", "t": "Sea Raider's Belt"}
-{"id": "world-of-warcraft|180967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Vambraces", "t": "Sea Raider's Vambraces"}
+{"id": "world-of-warcraft|180966", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Belt", "t": "Sea Raider's Belt", "b": 2, "k": "armor", "n": "Sea Raider's Belt", "m": 1, "q": "Sea Raider's Belt is a quest reward from Noble Responsibilities.", "c": "m", "p": [], "s": "Sea Raider's Belt is a quest reward from Noble Responsibilities."}
+{"id": "world-of-warcraft|180967", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Vambraces", "t": "Sea Raider's Vambraces", "b": 2, "k": "armor", "n": "Sea Raider's Vambraces", "m": 1, "q": "Sea Raider's Vambraces are a quest reward from Hands Off My Booty!.", "c": "m", "p": [], "s": "Sea Raider's Vambraces are a quest reward from Hands Off My Booty!."}
 {"id": "world-of-warcraft|180969", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Purification", "t": "Scroll of Purification"}
 {"id": "world-of-warcraft|180972", "u": "https://wowpedia.fandom.com/wiki/Seabreaker_Skoloth", "t": "Seabreaker Skoloth", "b": 1, "n": "Seabreaker Skoloth", "p": [], "x": ["roar attack", "movement slow", "frost magic", "knockback"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Seabreaker Skoloth is a sea giant located at the Jeweled Coast in Stormsong Valley.", "fq": ""}
-{"id": "world-of-warcraft|180973", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Sabatons", "t": "Sea Raider's Sabatons"}
-{"id": "world-of-warcraft|180974", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrollbound_Arachnid_Gloves", "t": "Scrollbound Arachnid Gloves"}
+{"id": "world-of-warcraft|180973", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Sabatons", "t": "Sea Raider's Sabatons", "b": 2, "k": "armor", "n": "Sea Raider's Sabatons", "m": 1, "q": "Sea Raider's Sabatons are a quest reward from Blood in the Tides.", "c": "m", "p": [], "s": "Sea Raider's Sabatons are a quest reward from Blood in the Tides."}
+{"id": "world-of-warcraft|180974", "u": "https://wowpedia.fandom.com/wiki/Scrollbound_Arachnid_Gloves", "t": "Scrollbound Arachnid Gloves", "b": 2, "k": "armor", "n": "Scrollbound Arachnid Gloves", "m": 1, "q": "The Scrollbound Arachnid Gloves drop from Lucille in Nazmir.", "c": "m", "p": [], "s": "The Scrollbound Arachnid Gloves drop from Lucille in Nazmir."}
 {"id": "world-of-warcraft|180975", "u": "https://wowpedia.fandom.com/wiki/Seabastian", "t": "Seabastian", "b": 1, "n": "Seabastian", "p": [], "x": [], "f": [], "z": "none stated: caged pet crab, no ability stated", "st": "game", "s": "Seabastian is a crab found in a cage at Castaway Point in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|180976", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrolls_of_the_Stonefather", "t": "Scrolls of the Stonefather"}
 {"id": "world-of-warcraft|180977", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scully%27s_Catch_Of_The_Day", "t": "Scully's Catch Of The Day"}
@@ -58,7 +58,7 @@
 {"id": "world-of-warcraft|180980", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Spireshell", "t": "Sea Spireshell"}
 {"id": "world-of-warcraft|180981", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_slug", "t": "Sea slug"}
 {"id": "world-of-warcraft|180982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrounger_Patriarch", "t": "Scrounger Patriarch"}
-{"id": "world-of-warcraft|180983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafarer%27s_Chain_Leggings", "t": "Seafarer's Chain Leggings"}
+{"id": "world-of-warcraft|180983", "u": "https://wowpedia.fandom.com/wiki/Seafarer%27s_Chain_Leggings", "t": "Seafarer's Chain Leggings", "b": 2, "k": "armor", "n": "Seafarer's Chain Leggings", "m": 1, "q": "Seafarer's Chain Leggings are a quest reward from Death From Below.", "c": "m", "p": [], "s": "Seafarer's Chain Leggings are a quest reward from Death From Below."}
 {"id": "world-of-warcraft|180985", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seabreeze_Refugee", "t": "Seabreeze Refugee"}
 {"id": "world-of-warcraft|180987", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrounging_Hatchling", "t": "Scrounging Hatchling"}
 {"id": "world-of-warcraft|180989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Currant", "t": "Sea Currant"}
@@ -68,20 +68,20 @@
 {"id": "world-of-warcraft|180998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Priest%27s_Spellblade", "t": "Sea Priest's Spellblade"}
 {"id": "world-of-warcraft|181000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Seeking", "t": "Scroll of Seeking"}
 {"id": "world-of-warcraft|181001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Chausses", "t": "Sea Raider's Chausses"}
-{"id": "world-of-warcraft|181002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Wristguards", "t": "Sea Raider's Wristguards"}
+{"id": "world-of-warcraft|181002", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Wristguards", "t": "Sea Raider's Wristguards", "b": 2, "k": "armor", "n": "Sea Raider's Wristguards", "m": 1, "q": "Sea Raider's Wristguards are a quest reward from The Stoat Hunt.", "c": "m", "p": [], "s": "Sea Raider's Wristguards are a quest reward from The Stoat Hunt."}
 {"id": "world-of-warcraft|181003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Greatbelt", "t": "Sea Raider's Greatbelt"}
-{"id": "world-of-warcraft|181004", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Gauntlets", "t": "Sea Raider's Gauntlets"}
-{"id": "world-of-warcraft|181005", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Greaves", "t": "Sea Raider's Greaves"}
+{"id": "world-of-warcraft|181004", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Gauntlets", "t": "Sea Raider's Gauntlets", "b": 2, "k": "armor", "n": "Sea Raider's Gauntlets", "m": 1, "q": "Sea Raider's Gauntlets are a quest reward from Message from the Management.", "c": "m", "p": [], "s": "Sea Raider's Gauntlets are a quest reward from Message from the Management."}
+{"id": "world-of-warcraft|181005", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Greaves", "t": "Sea Raider's Greaves", "b": 2, "k": "armor", "n": "Sea Raider's Greaves", "m": 1, "q": "Sea Raider's Greaves are a quest reward from Message from the Management.", "c": "m", "p": [], "s": "Sea Raider's Greaves are a quest reward from Message from the Management."}
 {"id": "world-of-warcraft|181006", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Crushers", "t": "Sea Raider's Crushers"}
-{"id": "world-of-warcraft|181007", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Legguards", "t": "Sea Raider's Legguards"}
+{"id": "world-of-warcraft|181007", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Legguards", "t": "Sea Raider's Legguards", "b": 2, "k": "armor", "n": "Sea Raider's Legguards", "m": 1, "q": "Sea Raider's Legguards are a quest reward from A Marine Out of Water.", "c": "m", "p": [], "s": "Sea Raider's Legguards are a quest reward from A Marine Out of Water."}
 {"id": "world-of-warcraft|181008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Shackles", "t": "Sea Raider's Shackles"}
-{"id": "world-of-warcraft|181009", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Handguards", "t": "Sea Raider's Handguards"}
-{"id": "world-of-warcraft|181014", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Sculptor%27s_Cuffs", "t": "Sea Sculptor's Cuffs"}
+{"id": "world-of-warcraft|181009", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Handguards", "t": "Sea Raider's Handguards", "b": 2, "k": "armor", "n": "Sea Raider's Handguards", "m": 1, "q": "Sea Raider's Handguards are a quest reward from A Cure from the Sea.", "c": "m", "p": [], "s": "Sea Raider's Handguards are a quest reward from A Cure from the Sea."}
+{"id": "world-of-warcraft|181014", "u": "https://wowpedia.fandom.com/wiki/Sea_Sculptor%27s_Cuffs", "t": "Sea Sculptor's Cuffs", "b": 2, "k": "armor", "n": "Sea Sculptor's Cuffs", "m": 1, "q": "Sea Sculptor's Cuffs drop from the Radiance of Azshara in the Eternal Palace.", "c": "m", "p": [], "s": "Sea Sculptor's Cuffs drop from the Radiance of Azshara in the Eternal Palace."}
 {"id": "world-of-warcraft|181015", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Glass", "t": "Sea Glass"}
 {"id": "world-of-warcraft|181016", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Giant%27s_Tidestone", "t": "Sea Giant's Tidestone"}
 {"id": "world-of-warcraft|181019", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Remembrance", "t": "Scroll of Remembrance"}
 {"id": "world-of-warcraft|181020", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea-Brawler%27s_Greathelm", "t": "Sea-Brawler's Greathelm"}
-{"id": "world-of-warcraft|181021", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Dog%27s_Cuffs", "t": "Sea Dog's Cuffs"}
+{"id": "world-of-warcraft|181021", "u": "https://wowpedia.fandom.com/wiki/Sea_Dog%27s_Cuffs", "t": "Sea Dog's Cuffs", "b": 2, "k": "armor", "n": "Sea Dog's Cuffs", "m": 1, "q": "Sea Dog's Cuffs drop from the Ring of Booty encounter in Freehold.", "c": "m", "p": [], "s": "Sea Dog's Cuffs drop from the Ring of Booty encounter in Freehold."}
 {"id": "world-of-warcraft|181026", "u": "https://wowpedia.fandom.com/wiki/Scunner", "t": "Scunner", "b": 1, "n": "Scunner", "p": [], "x": ["ground stomp", "vile emission"], "f": [], "z": "", "st": "game", "s": "Scunner is soul-rotted flesh located at the House of Plagues in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|181027", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scythe_Bloom_Pollen", "t": "Scythe Bloom Pollen"}
 {"id": "world-of-warcraft|181029", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scurrying_Mawrat", "t": "Scurrying Mawrat"}
@@ -92,7 +92,7 @@
 {"id": "world-of-warcraft|181037", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scuttleclaw_Crab", "t": "Scuttleclaw Crab"}
 {"id": "world-of-warcraft|181038", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scuttleclaw_Sandshell", "t": "Scuttleclaw Sandshell"}
 {"id": "world-of-warcraft|181039", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scuttleclaw_Skimmer", "t": "Scuttleclaw Skimmer"}
-{"id": "world-of-warcraft|181041", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Priest%27s_Greaves", "t": "Sea Priest's Greaves"}
+{"id": "world-of-warcraft|181041", "u": "https://wowpedia.fandom.com/wiki/Sea_Priest%27s_Greaves", "t": "Sea Priest's Greaves", "b": 2, "k": "armor", "n": "Sea Priest's Greaves", "m": 1, "q": "Sea Priest's Greaves drop from the Tidesage Council in the Shrine of the Storm.", "c": "m", "p": [], "s": "Sea Priest's Greaves drop from the Tidesage Council in the Shrine of the Storm."}
 {"id": "world-of-warcraft|181043", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seabreeze_Saddle_Blanket", "t": "Seabreeze Saddle Blanket"}
 {"id": "world-of-warcraft|181044", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Subjugation", "t": "Scroll of Subjugation"}
 {"id": "world-of-warcraft|181050", "b": 0, "u": "", "t": "", "z": "no source page: no source page found (NO-SOURCE row)"}
@@ -103,15 +103,15 @@
 {"id": "world-of-warcraft|181059", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Shadowlands_Fables", "t": "Scroll of Shadowlands Fables"}
 {"id": "world-of-warcraft|181060", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sculpted_Elethium_Orb", "t": "Sculpted Elethium Orb"}
 {"id": "world-of-warcraft|181062", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrooge%27s_Payoff", "t": "Scrooge's Payoff"}
-{"id": "world-of-warcraft|181068", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea-Reaver%27s_Girdle", "t": "Sea-Reaver's Girdle"}
-{"id": "world-of-warcraft|181069", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea-Cursed_Leggings", "t": "Sea-Cursed Leggings"}
+{"id": "world-of-warcraft|181068", "u": "https://wowpedia.fandom.com/wiki/Sea-Reaver%27s_Girdle", "t": "Sea-Reaver's Girdle", "b": 2, "k": "armor", "n": "Sea-Reaver's Girdle", "m": 1, "q": "Sea-Reaver's Girdle drops from Soultrapper Mevra in Stormheim.", "c": "m", "p": [], "s": "Sea-Reaver's Girdle drops from Soultrapper Mevra in Stormheim."}
+{"id": "world-of-warcraft|181069", "u": "https://wowpedia.fandom.com/wiki/Sea-Cursed_Leggings", "t": "Sea-Cursed Leggings", "b": 2, "k": "armor", "n": "Sea-Cursed Leggings", "m": 1, "q": "Sea-Cursed Leggings drop from Twin Ogron in Highmaul and are looted from Cache of Highmaul Treasures.", "c": "m", "p": [], "s": "Sea-Cursed Leggings drop from Twin Ogron in Highmaul and are looted from Cache of Highmaul Treasures."}
 {"id": "world-of-warcraft|181070", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_the_Sun", "t": "Scroll of the Sun"}
 {"id": "world-of-warcraft|181071", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_the_Maelstrom", "t": "Scroll of the Maelstrom"}
 {"id": "world-of-warcraft|181072", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Violent_Tides", "t": "Scroll of Violent Tides"}
 {"id": "world-of-warcraft|181076", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_the_Path", "t": "Scroll of the Path"}
 {"id": "world-of-warcraft|181077", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Greathelm", "t": "Sea Raider's Greathelm"}
-{"id": "world-of-warcraft|181079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Spaulders", "t": "Sea Raider's Spaulders"}
-{"id": "world-of-warcraft|181080", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Breastplate", "t": "Sea Raider's Breastplate"}
+{"id": "world-of-warcraft|181079", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Spaulders", "t": "Sea Raider's Spaulders", "b": 2, "k": "armor", "n": "Sea Raider's Spaulders", "m": 1, "q": "Sea Raider's Spaulders are a quest reward from Fairwind's \"Friends\".", "c": "m", "p": [], "s": "Sea Raider's Spaulders are a quest reward from Fairwind's \"Friends\"."}
+{"id": "world-of-warcraft|181080", "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Breastplate", "t": "Sea Raider's Breastplate", "b": 2, "k": "armor", "n": "Sea Raider's Breastplate", "m": 1, "q": "Sea Raider's Breastplate is a quest reward from Proudmoore's Parley.", "c": "m", "p": [], "s": "Sea Raider's Breastplate is a quest reward from Proudmoore's Parley."}
 {"id": "world-of-warcraft|181081", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sculpted_Ouroboros_Clasp", "t": "Sculpted Ouroboros Clasp"}
 {"id": "world-of-warcraft|181083", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seacursed_Mistmender", "t": "Seacursed Mistmender"}
 {"id": "world-of-warcraft|181084", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seacursed_Swiftblade", "t": "Seacursed Swiftblade"}
@@ -119,7 +119,7 @@
 {"id": "world-of-warcraft|181088", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scythid_Steamstalker", "t": "Scythid Steamstalker"}
 {"id": "world-of-warcraft|181089", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Sales", "t": "Scroll of Sales"}
 {"id": "world-of-warcraft|181090", "u": "https://wowpedia.fandom.com/wiki/Scytherin", "t": "Scytherin", "b": 1, "n": "Scytherin", "p": [], "x": ["damage over time", "healing reduction", "stun", "ground stomp"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Scytherin is a scythid located at the Lair of the Scythid in the Forbidden Reach.", "fq": ""}
-{"id": "world-of-warcraft|181091", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scytherin%27s_Barbed_Necklace", "t": "Scytherin's Barbed Necklace"}
+{"id": "world-of-warcraft|181091", "u": "https://wowpedia.fandom.com/wiki/Scytherin%27s_Barbed_Necklace", "t": "Scytherin's Barbed Necklace", "b": 2, "k": "armor", "n": "Scytherin's Barbed Necklace", "m": 1, "q": "Scytherin's Barbed Necklace drops from Scytherin in the Lair of the Scythid in the Forbidden Reach.", "c": "m", "p": [], "s": "Scytherin's Barbed Necklace drops from Scytherin in the Lair of the Scythid in the Forbidden Reach."}
 {"id": "world-of-warcraft|181092", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrying_Report_on_Felo%27melorn", "t": "Scrying Report on Felo'melorn"}
 {"id": "world-of-warcraft|181093", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrying_Report_on_Aluneth", "t": "Scrying Report on Aluneth"}
 {"id": "world-of-warcraft|181094", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrying_Report_on_Ebonchill", "t": "Scrying Report on Ebonchill"}
@@ -154,8 +154,8 @@
 {"id": "world-of-warcraft|181155", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Tome", "t": "Sealed Tome"}
 {"id": "world-of-warcraft|181159", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Ghoul", "t": "Searing Ghoul"}
 {"id": "world-of-warcraft|181161", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Ravenholdt", "t": "Seal of Ravenholdt"}
-{"id": "world-of-warcraft|181162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seapost_Girdle", "t": "Seapost Girdle"}
-{"id": "world-of-warcraft|181165", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seared_Mail_Vest", "t": "Seared Mail Vest"}
+{"id": "world-of-warcraft|181162", "u": "https://wowpedia.fandom.com/wiki/Seapost_Girdle", "t": "Seapost Girdle", "b": 2, "k": "armor", "n": "Seapost Girdle", "m": 1, "q": "Seapost Girdle is a quest reward from Bijou's Reconnaissance Report (quest).", "c": "m", "p": [], "s": "Seapost Girdle is a quest reward from Bijou's Reconnaissance Report (quest)."}
+{"id": "world-of-warcraft|181165", "u": "https://wowpedia.fandom.com/wiki/Seared_Mail_Vest", "t": "Seared Mail Vest", "b": 2, "k": "armor", "n": "Seared Mail Vest", "m": 1, "q": "Seared Mail Vest is a quest reward from WANTED: Overseer Maltorius in the Searing Gorge.", "c": "m", "p": [], "s": "Seared Mail Vest is a quest reward from WANTED: Overseer Maltorius in the Searing Gorge."}
 {"id": "world-of-warcraft|181169", "b": 0, "u": "", "t": "", "z": "no source page: no source page found (NO-SOURCE row)"}
 {"id": "world-of-warcraft|181170", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Description_of_Thredd%27s_Visitor", "t": "Sealed Description of Thredd's Visitor"}
 {"id": "world-of-warcraft|181171", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seaforium_PU-36_Explosive_Nether_Modulator", "t": "Seaforium PU-36 Explosive Nether Modulator"}
@@ -178,27 +178,27 @@
 {"id": "world-of-warcraft|181197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Sin%27dorei_Orders", "t": "Sealed Sin'dorei Orders"}
 {"id": "world-of-warcraft|181198", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_the_Earth", "t": "Seal of the Earth"}
 {"id": "world-of-warcraft|181204", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_the_Martyr", "t": "Seal of the Martyr"}
-{"id": "world-of-warcraft|181206", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafarer_Cinch", "t": "Seafarer Cinch"}
+{"id": "world-of-warcraft|181206", "u": "https://wowpedia.fandom.com/wiki/Seafarer_Cinch", "t": "Seafarer Cinch", "b": 2, "k": "armor", "n": "Seafarer Cinch", "m": 1, "q": "wrath Seafarer Cinch was a quest reward from Preparing for the Worst during the Wrath of the Lich King beta.", "c": "m", "p": [], "s": "wrath Seafarer Cinch was a quest reward from Preparing for the Worst during the Wrath of the Lich King beta."}
 {"id": "world-of-warcraft|181208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Corruption", "t": "Seal of Corruption"}
-{"id": "world-of-warcraft|181210", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafarer_Mantle", "t": "Seafarer Mantle"}
+{"id": "world-of-warcraft|181210", "u": "https://wowpedia.fandom.com/wiki/Seafarer_Mantle", "t": "Seafarer Mantle", "b": 2, "k": "armor", "n": "Seafarer Mantle", "m": 1, "q": "Seafarer Mantle is a quest reward from Leading the Ancestors Home.", "c": "m", "p": [], "s": "Seafarer Mantle is a quest reward from Leading the Ancestors Home."}
 {"id": "world-of-warcraft|181212", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seared_Scourge", "t": "Seared Scourge"}
 {"id": "world-of-warcraft|181215", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Valgarde", "t": "Seal of Valgarde"}
 {"id": "world-of-warcraft|181216", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_the_Pantheon", "t": "Seal of the Pantheon"}
 {"id": "world-of-warcraft|181217", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Research_Report_%284%29", "t": "Sealed Research Report (4)"}
-{"id": "world-of-warcraft|181223", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafoam_Gauntlets", "t": "Seafoam Gauntlets"}
+{"id": "world-of-warcraft|181223", "u": "https://wowpedia.fandom.com/wiki/Seafoam_Gauntlets", "t": "Seafoam Gauntlets", "b": 2, "k": "armor", "n": "Seafoam Gauntlets", "m": 1, "q": "Seafoam Gauntlets are crafted with Northrend Leatherworking (50); Taught by trainers.", "c": "m", "p": [], "s": "Seafoam Gauntlets are crafted with Northrend Leatherworking (50); Taught by trainers."}
 {"id": "world-of-warcraft|181227", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seaforium_Bombs", "t": "Seaforium Bombs"}
 {"id": "world-of-warcraft|181228", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Roc_Plumage", "t": "Searing Roc Plumage"}
 {"id": "world-of-warcraft|181229", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Roc_Feathers", "t": "Searing Roc Feathers"}
 {"id": "world-of-warcraft|181232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Chest", "t": "Sealed Chest"}
 {"id": "world-of-warcraft|181233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seahorse_Lasso", "t": "Seahorse Lasso"}
 {"id": "world-of-warcraft|181234", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Package", "t": "Sealed Package"}
-{"id": "world-of-warcraft|181235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafletcher_Shoulderpads", "t": "Seafletcher Shoulderpads"}
+{"id": "world-of-warcraft|181235", "u": "https://wowpedia.fandom.com/wiki/Seafletcher_Shoulderpads", "t": "Seafletcher Shoulderpads", "b": 2, "k": "armor", "n": "Seafletcher Shoulderpads", "m": 1, "q": "Seafletcher Shoulderpads are a quest reward from Not Entirely Unprepared.", "c": "m", "p": [], "s": "Seafletcher Shoulderpads are a quest reward from Not Entirely Unprepared."}
 {"id": "world-of-warcraft|181237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafarer%27s_Tomb", "t": "Seafarer's Tomb"}
 {"id": "world-of-warcraft|181240", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seals_of_Command", "t": "Seals of Command"}
 {"id": "world-of-warcraft|181241", "u": "https://wowpedia.fandom.com/wiki/Sean_Dempsey", "t": "Sean Dempsey", "b": 1, "n": "Sean Dempsey", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Sean Dempsey is a human who got wounded during an attack from the hostile worgen within Stoneward Prison.", "fq": ""}
 {"id": "world-of-warcraft|181242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Truth", "t": "Seal of Truth"}
 {"id": "world-of-warcraft|181246", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seamonster_Harpoon", "t": "Seamonster Harpoon"}
-{"id": "world-of-warcraft|181247", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searching_Wand", "t": "Searching Wand"}
+{"id": "world-of-warcraft|181247", "u": "https://wowpedia.fandom.com/wiki/Searching_Wand", "t": "Searching Wand", "b": 2, "k": "weapon", "n": "Searching Wand", "m": 1, "q": "Searching Wand was a quest reward from Researching the Corruption.", "c": "m", "p": [], "s": "Searching Wand was a quest reward from Researching the Corruption."}
 {"id": "world-of-warcraft|181248", "b": 2, "k": "armor", "n": "Seahelm", "m": 1, "q": "The collar of this heavy helmet seals tightly around the wearer's neck", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Seahelm", "s": "The collar of this heavy helmet seals tightly around the wearer's neck, after which all air he breathes comes through rubber hoses from four bladders hanging on a shoulder strap.", "t": "Seahelm"}
 {"id": "world-of-warcraft|181251", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Sang%27thraze", "t": "Sealed Sang'thraze"}
 {"id": "world-of-warcraft|181255", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Primordial_Shadow", "t": "Seal of Primordial Shadow"}
@@ -208,7 +208,7 @@
 {"id": "world-of-warcraft|181267", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Ghoulish_Glee", "t": "Seal of Ghoulish Glee"}
 {"id": "world-of-warcraft|181275", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Stormstout_Brew", "t": "Sealed Stormstout Brew"}
 {"id": "world-of-warcraft|181278", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Tome_of_the_Lost_Legion", "t": "Sealed Tome of the Lost Legion"}
-{"id": "world-of-warcraft|181279", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Dagger", "t": "Searing Dagger"}
+{"id": "world-of-warcraft|181279", "u": "https://wowpedia.fandom.com/wiki/Searing_Dagger", "t": "Searing Dagger", "b": 2, "k": "weapon", "n": "Searing Dagger", "m": 1, "q": "The Searing Dagger is a quest reward from Identifying the Brood.", "c": "m", "p": [], "s": "The Searing Dagger is a quest reward from Identifying the Brood."}
 {"id": "world-of-warcraft|181283", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Fire_Elemental", "t": "Searing Fire Elemental"}
 {"id": "world-of-warcraft|181286", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Karmic_Return", "t": "Seal of Karmic Return"}
 {"id": "world-of-warcraft|181287", "u": "https://wowpedia.fandom.com/wiki/Sean_Copeland", "t": "Sean Copeland", "b": 1, "n": "Sean Copeland", "p": [], "x": [], "f": [], "z": "none stated: Blizzard historian, no in-game ability", "st": "game", "s": "Sean Copeland, also known as Loreology, is the Historian Supervisor of Blizzard's Creative Development team.", "fq": ""}

@@ -95,7 +95,7 @@
 {"id": "xenoblade|19888", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tissue_Sample", "t": "Tissue Sample"}
 {"id": "xenoblade|19889", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Traditional_Orphean_Drug", "t": "Traditional Orphean Drug"}
 {"id": "xenoblade|19890", "b": 0, "u": "", "t": "", "z": "no source page: no source page (NO-SOURCE row; quest page not matched)"}
-{"id": "xenoblade|19891", "u": "https://xenoblade.fandom.com/wiki/Irving", "t": "Irving", "b": 1, "n": "Irving", "p": [], "x": ["sniping", "grenade", "sword assault", "quickshot", "stock beat"], "f": [], "z": "", "st": "game", "s": "Irving (Japanese: , Isuhaku) is an NPC in .", "fq": ""}
+{"id": "xenoblade|19891", "u": "https://xenoblade.fandom.com/wiki/Irving", "t": "Irving", "b": 1, "n": "Irving", "p": [], "x": ["sniping", "sword assault", "quickshot", "stock beat"], "f": [], "z": "", "st": "game", "s": "Irving (Japanese: , Isuhaku) is an NPC in .", "fq": ""}
 {"id": "xenoblade|19892", "u": "https://xenoblade.fandom.com/wiki/Doridd", "t": "Doridd", "b": 1, "n": "Doridd", "p": [], "x": [], "f": [], "z": "none stated: merc mission giver, no ability stated", "st": "game", "s": "Doridd is an NPC in .", "fq": ""}
 {"id": "xenoblade|19894", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Trading", "t": "Trading"}
 {"id": "xenoblade|19895", "b": 2, "k": "weapon", "n": "Titanium Ralzes", "m": 1, "q": "Prime Melee: Beam Res Down II Theroid Criticals Up Potential Up II Titanium Ralzes are melee weapons", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Titanium_Ralzes", "s": "Titanium Ralzes are melee weapons in Xenoblade Chronicles X.", "t": "Titanium Ralzes"}
@@ -118,7 +118,7 @@
 {"id": "xenoblade|19916", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tude_Jewel_Shell", "t": "Tude Jewel Shell"}
 {"id": "xenoblade|19917", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Turbine_Battle", "t": "Turbine Battle"}
 {"id": "xenoblade|19918", "u": "https://xenoblade.fandom.com/wiki/Tumultuous_Felix", "t": "Tumultuous Felix", "b": 1, "n": "Tumultuous Felix", "p": [], "x": ["rampage", "big scissors", "combo", "reaper", "armour down", "full ether"], "f": [], "z": "", "st": "game", "s": "Tumultuous Felix (Japanese: , Dotō no Ferikkusu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
-{"id": "xenoblade|19919", "u": "https://xenoblade.fandom.com/wiki/Turbulent_Belmo", "t": "Turbulent Belmo", "b": 1, "n": "Turbulent Belmo", "p": [{"id": "flight", "m": 1, "q": "Winged Awakening Status - - - Awakening - - Twin Attack Physical 1.3 – 1.5 2", "c": "l"}], "x": ["howling mockery", "lock-on", "piercing breath", "awakening", "twin attack", "poison breath", "poison"], "f": [], "z": "", "st": "game", "s": "Turbulent Belmo (Japanese: , Ōuzu no Berumo) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|19919", "u": "https://xenoblade.fandom.com/wiki/Turbulent_Belmo", "t": "Turbulent Belmo", "b": 1, "n": "Turbulent Belmo", "p": [{"id": "flight", "m": 1, "q": "Winged Awakening Status - - - Awakening - - Twin Attack Physical 1.3 – 1.5 2", "c": "l"}], "x": ["howling mockery", "lock-on", "piercing breath", "awakening", "twin attack", "poison breath", "poison"], "f": [], "z": "", "st": "game", "s": "Turbulent Belmo (Japanese: , Ōuzu no Berumo) is a Unique Monster in .", "fq": "", "rv": ["flight"]}
 {"id": "xenoblade|19920", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ultra_Small_Reactor", "t": "Ultra Small Reactor"}
 {"id": "xenoblade|19921", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ugly_Volff_%28XC1%29", "t": "Ugly Volff (XC1)"}
 {"id": "xenoblade|19923", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Twin_Flamii_Egg", "t": "Twin Flamii Egg"}
@@ -161,7 +161,7 @@
 {"id": "xenoblade|19963", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Turba_Tracker", "t": "Turba Tracker"}
 {"id": "xenoblade|19964", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Troylan%27s_Gorkwa", "t": "Troylan's Gorkwa"}
 {"id": "xenoblade|19965", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Trigger_Scintimure", "t": "Trigger Scintimure"}
-{"id": "xenoblade|19966", "b": 2, "k": "weapon", "n": "Trident-Anchor", "m": 2, "q": "The Trident-Anchor is a superweapon for Skells", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Trident-Anchor", "s": "The Trident-Anchor is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Trident-Anchor"}
+{"id": "xenoblade|19966", "b": 2, "k": "weapon", "n": "Trident-Anchor", "m": 1, "q": "The Trident-Anchor is a superweapon for Skells", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Trident-Anchor", "s": "The Trident-Anchor is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Trident-Anchor"}
 {"id": "xenoblade|19967", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Turquoise_Metal", "t": "Turquoise Metal"}
 {"id": "xenoblade|19968", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Turba_Nectar", "t": "Turba Nectar"}
 {"id": "xenoblade|19969", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Turba_Straw", "t": "Turba Straw"}

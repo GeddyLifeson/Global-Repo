@@ -11,9 +11,9 @@
 {"id": "world-of-warcraft|295058", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit_Fragment", "t": "Spirit Fragment"}
 {"id": "world-of-warcraft|295063", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spineclaw_Sandsnapper", "t": "Spineclaw Sandsnapper"}
 {"id": "world-of-warcraft|295064", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spineclaw_Rockshell", "t": "Spineclaw Rockshell"}
-{"id": "world-of-warcraft|295091", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Helm", "t": "Spirited Stag's Helm"}
-{"id": "world-of-warcraft|295092", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Handguards", "t": "Spirited Stag's Handguards"}
-{"id": "world-of-warcraft|295093", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Chestguard", "t": "Spirited Stag's Chestguard"}
+{"id": "world-of-warcraft|295091", "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Helm", "t": "Spirited Stag's Helm", "b": 2, "k": "armor", "n": "Spirited Stag's Helm", "m": 1, "q": "Spirited Stag's Helm is a quest reward from Power, Eruption, and Lies and Triple Threat (quest).", "c": "m", "p": [], "s": "Spirited Stag's Helm is a quest reward from Power, Eruption, and Lies and Triple Threat (quest)."}
+{"id": "world-of-warcraft|295092", "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Handguards", "t": "Spirited Stag's Handguards", "b": 2, "k": "armor", "n": "Spirited Stag's Handguards", "m": 1, "q": "Spirited Stag's Handguards are a quest reward from Flight and Fight and Light 'Em Up!.", "c": "m", "p": [], "s": "Spirited Stag's Handguards are a quest reward from Flight and Fight and Light 'Em Up!."}
+{"id": "world-of-warcraft|295093", "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Chestguard", "t": "Spirited Stag's Chestguard", "b": 2, "k": "armor", "n": "Spirited Stag's Chestguard", "m": 1, "q": "Spirited Stag's Chestguard is a quest reward from Defense of the Ancients (quest) and Power, Eruption, and Lies.", "c": "m", "p": [], "s": "Spirited Stag's Chestguard is a quest reward from Defense of the Ancients (quest) and Power, Eruption, and Lies."}
 {"id": "world-of-warcraft|295171", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritpaw_Marathon", "t": "Spiritpaw Marathon"}
 {"id": "world-of-warcraft|295173", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritwing_Emperor", "t": "Spiritwing Emperor"}
 {"id": "world-of-warcraft|295184", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritual_Imbalance", "t": "Spiritual Imbalance"}
@@ -22,7 +22,7 @@
 {"id": "world-of-warcraft|295191", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Splintered_Spark_of_Dreams", "t": "Splintered Spark of Dreams"}
 {"id": "world-of-warcraft|295238", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Splice_%27n_Dice", "t": "Splice 'n Dice"}
 {"id": "world-of-warcraft|295258", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spreader_Hatchery", "t": "Spreader Hatchery"}
-{"id": "world-of-warcraft|295317", "u": "https://warcraft.wiki.gg/wiki/Squally", "t": "Squally", "b": 1, "n": "Squally", "p": [{"id": "flight", "m": 1, "q": "Though this little one's flight training has yet to be completed, their playfulness and enthusiasm are already fully grown.", "c": "l"}], "x": ["storm breath", "sear magic", "flock", "alpha strike", "lightning shield", "call lightning"], "f": [], "z": "", "st": "game", "s": "companion Squally is a stormrook companion.", "fq": ""}
+{"id": "world-of-warcraft|295317", "u": "https://warcraft.wiki.gg/wiki/Squally", "t": "Squally", "b": 1, "n": "Squally", "p": [{"id": "flight", "m": 1, "q": "Though this little one's flight training has yet to be completed, their playfulness and enthusiasm are already fully grown.", "c": "l"}], "x": ["storm breath", "sear magic", "flock", "alpha strike", "lightning shield", "call lightning"], "f": [], "z": "", "st": "game", "s": "companion Squally is a stormrook companion.", "fq": "", "rv": ["flight"]}
 {"id": "world-of-warcraft|295372", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring_Butterfly_Polearm", "t": "Spring Butterfly Polearm"}
 {"id": "world-of-warcraft|295373", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring_Butterfly_Mace", "t": "Spring Butterfly Mace"}
 {"id": "world-of-warcraft|295395", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring_Butterfly_Wand", "t": "Spring Butterfly Wand"}
@@ -48,7 +48,7 @@
 {"id": "world-of-warcraft|295634", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steam-Powered_Wristwatch", "t": "Steam-Powered Wristwatch"}
 {"id": "world-of-warcraft|295635", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steam-Powered_Golden_Cloak", "t": "Steam-Powered Golden Cloak"}
 {"id": "world-of-warcraft|295636", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Starry-Eyed_Goggles", "t": "Starry-Eyed Goggles"}
-{"id": "world-of-warcraft|295637", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steam-Powered_Green_Cloak", "t": "Steam-Powered Green Cloak"}
+{"id": "world-of-warcraft|295637", "u": "https://warcraft.wiki.gg/wiki/Steam-Powered_Green_Cloak", "t": "Steam-Powered Green Cloak", "b": 2, "k": "armor", "n": "Steam-Powered Green Cloak", "m": 1, "q": "Steam-Powered Green Cloak is an appearance unlocked through the use of Arsenal: Green Clockwork Contraptions Collection.", "c": "m", "p": [], "s": "Steam-Powered Green Cloak is an appearance unlocked through the use of Arsenal: Green Clockwork Contraptions Collection."}
 {"id": "world-of-warcraft|295647", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steady_Snap", "t": "Steady Snap"}
 {"id": "world-of-warcraft|295660", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Starved_Crawler", "t": "Starved Crawler"}
 {"id": "world-of-warcraft|295703", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamy_Romance_Novels", "t": "Steamy Romance Novels"}
@@ -162,9 +162,9 @@
 {"id": "world-of-warcraft|297387", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stuffed_Cave_Peppers", "t": "Stuffed Cave Peppers"}
 {"id": "world-of-warcraft|297391", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Subterranean_Predator", "t": "Subterranean Predator"}
 {"id": "world-of-warcraft|297442", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Submissive_Mawrat", "t": "Submissive Mawrat"}
-{"id": "world-of-warcraft|297456", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summer_Soother%27s_Hood", "t": "Summer Soother's Hood"}
-{"id": "world-of-warcraft|297457", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summer_Soother%27s_Mitts", "t": "Summer Soother's Mitts"}
-{"id": "world-of-warcraft|297458", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summer_Soother%27s_Gown", "t": "Summer Soother's Gown"}
+{"id": "world-of-warcraft|297456", "u": "https://warcraft.wiki.gg/wiki/Summer_Soother%27s_Hood", "t": "Summer Soother's Hood", "b": 2, "k": "armor", "n": "Summer Soother's Hood", "m": 1, "q": "Summer Soother's Hood is a quest reward from Power, Eruption, and Lies and Triple Threat (quest).", "c": "m", "p": [], "s": "Summer Soother's Hood is a quest reward from Power, Eruption, and Lies and Triple Threat (quest)."}
+{"id": "world-of-warcraft|297457", "u": "https://warcraft.wiki.gg/wiki/Summer_Soother%27s_Mitts", "t": "Summer Soother's Mitts", "b": 2, "k": "armor", "n": "Summer Soother's Mitts", "m": 1, "q": "Summer Soother's Mitts are a quest reward from Flight and Fight and Light 'Em Up!.", "c": "m", "p": [], "s": "Summer Soother's Mitts are a quest reward from Flight and Fight and Light 'Em Up!."}
+{"id": "world-of-warcraft|297458", "u": "https://warcraft.wiki.gg/wiki/Summer_Soother%27s_Gown", "t": "Summer Soother's Gown", "b": 2, "k": "armor", "n": "Summer Soother's Gown", "m": 1, "q": "Summer Soother's Gown is a quest reward from Defense of the Ancients (quest) and Power, Eruption, and Lies.", "c": "m", "p": [], "s": "Summer Soother's Gown is a quest reward from Defense of the Ancients (quest) and Power, Eruption, and Lies."}
 {"id": "world-of-warcraft|297459", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summon_Random_Favorite_Mount", "t": "Summon Random Favorite Mount"}
 {"id": "world-of-warcraft|297460", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summon_Random_Favorite_Battle_Pet", "t": "Summon Random Favorite Battle Pet"}
 {"id": "world-of-warcraft|297478", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoned_Visage", "t": "Summoned Visage"}
@@ -181,12 +181,12 @@
 {"id": "world-of-warcraft|297609", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoning_101", "t": "Summoning 101"}
 {"id": "world-of-warcraft|297610", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoning_404", "t": "Summoning 404"}
 {"id": "world-of-warcraft|297620", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunforged_Blacksmith%27s_Toolbox", "t": "Sunforged Blacksmith's Toolbox"}
-{"id": "world-of-warcraft|297625", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunforged_Leatherworker%27s_Knife", "t": "Sunforged Leatherworker's Knife"}
+{"id": "world-of-warcraft|297625", "u": "https://warcraft.wiki.gg/wiki/Sunforged_Leatherworker%27s_Knife", "t": "Sunforged Leatherworker's Knife", "b": 2, "k": "weapon", "n": "Sunforged Leatherworker's Knife", "m": 1, "q": "Sunforged Leatherworker's Knife is created with Midnight Blacksmithing (50).", "c": "m", "p": [], "s": "Sunforged Leatherworker's Knife is created with Midnight Blacksmithing (50)."}
 {"id": "world-of-warcraft|297626", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunforged_Pickaxe", "t": "Sunforged Pickaxe"}
 {"id": "world-of-warcraft|297627", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunforged_Sickle", "t": "Sunforged Sickle"}
 {"id": "world-of-warcraft|297628", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunforged_Leatherworker%27s_Toolset", "t": "Sunforged Leatherworker's Toolset"}
 {"id": "world-of-warcraft|297629", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunforged_Needle_Set", "t": "Sunforged Needle Set"}
-{"id": "world-of-warcraft|297630", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunforged_Skinning_Knife", "t": "Sunforged Skinning Knife"}
+{"id": "world-of-warcraft|297630", "u": "https://warcraft.wiki.gg/wiki/Sunforged_Skinning_Knife", "t": "Sunforged Skinning Knife", "b": 2, "k": "weapon", "n": "Sunforged Skinning Knife", "m": 1, "q": "Sunforged Skinning Knife is created with Midnight Blacksmithing (50).", "c": "m", "p": [], "s": "Sunforged Skinning Knife is created with Midnight Blacksmithing (50)."}
 {"id": "world-of-warcraft|297686", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoning_Portal_%28Worldbreaker%29", "t": "Summoning Portal (Worldbreaker)"}
 {"id": "world-of-warcraft|297726", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunfury_Stalker%27s_Fists", "t": "Sunfury Stalker's Fists"}
 {"id": "world-of-warcraft|297809", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sunwalker%27s_Ashen_Warmaul", "t": "Sunwalker's Ashen Warmaul"}
@@ -209,9 +209,9 @@
 {"id": "world-of-warcraft|298031", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Suzerain%2C_Defender_of_the_Dragonflights", "t": "Suzerain, Defender of the Dragonflights"}
 {"id": "world-of-warcraft|298034", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Swarming_Skyterror", "t": "Swarming Skyterror"}
 {"id": "world-of-warcraft|298043", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Suspicious_Potion", "t": "Suspicious Potion"}
-{"id": "world-of-warcraft|298050", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Swarm_Monarch%27s_Spaulders", "t": "Swarm Monarch's Spaulders"}
+{"id": "world-of-warcraft|298050", "u": "https://warcraft.wiki.gg/wiki/Swarm_Monarch%27s_Spaulders", "t": "Swarm Monarch's Spaulders", "b": 2, "k": "armor", "n": "Swarm Monarch's Spaulders", "m": 1, "q": "Swarm Monarch's Spaulders drop from Anub'zekt in Ara-Kara, City of Echoes.", "c": "m", "p": [], "s": "Swarm Monarch's Spaulders drop from Anub'zekt in Ara-Kara, City of Echoes."}
 {"id": "world-of-warcraft|298051", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Swabbie_Swag", "t": "Swabbie Swag"}
-{"id": "world-of-warcraft|298052", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Swarmcaller%27s_Shroud", "t": "Swarmcaller's Shroud"}
+{"id": "world-of-warcraft|298052", "u": "https://warcraft.wiki.gg/wiki/Swarmcaller%27s_Shroud", "t": "Swarmcaller's Shroud", "b": 2, "k": "armor", "n": "Swarmcaller's Shroud", "m": 1, "q": "Swarmcaller's Shroud drops from Anub'zekt in Ara-Kara, City of Echoes.", "c": "m", "p": [], "s": "Swarmcaller's Shroud drops from Anub'zekt in Ara-Kara, City of Echoes."}
 {"id": "world-of-warcraft|298062", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Suspicious_Soldier", "t": "Suspicious Soldier"}
 {"id": "world-of-warcraft|298065", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Swamp_Mud", "t": "Swamp Mud"}
 {"id": "world-of-warcraft|298068", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Suspiciously_Heavy_Egg", "t": "Suspiciously Heavy Egg"}

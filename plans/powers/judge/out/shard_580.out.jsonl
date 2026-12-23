@@ -1,8 +1,8 @@
 {"id": "world-of-warcraft|202713", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summoner%27s_Prowess", "t": "Summoner's Prowess"}
 {"id": "world-of-warcraft|202714", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summon_Royal_Guard", "t": "Summon Royal Guard"}
-{"id": "world-of-warcraft|202717", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sumptuous_Cowl", "t": "Sumptuous Cowl"}
-{"id": "world-of-warcraft|202718", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sumptuous_Leggings", "t": "Sumptuous Leggings"}
-{"id": "world-of-warcraft|202719", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sumptuous_Robes", "t": "Sumptuous Robes"}
+{"id": "world-of-warcraft|202717", "u": "https://wowpedia.fandom.com/wiki/Sumptuous_Cowl", "t": "Sumptuous Cowl", "b": 2, "k": "armor", "n": "Sumptuous Cowl", "m": 1, "q": "Sumptuous Cowl is created with Draenor Tailoring (1); taught by Draenor Tailoring (item).", "c": "m", "p": [], "s": "Sumptuous Cowl is created with Draenor Tailoring (1); taught by Draenor Tailoring (item)."}
+{"id": "world-of-warcraft|202718", "u": "https://wowpedia.fandom.com/wiki/Sumptuous_Leggings", "t": "Sumptuous Leggings", "b": 2, "k": "armor", "n": "Sumptuous Leggings", "m": 1, "q": "Sumptuous Leggings are created with Draenor Tailoring (1); taught by Draenor Tailoring (item).", "c": "m", "p": [], "s": "Sumptuous Leggings are created with Draenor Tailoring (1); taught by Draenor Tailoring (item)."}
+{"id": "world-of-warcraft|202719", "u": "https://wowpedia.fandom.com/wiki/Sumptuous_Robes", "t": "Sumptuous Robes", "b": 2, "k": "armor", "n": "Sumptuous Robes", "m": 1, "q": "Sumptuous Robes are created with Draenor Tailoring (1); taught by Draenor Tailoring (item).", "c": "m", "p": [], "s": "Sumptuous Robes are created with Draenor Tailoring (1); taught by Draenor Tailoring (item)."}
 {"id": "world-of-warcraft|202720", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summon_Dawnforge_Ram", "t": "Summon Dawnforge Ram"}
 {"id": "world-of-warcraft|202721", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summon_Darkforge_Ram", "t": "Summon Darkforge Ram"}
 {"id": "world-of-warcraft|202730", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summoned_Zombie", "t": "Summoned Zombie"}
@@ -16,7 +16,7 @@
 {"id": "world-of-warcraft|202747", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summoning_Platform", "t": "Summoning Platform"}
 {"id": "world-of-warcraft|202749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunburst_Crest", "t": "Sunburst Crest"}
 {"id": "world-of-warcraft|202750", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sun_Totem", "t": "Sun Totem"}
-{"id": "world-of-warcraft|202752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunbeaten_Oasis_Band", "t": "Sunbeaten Oasis Band"}
+{"id": "world-of-warcraft|202752", "u": "https://wowpedia.fandom.com/wiki/Sunbeaten_Oasis_Band", "t": "Sunbeaten Oasis Band", "b": 2, "k": "armor", "n": "Sunbeaten Oasis Band", "m": 1, "q": "Sunbeaten Oasis Band is a quest reward from The Great Cranium Caper.", "c": "m", "p": [], "s": "Sunbeaten Oasis Band is a quest reward from The Great Cranium Caper."}
 {"id": "world-of-warcraft|202753", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sun_Baked_Dung", "t": "Sun Baked Dung"}
 {"id": "world-of-warcraft|202754", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sundered_Craven", "t": "Sundered Craven"}
 {"id": "world-of-warcraft|202755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summon_Vilefiend", "t": "Summon Vilefiend"}
@@ -40,7 +40,7 @@
 {"id": "world-of-warcraft|202782", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summons_from_the_Depths", "t": "Summons from the Depths"}
 {"id": "world-of-warcraft|202783", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summoned_Wardrobe", "t": "Summoned Wardrobe"}
 {"id": "world-of-warcraft|202784", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summoned_Arachnid", "t": "Summoned Arachnid"}
-{"id": "world-of-warcraft|202787", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summoner%27s_Granite_Gavel", "t": "Summoner's Granite Gavel"}
+{"id": "world-of-warcraft|202787", "u": "https://wowpedia.fandom.com/wiki/Summoner%27s_Granite_Gavel", "t": "Summoner's Granite Gavel", "b": 2, "k": "weapon", "n": "Summoner's Granite Gavel", "m": 1, "q": "The Summoner's Granite Gavel drops from Novos the Summoner at Scourgeholme in Icecrown during Death Rising.", "c": "m", "p": [], "s": "The Summoner's Granite Gavel drops from Novos the Summoner at Scourgeholme in Icecrown during Death Rising."}
 {"id": "world-of-warcraft|202791", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sun-Touched_Flutterwing", "t": "Sun-Touched Flutterwing"}
 {"id": "world-of-warcraft|202792", "u": "https://wowpedia.fandom.com/wiki/Summoner_Gerard", "t": "Summoner Gerard", "b": 1, "n": "Summoner Gerard", "p": [], "x": ["undead", "summoning"], "f": [], "z": "", "st": "game", "s": "Summoner Gerard is a lich located at the Bleak Redoubt in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|202793", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Summoned_Creature", "t": "Summoned Creature"}
@@ -108,8 +108,8 @@
 {"id": "world-of-warcraft|202902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunscale_Lashtail", "t": "Sunscale Lashtail"}
 {"id": "world-of-warcraft|202904", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Bow_of_the_Phoenix", "t": "Sunfury Bow of the Phoenix"}
 {"id": "world-of-warcraft|202905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Signet", "t": "Sunfury Signet"}
-{"id": "world-of-warcraft|202908", "b": 2, "k": "weapon", "n": "Sunstrider's Longbow", "m": 2, "q": "The arrows fired from this composite longbow are automatically imbued as though they were flaming ammunition.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Sunstrider%27s_Longbow", "s": "Sunstrider's Longbow is an ancient elven artifact, now wielded by Sylvanas Windrunner.", "t": "Sunstrider's Longbow"}
-{"id": "world-of-warcraft|202920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstrider%27s_Gauntlets", "t": "Sunstrider's Gauntlets"}
+{"id": "world-of-warcraft|202908", "b": 2, "k": "weapon", "n": "Sunstrider's Longbow", "m": 1, "q": "The arrows fired from this composite longbow are automatically imbued as though they were flaming ammunition.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Sunstrider%27s_Longbow", "s": "Sunstrider's Longbow is an ancient elven artifact, now wielded by Sylvanas Windrunner.", "t": "Sunstrider's Longbow"}
+{"id": "world-of-warcraft|202920", "u": "https://wowpedia.fandom.com/wiki/Sunstrider%27s_Gauntlets", "t": "Sunstrider's Gauntlets", "b": 2, "k": "armor", "n": "Sunstrider's Gauntlets", "m": 1, "q": "Sunstrider's Gauntlets are a quest reward from WANTED: Blacktalon the Savage.", "c": "m", "p": [], "s": "Sunstrider's Gauntlets are a quest reward from WANTED: Blacktalon the Savage."}
 {"id": "world-of-warcraft|202923", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Warp-Master", "t": "Sunfury Warp-Master"}
 {"id": "world-of-warcraft|202924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Warp-Engineer", "t": "Sunfury Warp-Engineer"}
 {"id": "world-of-warcraft|202925", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Geologist", "t": "Sunfury Geologist"}
@@ -126,26 +126,26 @@
 {"id": "world-of-warcraft|202948", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunseeker_Channeler", "t": "Sunseeker Channeler"}
 {"id": "world-of-warcraft|202950", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Researcher", "t": "Sunfury Researcher"}
 {"id": "world-of-warcraft|202953", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sundried_Driftwood", "t": "Sundried Driftwood"}
-{"id": "world-of-warcraft|202954", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunsail_Bracers", "t": "Sunsail Bracers"}
+{"id": "world-of-warcraft|202954", "u": "https://wowpedia.fandom.com/wiki/Sunsail_Bracers", "t": "Sunsail Bracers", "b": 2, "k": "armor", "n": "Sunsail Bracers", "m": 1, "q": "Sunsail Bracers are a quest reward from Wretched Ringleader.", "c": "m", "p": [], "s": "Sunsail Bracers are a quest reward from Wretched Ringleader."}
 {"id": "world-of-warcraft|202955", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunscorched_Shell", "t": "Sunscorched Shell"}
 {"id": "world-of-warcraft|202959", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunhawk_Pyromancer", "t": "Sunhawk Pyromancer"}
 {"id": "world-of-warcraft|202960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunhawk_Defender", "t": "Sunhawk Defender"}
 {"id": "world-of-warcraft|202967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunhawk_Agent", "t": "Sunhawk Agent"}
 {"id": "world-of-warcraft|202968", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunhawk_Saboteur", "t": "Sunhawk Saboteur"}
 {"id": "world-of-warcraft|202972", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Archer", "t": "Sunfury Archer"}
-{"id": "world-of-warcraft|202973", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunrise_Bracers", "t": "Sunrise Bracers"}
-{"id": "world-of-warcraft|202975", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Dagger", "t": "Sunstrider Dagger"}
-{"id": "world-of-warcraft|202978", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Bow", "t": "Sunstrider Bow"}
-{"id": "world-of-warcraft|202979", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Shield", "t": "Sunstrider Shield"}
+{"id": "world-of-warcraft|202973", "u": "https://wowpedia.fandom.com/wiki/Sunrise_Bracers", "t": "Sunrise Bracers", "b": 2, "k": "armor", "n": "Sunrise Bracers", "m": 1, "q": "Sunrise Bracers are a quest reward from Unfortunate Measures", "c": "m", "p": [], "s": "Sunrise Bracers are a quest reward from Unfortunate Measures == Patch changes == == External links == 20992 es:Brazales de alba"}
+{"id": "world-of-warcraft|202975", "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Dagger", "t": "Sunstrider Dagger", "b": 2, "k": "weapon", "n": "Sunstrider Dagger", "m": 1, "q": "Sunstrider Dagger is a quest reward from Aggression (quest).", "c": "m", "p": [], "s": "Sunstrider Dagger is a quest reward from Aggression (quest)."}
+{"id": "world-of-warcraft|202978", "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Bow", "t": "Sunstrider Bow", "b": 2, "k": "weapon", "n": "Sunstrider Bow", "m": 1, "q": "Sunstrider Bow is a quest reward from Felendren the Banished (quest).", "c": "m", "p": [], "s": "Sunstrider Bow is a quest reward from Felendren the Banished (quest)."}
+{"id": "world-of-warcraft|202979", "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Shield", "t": "Sunstrider Shield", "b": 2, "k": "armor", "n": "Sunstrider Shield", "m": 1, "q": "Sunstrider Shield is a quest reward from Felendren the Banished (quest).", "c": "m", "p": [], "s": "Sunstrider Shield is a quest reward from Felendren the Banished (quest)."}
 {"id": "world-of-warcraft|202980", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Guardian", "t": "Sunstrider Guardian"}
 {"id": "world-of-warcraft|202981", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Arcanist", "t": "Sunfury Arcanist"}
 {"id": "world-of-warcraft|202982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Flamekeeper", "t": "Sunfury Flamekeeper"}
 {"id": "world-of-warcraft|202983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfury_Disguise", "t": "Sunfury Disguise"}
 {"id": "world-of-warcraft|202984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunhawk_Reclaimer", "t": "Sunhawk Reclaimer"}
 {"id": "world-of-warcraft|202985", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunmote", "t": "Sunmote"}
-{"id": "world-of-warcraft|202987", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Warboots", "t": "Sunstrider Warboots"}
+{"id": "world-of-warcraft|202987", "u": "https://wowpedia.fandom.com/wiki/Sunstrider_Warboots", "t": "Sunstrider Warboots", "b": 2, "k": "armor", "n": "Sunstrider Warboots", "m": 1, "q": "Sunstrider Warboots are epic plate boots for Retribution Paladins and DPS Warriors, that drops from Kael'thas Sunstrider in Magisters' Terrace.", "c": "m", "p": [], "s": "Sunstrider Warboots are epic plate boots for Retribution Paladins and DPS Warriors, that drops from Kael'thas Sunstrider in Magisters' Terrace."}
 {"id": "world-of-warcraft|202989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunrage_Shoulderpads", "t": "Sunrage Shoulderpads"}
-{"id": "world-of-warcraft|202990", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunrage_Treads", "t": "Sunrage Treads"}
+{"id": "world-of-warcraft|202990", "u": "https://wowpedia.fandom.com/wiki/Sunrage_Treads", "t": "Sunrage Treads", "b": 2, "k": "armor", "n": "Sunrage Treads", "m": 1, "q": "Sunrage Treads are epic leather boots that drop from Kael'thas Sunstrider in Magisters' Terrace.", "c": "m", "p": [], "s": "Sunrage Treads are epic leather boots that drop from Kael'thas Sunstrider in Magisters' Terrace."}
 {"id": "world-of-warcraft|202992", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunfire_Robe", "t": "Sunfire Robe"}
 {"id": "world-of-warcraft|202993", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunscale_Feather", "t": "Sunscale Feather"}
 {"id": "world-of-warcraft|202995", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunhawk_Portal_Controller", "t": "Sunhawk Portal Controller"}
@@ -159,7 +159,7 @@
 {"id": "world-of-warcraft|203008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Pavilion", "t": "Sunreaver Pavilion"}
 {"id": "world-of-warcraft|203009", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunken_Ring", "t": "Sunken Ring"}
 {"id": "world-of-warcraft|203010", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunken_Temple_%28achievement%29", "t": "Sunken Temple (achievement)"}
-{"id": "world-of-warcraft|203012", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunglimmer_Drape", "t": "Sunglimmer Drape"}
+{"id": "world-of-warcraft|203012", "u": "https://wowpedia.fandom.com/wiki/Sunglimmer_Drape", "t": "Sunglimmer Drape", "b": 2, "k": "armor", "n": "Sunglimmer Drape", "m": 1, "q": "The Sunglimmer Drape is a quest reward from All Is Well That Ends Well.", "c": "m", "p": [], "s": "The Sunglimmer Drape is a quest reward from All Is Well That Ends Well."}
 {"id": "world-of-warcraft|203013", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstrider%27s_Regalia_set", "t": "Sunstrider's Regalia set"}
 {"id": "world-of-warcraft|203014", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Tabard", "t": "Sunreaver Tabard"}
 {"id": "world-of-warcraft|203016", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunseeker_Netherbinder", "t": "Sunseeker Netherbinder"}
@@ -174,7 +174,7 @@
 {"id": "world-of-warcraft|203045", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunhawk_Spy", "t": "Sunhawk Spy"}
 {"id": "world-of-warcraft|203046", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunken_Cargo", "t": "Sunken Cargo"}
 {"id": "world-of-warcraft|203047", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Hawkrider", "t": "Sunreaver Hawkrider"}
-{"id": "world-of-warcraft|203048", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunscale_Cloak", "t": "Sunscale Cloak"}
+{"id": "world-of-warcraft|203048", "u": "https://wowpedia.fandom.com/wiki/Sunscale_Cloak", "t": "Sunscale Cloak", "b": 2, "k": "armor", "n": "Sunscale Cloak", "m": 1, "q": "Sunscale Cloak is a quest reward from Into the Raptor's Den.", "c": "m", "p": [], "s": "Sunscale Cloak is a quest reward from Into the Raptor's Den."}
 {"id": "world-of-warcraft|203049", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunken_Treasure_Chest", "t": "Sunken Treasure Chest"}
 {"id": "world-of-warcraft|203051", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstone_Terrace", "t": "Sunstone Terrace"}
 {"id": "world-of-warcraft|203052", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunstorm", "t": "Sunstorm"}
@@ -203,7 +203,7 @@
 {"id": "world-of-warcraft|203110", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Micro-Sentry", "t": "Sunreaver Micro-Sentry"}
 {"id": "world-of-warcraft|203112", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Construct", "t": "Sunreaver Construct"}
 {"id": "world-of-warcraft|203114", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Mana_Wyrm", "t": "Sunreaver Mana Wyrm"}
-{"id": "world-of-warcraft|203118", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunset_Silk_Robe", "t": "Sunset Silk Robe"}
+{"id": "world-of-warcraft|203118", "u": "https://wowpedia.fandom.com/wiki/Sunset_Silk_Robe", "t": "Sunset Silk Robe", "b": 2, "k": "armor", "n": "Sunset Silk Robe", "m": 1, "q": "The Sunset Silk Robe is a quest reward from Falling to Pieces.", "c": "m", "p": [], "s": "The Sunset Silk Robe is a quest reward from Falling to Pieces."}
 {"id": "world-of-warcraft|203130", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Servant", "t": "Sunreaver Servant"}
 {"id": "world-of-warcraft|203131", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Spellblade", "t": "Sunreaver Spellblade"}
 {"id": "world-of-warcraft|203132", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunreaver_Captive", "t": "Sunreaver Captive"}
@@ -235,7 +235,7 @@
 {"id": "world-of-warcraft|203172", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunscale_Ravager", "t": "Sunscale Ravager"}
 {"id": "world-of-warcraft|203173", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunscale_Consort", "t": "Sunscale Consort"}
 {"id": "world-of-warcraft|203175", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Suns_Out%2C_Thori%27dals_Out", "t": "Suns Out, Thori'dals Out"}
-{"id": "world-of-warcraft|203177", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunspire_Cinch", "t": "Sunspire Cinch"}
+{"id": "world-of-warcraft|203177", "u": "https://wowpedia.fandom.com/wiki/Sunspire_Cinch", "t": "Sunspire Cinch", "b": 2, "k": "armor", "n": "Sunspire Cinch", "m": 1, "q": "Sunspire Cinch is a quest reward from Solanian's Belongings.", "c": "m", "p": [], "s": "Sunspire Cinch is a quest reward from Solanian's Belongings."}
 {"id": "world-of-warcraft|203179", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunspring_Villager", "t": "Sunspring Villager"}
 {"id": "world-of-warcraft|203182", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunsoul_Armguards", "t": "Sunsoul Armguards"}
 {"id": "world-of-warcraft|203183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sunsoul_Armplates", "t": "Sunsoul Armplates"}

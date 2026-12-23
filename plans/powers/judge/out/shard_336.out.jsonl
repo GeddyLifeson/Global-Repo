@@ -15,7 +15,7 @@
 {"id": "world-of-warcraft|75028", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faceless_Corruptor_%28Dragon_Soul%29", "t": "Faceless Corruptor (Dragon Soul)"}
 {"id": "world-of-warcraft|75029", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faceless_One_%28mob%29", "t": "Faceless One (mob)"}
 {"id": "world-of-warcraft|75030", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faceguard_of_the_Horde", "t": "Faceguard of the Horde"}
-{"id": "world-of-warcraft|75144", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faceguard_of_the_Crown", "t": "Faceguard of the Crown"}
+{"id": "world-of-warcraft|75144", "u": "https://wowpedia.fandom.com/wiki/Faceguard_of_the_Crown", "t": "Faceguard of the Crown", "b": 2, "k": "armor", "n": "Faceguard of the Crown", "m": 1, "q": "The Faceguard of the Crown is a quest reward from A Dangerous Alliance (Alliance).", "c": "m", "p": [], "s": "The Faceguard of the Crown is a quest reward from A Dangerous Alliance (Alliance)."}
 {"id": "world-of-warcraft|75147", "b": 0, "u": "https://wowpedia.fandom.com/wiki/FactionID", "t": "FactionID"}
 {"id": "world-of-warcraft|75148", "b": 0, "u": "https://wowpedia.fandom.com/wiki/List_of_daily_quests", "t": "List of daily quests"}
 {"id": "world-of-warcraft|75149", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faded_Promissory_Note", "t": "Faded Promissory Note"}
@@ -92,9 +92,9 @@
 {"id": "world-of-warcraft|75311", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faded_Razorwing_Anatomy_Illustration", "t": "Faded Razorwing Anatomy Illustration"}
 {"id": "world-of-warcraft|75314", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text is Ezra Grimm's Postbox, page missing"}
 {"id": "world-of-warcraft|75315", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fading_Lightspawn_Ember", "t": "Fading Lightspawn Ember"}
-{"id": "world-of-warcraft|75319", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faded_Mail_Gauntlets", "t": "Faded Mail Gauntlets"}
+{"id": "world-of-warcraft|75319", "u": "https://wowpedia.fandom.com/wiki/Faded_Mail_Gauntlets", "t": "Faded Mail Gauntlets", "b": 2, "k": "armor", "n": "Faded Mail Gauntlets", "m": 1, "q": "Faded Mail Gauntlets are a quest reward from Combat Training (Alliance).", "c": "m", "p": [], "s": "Faded Mail Gauntlets are a quest reward from Combat Training (Alliance)."}
 {"id": "world-of-warcraft|75329", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fading_Glimmerdust", "t": "Fading Glimmerdust"}
-{"id": "world-of-warcraft|75331", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Facet_Sharpening_Crossbow", "t": "Facet Sharpening Crossbow"}
+{"id": "world-of-warcraft|75331", "u": "https://wowpedia.fandom.com/wiki/Facet_Sharpening_Crossbow", "t": "Facet Sharpening Crossbow", "b": 2, "k": "weapon", "n": "Facet Sharpening Crossbow", "m": 1, "q": "Facet Sharpening Crossbow drops from Helmix in the Untamed Verdue in Zereth Mortis.", "c": "m", "p": [], "s": "Facet Sharpening Crossbow drops from Helmix in the Untamed Verdue in Zereth Mortis."}
 {"id": "world-of-warcraft|75333", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fae_Musician", "t": "Fae Musician"}
 {"id": "world-of-warcraft|75334", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eyes_of_the_Wolf", "t": "Eyes of the Wolf"}
 {"id": "world-of-warcraft|75335", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fading_Vestige", "t": "Fading Vestige"}
@@ -111,7 +111,7 @@
 {"id": "world-of-warcraft|75353", "b": 0, "u": "https://wowpedia.fandom.com/wiki/FLT", "t": "FLT"}
 {"id": "world-of-warcraft|75356", "b": 0, "u": "https://wowpedia.fandom.com/wiki/FPS", "t": "FPS"}
 {"id": "world-of-warcraft|75358", "b": 0, "u": "https://wowpedia.fandom.com/wiki/FL", "t": "FL"}
-{"id": "world-of-warcraft|75359", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faded_Wizard_Hat", "t": "Faded Wizard Hat"}
+{"id": "world-of-warcraft|75359", "u": "https://wowpedia.fandom.com/wiki/Faded_Wizard_Hat", "t": "Faded Wizard Hat", "b": 2, "k": "armor", "n": "Faded Wizard Hat", "m": 1, "q": "The Faded Wizard Hat is a quest reward from Farewell, Minnow.", "c": "m", "p": [], "s": "The Faded Wizard Hat is a quest reward from Farewell, Minnow."}
 {"id": "world-of-warcraft|75362", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faerie_Fire", "t": "Faerie Fire"}
 {"id": "world-of-warcraft|75363", "u": "https://wowpedia.fandom.com/wiki/Fallen_Champion", "t": "Fallen Champion", "b": 1, "n": "Fallen Champion", "p": [], "x": ["undead", "cleave", "execute"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ The Fallen Champion is an undead rare mob found in the Graveyard wing of the Scarlet Monastery.", "fq": ""}
 {"id": "world-of-warcraft|75364", "u": "https://wowpedia.fandom.com/wiki/Faldron", "t": "Faldron", "b": 1, "n": "Faldron", "p": [], "x": [], "f": [], "z": "none stated: leatherworker, no ability stated", "st": "game", "s": "Faldron is a night elf leatherworker located in the Craftsmen's Terrace in Darnassus.", "fq": ""}
@@ -131,7 +131,7 @@
 {"id": "world-of-warcraft|75390", "u": "https://wowpedia.fandom.com/wiki/Fahssn", "t": "Fahssn", "b": 1, "n": "Fahssn", "p": [], "x": [], "f": [], "z": "none stated: sporeling quest giver, no ability stated", "st": "game", "s": "Fahssn is a sporeling quest giver located at east of the Spawning Glen in Zangarmarsh.", "fq": ""}
 {"id": "world-of-warcraft|75391", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faith_in_Felsteel", "t": "Faith in Felsteel"}
 {"id": "world-of-warcraft|75397", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fallbrush_Handgrips", "t": "Fallbrush Handgrips"}
-{"id": "world-of-warcraft|75398", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Falfindel%27s_Blaster", "t": "Falfindel's Blaster"}
+{"id": "world-of-warcraft|75398", "u": "https://wowpedia.fandom.com/wiki/Falfindel%27s_Blaster", "t": "Falfindel's Blaster", "b": 2, "k": "weapon", "n": "Falfindel's Blaster", "m": 1, "q": "Falfindel's Blaster is a quest reward from The Crone of the Kraul.", "c": "m", "p": [], "s": "Falfindel's Blaster is a quest reward from The Crone of the Kraul."}
 {"id": "world-of-warcraft|75400", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faintly_Glowing_Crystal", "t": "Faintly Glowing Crystal"}
 {"id": "world-of-warcraft|75401", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fall_of_Gurubashi", "t": "Fall of Gurubashi"}
 {"id": "world-of-warcraft|75403", "u": "https://wowpedia.fandom.com/wiki/Falconer_Drenna_Riverwind", "t": "Falconer Drenna Riverwind", "b": 1, "n": "Falconer Drenna Riverwind", "p": [], "x": [], "f": [], "z": "none stated: quest giver with pet Blackbeak; no ability stated", "st": "game", "s": "__NOTOC__ Falconer Drenna Riverwind can be found in Falcon Watch in Hellfire Peninsula.", "fq": ""}
@@ -206,10 +206,10 @@
 {"id": "world-of-warcraft|75548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unshackled_collection", "t": "Unshackled collection"}
 {"id": "world-of-warcraft|75549", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithless", "t": "Faithless"}
 {"id": "world-of-warcraft|75550", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithless_Weapon_Rack", "t": "Faithless Weapon Rack"}
-{"id": "world-of-warcraft|75551", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithless_Scimitar", "t": "Faithless Scimitar"}
+{"id": "world-of-warcraft|75551", "u": "https://wowpedia.fandom.com/wiki/Faithless_Scimitar", "t": "Faithless Scimitar", "b": 2, "k": "weapon", "n": "Faithless Scimitar", "m": 1, "q": "Faithless Scimitars are looted from Faithless Weapon Racks during Ready to Riot.", "c": "m", "p": [], "s": "Faithless Scimitars are looted from Faithless Weapon Racks during Ready to Riot."}
 {"id": "world-of-warcraft|75552", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithless_Wrangler", "t": "Faithless Wrangler"}
 {"id": "world-of-warcraft|75553", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithless_Trapper%27s_Spear", "t": "Faithless Trapper's Spear"}
-{"id": "world-of-warcraft|75554", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithsworn_Mitts", "t": "Faithsworn Mitts"}
+{"id": "world-of-warcraft|75554", "u": "https://wowpedia.fandom.com/wiki/Faithsworn_Mitts", "t": "Faithsworn Mitts", "b": 2, "k": "armor", "n": "Faithsworn Mitts", "m": 1, "q": "The Faithsworn Mitts were awarded from Darkshore world quests and looted from War Supply Chests during the War of the Thorns.", "c": "m", "p": [], "s": "The Faithsworn Mitts were awarded from Darkshore world quests and looted from War Supply Chests during the War of the Thorns."}
 {"id": "world-of-warcraft|75555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fake_Eye_Patch", "t": "Fake Eye Patch"}
 {"id": "world-of-warcraft|75557", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithless_Warden", "t": "Faithless Warden"}
 {"id": "world-of-warcraft|75558", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faithless_Sentry", "t": "Faithless Sentry"}

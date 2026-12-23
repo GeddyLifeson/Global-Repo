@@ -8,7 +8,7 @@
 {"id": "world-of-warcraft|107384", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humongous_Fungus", "t": "Humongous Fungus"}
 {"id": "world-of-warcraft|107387", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Frostbeard", "t": "Hulking Frostbeard"}
 {"id": "world-of-warcraft|107388", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Rockmane", "t": "Hulking Rockmane"}
-{"id": "world-of-warcraft|107389", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huln%27s_Trueshot_Loop", "t": "Huln's Trueshot Loop"}
+{"id": "world-of-warcraft|107389", "u": "https://wowpedia.fandom.com/wiki/Huln%27s_Trueshot_Loop", "t": "Huln's Trueshot Loop", "b": 2, "k": "armor", "n": "Huln's Trueshot Loop", "m": 1, "q": "legion Huln's Trueshot Loop was a quest reward from Huln's War - The Nathrezim.", "c": "m", "p": [], "s": "legion Huln's Trueshot Loop was a quest reward from Huln's War - The Nathrezim."}
 {"id": "world-of-warcraft|107390", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen_Throne", "t": "Hozen Throne"}
 {"id": "world-of-warcraft|107394", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huge_Bag_of_Herbs", "t": "Huge Bag of Herbs"}
 {"id": "world-of-warcraft|107395", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Human_Miner", "t": "Human Miner"}
@@ -32,12 +32,12 @@
 {"id": "world-of-warcraft|107421", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen_Groundpounder", "t": "Hozen Groundpounder"}
 {"id": "world-of-warcraft|107424", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen_Pirate_Ship", "t": "Hozen Pirate Ship"}
 {"id": "world-of-warcraft|107425", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Warflesh", "t": "Hulking Warflesh"}
-{"id": "world-of-warcraft|107426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Leggings", "t": "Humble Aspirant's Leggings"}
+{"id": "world-of-warcraft|107426", "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Leggings", "t": "Humble Aspirant's Leggings", "b": 2, "k": "armor", "n": "Humble Aspirant's Leggings", "m": 1, "q": "Humble Aspirant's Leggings are a quest reward from A Soulbind In Need and On Larion Wings.", "c": "m", "p": [], "s": "Humble Aspirant's Leggings are a quest reward from A Soulbind In Need and On Larion Wings."}
 {"id": "world-of-warcraft|107427", "u": "https://wowpedia.fandom.com/wiki/Hubert_Lucas", "t": "Hubert Lucas", "b": 1, "n": "Hubert Lucas", "p": [], "x": ["undead", "warlock magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hubert Lucas is a dead worgen warlock located at Darkmaul Bridge in Exile's Reach.", "fq": ""}
-{"id": "world-of-warcraft|107428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Gauntlets", "t": "Humble Aspirant's Gauntlets"}
-{"id": "world-of-warcraft|107429", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Wristwraps", "t": "Humble Aspirant's Wristwraps"}
-{"id": "world-of-warcraft|107430", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Sabatons", "t": "Humble Aspirant's Sabatons"}
-{"id": "world-of-warcraft|107432", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Handguards", "t": "Humble Aspirant's Handguards"}
+{"id": "world-of-warcraft|107428", "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Gauntlets", "t": "Humble Aspirant's Gauntlets", "b": 2, "k": "armor", "n": "Humble Aspirant's Gauntlets", "m": 1, "q": "Humble Aspirant's Gauntlets are a quest reward from Tough Love (quest).", "c": "m", "p": [], "s": "Humble Aspirant's Gauntlets are a quest reward from Tough Love (quest)."}
+{"id": "world-of-warcraft|107429", "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Wristwraps", "t": "Humble Aspirant's Wristwraps", "b": 2, "k": "armor", "n": "Humble Aspirant's Wristwraps", "m": 1, "q": "Humble Aspirant's Wristwraps are a quest reward from Superior Programming.", "c": "m", "p": [], "s": "Humble Aspirant's Wristwraps are a quest reward from Superior Programming."}
+{"id": "world-of-warcraft|107430", "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Sabatons", "t": "Humble Aspirant's Sabatons", "b": 2, "k": "armor", "n": "Humble Aspirant's Sabatons", "m": 1, "q": "Humble Aspirant's Sabatons are a quest reward from Superior Programming.", "c": "m", "p": [], "s": "Humble Aspirant's Sabatons are a quest reward from Superior Programming."}
+{"id": "world-of-warcraft|107432", "u": "https://wowpedia.fandom.com/wiki/Humble_Aspirant%27s_Handguards", "t": "Humble Aspirant's Handguards", "b": 2, "k": "armor", "n": "Humble Aspirant's Handguards", "m": 1, "q": "Sl Humble Aspirant's Handguards were a quest reward from The Mnemonic Locus.", "c": "m", "p": [], "s": "Sl Humble Aspirant's Handguards were a quest reward from The Mnemonic Locus."}
 {"id": "world-of-warcraft|107433", "u": "https://wowpedia.fandom.com/wiki/Hrun_the_Exiled", "t": "Hrun the Exiled", "b": 1, "n": "Hrun the Exiled", "p": [], "x": ["spirit drain", "shadow bolt", "undead"], "f": [], "z": "", "st": "game", "s": "Hrun the Exiled is a skeleton located on the bottom of Hrun's Barrow in Exile's Reach.", "fq": ""}
 {"id": "world-of-warcraft|107434", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Human_Resources", "t": "Human Resources"}
 {"id": "world-of-warcraft|107435", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humanoid_Havoc", "t": "Humanoid Havoc"}
@@ -69,7 +69,7 @@
 {"id": "world-of-warcraft|107484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Gargon", "t": "Hulking Gargon"}
 {"id": "world-of-warcraft|107485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungering_Devourer%27s_Twinblade", "t": "Hungering Devourer's Twinblade"}
 {"id": "world-of-warcraft|107486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungering_Ritualist%27s_Animablade", "t": "Hungering Ritualist's Animablade"}
-{"id": "world-of-warcraft|107495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Demolisher_Legplates", "t": "Hulking Demolisher Legplates"}
+{"id": "world-of-warcraft|107495", "u": "https://wowpedia.fandom.com/wiki/Hulking_Demolisher_Legplates", "t": "Hulking Demolisher Legplates", "b": 2, "k": "armor", "n": "Hulking Demolisher Legplates", "m": 1, "q": "Hulking Demolisher Legplates drops from Antorus, the Burning Throne.", "c": "m", "p": [], "s": "Hulking Demolisher Legplates drops from Antorus, the Burning Throne."}
 {"id": "world-of-warcraft|107498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen_Remedy_Pouch", "t": "Hozen Remedy Pouch"}
 {"id": "world-of-warcraft|107501", "u": "https://wowpedia.fandom.com/wiki/Humduck_Livingsworth_the_Third", "t": "Humduck Livingsworth the Third", "b": 1, "n": "Humduck Livingsworth the Third", "p": [], "x": [], "f": [], "z": "none stated: duck companion, no ability stated", "st": "game", "s": "Humduck Livingsworth the Third is the duck companion of Numernormi, located by her side in the Valdrakken Treasury Hoard in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|107503", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hulking_Wave", "t": "Hulking Wave"}
@@ -82,7 +82,7 @@
 {"id": "world-of-warcraft|107514", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humming_Crystal", "t": "Humming Crystal"}
 {"id": "world-of-warcraft|107515", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Humanoid_Battler_of_Zaralek_Cavern", "t": "Humanoid Battler of Zaralek Cavern"}
 {"id": "world-of-warcraft|107517", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hudson%27s_Final_Drawing", "t": "Hudson's Final Drawing"}
-{"id": "world-of-warcraft|107518", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hullplate_Girdle", "t": "Hullplate Girdle"}
+{"id": "world-of-warcraft|107518", "u": "https://wowpedia.fandom.com/wiki/Hullplate_Girdle", "t": "Hullplate Girdle", "b": 2, "k": "armor", "n": "Hullplate Girdle", "m": 1, "q": "Hullplate Girdle drops from Lady Jaina Proudmoore in Battle of Dazar'alor.", "c": "m", "p": [], "s": "Hullplate Girdle drops from Lady Jaina Proudmoore in Battle of Dazar'alor."}
 {"id": "world-of-warcraft|107520", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungering_Tyranha", "t": "Hungering Tyranha"}
 {"id": "world-of-warcraft|107524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungerer_%28disambiguation%29", "t": "Hungerer (disambiguation)"}
 {"id": "world-of-warcraft|107532", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunter_sets", "t": "Hunter sets"}
@@ -106,18 +106,18 @@
 {"id": "world-of-warcraft|107568", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Husk_of_Naraxis", "t": "Husk of Naraxis"}
 {"id": "world-of-warcraft|107569", "b": 2, "k": "weapon", "n": "Hunting Bow", "m": 1, "q": "The Hunting Bow is a very good bow for its level", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Hunting_Bow", "s": "The Hunting Bow is a very good bow for its level and sometimes prized by twinks, although most twinks start lookng for their best Level/Damage/Spec Wep at level 15 and on.", "t": "Hunting Bow"}
 {"id": "world-of-warcraft|107570", "u": "https://wowpedia.fandom.com/wiki/Huntsman_Torf_Angerhoof", "t": "Huntsman Torf Angerhoof", "b": 1, "n": "Huntsman Torf Angerhoof", "p": [], "x": [], "f": [], "z": "none stated: stable master, no ability stated", "st": "game", "s": "Huntsman Torf Angerhoof is a tauren stable master located in Thrallmar in the Hellfire Peninsula.", "fq": ""}
-{"id": "world-of-warcraft|107572", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunt_Tracker_Blade", "t": "Hunt Tracker Blade"}
+{"id": "world-of-warcraft|107572", "u": "https://wowpedia.fandom.com/wiki/Hunt_Tracker_Blade", "t": "Hunt Tracker Blade", "b": 2, "k": "weapon", "n": "Hunt Tracker Blade", "m": 1, "q": "Hunt Tracker Blade is a quest reward from The Remains of Trey Lightforge.", "c": "m", "p": [], "s": "Hunt Tracker Blade is a quest reward from The Remains of Trey Lightforge."}
 {"id": "world-of-warcraft|107574", "u": "https://wowpedia.fandom.com/wiki/Huntress_Bintook", "t": "Huntress Bintook", "b": 1, "n": "Huntress Bintook", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Huntress Bintook is a draenei quest giver located at Telaar in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|107575", "u": "https://wowpedia.fandom.com/wiki/Huntress_Kima", "t": "Huntress Kima", "b": 1, "n": "Huntress Kima", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Huntress Kima is a draenei quest giver located at Telaar in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|107576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungry_Nether_Rays", "t": "Hungry Nether Rays"}
 {"id": "world-of-warcraft|107577", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunt_for_Yenniku", "t": "Hunt for Yenniku"}
-{"id": "world-of-warcraft|107581", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunting_Rifle", "t": "Hunting Rifle"}
+{"id": "world-of-warcraft|107581", "u": "https://wowpedia.fandom.com/wiki/Hunting_Rifle", "t": "Hunting Rifle", "b": 2, "k": "weapon", "n": "Hunting Rifle", "m": 1, "q": "Hunting Rifle is a world drop from level 5 to level 11 creatures.", "c": "m", "p": [], "s": "Hunting Rifle is a world drop from level 5 to level 11 creatures."}
 {"id": "world-of-warcraft|107587", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntsman_Malkhor%27s_Skull", "t": "Huntsman Malkhor's Skull"}
 {"id": "world-of-warcraft|107589", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntsman_Malkhor%27s_Bones", "t": "Huntsman Malkhor's Bones"}
-{"id": "world-of-warcraft|107590", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntsman%27s_Bracers", "t": "Huntsman's Bracers"}
+{"id": "world-of-warcraft|107590", "u": "https://wowpedia.fandom.com/wiki/Huntsman%27s_Bracers", "t": "Huntsman's Bracers", "b": 2, "k": "armor", "n": "Huntsman's Bracers", "m": 1, "q": "Huntsman's Bracers are a quest reward from Nightstalker Clean Up, Isle 2...", "c": "m", "p": [], "s": "Huntsman's Bracers are a quest reward from Nightstalker Clean Up, Isle 2..."}
 {"id": "world-of-warcraft|107591", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunter_races", "t": "Hunter races"}
 {"id": "world-of-warcraft|107592", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunting_collection", "t": "Hunting collection"}
-{"id": "world-of-warcraft|107594", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunting_Bracers", "t": "Hunting Bracers"}
+{"id": "world-of-warcraft|107594", "u": "https://wowpedia.fandom.com/wiki/Hunting_Bracers", "t": "Hunting Bracers", "b": 2, "k": "armor", "n": "Hunting Bracers", "m": 1, "q": "Hunting Bracers are a world drop from 11-15 mobs in the Eastern Kingdoms.", "c": "m", "p": [], "s": "Hunting Bracers are a world drop from 11-15 mobs in the Eastern Kingdoms."}
 {"id": "world-of-warcraft|107604", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntsman%27s_Cloister", "t": "Huntsman's Cloister"}
 {"id": "world-of-warcraft|107605", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hunter_Trainer_%28arena%29", "t": "Hunter Trainer (arena)"}
 {"id": "world-of-warcraft|107607", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunting_cup", "t": "Hunting cup"}
@@ -189,10 +189,10 @@
 {"id": "world-of-warcraft|107751", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungry_Rooter", "t": "Hungry Rooter"}
 {"id": "world-of-warcraft|107753", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungry_Kunchong", "t": "Hungry Kunchong"}
 {"id": "world-of-warcraft|107755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunter%27s_Rush", "t": "Hunter's Rush"}
-{"id": "world-of-warcraft|107760", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntmaster%27s_Longbow", "t": "Huntmaster's Longbow"}
-{"id": "world-of-warcraft|107761", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntmaster%27s_Rifle", "t": "Huntmaster's Rifle"}
+{"id": "world-of-warcraft|107760", "u": "https://wowpedia.fandom.com/wiki/Huntmaster%27s_Longbow", "t": "Huntmaster's Longbow", "b": 2, "k": "weapon", "n": "Huntmaster's Longbow", "m": 1, "q": "Huntmaster's Longbow can be purchased from Outfitter Reynolds in Trueshot Lodge for 100.", "c": "m", "p": [], "s": "Huntmaster's Longbow can be purchased from Outfitter Reynolds in Trueshot Lodge for 100."}
+{"id": "world-of-warcraft|107761", "u": "https://wowpedia.fandom.com/wiki/Huntmaster%27s_Rifle", "t": "Huntmaster's Rifle", "b": 2, "k": "weapon", "n": "Huntmaster's Rifle", "m": 1, "q": "Huntmaster's Rifle is sold by Outfitter Reynolds at the Trueshot Lodge for 100.", "c": "m", "p": [], "s": "Huntmaster's Rifle is sold by Outfitter Reynolds at the Trueshot Lodge for 100."}
 {"id": "world-of-warcraft|107764", "u": "https://wowpedia.fandom.com/wiki/Huntmaster_Vol%27ka", "t": "Huntmaster Vol'ka", "b": 1, "n": "Huntmaster Vol'ka", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Huntmaster Vol'ka is a Zandalari troll located at Nesingwary's Trek in Zuldazar.", "fq": ""}
-{"id": "world-of-warcraft|107768", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntmaster%27s_Halberd", "t": "Huntmaster's Halberd"}
+{"id": "world-of-warcraft|107768", "u": "https://wowpedia.fandom.com/wiki/Huntmaster%27s_Halberd", "t": "Huntmaster's Halberd", "b": 2, "k": "weapon", "n": "Huntmaster's Halberd", "m": 1, "q": "Huntmaster's Halberd can be purchased from Outfitter Reynolds in Trueshot Lodge for 100.", "c": "m", "p": [], "s": "Huntmaster's Halberd can be purchased from Outfitter Reynolds in Trueshot Lodge for 100."}
 {"id": "world-of-warcraft|107771", "u": "https://wowpedia.fandom.com/wiki/Huntmaster_Kil%27ja", "t": "Huntmaster Kil'ja", "b": 1, "n": "Huntmaster Kil'ja", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Huntmaster Kil'ja is a Zandalari troll quest giver located next to the pterrordax roost outside the Great Seal in Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|107772", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunters%27_Board", "t": "Hunters' Board"}
 {"id": "world-of-warcraft|107776", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunter_Hill_Raider", "t": "Hunter Hill Raider"}
@@ -233,7 +233,7 @@
 {"id": "world-of-warcraft|107861", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungry_Laborer", "t": "Hungry Laborer"}
 {"id": "world-of-warcraft|107863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunt-Captain_Korayn%27s_Best_Friend", "t": "Hunt-Captain Korayn's Best Friend"}
 {"id": "world-of-warcraft|107864", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunting_Map", "t": "Hunting Map"}
-{"id": "world-of-warcraft|107868", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Huntsman%27s_Chain_Cuffs", "t": "Huntsman's Chain Cuffs"}
+{"id": "world-of-warcraft|107868", "u": "https://wowpedia.fandom.com/wiki/Huntsman%27s_Chain_Cuffs", "t": "Huntsman's Chain Cuffs", "b": 2, "k": "armor", "n": "Huntsman's Chain Cuffs", "m": 1, "q": "Huntsman's Chain Cuffs are a quest reward from Nightstalker Clean Up, Isle 2....", "c": "m", "p": [], "s": "Huntsman's Chain Cuffs are a quest reward from Nightstalker Clean Up, Isle 2...."}
 {"id": "world-of-warcraft|107870", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hungry_Burrower", "t": "Hungry Burrower"}
 {"id": "world-of-warcraft|107871", "u": "https://wowpedia.fandom.com/wiki/Huntress_Laikeer", "t": "Huntress Laikeer", "b": 1, "n": "Huntress Laikeer", "p": [], "x": [], "f": [], "z": "none stated: vorkai leader of rangers, no ability stated", "st": "game", "s": "Huntress Laikeer is a vorkai leading two Sylvari Rangers on the south side of the Forge of Afterlives in Zereth Mortis during A Break in Communication.", "fq": ""}
 {"id": "world-of-warcraft|107872", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hunting_grounds", "t": "Hunting grounds"}

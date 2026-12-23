@@ -10,16 +10,16 @@
 {"id": "world-of-warcraft|196888", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sprig_of_Graveweed", "t": "Sprig of Graveweed"}
 {"id": "world-of-warcraft|196889", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spore_Pustule", "t": "Spore Pustule"}
 {"id": "world-of-warcraft|196890", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spore-be-Gone_Turret", "t": "Spore-be-Gone Turret"}
-{"id": "world-of-warcraft|196892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splinter-Bone_Vambraces", "t": "Splinter-Bone Vambraces"}
-{"id": "world-of-warcraft|196894", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spooky_Scythe", "t": "Spooky Scythe"}
+{"id": "world-of-warcraft|196892", "u": "https://wowpedia.fandom.com/wiki/Splinter-Bone_Vambraces", "t": "Splinter-Bone Vambraces", "b": 2, "k": "armor", "n": "Splinter-Bone Vambraces", "m": 1, "q": "Splinter-Bone Vambraces drops from Grong, the Jungle Lord for the Horde and Grong, the Revenant for the Alliance in the Battle of Dazar'alor.", "c": "m", "p": [], "s": "Splinter-Bone Vambraces drops from Grong, the Jungle Lord for the Horde and Grong, the Revenant for the Alliance in the Battle of Dazar'alor."}
+{"id": "world-of-warcraft|196894", "u": "https://wowpedia.fandom.com/wiki/Spooky_Scythe", "t": "Spooky Scythe", "b": 2, "k": "weapon", "n": "Spooky Scythe", "m": 1, "q": "Spooky Scythe drops from Nas Dunberlin in the Spires of Arak.", "c": "m", "p": [], "s": "Spooky Scythe drops from Nas Dunberlin in the Spires of Arak."}
 {"id": "world-of-warcraft|196895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintered_Obsidian_Shard", "t": "Splintered Obsidian Shard"}
 {"id": "world-of-warcraft|196896", "u": "https://wowpedia.fandom.com/wiki/Spooner_the_Scalawag", "t": "Spooner the Scalawag", "b": 1, "n": "Spooner the Scalawag", "p": [], "x": ["injured"], "f": [], "z": "", "st": "game", "s": "Island Expedition Spooner the Scalawag is a dwarf located on the expedition isles.", "fq": ""}
 {"id": "world-of-warcraft|196897", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spore_Spray", "t": "Spore Spray"}
 {"id": "world-of-warcraft|196898", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spotted_Hyena_Pelt", "t": "Spotted Hyena Pelt"}
 {"id": "world-of-warcraft|196902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spoiled_Flask_of_Conquest", "t": "Spoiled Flask of Conquest"}
-{"id": "world-of-warcraft|196905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splinterbone_Sabatons", "t": "Splinterbone Sabatons"}
+{"id": "world-of-warcraft|196905", "u": "https://wowpedia.fandom.com/wiki/Splinterbone_Sabatons", "t": "Splinterbone Sabatons", "b": 2, "k": "armor", "n": "Splinterbone Sabatons", "m": 1, "q": "Splinterbone Sabatons drop from Sah'rhee and Death Speaker Blackthorn in Razorfen Downs.", "c": "m", "p": [], "s": "Splinterbone Sabatons drop from Sah'rhee and Death Speaker Blackthorn in Razorfen Downs."}
 {"id": "world-of-warcraft|196906", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splinterbark_Roost", "t": "Splinterbark Roost"}
-{"id": "world-of-warcraft|196907", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springpaw_Padded_Greaves", "t": "Springpaw Padded Greaves"}
+{"id": "world-of-warcraft|196907", "u": "https://wowpedia.fandom.com/wiki/Springpaw_Padded_Greaves", "t": "Springpaw Padded Greaves", "b": 2, "k": "armor", "n": "Springpaw Padded Greaves", "m": 1, "q": "Springpaw Padded Greaves are a quest reward from Pelt Collection.", "c": "m", "p": [], "s": "Springpaw Padded Greaves are a quest reward from Pelt Collection."}
 {"id": "world-of-warcraft|196909", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spitzy_%28toy%29", "t": "Spitzy (toy)"}
 {"id": "world-of-warcraft|196911", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springrain_Staff", "t": "Springrain Staff"}
 {"id": "world-of-warcraft|196912", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spoils_of_Nightmare", "t": "Spoils of Nightmare"}
@@ -44,15 +44,15 @@
 {"id": "world-of-warcraft|196949", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintered_Heart_of_Al%27ar", "t": "Splintered Heart of Al'ar"}
 {"id": "world-of-warcraft|196950", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splinters_of_Agronox", "t": "Splinters of Agronox"}
 {"id": "world-of-warcraft|196951", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintered_Crystal_Fragments", "t": "Splintered Crystal Fragments"}
-{"id": "world-of-warcraft|196956", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spothide_Legguards", "t": "Spothide Legguards"}
-{"id": "world-of-warcraft|196957", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spore-Coated_Vest", "t": "Spore-Coated Vest"}
+{"id": "world-of-warcraft|196956", "u": "https://wowpedia.fandom.com/wiki/Spothide_Legguards", "t": "Spothide Legguards", "b": 2, "k": "armor", "n": "Spothide Legguards", "m": 1, "q": "Spothide Legguards are a quest reward from Jango Spothide (quest).", "c": "m", "p": [], "s": "Spothide Legguards are a quest reward from Jango Spothide (quest)."}
+{"id": "world-of-warcraft|196957", "u": "https://wowpedia.fandom.com/wiki/Spore-Coated_Vest", "t": "Spore-Coated Vest", "b": 2, "k": "armor", "n": "Spore-Coated Vest", "m": 1, "q": "Spore-Coated Vest drops from Agronox in the Cathedral of Eternal Night.", "c": "m", "p": [], "s": "Spore-Coated Vest drops from Agronox in the Cathedral of Eternal Night."}
 {"id": "world-of-warcraft|196960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporebat_Larval_Pod", "t": "Sporebat Larval Pod"}
 {"id": "world-of-warcraft|196961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spores_of_Alacrity", "t": "Spores of Alacrity"}
 {"id": "world-of-warcraft|196975", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spring_Florist%27s_Pouch", "t": "Spring Florist's Pouch"}
 {"id": "world-of-warcraft|196978", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporebat_Soul", "t": "Sporebat Soul"}
 {"id": "world-of-warcraft|196979", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Split_Arrow_Fletching", "t": "Split Arrow Fletching"}
-{"id": "world-of-warcraft|196980", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporecaller%27s_Shroud", "t": "Sporecaller's Shroud"}
-{"id": "world-of-warcraft|196983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spriggan-Sized_Staff", "t": "Spriggan-Sized Staff"}
+{"id": "world-of-warcraft|196980", "u": "https://wowpedia.fandom.com/wiki/Sporecaller%27s_Shroud", "t": "Sporecaller's Shroud", "b": 2, "k": "armor", "n": "Sporecaller's Shroud", "m": 1, "q": "Sporecaller's Shroud drops from Sporecaller Zancha in The Underrot.", "c": "m", "p": [], "s": "Sporecaller's Shroud drops from Sporecaller Zancha in The Underrot."}
+{"id": "world-of-warcraft|196983", "u": "https://wowpedia.fandom.com/wiki/Spriggan-Sized_Staff", "t": "Spriggan-Sized Staff", "b": 2, "k": "weapon", "n": "Spriggan-Sized Staff", "m": 1, "q": "Spriggan-Sized Staff drops from Brittlebark Mischief-Maker in Ardenweald.", "c": "m", "p": [], "s": "Spriggan-Sized Staff drops from Brittlebark Mischief-Maker in Ardenweald."}
 {"id": "world-of-warcraft|196984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springrain_Band_of_Destruction", "t": "Springrain Band of Destruction"}
 {"id": "world-of-warcraft|196986", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springrain_Band_of_Onslaught", "t": "Springrain Band of Onslaught"}
 {"id": "world-of-warcraft|196987", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springrain_Band_of_Wisdom", "t": "Springrain Band of Wisdom"}
@@ -110,7 +110,7 @@
 {"id": "world-of-warcraft|197060", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spooky_Hat_Box", "t": "Spooky Hat Box"}
 {"id": "world-of-warcraft|197061", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spoils_of_Jani", "t": "Spoils of Jani"}
 {"id": "world-of-warcraft|197062", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splendid_Skettis_Sapphire", "t": "Splendid Skettis Sapphire"}
-{"id": "world-of-warcraft|197063", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintering_Greatstaff", "t": "Splintering Greatstaff"}
+{"id": "world-of-warcraft|197063", "u": "https://wowpedia.fandom.com/wiki/Splintering_Greatstaff", "t": "Splintering Greatstaff", "b": 2, "k": "weapon", "n": "Splintering Greatstaff", "m": 1, "q": "The Splintering Greatstaff is a world drop from mobs in tbc zones.", "c": "m", "p": [], "s": "The Splintering Greatstaff is a world drop from mobs in tbc zones."}
 {"id": "world-of-warcraft|197064", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Split", "t": "Split"}
 {"id": "world-of-warcraft|197065", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Squishy", "t": "Squishy"}
 {"id": "world-of-warcraft|197067", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE row"}
@@ -126,7 +126,7 @@
 {"id": "world-of-warcraft|197083", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spritecaster_Cape", "t": "Spritecaster Cape"}
 {"id": "world-of-warcraft|197085", "u": "https://wowpedia.fandom.com/wiki/Squibby_Overspeck", "t": "Squibby Overspeck", "b": 1, "n": "Squibby Overspeck", "p": [], "x": [], "f": [], "z": "none stated: Goblin zeppelin master, no ability stated", "st": "game", "s": "Squibby Overspeck is a goblin zeppelin master located in the zeppelin tower in Grom'gol Base Camp in Northern Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|197086", "u": "https://wowpedia.fandom.com/wiki/Sprogger", "t": "Sprogger", "b": 1, "n": "Sprogger", "p": [], "x": [], "f": [], "z": "none stated: Goblin cook NPC, no ability stated", "st": "game", "s": "Sporeggar Sprogger is a goblin located in Booty Bay in the Cape of Stranglethorn.", "fq": ""}
-{"id": "world-of-warcraft|197087", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sprinter%27s_Sword", "t": "Sprinter's Sword"}
+{"id": "world-of-warcraft|197087", "u": "https://wowpedia.fandom.com/wiki/Sprinter%27s_Sword", "t": "Sprinter's Sword", "b": 2, "k": "weapon", "n": "Sprinter's Sword", "m": 1, "q": "Sprinter's Sword is a quest reward from Pusillin and the Elder Azj'Tordin.", "c": "m", "p": [], "s": "Sprinter's Sword is a quest reward from Pusillin and the Elder Azj'Tordin."}
 {"id": "world-of-warcraft|197090", "u": "https://wowpedia.fandom.com/wiki/Sprinkle_Noggenfogger", "t": "Sprinkle Noggenfogger", "b": 1, "n": "Sprinkle Noggenfogger", "p": [], "x": [], "f": [], "z": "none stated: Goblin baroness and chef, no ability stated", "st": "game", "s": "Sprinkle Noggenfogger is the goblin baroness of Gadgetzan in Tanaris.", "fq": ""}
 {"id": "world-of-warcraft|197091", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spymaster", "t": "Spymaster"}
 {"id": "world-of-warcraft|197093", "u": "https://wowpedia.fandom.com/wiki/Squire_Leoren_Mal%27derath", "t": "Squire Leoren Mal'derath", "b": 1, "n": "Squire Leoren Mal'derath", "p": [], "x": [], "f": [], "z": "none stated: stable master squire, no ability stated", "st": "game", "s": "__NOTOC__ Squire Leoren Mal'derath is a night elf stable master squire located at Cenarion Hold in Silithus.", "fq": ""}
@@ -134,7 +134,7 @@
 {"id": "world-of-warcraft|197096", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spyglass_of_the_Hidden_Fleet", "t": "Spyglass of the Hidden Fleet"}
 {"id": "world-of-warcraft|197097", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Squid", "t": "Squid"}
 {"id": "world-of-warcraft|197098", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Squire%27s_Boots", "t": "Squire's Boots"}
-{"id": "world-of-warcraft|197100", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spry_Boots", "t": "Spry Boots"}
+{"id": "world-of-warcraft|197100", "u": "https://wowpedia.fandom.com/wiki/Spry_Boots", "t": "Spry Boots", "b": 2, "k": "armor", "n": "Spry Boots", "m": 1, "q": "Spry Boots are a quest reward from Pusillin and the Elder Azj'Tordin.", "c": "m", "p": [], "s": "Spry Boots are a quest reward from Pusillin and the Elder Azj'Tordin."}
 {"id": "world-of-warcraft|197102", "u": "https://wowpedia.fandom.com/wiki/Spymaster_Thalodien", "t": "Spymaster Thalodien", "b": 1, "n": "Spymaster Thalodien", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ .]] \"My tactics are not subtle, but they work.\" \"We work in the shadows and lies.\" Spymaster Thalodien is a blood elf quest giver located at Area 52 in the Netherstorm.", "fq": ""}
 {"id": "world-of-warcraft|197110", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|197111", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Squashed_Rabbit_Carcass", "t": "Squashed Rabbit Carcass"}
@@ -142,7 +142,7 @@
 {"id": "world-of-warcraft|197114", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stack_of_Reports", "t": "Stack of Reports"}
 {"id": "world-of-warcraft|197117", "u": "https://wowpedia.fandom.com/wiki/Ssslith", "t": "Ssslith", "b": 1, "n": "Ssslith", "p": [], "x": ["frost nova", "mana shield"], "f": [], "z": "", "st": "game", "s": "Ssslith is a naga found in Zangarmarsh.", "fq": ""}
 {"id": "world-of-warcraft|197118", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stabled_Kurenai_Lion", "t": "Stabled Kurenai Lion"}
-{"id": "world-of-warcraft|197121", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Squealer%27s_Belt", "t": "Squealer's Belt"}
+{"id": "world-of-warcraft|197121", "u": "https://wowpedia.fandom.com/wiki/Squealer%27s_Belt", "t": "Squealer's Belt", "b": 2, "k": "armor", "n": "Squealer's Belt", "m": 1, "q": "Squealer's Belt drops from \"Squealer\" Thornmantle in Mulgore.", "c": "m", "p": [], "s": "Squealer's Belt drops from \"Squealer\" Thornmantle in Mulgore."}
 {"id": "world-of-warcraft|197122", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|197123", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spun_Truesilver_Fishing_Line", "t": "Spun Truesilver Fishing Line"}
 {"id": "world-of-warcraft|197124", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stable_Banner", "t": "Stable Banner"}
@@ -173,16 +173,16 @@
 {"id": "world-of-warcraft|197160", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stabled_Gnomeregan_Mechanostrider", "t": "Stabled Gnomeregan Mechanostrider"}
 {"id": "world-of-warcraft|197161", "u": "https://wowpedia.fandom.com/wiki/Squibly_Ratchetdibble", "t": "Squibly Ratchetdibble", "b": 1, "n": "Squibly Ratchetdibble", "p": [{"id": "blink", "m": 1, "q": "when using the spell Blink, accidentally got a bar stool inserted in the hip", "c": "h"}], "x": ["arcane magic"], "f": [], "z": "", "st": "game", "s": "Squibly Ratchetdibble was a mage who, when using the spell Blink, accidentally got a bar stool inserted in the hip.", "fq": ""}
 {"id": "world-of-warcraft|197162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springy_Arachnoweave", "t": "Springy Arachnoweave"}
-{"id": "world-of-warcraft|197163", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spur_Ring", "t": "Spur Ring"}
+{"id": "world-of-warcraft|197163", "u": "https://wowpedia.fandom.com/wiki/Spur_Ring", "t": "Spur Ring", "b": 2, "k": "armor", "n": "Spur Ring", "m": 1, "q": "The Spur Ring is a world drop.", "c": "m", "p": [], "s": "The Spur Ring is a world drop."}
 {"id": "world-of-warcraft|197166", "u": "https://wowpedia.fandom.com/wiki/Squire_Artie", "t": "Squire Artie", "b": 1, "n": "Squire Artie", "p": [], "x": [], "f": [], "z": "none stated: squire quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Squire Artie is a human boy and one of the squires around the Argent Tournament Grounds, he is inside the Argent Pavilion on the right side near the mini chapel.", "fq": ""}
 {"id": "world-of-warcraft|197167", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stabled_Campaign_Warhorse", "t": "Stabled Campaign Warhorse"}
 {"id": "world-of-warcraft|197169", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stack_of_Macaroons", "t": "Stack of Macaroons"}
-{"id": "world-of-warcraft|197172", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spy_Strangler_Gloves", "t": "Spy Strangler Gloves"}
+{"id": "world-of-warcraft|197172", "u": "https://wowpedia.fandom.com/wiki/Spy_Strangler_Gloves", "t": "Spy Strangler Gloves", "b": 2, "k": "armor", "n": "Spy Strangler Gloves", "m": 1, "q": "Spy Strangler Gloves are a quest reward from Infrared Infradead.", "c": "m", "p": [], "s": "Spy Strangler Gloves are a quest reward from Infrared Infradead."}
 {"id": "world-of-warcraft|197176", "u": "https://wowpedia.fandom.com/wiki/Squire_Walter", "t": "Squire Walter", "b": 1, "n": "Squire Walter", "p": [], "x": [], "f": [], "z": "none stated: squire tending horse, no ability stated", "st": "game", "s": "Squire Walter is Gryan Stoutmantle's squire located in the Westfall Brigade Encampment in Grizzly Hills.", "fq": ""}
 {"id": "world-of-warcraft|197177", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Springspindle%27s_Gadgets", "t": "Springspindle's Gadgets"}
 {"id": "world-of-warcraft|197178", "u": "https://wowpedia.fandom.com/wiki/Squire_Danny", "t": "Squire Danny", "b": 1, "n": "Squire Danny", "p": [], "x": [], "f": [], "z": "none stated: child NPC, no ability stated", "st": "game", "s": "__NOTOC__ Squire Danny is a human child located at the Argent Tournament Grounds in Icecrown.", "fq": ""}
 {"id": "world-of-warcraft|197181", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stack_of_Questionable_Publications", "t": "Stack of Questionable Publications"}
-{"id": "world-of-warcraft|197182", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stabilized_Incendicite_Legguards", "t": "Stabilized Incendicite Legguards"}
+{"id": "world-of-warcraft|197182", "u": "https://wowpedia.fandom.com/wiki/Stabilized_Incendicite_Legguards", "t": "Stabilized Incendicite Legguards", "b": 2, "k": "armor", "n": "Stabilized Incendicite Legguards", "m": 1, "q": "Stabilized Incendicite Legguards are a quest reward from Incendicite Ore (quest).", "c": "m", "p": [], "s": "Stabilized Incendicite Legguards are a quest reward from Incendicite Ore (quest)."}
 {"id": "world-of-warcraft|197183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Staats%27_Fishing_Pole", "t": "Staats' Fishing Pole"}
 {"id": "world-of-warcraft|197186", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stack_of_Cannonballs", "t": "Stack of Cannonballs"}
 {"id": "world-of-warcraft|197187", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sprinkle_of_Verlok_Miracle-Grow", "t": "Sprinkle of Verlok Miracle-Grow"}
@@ -237,7 +237,7 @@
 {"id": "world-of-warcraft|197264", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sri%27thik_Bombardier", "t": "Sri'thik Bombardier"}
 {"id": "world-of-warcraft|197267", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spyrian", "t": "Spyrian"}
 {"id": "world-of-warcraft|197268", "u": "https://wowpedia.fandom.com/wiki/Springtender_Ashani", "t": "Springtender Ashani", "b": 1, "n": "Springtender Ashani", "p": [], "x": ["fear feeding"], "f": [], "z": "", "st": "game", "s": "Springtender Ashani is a jinyu found in the Terrace of Endless Spring.", "fq": ""}
-{"id": "world-of-warcraft|197270", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Squire%27s_Electroplated_Bracers", "t": "Squire's Electroplated Bracers"}
+{"id": "world-of-warcraft|197270", "u": "https://wowpedia.fandom.com/wiki/Squire%27s_Electroplated_Bracers", "t": "Squire's Electroplated Bracers", "b": 2, "k": "armor", "n": "Squire's Electroplated Bracers", "m": 1, "q": "Squire's Electroplated Bracers drop from Operator Thogar in Blackrock Foundry.", "c": "m", "p": [], "s": "Squire's Electroplated Bracers drop from Operator Thogar in Blackrock Foundry."}
 {"id": "world-of-warcraft|197271", "u": "https://wowpedia.fandom.com/wiki/Sprynt_Starkflange", "t": "Sprynt Starkflange", "b": 1, "n": "Sprynt Starkflange", "p": [], "x": [], "f": [], "z": "none stated: follower NPC, no ability stated", "st": "game", "s": "Sprynt Starkflange is a gnome located at the Lunarfall in Shadowmoon Valley.", "fq": ""}
 {"id": "world-of-warcraft|197273", "u": "https://wowpedia.fandom.com/wiki/Squirt", "t": "Squirt", "b": 1, "n": "Squirt", "p": [], "x": [], "f": [], "z": "none stated: pet tamer NPC, no ability stated", "st": "game", "s": "Squirt is a human girl and pet tamer that has a chance to appear at the Menagerie in Lunarfall and Frostwall.", "fq": ""}
 {"id": "world-of-warcraft|197275", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stables%2C_Level_3", "t": "Stables, Level 3"}

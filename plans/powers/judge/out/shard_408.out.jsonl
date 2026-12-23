@@ -19,7 +19,7 @@
 {"id": "world-of-warcraft|112719", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invertebrate_Oil", "t": "Invertebrate Oil"}
 {"id": "world-of-warcraft|112721", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Intrusive_Thoughtcage", "t": "Intrusive Thoughtcage"}
 {"id": "world-of-warcraft|112723", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invading_Gorger", "t": "Invading Gorger"}
-{"id": "world-of-warcraft|112725", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invader%27s_Firestorm_Chestguard", "t": "Invader's Firestorm Chestguard"}
+{"id": "world-of-warcraft|112725", "u": "https://wowpedia.fandom.com/wiki/Invader%27s_Firestorm_Chestguard", "t": "Invader's Firestorm Chestguard", "b": 2, "k": "armor", "n": "Invader's Firestorm Chestguard", "m": 1, "q": "Invader's Firestorm Chestguard drops from Blazebound Firestorm in Ruby Life Pools.", "c": "m", "p": [], "s": "Invader's Firestorm Chestguard drops from Blazebound Firestorm in Ruby Life Pools."}
 {"id": "world-of-warcraft|112727", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invasive_Salamanther", "t": "Invasive Salamanther"}
 {"id": "world-of-warcraft|112728", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invasive_Swoglet", "t": "Invasive Swoglet"}
 {"id": "world-of-warcraft|112732", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Into_the_Storm", "t": "Into the Storm"}
@@ -108,7 +108,7 @@
 {"id": "world-of-warcraft|112905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Box", "t": "Iron Box"}
 {"id": "world-of-warcraft|112906", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Scout", "t": "Iron Scout", "z": ""}
 {"id": "world-of-warcraft|112907", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Scraps", "t": "Iron Horde Scraps"}
-{"id": "world-of-warcraft|112908", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Buccaneer%27s_Hat", "t": "Iron Buccaneer's Hat"}
+{"id": "world-of-warcraft|112908", "u": "https://wowpedia.fandom.com/wiki/Iron_Buccaneer%27s_Hat", "t": "Iron Buccaneer's Hat", "b": 2, "k": "armor", "n": "Iron Buccaneer's Hat", "m": 1, "q": "Iron Buccaneer's Hat drops from Captain Ironbeard aboard the dreadnaught in Ironfist Harbor in Nagrand.", "c": "m", "p": [], "s": "Iron Buccaneer's Hat drops from Captain Ironbeard aboard the dreadnaught in Ironfist Harbor in Nagrand."}
 {"id": "world-of-warcraft|112913", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Siegeworks", "t": "Iron Siegeworks"}
 {"id": "world-of-warcraft|112914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Sea", "t": "Iron Sea"}
 {"id": "world-of-warcraft|112915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Assembly", "t": "Iron Assembly"}
@@ -117,7 +117,7 @@
 {"id": "world-of-warcraft|112918", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Docks%3A_Silver", "t": "Iron Docks: Silver"}
 {"id": "world-of-warcraft|112919", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Docks%3A_Gold", "t": "Iron Docks: Gold"}
 {"id": "world-of-warcraft|112920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Maidens", "t": "Iron Maidens"}
-{"id": "world-of-warcraft|112921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Bellow_Sabatons", "t": "Iron Bellow Sabatons"}
+{"id": "world-of-warcraft|112921", "u": "https://wowpedia.fandom.com/wiki/Iron_Bellow_Sabatons", "t": "Iron Bellow Sabatons", "b": 2, "k": "armor", "n": "Iron Bellow Sabatons", "m": 1, "q": "Iron Bellow Sabatons drop from Operator Thogar in Blackrock Foundry.", "c": "m", "p": [], "s": "Iron Bellow Sabatons drop from Operator Thogar in Blackrock Foundry."}
 {"id": "world-of-warcraft|112922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Flametwister", "t": "Iron Flametwister"}
 {"id": "world-of-warcraft|112924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Assembly_Warden", "t": "Iron Assembly Warden"}
 {"id": "world-of-warcraft|112929", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Dragoon%27s_Pantaloons", "t": "Iron Dragoon's Pantaloons"}
@@ -144,17 +144,17 @@
 {"id": "world-of-warcraft|112982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Siege_Cannon", "t": "Iron Siege Cannon"}
 {"id": "world-of-warcraft|112984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Reinforcement", "t": "Iron Reinforcement", "z": ""}
 {"id": "world-of-warcraft|112985", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Reinforcements", "t": "Iron Reinforcements", "z": ""}
-{"id": "world-of-warcraft|112989", "b": 2, "k": "vehicle", "n": "Iron Stalker", "m": 2, "q": "Iron Stalker was a submarine of the Iron Horde.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Stalker", "s": "Iron Stalker was a submarine of the Iron Horde.", "t": "Iron Stalker"}
-{"id": "world-of-warcraft|112990", "b": 2, "k": "vehicle", "n": "Iron Stalker", "m": 2, "q": "Iron Stalker was a submarine of the Iron Horde.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Stalker", "s": "Iron Stalker, Mk II was a submarine of the Iron Horde.", "t": "Iron Stalker"}
+{"id": "world-of-warcraft|112989", "b": 2, "k": "vehicle", "n": "Iron Stalker", "m": 1, "q": "Iron Stalker was a submarine of the Iron Horde.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Stalker", "s": "Iron Stalker was a submarine of the Iron Horde.", "t": "Iron Stalker"}
+{"id": "world-of-warcraft|112990", "b": 2, "k": "vehicle", "n": "Iron Stalker", "m": 1, "q": "Iron Stalker was a submarine of the Iron Horde.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Stalker", "s": "Iron Stalker, Mk II was a submarine of the Iron Horde.", "t": "Iron Stalker"}
 {"id": "world-of-warcraft|112991", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Dwarf_Magus", "t": "Iron Dwarf Magus"}
 {"id": "world-of-warcraft|112996", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ireroot_Seeds", "t": "Ireroot Seeds"}
 {"id": "world-of-warcraft|112998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Chest", "t": "Iron Horde Chest"}
 {"id": "world-of-warcraft|113002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Claws", "t": "Iron Claws"}
 {"id": "world-of-warcraft|113003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Clusterpult", "t": "Iron Clusterpult"}
-{"id": "world-of-warcraft|113005", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Ballast_Sabatons", "t": "Iron Ballast Sabatons"}
-{"id": "world-of-warcraft|113006", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Cleated_Warboots", "t": "Iron Cleated Warboots"}
+{"id": "world-of-warcraft|113005", "u": "https://wowpedia.fandom.com/wiki/Iron_Ballast_Sabatons", "t": "Iron Ballast Sabatons", "b": 2, "k": "armor", "n": "Iron Ballast Sabatons", "m": 1, "q": "Iron Ballast Sabatons drops from Mistress Sassz'ine in the Tomb of Sargeras.", "c": "m", "p": [], "s": "Iron Ballast Sabatons drops from Mistress Sassz'ine in the Tomb of Sargeras."}
+{"id": "world-of-warcraft|113006", "u": "https://wowpedia.fandom.com/wiki/Iron_Cleated_Warboots", "t": "Iron Cleated Warboots", "b": 2, "k": "armor", "n": "Iron Cleated Warboots", "m": 1, "q": "Iron Cleated Warboots drops from Sergeant Mor'grak in Tanaan Jungle.", "c": "m", "p": [], "s": "Iron Cleated Warboots drops from Sergeant Mor'grak in Tanaan Jungle."}
 {"id": "world-of-warcraft|113008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Propaganda", "t": "Iron Horde Propaganda"}
-{"id": "world-of-warcraft|113009", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Bomb_Spaulders", "t": "Iron Bomb Spaulders"}
+{"id": "world-of-warcraft|113009", "u": "https://wowpedia.fandom.com/wiki/Iron_Bomb_Spaulders", "t": "Iron Bomb Spaulders", "b": 2, "k": "armor", "n": "Iron Bomb Spaulders", "m": 1, "q": "Iron Bomb Spaulders drops from Kargath Bladefist in Highmaul.", "c": "m", "p": [], "s": "Iron Bomb Spaulders drops from Kargath Bladefist in Highmaul."}
 {"id": "world-of-warcraft|113011", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Hitching_Post", "t": "Iron Hitching Post"}
 {"id": "world-of-warcraft|113015", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Shimmerray_Skin", "t": "Iridescent Shimmerray Skin"}
 {"id": "world-of-warcraft|113018", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Cannon", "t": "Iron Horde Cannon"}
@@ -169,16 +169,16 @@
 {"id": "world-of-warcraft|113044", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Supply_Crate", "t": "Iron Horde Supply Crate"}
 {"id": "world-of-warcraft|113045", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_March", "t": "Iron March"}
 {"id": "world-of-warcraft|113048", "u": "https://wowpedia.fandom.com/wiki/Iron_Shaman_Grimbeard", "t": "Iron Shaman Grimbeard", "b": 1, "n": "Iron Shaman Grimbeard", "p": [{"id": "fireball", "m": 1, "q": "Blasts an enemy with a burst of flame, inflicting 2 Fire damage and jumping to up to 4 nearby enemies.", "c": "m"}], "x": ["fire shield", "healing magic", "nature magic", "lightning magic", "shamanism"], "f": [], "z": "", "st": "game", "s": "Vol'dun Iron Shaman Grimbeard is a Dark Iron dwarf located in Vol'dun during Faction Assaults.", "fq": ""}
-{"id": "world-of-warcraft|113049", "b": 2, "k": "vehicle", "n": "Iron Hauler", "m": 2, "q": "Iron Hauler is a siege engine", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Hauler", "s": "Iron Hauler is a siege engine located in Savagelands in Zuldazar during Faction Assaults.", "t": "Iron Hauler"}
+{"id": "world-of-warcraft|113049", "b": 2, "k": "vehicle", "n": "Iron Hauler", "m": 1, "q": "Iron Hauler is a siege engine", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Hauler", "s": "Iron Hauler is a siege engine located in Savagelands in Zuldazar during Faction Assaults.", "t": "Iron Hauler"}
 {"id": "world-of-warcraft|113050", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Cache", "t": "Iron Cache"}
 {"id": "world-of-warcraft|113051", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Glimmershell", "t": "Iridescent Glimmershell"}
 {"id": "world-of-warcraft|113053", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Joker", "t": "Iron Joker"}
-{"id": "world-of-warcraft|113054", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron-Flecked_Sandals", "t": "Iron-Flecked Sandals"}
+{"id": "world-of-warcraft|113054", "u": "https://wowpedia.fandom.com/wiki/Iron-Flecked_Sandals", "t": "Iron-Flecked Sandals", "b": 2, "k": "armor", "n": "Iron-Flecked Sandals", "m": 1, "q": "The Iron-Flecked Sandals drop from trash mobs in Blackrock Foundry.", "c": "m", "p": [], "s": "The Iron-Flecked Sandals drop from trash mobs in Blackrock Foundry."}
 {"id": "world-of-warcraft|113055", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Rejuvenation_Potion", "t": "Iron Horde Rejuvenation Potion"}
 {"id": "world-of-warcraft|113057", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Bonfire", "t": "Iron Horde Bonfire"}
 {"id": "world-of-warcraft|113058", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Tincture", "t": "Iridescent Tincture"}
 {"id": "world-of-warcraft|113068", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Amberjack", "t": "Iridescent Amberjack"}
-{"id": "world-of-warcraft|113073", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iremore_Necklace", "t": "Iremore Necklace"}
+{"id": "world-of-warcraft|113073", "u": "https://wowpedia.fandom.com/wiki/Iremore_Necklace", "t": "Iremore Necklace", "b": 2, "k": "armor", "n": "Iremore Necklace", "m": 1, "q": "Iremore Necklace is looted from Abandoned Belongings and Secret Treasures in Revendreth.", "c": "m", "p": [], "s": "Iremore Necklace is looted from Abandoned Belongings and Secret Treasures in Revendreth."}
 {"id": "world-of-warcraft|113076", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Starlight_Rose_Petals", "t": "Iridescent Starlight Rose Petals"}
 {"id": "world-of-warcraft|113078", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Aethril", "t": "Iridescent Aethril"}
 {"id": "world-of-warcraft|113079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Fists", "t": "Iron Fists"}
@@ -198,7 +198,7 @@
 {"id": "world-of-warcraft|113103", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Talon", "t": "Iron Talon"}
 {"id": "world-of-warcraft|113105", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Battlebeast", "t": "Iron Horde Battlebeast"}
 {"id": "world-of-warcraft|113107", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Boat", "t": "Iron Boat"}
-{"id": "world-of-warcraft|113111", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron-Kelp_Wristwraps", "t": "Iron-Kelp Wristwraps"}
+{"id": "world-of-warcraft|113111", "u": "https://wowpedia.fandom.com/wiki/Iron-Kelp_Wristwraps", "t": "Iron-Kelp Wristwraps", "b": 2, "k": "armor", "n": "Iron-Kelp Wristwraps", "m": 1, "q": "Iron-Kelp Wristwraps drops from Viq'Goth in the Siege of Boralus.", "c": "m", "p": [], "s": "Iron-Kelp Wristwraps drops from Viq'Goth in the Siege of Boralus."}
 {"id": "world-of-warcraft|113112", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Ravioli_with_Apple_Sauce", "t": "Iridescent Ravioli with Apple Sauce"}
 {"id": "world-of-warcraft|113114", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Tester", "t": "Iron Tester"}
 {"id": "world-of-warcraft|113115", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Branch", "t": "Iron Branch"}
@@ -234,11 +234,11 @@
 {"id": "world-of-warcraft|113185", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfeather_Armor", "t": "Ironfeather Armor"}
 {"id": "world-of-warcraft|113187", "u": "https://wowpedia.fandom.com/wiki/Ironaya", "t": "Ironaya", "b": 1, "n": "Ironaya", "p": [{"id": "giant_size", "m": 1, "q": "Ironaya, a giantess, as well as mechagnomes", "c": "l"}], "x": ["stasis", "stun", "melee arc", "knockback"], "f": [], "z": "", "st": "game", "s": "Ironaya is an elite mini-boss found in the Map Chamber in Uldaman.", "fq": ""}
 {"id": "world-of-warcraft|113189", "u": "https://wowpedia.fandom.com/wiki/Ironspine", "t": "Ironspine", "b": 1, "n": "Ironspine", "p": [], "x": ["undead", "curse", "poison"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ironspine is a rare mob skeleton who resides in the Scarlet Monastery Graveyard.", "fq": ""}
-{"id": "world-of-warcraft|113190", "b": 2, "k": "weapon", "n": "Ironfel", "m": 2, "q": "one of the two legendary hammers made by Franclorn Forgewright", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironfel", "s": "Ironfel is one of the two legendary hammers made by Franclorn Forgewright.", "t": "Ironfel"}
+{"id": "world-of-warcraft|113190", "b": 2, "k": "weapon", "n": "Ironfel", "m": 1, "q": "one of the two legendary hammers made by Franclorn Forgewright", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironfel", "s": "Ironfel is one of the two legendary hammers made by Franclorn Forgewright.", "t": "Ironfel"}
 {"id": "world-of-warcraft|113192", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Will", "t": "Iron Will"}
 {"id": "world-of-warcraft|113193", "u": "https://wowpedia.fandom.com/wiki/Ironeye_the_Invincible", "t": "Ironeye the Invincible", "b": 1, "n": "Ironeye the Invincible", "p": [], "x": [], "f": [], "z": "none stated: rare basilisk mob, no ability stated", "st": "game", "s": "__NOTOC__ Ironeye the Invincible is a rare mob basilisk that lived in the eastern part of Shimmering Flats in the Thousand Needles.", "fq": ""}
 {"id": "world-of-warcraft|113196", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfeather", "t": "Ironfeather"}
-{"id": "world-of-warcraft|113197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfeather_Breastplate", "t": "Ironfeather Breastplate"}
+{"id": "world-of-warcraft|113197", "u": "https://wowpedia.fandom.com/wiki/Ironfeather_Breastplate", "t": "Ironfeather Breastplate", "b": 2, "k": "armor", "n": "Ironfeather Breastplate", "m": 1, "q": "Ironfeather Breastplate is crafted with Leatherworking (290); taught by Pattern: Ironfeather Breastplate.", "c": "m", "p": [], "s": "Ironfeather Breastplate is crafted with Leatherworking (290); taught by Pattern: Ironfeather Breastplate."}
 {"id": "world-of-warcraft|113200", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Commendation_Officer", "t": "Ironforge Commendation Officer"}
 {"id": "world-of-warcraft|113202", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironstone_Plateau", "t": "Ironstone Plateau"}
 {"id": "world-of-warcraft|113203", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironband%27s_Compound", "t": "Ironband's Compound"}

@@ -107,10 +107,10 @@
 {"id": "world-of-warcraft|299211", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Blacksmith%27s_Toolbox", "t": "Thalassian Blacksmith's Toolbox"}
 {"id": "world-of-warcraft|299212", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Leatherworker%27s_Toolset", "t": "Thalassian Leatherworker's Toolset"}
 {"id": "world-of-warcraft|299213", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Needle_Set", "t": "Thalassian Needle Set"}
-{"id": "world-of-warcraft|299215", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Leatherworker%27s_Knife", "t": "Thalassian Leatherworker's Knife"}
+{"id": "world-of-warcraft|299215", "u": "https://warcraft.wiki.gg/wiki/Thalassian_Leatherworker%27s_Knife", "t": "Thalassian Leatherworker's Knife", "b": 2, "k": "weapon", "n": "Thalassian Leatherworker's Knife", "m": 1, "q": "Thalassian Leatherworker's Knife is created with Midnight Blacksmithing (20).", "c": "m", "p": [], "s": "Thalassian Leatherworker's Knife is created with Midnight Blacksmithing (20)."}
 {"id": "world-of-warcraft|299216", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Pickaxe", "t": "Thalassian Pickaxe"}
 {"id": "world-of-warcraft|299217", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Sickle", "t": "Thalassian Sickle"}
-{"id": "world-of-warcraft|299218", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Skinning_Knife", "t": "Thalassian Skinning Knife"}
+{"id": "world-of-warcraft|299218", "u": "https://warcraft.wiki.gg/wiki/Thalassian_Skinning_Knife", "t": "Thalassian Skinning Knife", "b": 2, "k": "weapon", "n": "Thalassian Skinning Knife", "m": 1, "q": "Thalassian Skinning Knife is created with Midnight Blacksmithing (10).", "c": "m", "p": [], "s": "Thalassian Skinning Knife is created with Midnight Blacksmithing (10)."}
 {"id": "world-of-warcraft|299402", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Box", "t": "The Box"}
 {"id": "world-of-warcraft|299501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/World_of_Warcraft%3A_The_Dragonflight_Codex", "t": "World of Warcraft: The Dragonflight Codex"}
 {"id": "world-of-warcraft|299960", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Pursuit_Continues", "t": "The Pursuit Continues"}
@@ -135,7 +135,7 @@
 {"id": "world-of-warcraft|303643", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerable_Satchel_of_Veteran_Mistcrests", "t": "Venerable Satchel of Veteran Mistcrests"}
 {"id": "world-of-warcraft|303779", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venomous_Gladiator%27s_Heraldry", "t": "Venomous Gladiator's Heraldry"}
 {"id": "world-of-warcraft|304350", "u": "https://warcraft.wiki.gg/wiki/Vicious_Moonbeast", "t": "Vicious Moonbeast", "b": 2, "k": "vehicle", "n": "Vicious Moonbeast", "m": 1, "q": "The Vicious Moonbeast is an umbraclaw mount that can be purchased for 1 Vicious Saddle", "c": "m", "p": [], "s": "Mount The Vicious Moonbeast is an umbraclaw mount that can be purchased for 1 Vicious Saddle from alliance Necrolord Sipe in Stormwind City or from horde Deathguard Netharian in Orgrimmar."}
-{"id": "world-of-warcraft|305491", "u": "https://warcraft.wiki.gg/wiki/Wanderer_Liu", "t": "Wanderer Liu", "b": 1, "n": "Wanderer Liu", "p": [{"id": "blink", "m": 1, "q": "Blinkstrike (pet battle ability)", "c": "m"}], "x": ["portal", "tea party", "the good stuff", "phase punch"], "f": [], "z": "", "st": "game", "s": "China companion Wanderer Liu is a meeksi companion that is available for ¥120 (around $16 USD) from the Battle.net Shop in China.", "fq": ""}
+{"id": "world-of-warcraft|305491", "u": "https://warcraft.wiki.gg/wiki/Wanderer_Liu", "t": "Wanderer Liu", "b": 1, "n": "Wanderer Liu", "p": [{"id": "blink", "m": 1, "q": "Unlike other meeksi, Liu can teleport across great distances in search of both.", "c": "m"}], "x": ["portal", "tea party", "the good stuff", "phase punch"], "f": [], "z": "", "st": "game", "s": "China companion Wanderer Liu is a meeksi companion that is available for ¥120 (around $16 USD) from the Battle.net Shop in China.", "fq": ""}
 {"id": "world-of-warcraft|305686", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wardsmiths", "t": "Wardsmiths"}
 {"id": "world-of-warcraft|305911", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wastelanders", "t": "Wastelanders"}
 {"id": "world-of-warcraft|306758", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Magic_Essence", "t": "Wild Magic Essence"}

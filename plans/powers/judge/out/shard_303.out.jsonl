@@ -81,7 +81,7 @@
 {"id": "world-of-warcraft|302502", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tyrannotort%27s_Treat", "t": "Tyrannotort's Treat"}
 {"id": "world-of-warcraft|302523", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gladiator%3A_Season_13_%283v3%29", "t": "Gladiator: Season 13 (3v3)"}
 {"id": "world-of-warcraft|302579", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Un-Raised_Bone_Fragments", "t": "Un-Raised Bone Fragments"}
-{"id": "world-of-warcraft|302602", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbreakable_Beetlebane_Bindings", "t": "Unbreakable Beetlebane Bindings"}
+{"id": "world-of-warcraft|302602", "u": "https://warcraft.wiki.gg/wiki/Unbreakable_Beetlebane_Bindings", "t": "Unbreakable Beetlebane Bindings", "b": 2, "k": "armor", "n": "Unbreakable Beetlebane Bindings", "m": 1, "q": "Unbreakable Beetlebane Bindings drop from Anub'zekt in Ara-Kara, City of Echoes.", "c": "m", "p": [], "s": "Unbreakable Beetlebane Bindings drop from Anub'zekt in Ara-Kara, City of Echoes."}
 {"id": "world-of-warcraft|302612", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbound_Star-Eater", "t": "Unbound Star-Eater"}
 {"id": "world-of-warcraft|302620", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbound_Hero%3A_The_War_Within_Season_Three", "t": "Unbound Hero: The War Within Season Three"}
 {"id": "world-of-warcraft|302625", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbral_Hero%3A_Midnight_Season_1", "t": "Umbral Hero: Midnight Season 1"}
@@ -175,7 +175,7 @@
 {"id": "world-of-warcraft|303593", "u": "https://warcraft.wiki.gg/wiki/Vek%27kix", "t": "Vek'kix", "b": 1, "n": "Vek'kix", "p": [{"id": "whirlwind", "m": 1, "q": "Vek'kix precisely targets the target's limbs with a whirlwind of razor sharp webbing.", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Vek'kix is an Ascended nerubian located in the Ichor Loom in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|303594", "u": "https://warcraft.wiki.gg/wiki/Vellas_Tearen", "t": "Vellas Tearen", "b": 1, "n": "Vellas Tearen", "p": [], "x": [], "f": [], "z": "none stated: flight master service, no ability stated", "st": "game", "s": "Hallowfall Vellas Tearen is an Arathi flight master located at Aegis Wall in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|303639", "u": "https://warcraft.wiki.gg/wiki/Vazzaren_the_Seeker", "t": "Vazzaren the Seeker", "b": 1, "n": "Vazzaren the Seeker", "p": [], "x": ["shadow magic", "enlightened"], "f": [], "z": "", "st": "game", "s": "Sanctum of Domination Vazzaren the Seeker is a Maw caster found at the Chained Precipice in the Sanctum of Domination.", "fq": ""}
-{"id": "world-of-warcraft|303665", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venomous_Lurker%27s_Shoulderplates", "t": "Venomous Lurker's Shoulderplates"}
+{"id": "world-of-warcraft|303665", "u": "https://warcraft.wiki.gg/wiki/Venomous_Lurker%27s_Shoulderplates", "t": "Venomous Lurker's Shoulderplates", "b": 2, "k": "armor", "n": "Venomous Lurker's Shoulderplates", "m": 1, "q": "Venomous Lurker's Shoulderplates drop from Xishorr in Pillar-nest Xesh in the City of Threads in Azj-Kahet.", "c": "m", "p": [], "s": "Venomous Lurker's Shoulderplates drop from Xishorr in Pillar-nest Xesh in the City of Threads in Azj-Kahet."}
 {"id": "world-of-warcraft|303677", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venom_Dahn%27s_Webscrub", "t": "Venom Dahn's Webscrub"}
 {"id": "world-of-warcraft|303695", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vengeful_Gladiator%3A_Season_3", "t": "Vengeful Gladiator: Season 3"}
 {"id": "world-of-warcraft|303700", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venomous_Hero%3A_Midnight_Season_2", "t": "Venomous Hero: Midnight Season 2"}
@@ -231,17 +231,17 @@
 {"id": "world-of-warcraft|304526", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Violet_Kaldorei_Backpack", "t": "Violet Kaldorei Backpack"}
 {"id": "world-of-warcraft|304527", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Violet_Kaldorei_Bedroll", "t": "Violet Kaldorei Bedroll"}
 {"id": "world-of-warcraft|304557", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Viscous_Coaglam", "t": "Viscous Coaglam"}
-{"id": "world-of-warcraft|304558", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Viscera-Lathered_Coat", "t": "Viscera-Lathered Coat"}
+{"id": "world-of-warcraft|304558", "u": "https://warcraft.wiki.gg/wiki/Viscera-Lathered_Coat", "t": "Viscera-Lathered Coat", "b": 2, "k": "armor", "n": "Viscera-Lathered Coat", "m": 1, "q": "Viscera-Lathered Coat drops from Izo, the Grand Splicer in the City of Threads.", "c": "m", "p": [], "s": "Viscera-Lathered Coat drops from Izo, the Grand Splicer in the City of Threads."}
 {"id": "world-of-warcraft|304560", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Violet_Armored_Growler", "t": "Violet Armored Growler"}
 {"id": "world-of-warcraft|304565", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Virendra_Moonglow", "t": "Virendra Moonglow"}
 {"id": "world-of-warcraft|304636", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Violent_Yeti", "t": "Violent Yeti"}
 {"id": "world-of-warcraft|304640", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Beacon_to_the_Beyond", "t": "Beacon to the Beyond"}
 {"id": "world-of-warcraft|304643", "u": "https://warcraft.wiki.gg/wiki/Vodyanoi", "t": "Vodyanoi", "b": 1, "n": "Vodyanoi", "p": [], "x": [], "f": [], "z": "none stated: giant frog who gives runes; no ability stated", "st": "game", "s": "Vodyanoi is a giant frog located in the Saltspray Glen in the Wetlands.", "fq": ""}
 {"id": "world-of-warcraft|304644", "u": "https://warcraft.wiki.gg/wiki/Vivian_Rae", "t": "Vivian Rae", "b": 1, "n": "Vivian Rae", "p": [], "x": [], "f": [], "z": "none stated: named human NPC located in Mountainview Post, no ability stated", "st": "game", "s": "Vivian Rae is a human located in Mountainview Post in the Ohn'ahran Plains.", "fq": ""}
-{"id": "world-of-warcraft|304648", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Void-Powered_Vambraces", "t": "Void-Powered Vambraces"}
+{"id": "world-of-warcraft|304648", "u": "https://warcraft.wiki.gg/wiki/Void-Powered_Vambraces", "t": "Void-Powered Vambraces", "b": 2, "k": "armor", "n": "Void-Powered Vambraces", "m": 1, "q": "discovery Void-Powered Vambraces are a quest reward from The Bad News...", "c": "m", "p": [], "s": "discovery Void-Powered Vambraces are a quest reward from The Bad News..."}
 {"id": "world-of-warcraft|304663", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Vizier faction absent"}
-{"id": "world-of-warcraft|304672", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vociferous_Subjugator%27s_Bracers", "t": "Vociferous Subjugator's Bracers"}
-{"id": "world-of-warcraft|304673", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vitriolic_Veinwoven_Wraps", "t": "Vitriolic Veinwoven Wraps"}
+{"id": "world-of-warcraft|304672", "u": "https://warcraft.wiki.gg/wiki/Vociferous_Subjugator%27s_Bracers", "t": "Vociferous Subjugator's Bracers", "b": 2, "k": "armor", "n": "Vociferous Subjugator's Bracers", "m": 1, "q": "Vociferous Subjugator's Bracers drop from Orator Krix'vizk in the City of Threads.", "c": "m", "p": [], "s": "Vociferous Subjugator's Bracers drop from Orator Krix'vizk in the City of Threads."}
+{"id": "world-of-warcraft|304673", "u": "https://warcraft.wiki.gg/wiki/Vitriolic_Veinwoven_Wraps", "t": "Vitriolic Veinwoven Wraps", "b": 2, "k": "armor", "n": "Vitriolic Veinwoven Wraps", "m": 1, "q": "Vitriolic Veinwoven Wraps drop from The Coaglamation in the City of Threads.", "c": "m", "p": [], "s": "Vitriolic Veinwoven Wraps drop from The Coaglamation in the City of Threads."}
 {"id": "world-of-warcraft|304694", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Void-Altered_Ray", "t": "Void-Altered Ray"}
 {"id": "world-of-warcraft|304695", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Void-Altered_Pup", "t": "Void-Altered Pup"}
 {"id": "world-of-warcraft|304696", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Void-Altered_Stinger", "t": "Void-Altered Stinger"}

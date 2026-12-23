@@ -129,8 +129,8 @@
 {"id": "xenoblade|11645", "b": 2, "k": "armor", "n": "Maintenance Mask III", "m": 1, "q": "The Maintenance Mask III is a Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Maintenance_Mask_III", "s": "The Maintenance Mask III is a Casual Wear head armor in .", "t": "Maintenance Mask III"}
 {"id": "xenoblade|11646", "b": 2, "k": "armor", "n": "Maintenance Mask IV", "m": 1, "q": "The Maintenance Mask IV is a Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Maintenance_Mask_IV", "s": "The Maintenance Mask IV is a Casual Wear head armor in .", "t": "Maintenance Mask IV"}
 {"id": "xenoblade|11648", "b": 0, "u": "", "t": "", "z": "no source page: page title is NO-SOURCE; no wiki page resolved"}
-{"id": "xenoblade|11651", "u": "https://xenoblade.fandom.com/wiki/Melia", "t": "Melia", "b": 1, "n": "Melia Antiqua", "p": [{"id": "flight", "m": 1, "q": "a small pair of High Entia wings on her head", "c": "l"}], "x": ["arcane magic", "staff combat"], "f": [], "z": "", "st": "game", "s": "How funny. Though wisdom is said to come with age, still you all seem to teach me so much.", "fq": ""}
-{"id": "xenoblade|11652", "u": "https://xenoblade.fandom.com/wiki/Mechonis", "t": "Mechonis", "b": 1, "n": "Mechonis", "p": [{"id": "giant_size", "m": 1, "q": "where it is towering over the landscape", "c": "l"}], "x": ["greatsword"], "f": [], "z": "", "st": "game", "s": "Mechonis (Japanese: , Kishin, lit.", "fq": ""}
+{"id": "xenoblade|11651", "u": "https://xenoblade.fandom.com/wiki/Melia", "t": "Melia", "b": 1, "n": "Melia Antiqua", "p": [{"id": "flight", "m": 1, "q": "a small pair of High Entia wings on her head", "c": "l"}], "x": ["arcane magic", "staff combat"], "f": [], "z": "", "st": "game", "s": "How funny. Though wisdom is said to come with age, still you all seem to teach me so much.", "fq": "", "rv": ["flight"]}
+{"id": "xenoblade|11652", "u": "https://xenoblade.fandom.com/wiki/Mechonis", "t": "Mechonis", "b": 1, "n": "Mechonis", "p": [{"id": "giant_size", "m": 1, "q": "where it is towering over the landscape", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Mechonis (Japanese: , Kishin, lit.", "fq": ""}
 {"id": "xenoblade|11653", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon", "t": "Mechon"}
 {"id": "xenoblade|11656", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M63", "t": "Mechon M63"}
 {"id": "xenoblade|11657", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M69", "t": "Mechon M69"}
@@ -172,7 +172,7 @@
 {"id": "xenoblade|11697", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M64", "t": "Mechon M64"}
 {"id": "xenoblade|11698", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M53", "t": "Mechon M53"}
 {"id": "xenoblade|11699", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mauk_Floodgate", "t": "Mauk Floodgate"}
-{"id": "xenoblade|11700", "u": "https://xenoblade.fandom.com/wiki/Meditative_Varla", "t": "Meditative Varla", "b": 1, "n": "Meditative Varla", "p": [], "x": ["sliding sword", "rush", "shield bash", "bazooka", "swing beat", "nitroglycerine", "haste", "daze"], "f": [], "z": "", "st": "game", "s": "Meditative Varla (Japanese: , Meisō no Wapura) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|11700", "u": "https://xenoblade.fandom.com/wiki/Meditative_Varla", "t": "Meditative Varla", "b": 1, "n": "Meditative Varla", "p": [], "x": ["sliding sword", "rush", "shield bash", "swing beat", "nitroglycerine", "haste", "daze"], "f": [], "z": "", "st": "game", "s": "Meditative Varla (Japanese: , Meisō no Wapura) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|11702", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mending_Memories", "t": "Mending Memories"}
 {"id": "xenoblade|11703", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Matryona%27s_Answer", "t": "Matryona's Answer"}
 {"id": "xenoblade|11704", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Melfica_Road", "t": "Melfica Road"}
@@ -197,7 +197,7 @@
 {"id": "xenoblade|11731", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mastermind", "t": "Mastermind"}
 {"id": "xenoblade|11732", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mediators", "t": "Mediators"}
 {"id": "xenoblade|11733", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechanical_Rhythm", "t": "Mechanical Rhythm"}
-{"id": "xenoblade|11734", "b": 2, "k": "vehicle", "n": "Mastema", "m": 3, "q": "Mastema is a Heavy Type based Skell unit", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Mastema", "s": "Mastema is a Heavy Type based Skell unit in Xenoblade Chronicles X.", "t": "Mastema"}
+{"id": "xenoblade|11734", "b": 2, "k": "vehicle", "n": "Mastema", "m": 1, "q": "Mastema is a Heavy Type based Skell unit", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Mastema", "s": "Mastema is a Heavy Type based Skell unit in Xenoblade Chronicles X.", "t": "Mastema"}
 {"id": "xenoblade|11735", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Memory%27s_End", "t": "Memory's End"}
 {"id": "xenoblade|11736", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Melancholia", "t": "Melancholia"}
 {"id": "xenoblade|11738", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Master_Gunner", "t": "Master Gunner"}
@@ -226,7 +226,7 @@
 {"id": "xenoblade|11764", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mayday", "t": "Mayday"}
 {"id": "xenoblade|11765", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mayhem", "t": "Mayhem"}
 {"id": "xenoblade|11766", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mega_Sacrifole", "t": "Mega Sacrifole"}
-{"id": "xenoblade|11767", "b": 2, "k": "vehicle", "n": "Mastema White Reaper", "m": 3, "q": "The Mastema White Reaper is a Skell", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Mastema_White_Reaper", "s": "The Mastema White Reaper is a Skell in Xenoblade Chronicles X.", "t": "Mastema White Reaper"}
+{"id": "xenoblade|11767", "b": 2, "k": "vehicle", "n": "Mastema White Reaper", "m": 1, "q": "The Mastema White Reaper is a Skell", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Mastema_White_Reaper", "s": "The Mastema White Reaper is a Skell in Xenoblade Chronicles X.", "t": "Mastema White Reaper"}
 {"id": "xenoblade|11768", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mephite_Ear_Hair", "t": "Mephite Ear Hair"}
 {"id": "xenoblade|11769", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Menacing_Marnuck", "t": "Menacing Marnuck"}
 {"id": "xenoblade|11770", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Master_Pugilith", "t": "Master Pugilith"}
@@ -247,4 +247,4 @@
 {"id": "xenoblade|11785", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Material_Hunt_C", "t": "Material Hunt C"}
 {"id": "xenoblade|11786", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Megajolt_Rattle_and_Roll", "t": "Megajolt Rattle and Roll"}
 {"id": "xenoblade|11787", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Melee_Attack_Probe", "t": "Melee Attack Probe"}
-{"id": "xenoblade|11788", "b": 2, "k": "weapon", "n": "Megaflame-B", "m": 3, "q": "Megaflame-B is a superweapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Megaflame-B", "s": "Megaflame-B is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Megaflame-B"}
+{"id": "xenoblade|11788", "b": 2, "k": "weapon", "n": "Megaflame-B", "m": 1, "q": "Megaflame-B is a superweapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Megaflame-B", "s": "Megaflame-B is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Megaflame-B"}

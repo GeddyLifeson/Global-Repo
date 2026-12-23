@@ -27,7 +27,7 @@
 {"id": "world-of-warcraft|218773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torn_Knapsack", "t": "Torn Knapsack"}
 {"id": "world-of-warcraft|218774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torn_Voodoo_Doll", "t": "Torn Voodoo Doll"}
 {"id": "world-of-warcraft|218780", "u": "https://wowpedia.fandom.com/wiki/Torm_Ironfur", "t": "Torm Ironfur", "b": 1, "n": "Torm Ironfur", "p": [], "x": [], "f": [], "z": "none stated: auctioneer, no ability stated", "st": "game", "s": "Torm Ironfur is a tauren auctioneer located at the Warspear in Ashran.", "fq": ""}
-{"id": "world-of-warcraft|218783", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torment_Ender%27s_Chestguard", "t": "Torment Ender's Chestguard"}
+{"id": "world-of-warcraft|218783", "u": "https://wowpedia.fandom.com/wiki/Torment_Ender%27s_Chestguard", "t": "Torment Ender's Chestguard", "b": 2, "k": "armor", "n": "Torment Ender's Chestguard", "m": 1, "q": "Torment Ender's Chestguard is a quest reward from Set Them Free.", "c": "m", "p": [], "s": "Torment Ender's Chestguard is a quest reward from Set Them Free."}
 {"id": "world-of-warcraft|218784", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Toria%27s_Perseverance", "t": "Toria's Perseverance"}
 {"id": "world-of-warcraft|218785", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Toria%27s_Unseeing_Eye", "t": "Toria's Unseeing Eye"}
 {"id": "world-of-warcraft|218787", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Jace_Darkweaver%27s_Coin", "t": "Jace Darkweaver's Coin"}
@@ -128,9 +128,9 @@
 {"id": "world-of-warcraft|218960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Toss_a_Seed_to_Your_Hunter...", "t": "Toss a Seed to Your Hunter..."}
 {"id": "world-of-warcraft|218961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torturer%27s_Hovel", "t": "Torturer's Hovel"}
 {"id": "world-of-warcraft|218962", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tortured_Amalgamation", "t": "Tortured Amalgamation"}
-{"id": "world-of-warcraft|218965", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Greataxe", "t": "Tormented Greataxe"}
-{"id": "world-of-warcraft|218966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Longbow", "t": "Tormented Longbow"}
-{"id": "world-of-warcraft|218967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Polearm", "t": "Tormented Polearm"}
+{"id": "world-of-warcraft|218965", "u": "https://wowpedia.fandom.com/wiki/Tormented_Greataxe", "t": "Tormented Greataxe", "b": 2, "k": "weapon", "n": "Tormented Greataxe", "m": 1, "q": "The Tormented Greataxe is created with a Munificent Armament.", "c": "m", "p": [], "s": "The Tormented Greataxe is created with a Munificent Armament."}
+{"id": "world-of-warcraft|218966", "u": "https://wowpedia.fandom.com/wiki/Tormented_Longbow", "t": "Tormented Longbow", "b": 2, "k": "weapon", "n": "Tormented Longbow", "m": 1, "q": "The Tormented Longbow is created with a Munificent Armament.", "c": "m", "p": [], "s": "The Tormented Longbow is created with a Munificent Armament."}
+{"id": "world-of-warcraft|218967", "u": "https://wowpedia.fandom.com/wiki/Tormented_Polearm", "t": "Tormented Polearm", "b": 2, "k": "weapon", "n": "Tormented Polearm", "m": 1, "q": "The Tormented Polearm is created with a Munificent Armament.", "c": "m", "p": [], "s": "The Tormented Polearm is created with a Munificent Armament."}
 {"id": "world-of-warcraft|218968", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Scepter", "t": "Tormented Scepter"}
 {"id": "world-of-warcraft|218969", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Warmace", "t": "Tormented Warmace"}
 {"id": "world-of-warcraft|218970", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torq_of_Noble_Primacy", "t": "Torq of Noble Primacy"}
@@ -146,23 +146,23 @@
 {"id": "world-of-warcraft|218982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormentor%27s_Tango", "t": "Tormentor's Tango"}
 {"id": "world-of-warcraft|218983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tortured_Attendant", "t": "Tortured Attendant"}
 {"id": "world-of-warcraft|218986", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torn_Bet_Voucher", "t": "Torn Bet Voucher"}
-{"id": "world-of-warcraft|218987", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Shadowcleft_Boots", "t": "Tormented Shadowcleft Boots"}
+{"id": "world-of-warcraft|218987", "u": "https://wowpedia.fandom.com/wiki/Tormented_Shadowcleft_Boots", "t": "Tormented Shadowcleft Boots", "b": 2, "k": "armor", "n": "Tormented Shadowcleft Boots", "m": 1, "q": "Tormented Shadowcleft Boots are dropped by Soulrender Dormazain in the Sanctum of Domination.", "c": "m", "p": [], "s": "Tormented Shadowcleft Boots are dropped by Soulrender Dormazain in the Sanctum of Domination."}
 {"id": "world-of-warcraft|218988", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Rack_Fragment", "t": "Tormented Rack Fragment"}
 {"id": "world-of-warcraft|218990", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormentor%27s_Brand", "t": "Tormentor's Brand"}
-{"id": "world-of-warcraft|218991", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Giant%27s_Legplates", "t": "Tormented Giant's Legplates"}
+{"id": "world-of-warcraft|218991", "u": "https://wowpedia.fandom.com/wiki/Tormented_Giant%27s_Legplates", "t": "Tormented Giant's Legplates", "b": 2, "k": "armor", "n": "Tormented Giant's Legplates", "m": 1, "q": "The Tormented Giant's Legplates drop from Kroke the Tormented at the Seeker's Quorum in Korthia.", "c": "m", "p": [], "s": "The Tormented Giant's Legplates drop from Kroke the Tormented at the Seeker's Quorum in Korthia."}
 {"id": "world-of-warcraft|218992", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormentor%27s_Manacled_Backplate", "t": "Tormentor's Manacled Backplate"}
 {"id": "world-of-warcraft|218993", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormentor%27s_Greatbelt", "t": "Tormentor's Greatbelt"}
 {"id": "world-of-warcraft|218994", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Soul_Harness", "t": "Tormented Soul Harness"}
 {"id": "world-of-warcraft|218995", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torment_Chambers", "t": "Torment Chambers"}
-{"id": "world-of-warcraft|218996", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tortured_Assistant%27s_Bindings", "t": "Tortured Assistant's Bindings"}
+{"id": "world-of-warcraft|218996", "u": "https://wowpedia.fandom.com/wiki/Tortured_Assistant%27s_Bindings", "t": "Tortured Assistant's Bindings", "b": 2, "k": "armor", "n": "Tortured Assistant's Bindings", "m": 1, "q": "Tortured Assistant's Bindings drop from Doctor Ickus in Plaguefall.", "c": "m", "p": [], "s": "Tortured Assistant's Bindings drop from Doctor Ickus in Plaguefall."}
 {"id": "world-of-warcraft|218997", "u": "https://wowpedia.fandom.com/wiki/Torturer_Alphonse", "t": "Torturer Alphonse", "b": 1, "n": "Torturer Alphonse", "p": [], "x": ["hemorrhage", "kidney shot"], "f": [], "z": "", "st": "game", "s": "Dragonblight Torturer Alphonse is a torturer of the Scarlet Onslaught found in the basement of the barracks at New Hearthglen, in Dragonblight, working at what appears to be an Alchemy Lab.", "fq": ""}
 {"id": "world-of-warcraft|218999", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Banner_of_the_Opportune", "t": "Tormented Banner of the Opportune"}
 {"id": "world-of-warcraft|219001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torn_Rune-Embroidered_Pouch", "t": "Torn Rune-Embroidered Pouch"}
-{"id": "world-of-warcraft|219011", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torntusk_Pendant", "t": "Torntusk Pendant"}
+{"id": "world-of-warcraft|219011", "u": "https://wowpedia.fandom.com/wiki/Torntusk_Pendant", "t": "Torntusk Pendant", "b": 2, "k": "armor", "n": "Torntusk Pendant", "m": 1, "q": "Torntusk Pendant is a quest reward from It's Ours Now (Horde).", "c": "m", "p": [], "s": "Torntusk Pendant is a quest reward from It's Ours Now (Horde)."}
 {"id": "world-of-warcraft|219012", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Highborne", "t": "Tormented Highborne"}
 {"id": "world-of-warcraft|219013", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torghast_Ash_Globe", "t": "Torghast Ash Globe"}
 {"id": "world-of-warcraft|219018", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented", "t": "Tormented"}
-{"id": "world-of-warcraft|219019", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Mawsteel_Greatsword", "t": "Tormented Mawsteel Greatsword"}
+{"id": "world-of-warcraft|219019", "u": "https://wowpedia.fandom.com/wiki/Tormented_Mawsteel_Greatsword", "t": "Tormented Mawsteel Greatsword", "b": 2, "k": "weapon", "n": "Tormented Mawsteel Greatsword", "m": 1, "q": "Tormented Mawsteel Greatsword is looted from Domination Cache in Zereth Mortis.", "c": "m", "p": [], "s": "Tormented Mawsteel Greatsword is looted from Domination Cache in Zereth Mortis."}
 {"id": "world-of-warcraft|219023", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Emblem_of_Flame", "t": "Tormented Emblem of Flame"}
 {"id": "world-of-warcraft|219024", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Fang_of_Gore", "t": "Tormented Fang of Gore"}
 {"id": "world-of-warcraft|219025", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormented_Insignia_of_Dreams", "t": "Tormented Insignia of Dreams"}
@@ -174,14 +174,14 @@
 {"id": "world-of-warcraft|219034", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem-Caller_Armbands", "t": "Totem-Caller Armbands"}
 {"id": "world-of-warcraft|219035", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torn_Recipe_Scrap", "t": "Torn Recipe Scrap"}
 {"id": "world-of-warcraft|219037", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torka%27s_Camp", "t": "Torka's Camp"}
-{"id": "world-of-warcraft|219041", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tormentor%27s_Siphoning_Signet", "t": "Tormentor's Siphoning Signet"}
+{"id": "world-of-warcraft|219041", "u": "https://wowpedia.fandom.com/wiki/Tormentor%27s_Siphoning_Signet", "t": "Tormentor's Siphoning Signet", "b": 2, "k": "armor", "n": "Tormentor's Siphoning Signet", "m": 1, "q": "Tormentor's Siphoning Signet drops from Rashok, the Elder in Aberrus, the Shadowed Crucible.", "c": "m", "p": [], "s": "Tormentor's Siphoning Signet drops from Rashok, the Elder in Aberrus, the Shadowed Crucible."}
 {"id": "world-of-warcraft|219042", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torghast_Lurker", "t": "Torghast Lurker"}
 {"id": "world-of-warcraft|219044", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torn_Resilient_Leather_Scraps", "t": "Torn Resilient Leather Scraps"}
-{"id": "world-of-warcraft|219045", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torrential_Downpour_Gauntlets", "t": "Torrential Downpour Gauntlets"}
+{"id": "world-of-warcraft|219045", "u": "https://wowpedia.fandom.com/wiki/Torrential_Downpour_Gauntlets", "t": "Torrential Downpour Gauntlets", "b": 2, "k": "armor", "n": "Torrential Downpour Gauntlets", "m": 1, "q": "Torrential Downpour Gauntlets drops from Primal Tsunami in Halls of Infusion.", "c": "m", "p": [], "s": "Torrential Downpour Gauntlets drops from Primal Tsunami in Halls of Infusion."}
 {"id": "world-of-warcraft|219046", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Torn_Dragon_Wing", "t": "Torn Dragon Wing"}
 {"id": "world-of-warcraft|219052", "b": 0, "u": "https://wowpedia.fandom.com/wiki/TotC", "t": "TotC"}
 {"id": "world-of-warcraft|219053", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
-{"id": "world-of-warcraft|219056", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Toughened_Silithid_Hide_Gloves", "t": "Toughened Silithid Hide Gloves"}
+{"id": "world-of-warcraft|219056", "u": "https://wowpedia.fandom.com/wiki/Toughened_Silithid_Hide_Gloves", "t": "Toughened Silithid Hide Gloves", "b": 2, "k": "armor", "n": "Toughened Silithid Hide Gloves", "m": 1, "q": "Toughened Silithid Hide Gloves drop off Kurinnaxx, first boss of the Ruins of Ahn'Qiraj.", "c": "m", "p": [], "s": "Toughened Silithid Hide Gloves drop off Kurinnaxx, first boss of the Ruins of Ahn'Qiraj."}
 {"id": "world-of-warcraft|219059", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_Hawkwind", "t": "Totem of Hawkwind"}
 {"id": "world-of-warcraft|219060", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Toughened_Leather_Armor", "t": "Toughened Leather Armor"}
 {"id": "world-of-warcraft|219061", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_Life", "t": "Totem of Life"}
@@ -190,10 +190,10 @@
 {"id": "world-of-warcraft|219064", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tough_Condor_Meat", "t": "Tough Condor Meat"}
 {"id": "world-of-warcraft|219068", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tough_Scorpid_Bracers", "t": "Tough Scorpid Bracers"}
 {"id": "world-of-warcraft|219076", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tough_Scorpid_Shoulders", "t": "Tough Scorpid Shoulders"}
-{"id": "world-of-warcraft|219078", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Toughened_Leather_Gloves", "t": "Toughened Leather Gloves"}
+{"id": "world-of-warcraft|219078", "u": "https://wowpedia.fandom.com/wiki/Toughened_Leather_Gloves", "t": "Toughened Leather Gloves", "b": 2, "k": "armor", "n": "Toughened Leather Gloves", "m": 1, "q": "Toughened Leather Gloves are created with leatherworking (135); taught by trainers.", "c": "m", "p": [], "s": "Toughened Leather Gloves are created with leatherworking (135); taught by trainers."}
 {"id": "world-of-warcraft|219079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tough_Wolf_Meat", "t": "Tough Wolf Meat"}
 {"id": "world-of-warcraft|219091", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_Infliction", "t": "Totem of Infliction"}
-{"id": "world-of-warcraft|219092", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totemic_Clan_Ring", "t": "Totemic Clan Ring"}
+{"id": "world-of-warcraft|219092", "u": "https://wowpedia.fandom.com/wiki/Totemic_Clan_Ring", "t": "Totemic Clan Ring", "b": 2, "k": "armor", "n": "Totemic Clan Ring", "m": 1, "q": "Totemic Clan Ring is a quest reward from Revenge of Gann (2).", "c": "m", "p": [], "s": "Totemic Clan Ring is a quest reward from Revenge of Gann (2)."}
 {"id": "world-of-warcraft|219096", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_Spirits", "t": "Totem of Spirits"}
 {"id": "world-of-warcraft|219097", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_the_Pulsing_Earth", "t": "Totem of the Pulsing Earth"}
 {"id": "world-of-warcraft|219099", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Touch_of_Inspiration", "t": "Touch of Inspiration"}
@@ -215,7 +215,7 @@
 {"id": "world-of-warcraft|219137", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Touch_of_Light_%28wand%29", "t": "Touch of Light (wand)"}
 {"id": "world-of-warcraft|219138", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_the_Dancing_Flame", "t": "Totem of the Dancing Flame"}
 {"id": "world-of-warcraft|219143", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_Bar", "t": "Totem Bar"}
-{"id": "world-of-warcraft|219144", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_the_Earthen_Ring", "t": "Totem of the Earthen Ring"}
+{"id": "world-of-warcraft|219144", "u": "https://wowpedia.fandom.com/wiki/Totem_of_the_Earthen_Ring", "t": "Totem of the Earthen Ring", "b": 2, "k": "armor", "n": "Totem of the Earthen Ring", "m": 1, "q": "Totem of the Earthen Ring is a quest reward from Relic of the Earthen Ring.", "c": "m", "p": [], "s": "Totem of the Earthen Ring is a quest reward from Relic of the Earthen Ring."}
 {"id": "world-of-warcraft|219145", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_Calming_Tides", "t": "Totem of Calming Tides"}
 {"id": "world-of-warcraft|219146", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_Electrifying_Wind", "t": "Totem of Electrifying Wind"}
 {"id": "world-of-warcraft|219147", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Totem_of_Quaking_Earth", "t": "Totem of Quaking Earth"}

@@ -45,7 +45,7 @@
 {"id": "world-of-warcraft|78772", "b": 2, "k": "armor", "n": "Field Marshal's Mail Armor", "m": 1, "q": "Field Marshal's Mail Armor", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Field_Marshal%27s_Mail_Armor", "s": "Field Marshal's Mail Armor is part of Field Marshal's Earthshaker, the Alliance PvP-Epic set for shaman.", "t": "Field Marshal's Mail Armor"}
 {"id": "world-of-warcraft|78773", "b": 2, "k": "armor", "n": "Field Marshal's Mail Helm", "m": 1, "q": "Field Marshal's Mail Helm", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Field_Marshal%27s_Mail_Helm", "s": "Field Marshal's Mail Helm is part of Field Marshal's Earthshaker, the Alliance PvP-Epic set for shaman.", "t": "Field Marshal's Mail Helm"}
 {"id": "world-of-warcraft|78774", "b": 2, "k": "armor", "n": "Field Marshal's Mail Spaulders", "m": 1, "q": "Field Marshal's Mail Spaulders", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Field_Marshal%27s_Mail_Spaulders", "s": "Field Marshal's Mail Spaulders is part of Field Marshal's Earthshaker, the Alliance PvP-Epic set for shaman.", "t": "Field Marshal's Mail Spaulders"}
-{"id": "world-of-warcraft|78776", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Festival_Dress", "t": "Festival Dress"}
+{"id": "world-of-warcraft|78776", "u": "https://wowpedia.fandom.com/wiki/Festival_Dress", "t": "Festival Dress", "b": 2, "k": "armor", "n": "Festival Dress", "m": 1, "q": "Festival Dress is created with Tailoring (250); taught by Pattern: Festival Dress.", "c": "m", "p": [], "s": "Festival Dress is created with Tailoring (250); taught by Pattern: Festival Dress."}
 {"id": "world-of-warcraft|78777", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Festival_Suit", "t": "Festival Suit"}
 {"id": "world-of-warcraft|78778", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Festival_Flamekeeper", "t": "Festival Flamekeeper"}
 {"id": "world-of-warcraft|78779", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Festival_Lane_Postbox_Key", "t": "Festival Lane Postbox Key"}
@@ -155,7 +155,7 @@
 {"id": "world-of-warcraft|79018", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fettered_Deluge", "t": "Fettered Deluge"}
 {"id": "world-of-warcraft|79019", "u": "https://wowpedia.fandom.com/wiki/Field_Marshal_Yosk", "t": "Field Marshal Yosk", "b": 1, "n": "Field Marshal Yosk", "p": [], "x": ["battle shout", "bloodthirst", "heroic throw", "rampage"], "f": [], "z": "", "st": "game", "s": "Drustvar Field Marshal Yosk is a human located in Drustvar during Faction Assaults.", "fq": ""}
 {"id": "world-of-warcraft|79022", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fettered_Spirit", "t": "Fettered Spirit"}
-{"id": "world-of-warcraft|79024", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ferrous_Cord", "t": "Ferrous Cord"}
+{"id": "world-of-warcraft|79024", "u": "https://wowpedia.fandom.com/wiki/Ferrous_Cord", "t": "Ferrous Cord", "b": 2, "k": "armor", "n": "Ferrous Cord", "m": 1, "q": "The Ferrous Cord drops from Phalanx in the Grim Guzzler in Blackrock Depths.", "c": "m", "p": [], "s": "The Ferrous Cord drops from Phalanx in the Grim Guzzler in Blackrock Depths."}
 {"id": "world-of-warcraft|79025", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fetid_Stranglers", "t": "Fetid Stranglers"}
 {"id": "world-of-warcraft|79027", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fertilize-o-tron_2000", "t": "Fertilize-o-tron 2000"}
 {"id": "world-of-warcraft|79028", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fetid_Maggot", "t": "Fetid Maggot"}
@@ -246,5 +246,5 @@
 {"id": "world-of-warcraft|79203", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Filled_Cerulean_Vial", "t": "Filled Cerulean Vial"}
 {"id": "world-of-warcraft|79204", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Filled_Egg_of_Hakkar", "t": "Filled Egg of Hakkar"}
 {"id": "world-of-warcraft|79208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fierce_Enemies", "t": "Fierce Enemies"}
-{"id": "world-of-warcraft|79211", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fiery_Band", "t": "Fiery Band"}
+{"id": "world-of-warcraft|79211", "u": "https://wowpedia.fandom.com/wiki/Fiery_Band", "t": "Fiery Band", "b": 2, "k": "armor", "n": "Fiery Band", "m": 1, "q": "Fiery Band drops from Ethereum Prisoners with shared loot tables, freed from Ethereum Prison.", "c": "m", "p": [], "s": "Fiery Band drops from Ethereum Prisoners with shared loot tables, freed from Ethereum Prison."}
 {"id": "world-of-warcraft|79212", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Filled_Dalson%27s_Tears_Bottle", "t": "Filled Dalson's Tears Bottle"}

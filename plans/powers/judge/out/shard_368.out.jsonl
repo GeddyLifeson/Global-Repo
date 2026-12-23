@@ -102,7 +102,7 @@
 {"id": "world-of-warcraft|92437", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Reckoning", "t": "Glyph of Reckoning"}
 {"id": "world-of-warcraft|92438", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Shath%27Yar", "t": "Glyph of the Shath'Yar"}
 {"id": "world-of-warcraft|92440", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Heaved_Armament", "t": "Glyph of the Heaved Armament"}
-{"id": "world-of-warcraft|92441", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Chosen_Glaive", "t": "Glyph of the Chosen Glaive"}
+{"id": "world-of-warcraft|92441", "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Chosen_Glaive", "t": "Glyph of the Chosen Glaive", "b": 2, "k": "weapon", "n": "Glyph of the Chosen Glaive", "m": 1, "q": "Glyph of the Chosen Glaive is created with Dragon Isles Inscription (25); taught by Technique: Glyph of the Chosen Glaive.", "c": "m", "p": [], "s": "Glyph of the Chosen Glaive is created with Dragon Isles Inscription (25); taught by Technique: Glyph of the Chosen Glaive."}
 {"id": "world-of-warcraft|92442", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Subjugate_Demon", "t": "Glyph of Subjugate Demon"}
 {"id": "world-of-warcraft|92443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Souls", "t": "Glyph of Souls"}
 {"id": "world-of-warcraft|92445", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnarled_Hermit%27s_Staff", "t": "Gnarled Hermit's Staff"}
@@ -122,7 +122,7 @@
 {"id": "world-of-warcraft|92463", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Rocket_Boots", "t": "Gnomish Rocket Boots"}
 {"id": "world-of-warcraft|92464", "b": 2, "k": "armor", "n": "Gnomish Harm Prevention Belt", "m": 1, "q": "absorb up to 500 damage from any source", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomish_Harm_Prevention_Belt", "s": "Gnomish Harm Prevention Belt will allow you to absorb up to 500 damage from any source.", "t": "Gnomish Harm Prevention Belt"}
 {"id": "world-of-warcraft|92466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Battle_Chicken", "t": "Gnomish Battle Chicken"}
-{"id": "world-of-warcraft|92467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Goggles", "t": "Gnomish Goggles"}
+{"id": "world-of-warcraft|92467", "u": "https://wowpedia.fandom.com/wiki/Gnomish_Goggles", "t": "Gnomish Goggles", "b": 2, "k": "armor", "n": "Gnomish Goggles", "m": 1, "q": "The Gnomish Goggles are crafted with Gnome Engineering (210); taught by trainers.", "c": "m", "p": [], "s": "The Gnomish Goggles are crafted with Gnome Engineering (210); taught by trainers."}
 {"id": "world-of-warcraft|92468", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Engineer", "t": "Gnomish Engineer"}
 {"id": "world-of-warcraft|92469", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|92470", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Go%27Shek_Farm", "t": "Go'Shek Farm"}
@@ -141,8 +141,8 @@
 {"id": "world-of-warcraft|92486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Zapper", "t": "Gnomish Zapper"}
 {"id": "world-of-warcraft|92487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Wood", "t": "Gnoll Wood"}
 {"id": "world-of-warcraft|92489", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Toolbox", "t": "Gnomish Toolbox"}
-{"id": "world-of-warcraft|92492", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Casting_Gloves", "t": "Gnoll Casting Gloves"}
-{"id": "world-of-warcraft|92496", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Mechanic%27s_Gloves", "t": "Gnomish Mechanic's Gloves"}
+{"id": "world-of-warcraft|92492", "u": "https://wowpedia.fandom.com/wiki/Gnoll_Casting_Gloves", "t": "Gnoll Casting Gloves", "b": 2, "k": "armor", "n": "Gnoll Casting Gloves", "m": 1, "q": "Gnoll Casting Gloves drop from Mosshide Mystics in the Wetlands.", "c": "m", "p": [], "s": "Gnoll Casting Gloves drop from Mosshide Mystics in the Wetlands."}
+{"id": "world-of-warcraft|92496", "u": "https://wowpedia.fandom.com/wiki/Gnomish_Mechanic%27s_Gloves", "t": "Gnomish Mechanic's Gloves", "b": 2, "k": "armor", "n": "Gnomish Mechanic's Gloves", "m": 1, "q": "Gnomish Mechanic's Gloves are a quest reward from News for Fizzle.", "c": "m", "p": [], "s": "Gnomish Mechanic's Gloves are a quest reward from News for Fizzle."}
 {"id": "world-of-warcraft|92499", "b": 2, "k": "armor", "n": "Gnomish Battle Goggles", "m": 1, "q": "Gnomish Battle Goggles is a craftable epic headpiece for leather wearers", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomish_Battle_Goggles", "s": "Gnomish Battle Goggles is a craftable headpiece for leather wearers.", "t": "Gnomish Battle Goggles"}
 {"id": "world-of-warcraft|92501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Poultryizer", "t": "Gnomish Poultryizer"}
 {"id": "world-of-warcraft|92504", "u": "https://wowpedia.fandom.com/wiki/Gnorog", "t": "Gnorog", "b": 1, "n": "Gnorog", "p": [], "x": [], "f": [], "z": "none stated: community representative, no ability stated", "st": "game", "s": "Gnorog German Community Representative de Gnorog is the loveable furbolg-avatared Community Representative of the german WoW-Community.", "fq": ""}
@@ -184,7 +184,7 @@
 {"id": "world-of-warcraft|92577", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Strategy_Guide", "t": "Gnoll Strategy Guide"}
 {"id": "world-of-warcraft|92578", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomecorder", "t": "Gnomecorder"}
 {"id": "world-of-warcraft|92579", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnaws%27_Boneyard", "t": "Gnaws' Boneyard"}
-{"id": "world-of-warcraft|92581", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_All-Purpose_Ray_Gun", "t": "Gnomish All-Purpose Ray Gun"}
+{"id": "world-of-warcraft|92581", "u": "https://wowpedia.fandom.com/wiki/Gnomish_All-Purpose_Ray_Gun", "t": "Gnomish All-Purpose Ray Gun", "b": 2, "k": "weapon", "n": "Gnomish All-Purpose Ray Gun", "m": 1, "q": "cata The Gnomish All-Purpose Ray Gun is a quest reward from Bingles' Missing Supplies.", "c": "m", "p": [], "s": "cata The Gnomish All-Purpose Ray Gun is a quest reward from Bingles' Missing Supplies."}
 {"id": "world-of-warcraft|92584", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Evacuee", "t": "Gnomeregan Evacuee"}
 {"id": "world-of-warcraft|92587", "b": 2, "k": "armor", "n": "Gnomeregan Drape", "m": 1, "q": "The Gnomeregan Drape is a cloak earned for completing the quest", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Drape", "s": "The Gnomeregan Drape is a cloak earned for completing the quest Operation: Gnomeregan (quest) in the area around Gnomeregan in Dun Morogh.", "t": "Gnomeregan Drape"}
 {"id": "world-of-warcraft|92594", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Brawler%27s_Gauntlets", "t": "Goblin Brawler's Gauntlets"}
@@ -196,7 +196,7 @@
 {"id": "world-of-warcraft|92601", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Apprentice%27s_Pants", "t": "Goblin Apprentice's Pants"}
 {"id": "world-of-warcraft|92602", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Acolyte%27s_Shoes", "t": "Goblin Acolyte's Shoes"}
 {"id": "world-of-warcraft|92603", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Apprentice%27s_Boots", "t": "Goblin Apprentice's Boots"}
-{"id": "world-of-warcraft|92604", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goat_Hide_Vest", "t": "Goat Hide Vest"}
+{"id": "world-of-warcraft|92604", "u": "https://wowpedia.fandom.com/wiki/Goat_Hide_Vest", "t": "Goat Hide Vest", "b": 2, "k": "armor", "n": "Goat Hide Vest", "m": 1, "q": "Goat Hide Vest is a quest reward for the quest The Corruption's Source.", "c": "m", "p": [], "s": "Goat Hide Vest is a quest reward for the quest The Corruption's Source."}
 {"id": "world-of-warcraft|92607", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Assassin", "t": "Goblin Assassin"}
 {"id": "world-of-warcraft|92608", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin%27s_Lock_Pick", "t": "Goblin's Lock Pick"}
 {"id": "world-of-warcraft|92609", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Slayer", "t": "Gnome Slayer"}

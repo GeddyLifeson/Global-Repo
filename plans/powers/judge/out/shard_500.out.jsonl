@@ -37,7 +37,7 @@
 {"id": "world-of-warcraft|161268", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purified_Ashes_of_Vordrassil", "t": "Purified Ashes of Vordrassil"}
 {"id": "world-of-warcraft|161272", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purified_Shard_of_the_Gods", "t": "Purified Shard of the Gods"}
 {"id": "world-of-warcraft|161274", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purified_Onyxia_Blood_Talisman", "t": "Purified Onyxia Blood Talisman"}
-{"id": "world-of-warcraft|161276", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purloined_Wedding_Ring", "t": "Purloined Wedding Ring"}
+{"id": "world-of-warcraft|161276", "u": "https://wowpedia.fandom.com/wiki/Purloined_Wedding_Ring", "t": "Purloined Wedding Ring", "b": 2, "k": "armor", "n": "Purloined Wedding Ring", "m": 1, "q": "Purloined Wedding Ring drops from Ick in the Normal mode of Pit of Saron.", "c": "m", "p": [], "s": "Purloined Wedding Ring drops from Ick in the Normal mode of Pit of Saron."}
 {"id": "world-of-warcraft|161277", "b": 2, "k": "armor", "n": "Puresteel Legplates", "m": 1, "q": "Puresteel Legplates is crafted with Blacksmithing (450); taught by Plans: P", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Puresteel_Legplates", "s": "Puresteel Legplates is crafted with Blacksmithing (450); taught by Plans: Puresteel Legplates, an Ashen Verdict reputation reward.", "t": "Puresteel Legplates"}
 {"id": "world-of-warcraft|161278", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pulsing_Life_Crystal", "t": "Pulsing Life Crystal"}
 {"id": "world-of-warcraft|161279", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pugius%2C_Fist_of_Defiance", "t": "Pugius, Fist of Defiance"}
@@ -94,7 +94,7 @@
 {"id": "world-of-warcraft|161410", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pulsauron_Bindings", "t": "Pulsauron Bindings"}
 {"id": "world-of-warcraft|161413", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pureheart_Courser", "t": "Pureheart Courser"}
 {"id": "world-of-warcraft|161415", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pungent_Chum", "t": "Pungent Chum"}
-{"id": "world-of-warcraft|161422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purified_Tideblood_Band", "t": "Purified Tideblood Band"}
+{"id": "world-of-warcraft|161422", "u": "https://wowpedia.fandom.com/wiki/Purified_Tideblood_Band", "t": "Purified Tideblood Band", "b": 2, "k": "armor", "n": "Purified Tideblood Band", "m": 1, "q": "Purified Tideblood Band is a quest reward from Beneath the Veil.", "c": "m", "p": [], "s": "Purified Tideblood Band is a quest reward from Beneath the Veil."}
 {"id": "world-of-warcraft|161425", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purified_Battery", "t": "Purified Battery"}
 {"id": "world-of-warcraft|161427", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purified_Crystal", "t": "Purified Crystal"}
 {"id": "world-of-warcraft|161428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Purified_Healer", "t": "Purified Healer"}
@@ -234,7 +234,7 @@
 {"id": "world-of-warcraft|161658", "u": "https://wowpedia.fandom.com/wiki/Putridus_the_Ancient", "t": "Putridus the Ancient", "b": 1, "n": "Putridus the Ancient", "p": [{"id": "giant_size", "m": 1, "q": "Due to his gigantic girth, he can be seen even from a good 10,000 yards or so", "c": "m"}], "x": ["putrid punt", "war stomp"], "f": [], "z": "", "st": "game", "s": "Putridus the Ancient is an elite rare mob found in Icecrown.", "fq": "Due to his gigantic girth, he can be seen even from a good 10,000 yards or so, making him an easy mob to spot from such a distance."}
 {"id": "world-of-warcraft|161662", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Putrid_Pirate_Perspiration", "t": "Putrid Pirate Perspiration"}
 {"id": "world-of-warcraft|161663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pyrite", "t": "Pyrite"}
-{"id": "world-of-warcraft|161664", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Puzzle_Ring", "t": "Puzzle Ring"}
+{"id": "world-of-warcraft|161664", "u": "https://wowpedia.fandom.com/wiki/Puzzle_Ring", "t": "Puzzle Ring", "b": 2, "k": "armor", "n": "Puzzle Ring", "m": 1, "q": "The Puzzle Ring is a world drop.", "c": "m", "p": [], "s": "The Puzzle Ring is a world drop."}
 {"id": "world-of-warcraft|161665", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Putting_Out_the_Light", "t": "Putting Out the Light"}
 {"id": "world-of-warcraft|161666", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Pyrewood_Council", "t": "Pyrewood Council"}
 {"id": "world-of-warcraft|161669", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Putricide%27s_Laboratory_of_Alchemical_Horrors_and_Fun", "t": "Putricide's Laboratory of Alchemical Horrors and Fun"}

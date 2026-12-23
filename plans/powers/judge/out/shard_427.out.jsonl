@@ -97,7 +97,7 @@
 {"id": "world-of-warcraft|122549", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Pile_of_Gold_Coins", "t": "Large Pile of Gold Coins"}
 {"id": "world-of-warcraft|122553", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Ruffled_Feather", "t": "Large Ruffled Feather"}
 {"id": "world-of-warcraft|122560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Treasure_Placeholder", "t": "Large Treasure Placeholder"}
-{"id": "world-of-warcraft|122562", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Last_Season%27s_Shirt", "t": "Last Season's Shirt"}
+{"id": "world-of-warcraft|122562", "u": "https://wowpedia.fandom.com/wiki/Last_Season%27s_Shirt", "t": "Last Season's Shirt", "b": 2, "k": "armor", "n": "Last Season's Shirt", "m": 1, "q": "Last Season's Shirt is a quest reward from Blingtron 3000 (quest).", "c": "m", "p": [], "s": "Last Season's Shirt is a quest reward from Blingtron 3000 (quest)."}
 {"id": "world-of-warcraft|122564", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Legion_Chest", "t": "Large Legion Chest"}
 {"id": "world-of-warcraft|122565", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Last_Breath_of_the_Forest", "t": "Last Breath of the Forest"}
 {"id": "world-of-warcraft|122566", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Crate_of_Salvage", "t": "Large Crate of Salvage"}
@@ -161,7 +161,7 @@
 {"id": "world-of-warcraft|122679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Portalbello", "t": "Large Portalbello"}
 {"id": "world-of-warcraft|122680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lashwind_Gronnling", "t": "Lashwind Gronnling"}
 {"id": "world-of-warcraft|122682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Larion_mounts", "t": "Larion mounts"}
-{"id": "world-of-warcraft|122683", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Larion-Tooth_Necklace", "t": "Larion-Tooth Necklace"}
+{"id": "world-of-warcraft|122683", "u": "https://wowpedia.fandom.com/wiki/Larion-Tooth_Necklace", "t": "Larion-Tooth Necklace", "b": 2, "k": "armor", "n": "Larion-Tooth Necklace", "m": 1, "q": "Larion-Tooth Necklace is a quest reward from The Old Ways in Bastion.", "c": "m", "p": [], "s": "Larion-Tooth Necklace is a quest reward from The Old Ways in Bastion."}
 {"id": "world-of-warcraft|122686", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Mushan_Tooth", "t": "Large Mushan Tooth"}
 {"id": "world-of-warcraft|122687", "u": "https://wowpedia.fandom.com/wiki/Larithia", "t": "Larithia", "b": 1, "n": "Larithia", "p": [{"id": "whirlwind", "m": 1, "q": "Spins in a circle, inflicting 4245 Physical damage to nearby enemies every 1 sec for 6 sec.", "c": "m"}], "x": ["fel magic", "thrown blades"], "f": [], "z": "", "st": "game", "s": "Cathedral of Eternal Night __NOTOC__ Larithia is a shivarra located in the Cathedral of Eternal Night.", "fq": ""}
 {"id": "world-of-warcraft|122692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Shardhide_Tooth", "t": "Large Shardhide Tooth"}
@@ -171,7 +171,7 @@
 {"id": "world-of-warcraft|122699", "b": 2, "k": "weapon", "n": "Large Muck Stained Blade", "m": 1, "q": "Large Muck Stained Blade can be looted from Stonehead's Substantial Tribute", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Large_Muck_Stained_Blade", "s": "Large Muck Stained Blade can be looted from Stonehead's Substantial Tribute and Stonehead's Extravagant Tribute in the Ember Court.", "t": "Large Muck Stained Blade"}
 {"id": "world-of-warcraft|122700", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Larion_Treats", "t": "Larion Treats"}
 {"id": "world-of-warcraft|122701", "u": "https://wowpedia.fandom.com/wiki/Lassik_Spinebender", "t": "Lassik Spinebender", "b": 1, "n": "Lassik Spinebender", "p": [], "x": [], "f": [], "z": "none stated: venthyr in Torghast, no ability stated", "st": "game", "s": "Lassik Spinebender is a venthyr located in Torghast, Tower of the Damned.", "fq": ""}
-{"id": "world-of-warcraft|122704", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Large_Gilded_Ring", "t": "Large Gilded Ring"}
+{"id": "world-of-warcraft|122704", "u": "https://wowpedia.fandom.com/wiki/Large_Gilded_Ring", "t": "Large Gilded Ring", "b": 2, "k": "armor", "n": "Large Gilded Ring", "m": 1, "q": "Large Gilded Rings drop from automa and geomentals, and is looted from treasure chests in Zereth Mortis.", "c": "m", "p": [], "s": "Large Gilded Rings drop from automa and geomentals, and is looted from treasure chests in Zereth Mortis."}
 {"id": "world-of-warcraft|122705", "u": "https://wowpedia.fandom.com/wiki/Latif", "t": "Latif", "b": 1, "n": "Latif", "p": [], "x": [], "f": [], "z": "none stated: broker, no ability stated", "st": "game", "s": "Latif is a broker located at Pilgrim's Grace in Zereth Mortis.", "fq": ""}
 {"id": "world-of-warcraft|122707", "b": 2, "k": "vehicle", "n": "Large Nidavelir Mole Machine", "m": 1, "q": "The Large Nidavelir Mole Machine is a mole machine from Nidavelir.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Large_Nidavelir_Mole_Machine", "s": "The Large Nidavelir Mole Machine is a mole machine from Nidavelir.", "t": "Large Nidavelir Mole Machine"}
 {"id": "world-of-warcraft|122708", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Latent_Protein", "t": "Latent Protein"}
@@ -244,7 +244,7 @@
 {"id": "world-of-warcraft|122846", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lava_Flows", "t": "Lava Flows"}
 {"id": "world-of-warcraft|122852", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Leaping_Hatchling", "t": "Leaping Hatchling"}
 {"id": "world-of-warcraft|122853", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lava_Blaze", "t": "Lava Blaze"}
-{"id": "world-of-warcraft|122854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lead_Band", "t": "Lead Band"}
+{"id": "world-of-warcraft|122854", "u": "https://wowpedia.fandom.com/wiki/Lead_Band", "t": "Lead Band", "b": 2, "k": "armor", "n": "Lead Band", "m": 1, "q": "The Lead Band is a world drop from mobs between the levels of 13 - 26.", "c": "m", "p": [], "s": "The Lead Band is a world drop from mobs between the levels of 13 - 26."}
 {"id": "world-of-warcraft|122855", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Leap_of_Faith", "t": "Leap of Faith"}
 {"id": "world-of-warcraft|122856", "b": 0, "u": "https://wowpedia.fandom.com/wiki/League_of_Arathor_Elite", "t": "League of Arathor Elite"}
 {"id": "world-of-warcraft|122857", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lava", "t": "Lava"}

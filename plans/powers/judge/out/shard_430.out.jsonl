@@ -129,7 +129,7 @@
 {"id": "world-of-warcraft|124384", "u": "https://wowpedia.fandom.com/wiki/Leng%27let", "t": "Leng'let", "b": 1, "n": "Leng'let", "p": [], "x": [], "f": [], "z": "none stated: troll skull at Head Shop, no ability stated", "st": "game", "s": "Leng'let is a Zandalari troll whose skull can be found at the Head Shop in Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|124385", "u": "https://wowpedia.fandom.com/wiki/Lenusa", "t": "Lenusa", "b": 1, "n": "Lenusa", "p": [], "x": [], "f": [], "z": "none stated: deceased venthyr, no ability stated", "st": "game", "s": "Lenusa is a deceased venthyr located in the Ashen Traverse in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|124393", "u": "https://wowpedia.fandom.com/wiki/Lekta%27cal", "t": "Lekta'cal", "b": 1, "n": "Lekta'cal", "p": [], "x": [], "f": [], "z": "none stated: ethereal NPC trading Corruptium, no ability stated", "st": "game", "s": "Lekta'cal is an ethereal.", "fq": ""}
-{"id": "world-of-warcraft|124395", "u": "https://wowpedia.fandom.com/wiki/Lemonseed", "t": "Lemonseed", "b": 1, "n": "Lemonseed", "p": [{"id": "flight", "m": 1, "q": "Oh, you're one of the Kyrian! No wings, though... not like me!", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Lemonseed is a faerie located at the Heart of the Forest in Ardenweald.", "fq": ""}
+{"id": "world-of-warcraft|124395", "u": "https://wowpedia.fandom.com/wiki/Lemonseed", "t": "Lemonseed", "b": 1, "n": "Lemonseed", "p": [{"id": "flight", "m": 1, "q": "Oh, you're one of the Kyrian! No wings, though... not like me!", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Lemonseed is a faerie located at the Heart of the Forest in Ardenweald.", "fq": "", "rv": ["flight"]}
 {"id": "world-of-warcraft|124396", "u": "https://wowpedia.fandom.com/wiki/Lenro", "t": "Lenro", "b": 1, "n": "Lenro", "p": [], "x": [], "f": [], "z": "none stated: sylvar NPC, no ability stated", "st": "game", "s": "Lenro is a sylvar located at the Heart of the Forest in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|124398", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Length_of_Light-Infused_Chain", "t": "Length of Light-Infused Chain"}
 {"id": "world-of-warcraft|124399", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legplates_of_Unbound_Anguish", "t": "Legplates of Unbound Anguish"}
@@ -140,9 +140,9 @@
 {"id": "world-of-warcraft|124406", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legplates_of_Ultimate_Sacrifice", "t": "Legplates of Ultimate Sacrifice"}
 {"id": "world-of-warcraft|124407", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legwraps_of_the_Seasoned_Exterminator", "t": "Legwraps of the Seasoned Exterminator"}
 {"id": "world-of-warcraft|124408", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legplates_of_Unholy_Frenzy", "t": "Legplates of Unholy Frenzy"}
-{"id": "world-of-warcraft|124409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legionnaire%27s_Bloodstained_Sabatons", "t": "Legionnaire's Bloodstained Sabatons"}
+{"id": "world-of-warcraft|124409", "u": "https://wowpedia.fandom.com/wiki/Legionnaire%27s_Bloodstained_Sabatons", "t": "Legionnaire's Bloodstained Sabatons", "b": 2, "k": "armor", "n": "Legionnaire's Bloodstained Sabatons", "m": 1, "q": "Legionnaire's Bloodstained Sabatons drops from elite mobs in Castle Nathria.", "c": "m", "p": [], "s": "Legionnaire's Bloodstained Sabatons drops from elite mobs in Castle Nathria."}
 {"id": "world-of-warcraft|124410", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legplates_of_Arcanic_Absorbtion", "t": "Legplates of Arcanic Absorbtion"}
-{"id": "world-of-warcraft|124411", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lendra%27s_Cult-Stompers", "t": "Lendra's Cult-Stompers"}
+{"id": "world-of-warcraft|124411", "u": "https://wowpedia.fandom.com/wiki/Lendra%27s_Cult-Stompers", "t": "Lendra's Cult-Stompers", "b": 2, "k": "armor", "n": "Lendra's Cult-Stompers", "m": 1, "q": "Lendra's Cult-Stompers are a quest reward from The Twilight's Hammer.", "c": "m", "p": [], "s": "Lendra's Cult-Stompers are a quest reward from The Twilight's Hammer."}
 {"id": "world-of-warcraft|124414", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legwraps_of_the_Broken_Sage", "t": "Legwraps of the Broken Sage"}
 {"id": "world-of-warcraft|124416", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legwraps_of_the_Insatiable_Maw", "t": "Legwraps of the Insatiable Maw"}
 {"id": "world-of-warcraft|124417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Legplates_of_Fractured_Crystal", "t": "Legplates of Fractured Crystal"}
@@ -173,7 +173,7 @@
 {"id": "world-of-warcraft|124467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Intellect_%28weapon_enchant%29", "t": "Lesser Intellect (weapon enchant)"}
 {"id": "world-of-warcraft|124471", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Striking", "t": "Lesser Striking"}
 {"id": "world-of-warcraft|124472", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Impact", "t": "Lesser Impact"}
-{"id": "world-of-warcraft|124473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Mystic_Wand", "t": "Lesser Mystic Wand"}
+{"id": "world-of-warcraft|124473", "u": "https://wowpedia.fandom.com/wiki/Lesser_Mystic_Wand", "t": "Lesser Mystic Wand", "b": 2, "k": "weapon", "n": "Lesser Mystic Wand", "m": 1, "q": "The Lesser Mystic Wand is created with Enchanting (155); taught by trainers.", "c": "m", "p": [], "s": "The Lesser Mystic Wand is created with Enchanting (155); taught by trainers."}
 {"id": "world-of-warcraft|124475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Stats", "t": "Lesser Stats"}
 {"id": "world-of-warcraft|124476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Letter_of_Commendation", "t": "Letter of Commendation"}
 {"id": "world-of-warcraft|124477", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Felguard", "t": "Lesser Felguard"}
@@ -183,7 +183,7 @@
 {"id": "world-of-warcraft|124485", "u": "https://wowpedia.fandom.com/wiki/Ley-Keeper_Velania", "t": "Ley-Keeper Velania", "b": 1, "n": "Ley-Keeper Velania", "p": [{"id": "fireball", "m": 1, "q": "Fireball — Inflicts Fire damage to an enemy.", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ley-Keeper Velania is a blood elf quest giver located on the road east of West Sanctum in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|124487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Ward_of_Shielding", "t": "Lesser Ward of Shielding"}
 {"id": "world-of-warcraft|124490", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ley_Orb", "t": "Ley Orb"}
-{"id": "world-of-warcraft|124491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Spellfire_Robes", "t": "Lesser Spellfire Robes"}
+{"id": "world-of-warcraft|124491", "u": "https://wowpedia.fandom.com/wiki/Lesser_Spellfire_Robes", "t": "Lesser Spellfire Robes", "b": 2, "k": "armor", "n": "Lesser Spellfire Robes", "m": 1, "q": "Lesser Spellfire Robes were a quest reward from Spellfire Robes.", "c": "m", "p": [], "s": "Lesser Spellfire Robes were a quest reward from Spellfire Robes."}
 {"id": "world-of-warcraft|124492", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lethargy_Root", "t": "Lethargy Root"}
 {"id": "world-of-warcraft|124495", "u": "https://wowpedia.fandom.com/wiki/Levixus", "t": "Levixus", "b": 1, "n": "Levixus", "p": [{"id": "fireball", "m": 1, "q": "Summons a meteor from the Twisting Nether, causing (50% of Spell power) Fire damage and stunning all enemy targets in the area for 1 min.", "c": "l"}], "x": ["curse", "mind control", "warlock magic", "necromancy", "soul binding", "demonic magic", "summoning"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Levixus is an eredar warlock located at Auchindoun in Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|124497", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Rune_of_Warding", "t": "Lesser Rune of Warding"}
@@ -215,7 +215,7 @@
 {"id": "world-of-warcraft|124556", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Let_It_Snow", "t": "Let It Snow"}
 {"id": "world-of-warcraft|124557", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Flask_of_Toughness", "t": "Lesser Flask of Toughness"}
 {"id": "world-of-warcraft|124558", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Sagefish_School", "t": "Lesser Sagefish School"}
-{"id": "world-of-warcraft|124559", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ley-Guardian%27s_Legguards", "t": "Ley-Guardian's Legguards"}
+{"id": "world-of-warcraft|124559", "u": "https://wowpedia.fandom.com/wiki/Ley-Guardian%27s_Legguards", "t": "Ley-Guardian's Legguards", "b": 2, "k": "armor", "n": "Ley-Guardian's Legguards", "m": 1, "q": "The Ley-Guardian's Legguards can be looted from the Cache of Eregos after defeating Ley-Guardian Eregos in the Oculus on heroic mode.", "c": "m", "p": [], "s": "The Ley-Guardian's Legguards can be looted from the Cache of Eregos after defeating Ley-Guardian Eregos in the Oculus on heroic mode."}
 {"id": "world-of-warcraft|124560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Level_10", "t": "Level 10"}
 {"id": "world-of-warcraft|124561", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Level_20", "t": "Level 20"}
 {"id": "world-of-warcraft|124562", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Level_30", "t": "Level 30"}
@@ -227,7 +227,7 @@
 {"id": "world-of-warcraft|124571", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ley_Line_Tuner", "t": "Ley Line Tuner"}
 {"id": "world-of-warcraft|124575", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ley_Line_Focus", "t": "Ley Line Focus"}
 {"id": "world-of-warcraft|124576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Let%27s_Get_This_Done", "t": "Let's Get This Done"}
-{"id": "world-of-warcraft|124579", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Leverage_Bracers", "t": "Leverage Bracers"}
+{"id": "world-of-warcraft|124579", "u": "https://wowpedia.fandom.com/wiki/Leverage_Bracers", "t": "Leverage Bracers", "b": 2, "k": "armor", "n": "Leverage Bracers", "m": 1, "q": "Leverage Bracers is a quest reward from Saving Foreman Oslow.", "c": "m", "p": [], "s": "Leverage Bracers is a quest reward from Saving Foreman Oslow."}
 {"id": "world-of-warcraft|124580", "u": "https://wowpedia.fandom.com/wiki/Lestharia_Vashj", "t": "Lestharia Vashj", "b": 1, "n": "Lestharia Vashj", "p": [], "x": [], "f": [], "z": "none stated: deceased matron known only from statue, no ability stated", "st": "game", "s": "__NOTOC__ Lestharia Vashj was, according to a plaque on her statue, the matron and benevolent leader of Vashj'ir.", "fq": ""}
 {"id": "world-of-warcraft|124584", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lethality_Analyzer", "t": "Lethality Analyzer"}
 {"id": "world-of-warcraft|124587", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lesser_Inscription_of_Charged_Lodestone", "t": "Lesser Inscription of Charged Lodestone"}

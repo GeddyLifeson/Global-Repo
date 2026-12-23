@@ -92,7 +92,7 @@
 {"id": "world-of-warcraft|217296", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tiny_Colored_Egg", "t": "Tiny Colored Egg"}
 {"id": "world-of-warcraft|217297", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tiny_Bluefin", "t": "Tiny Bluefin"}
 {"id": "world-of-warcraft|217298", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tiny_Mutated_Silkmoth", "t": "Tiny Mutated Silkmoth"}
-{"id": "world-of-warcraft|217303", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tiny_Dapper_Hat", "t": "Tiny Dapper Hat"}
+{"id": "world-of-warcraft|217303", "u": "https://wowpedia.fandom.com/wiki/Tiny_Dapper_Hat", "t": "Tiny Dapper Hat", "b": 2, "k": "armor", "n": "Tiny Dapper Hat", "m": 1, "q": "Tiny Dapper Hat has a chance to drop from Honey Smasher and can be looted from Jelly Deposits in Stormsong Valley.", "c": "m", "p": [], "s": "Tiny Dapper Hat has a chance to drop from Honey Smasher and can be looted from Jelly Deposits in Stormsong Valley."}
 {"id": "world-of-warcraft|217307", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tirisfal_Fawn", "t": "Tirisfal Fawn"}
 {"id": "world-of-warcraft|217308", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tirisfal_Stag", "t": "Tirisfal Stag"}
 {"id": "world-of-warcraft|217309", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tirisfal_Doe", "t": "Tirisfal Doe"}
@@ -155,7 +155,7 @@
 {"id": "world-of-warcraft|217420", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Timewalker_Resistance_Defender", "t": "Timewalker Resistance Defender"}
 {"id": "world-of-warcraft|217421", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tiny_Crimson_Whelpling", "t": "Tiny Crimson Whelpling"}
 {"id": "world-of-warcraft|217423", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tiragarde_%28disambiguation%29", "t": "Tiragarde (disambiguation)"}
-{"id": "world-of-warcraft|217426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Timeworn_Staff", "t": "Timeworn Staff"}
+{"id": "world-of-warcraft|217426", "u": "https://wowpedia.fandom.com/wiki/Timeworn_Staff", "t": "Timeworn Staff", "b": 2, "k": "weapon", "n": "Timeworn Staff", "m": 1, "q": "Timeworn Staff is a quest reward from From the Shadows (quest).", "c": "m", "p": [], "s": "Timeworn Staff is a quest reward from From the Shadows (quest)."}
 {"id": "world-of-warcraft|217430", "b": 2, "k": "armor", "n": "Titanic Leggings", "m": 1, "q": "Titanic Leggings are plate leggings", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Titanic_Leggings", "s": "Titanic Leggings are plate leggings, suitable for DPS classes.", "t": "Titanic Leggings"}
 {"id": "world-of-warcraft|217432", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tkashi_Ruins", "t": "Tkashi Ruins"}
 {"id": "world-of-warcraft|217434", "u": "https://wowpedia.fandom.com/wiki/Tito", "t": "Tito", "b": 1, "n": "Tito", "p": [], "x": ["annoying yipping", "pacify", "silence", "debuff immunity"], "f": [], "z": "", "st": "game", "s": "Tito is the wolf pet summoned by Dorothee, a boss in the Opera House in Karazhan.", "fq": ""}

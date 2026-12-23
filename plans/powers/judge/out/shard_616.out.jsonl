@@ -27,14 +27,14 @@
 {"id": "world-of-warcraft|223640", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Uduji_Hexer", "t": "Uduji Hexer"}
 {"id": "world-of-warcraft|223641", "u": "https://wowpedia.fandom.com/wiki/Uduji", "t": "Uduji", "b": 1, "n": "Uduji", "p": [], "x": ["frost shock", "hexer magic"], "f": [], "z": "", "st": "game", "s": "Scenario Uduji is a jungle troll hexer of the Kor'kron during the Lion's Landing scenario.", "fq": ""}
 {"id": "world-of-warcraft|223642", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UPDATE_SUMMONPETS_ACTION", "t": "UPDATE SUMMONPETS ACTION"}
-{"id": "world-of-warcraft|223643", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ultimate_Gnomish_Army_Knife", "t": "Ultimate Gnomish Army Knife"}
+{"id": "world-of-warcraft|223643", "u": "https://wowpedia.fandom.com/wiki/Ultimate_Gnomish_Army_Knife", "t": "Ultimate Gnomish Army Knife", "b": 2, "k": "weapon", "n": "Ultimate Gnomish Army Knife", "m": 1, "q": "Ultimate Gnomish Army Knife is crafted with Draenor Engineering (100); taught by Draenor Engineering (item).", "c": "m", "p": [], "s": "__NOTOC__ Ultimate Gnomish Army Knife is crafted with Draenor Engineering (100); taught by Draenor Engineering (item)."}
 {"id": "world-of-warcraft|223644", "u": "https://wowpedia.fandom.com/wiki/Ula", "t": "Ula", "b": 1, "n": "Ula", "p": [], "x": ["summoning", "nature magic", "healing magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ula is a genesaur found fighting with Tog the Earthrender at the Fertile Ground in Gorgrond.", "fq": ""}
 {"id": "world-of-warcraft|223645", "u": "https://wowpedia.fandom.com/wiki/Ujia", "t": "Ujia", "b": 1, "n": "Ujia", "p": [], "x": [], "f": [], "z": "none stated: jungle troll stable master; no ability stated", "st": "game", "s": "Ujia is a jungle troll stable master found in Warspear's troll section in Ashran.", "fq": ""}
 {"id": "world-of-warcraft|223649", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Umbrafen_Spore", "t": "Umbrafen Spore"}
 {"id": "world-of-warcraft|223650", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Uktar%27s_Belt_of_Chiming_Rings", "t": "Uktar's Belt of Chiming Rings"}
 {"id": "world-of-warcraft|223655", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ultra_Healing_Potion", "t": "Ultra Healing Potion"}
 {"id": "world-of-warcraft|223660", "u": "https://wowpedia.fandom.com/wiki/Ugbright", "t": "Ugbright", "b": 1, "n": "Ugbright", "p": [], "x": [], "f": [], "z": "none stated: ogre at Broken Precipice; no ability stated", "st": "game", "s": "__NOTOC__ Ugbright is an ogre located at the Broken Precipice in Nagrand.", "fq": ""}
-{"id": "world-of-warcraft|223661", "b": 2, "k": "vehicle", "n": "Uberzeppelin", "m": 2, "q": "The Uberzeppelin is the personal zeppelin of Trade Prince Gallywix.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Uberzeppelin", "s": "The Uberzeppelin is the personal zeppelin of Trade Prince Gallywix.", "t": "Uberzeppelin"}
+{"id": "world-of-warcraft|223661", "b": 2, "k": "vehicle", "n": "Uberzeppelin", "m": 1, "q": "The Uberzeppelin is the personal zeppelin of Trade Prince Gallywix.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Uberzeppelin", "s": "The Uberzeppelin is the personal zeppelin of Trade Prince Gallywix.", "t": "Uberzeppelin"}
 {"id": "world-of-warcraft|223662", "b": 2, "k": "weapon", "n": "Ulthalesh, the Deadwind Harvester", "m": 3, "q": "Ulthalesh, the Deadwind Harvester is the artifact used by affliction warlocks in World of Warcraft: Legion.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ulthalesh%2C_the_Deadwind_Harvester", "s": "Ulthalesh, the Deadwind Harvester is the artifact used by affliction warlocks in World of Warcraft: Legion.", "t": "Ulthalesh, the Deadwind Harvester"}
 {"id": "world-of-warcraft|223663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Umbrafen_Point", "t": "Umbrafen Point"}
 {"id": "world-of-warcraft|223664", "u": "https://wowpedia.fandom.com/wiki/Ug%27lok_the_Frozen", "t": "Ug'lok the Frozen", "b": 1, "n": "Ug'lok the Frozen", "p": [], "x": ["frost affliction", "frost magic"], "f": [], "z": "", "st": "game", "s": "Frostfire Ridge __NOTOC__ Ug'lok the Frozen is an ogre located at the Stonefury Cliffs in Frostfire Ridge.", "fq": ""}
@@ -101,7 +101,7 @@
 {"id": "world-of-warcraft|223802", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UPDATE_EXPANSION_LEVEL", "t": "UPDATE EXPANSION LEVEL"}
 {"id": "world-of-warcraft|223803", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Umbrawing_Duster", "t": "Umbrawing Duster"}
 {"id": "world-of-warcraft|223811", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Umbral_Supplicant", "t": "Umbral Supplicant"}
-{"id": "world-of-warcraft|223834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ukorz%27s_Chain_Leggings", "t": "Ukorz's Chain Leggings"}
+{"id": "world-of-warcraft|223834", "u": "https://wowpedia.fandom.com/wiki/Ukorz%27s_Chain_Leggings", "t": "Ukorz's Chain Leggings", "b": 2, "k": "armor", "n": "Ukorz's Chain Leggings", "m": 1, "q": "Ukorz's Chain Leggings drop from Chief Ukorz Sandscalp in Zul'Farrak.", "c": "m", "p": [], "s": "Ukorz's Chain Leggings drop from Chief Ukorz Sandscalp in Zul'Farrak."}
 {"id": "world-of-warcraft|223842", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UNUSED_-_Sneaky_Devil%27s_Throwing_Knives", "t": "UNUSED - Sneaky Devil's Throwing Knives"}
 {"id": "world-of-warcraft|223843", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ularogg%27s_Crystal_Charm", "t": "Ularogg's Crystal Charm"}
 {"id": "world-of-warcraft|223847", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ultimus_Locus_Arrangement", "t": "Ultimus Locus Arrangement"}
@@ -131,7 +131,7 @@
 {"id": "world-of-warcraft|223889", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Uld", "t": "Uld"}
 {"id": "world-of-warcraft|223890", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ultrasafe_Transporter%3A_Toshley%27s_Station", "t": "Ultrasafe Transporter: Toshley's Station"}
 {"id": "world-of-warcraft|223891", "b": 0, "u": "https://wowpedia.fandom.com/wiki/US_forums", "t": "US forums"}
-{"id": "world-of-warcraft|223892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Umbranse%27s_Staff", "t": "Umbranse's Staff"}
+{"id": "world-of-warcraft|223892", "u": "https://wowpedia.fandom.com/wiki/Umbranse%27s_Staff", "t": "Umbranse's Staff", "b": 2, "k": "weapon", "n": "Umbranse's Staff", "m": 1, "q": "Umbranse's Staff is a quest reward from Umbranse's Deliverance.", "c": "m", "p": [], "s": "Umbranse's Staff is a quest reward from Umbranse's Deliverance."}
 {"id": "world-of-warcraft|223893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Un%27Goro_Crater", "t": "Un'Goro Crater"}
 {"id": "world-of-warcraft|223895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Uncategorized_creature", "t": "Uncategorized creature"}
 {"id": "world-of-warcraft|223897", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbridled_Wrath_%28warrior_talent%29", "t": "Unbridled Wrath (warrior talent)"}
@@ -161,10 +161,10 @@
 {"id": "world-of-warcraft|223944", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound_Corrupter", "t": "Unbound Corrupter"}
 {"id": "world-of-warcraft|223945", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound", "t": "Unbound"}
 {"id": "world-of-warcraft|223946", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Un%27Goro_Tested_Sample", "t": "Un'Goro Tested Sample"}
-{"id": "world-of-warcraft|223948", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unabashed_Vest", "t": "Unabashed Vest"}
+{"id": "world-of-warcraft|223948", "u": "https://wowpedia.fandom.com/wiki/Unabashed_Vest", "t": "Unabashed Vest", "b": 2, "k": "armor", "n": "Unabashed Vest", "m": 1, "q": "cata The Unabashed Vest was a quest reward from A Hunter's Challenge.", "c": "m", "p": [], "s": "cata The Unabashed Vest was a quest reward from A Hunter's Challenge."}
 {"id": "world-of-warcraft|223951", "u": "https://wowpedia.fandom.com/wiki/Una_Kobuna", "t": "Una Kobuna", "b": 1, "n": "Una Kobuna", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "Una Kobuna is a jungle troll vendor found at Dragonmaw Port in the Twilight Highlands, after the Dragonmaw clan joins the Horde.", "fq": ""}
-{"id": "world-of-warcraft|223952", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbountied_Cloak", "t": "Unbountied Cloak"}
-{"id": "world-of-warcraft|223953", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Un%27Goro_Mantle", "t": "Un'Goro Mantle"}
+{"id": "world-of-warcraft|223952", "u": "https://wowpedia.fandom.com/wiki/Unbountied_Cloak", "t": "Unbountied Cloak", "b": 2, "k": "armor", "n": "Unbountied Cloak", "m": 1, "q": "Unbountied Cloak was a quest reward from Dread Head Redemption.", "c": "m", "p": [], "s": "Unbountied Cloak was a quest reward from Dread Head Redemption."}
+{"id": "world-of-warcraft|223953", "u": "https://wowpedia.fandom.com/wiki/Un%27Goro_Mantle", "t": "Un'Goro Mantle", "b": 2, "k": "armor", "n": "Un'Goro Mantle", "m": 1, "q": "Un'Goro Mantle is a quest reward from Ever Watching From Above.", "c": "m", "p": [], "s": "Un'Goro Mantle is a quest reward from Ever Watching From Above."}
 {"id": "world-of-warcraft|223954", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound_elemental", "t": "Unbound elemental"}
 {"id": "world-of-warcraft|223957", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbreakable_Guardian", "t": "Unbreakable Guardian"}
 {"id": "world-of-warcraft|223958", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound_Smoldering_Elemental", "t": "Unbound Smoldering Elemental"}
@@ -188,7 +188,7 @@
 {"id": "world-of-warcraft|223995", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Un%27Goro_Crater_storyline", "t": "Un'Goro Crater storyline"}
 {"id": "world-of-warcraft|224000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound_Freedom", "t": "Unbound Freedom"}
 {"id": "world-of-warcraft|224003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbending_Potion", "t": "Unbending Potion"}
-{"id": "world-of-warcraft|224004", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound_Reality_Mask", "t": "Unbound Reality Mask"}
+{"id": "world-of-warcraft|224004", "u": "https://wowpedia.fandom.com/wiki/Unbound_Reality_Mask", "t": "Unbound Reality Mask", "b": 2, "k": "armor", "n": "Unbound Reality Mask", "m": 1, "q": "Unbound Reality Mask drops from Viz'aduum the Watcher in the Return to Karazhan.", "c": "m", "p": [], "s": "Unbound Reality Mask drops from Viz'aduum the Watcher in the Return to Karazhan."}
 {"id": "world-of-warcraft|224008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbalanced_Glaive_Tossers", "t": "Unbalanced Glaive Tossers"}
 {"id": "world-of-warcraft|224010", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unblemished_Leaf_of_Shaladrassil", "t": "Unblemished Leaf of Shaladrassil"}
 {"id": "world-of-warcraft|224011", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbroken_Darkhunter", "t": "Unbroken Darkhunter"}
@@ -226,16 +226,16 @@
 {"id": "world-of-warcraft|224079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound_Shademongrel", "t": "Unbound Shademongrel"}
 {"id": "world-of-warcraft|224086", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbudging_Rock", "t": "Unbudging Rock"}
 {"id": "world-of-warcraft|224087", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbalanced_Riftstone", "t": "Unbalanced Riftstone"}
-{"id": "world-of-warcraft|224088", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Uncertain_Aspirant%27s_Spear", "t": "Uncertain Aspirant's Spear"}
+{"id": "world-of-warcraft|224088", "u": "https://wowpedia.fandom.com/wiki/Uncertain_Aspirant%27s_Spear", "t": "Uncertain Aspirant's Spear", "b": 2, "k": "weapon", "n": "Uncertain Aspirant's Spear", "m": 1, "q": "Uncertain Aspirant's Spear drops from Aspirant Eolis or can be looted from Aspirant's Belongings in Bastion.", "c": "m", "p": [], "s": "Uncertain Aspirant's Spear drops from Aspirant Eolis or can be looted from Aspirant's Belongings in Bastion."}
 {"id": "world-of-warcraft|224091", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Shackles_of_Malediction", "t": "Unchained Gladiator's Shackles of Malediction"}
-{"id": "world-of-warcraft|224092", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Uncanny_Combatant%27s_Intuitive_Staff", "t": "Uncanny Combatant's Intuitive Staff"}
+{"id": "world-of-warcraft|224092", "u": "https://wowpedia.fandom.com/wiki/Uncanny_Combatant%27s_Intuitive_Staff", "t": "Uncanny Combatant's Intuitive Staff", "b": 2, "k": "weapon", "n": "Uncanny Combatant's Intuitive Staff", "m": 1, "q": "Uncanny Combatant's Intuitive Staff is created with Kul Tiran Jewelcrafting (165); taught by Seshuli/Samuel D.", "c": "m", "p": [], "s": "Uncanny Combatant's Intuitive Staff is created with Kul Tiran Jewelcrafting (165); taught by Seshuli/Samuel D."}
 {"id": "world-of-warcraft|224093", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unbound_Alchemist_Stone", "t": "Unbound Alchemist Stone"}
 {"id": "world-of-warcraft|224094", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Medallion", "t": "Unchained Gladiator's Medallion"}
 {"id": "world-of-warcraft|224095", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Dory", "t": "Unchained Gladiator's Dory"}
-{"id": "world-of-warcraft|224096", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Ritual_Dagger", "t": "Unchained Gladiator's Ritual Dagger"}
+{"id": "world-of-warcraft|224096", "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Ritual_Dagger", "t": "Unchained Gladiator's Ritual Dagger", "b": 2, "k": "weapon", "n": "Unchained Gladiator's Ritual Dagger", "m": 1, "q": "Unchained Gladiator's Ritual Dagger is sold by Zo'sorg in Oribos for 1350.", "c": "m", "p": [], "s": "Unchained Gladiator's Ritual Dagger is sold by Zo'sorg in Oribos for 1350."}
 {"id": "world-of-warcraft|224097", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Xiphos", "t": "Unchained Gladiator's Xiphos"}
 {"id": "world-of-warcraft|224098", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Hacker", "t": "Unchained Gladiator's Hacker"}
-{"id": "world-of-warcraft|224099", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Greatcloak", "t": "Unchained Gladiator's Greatcloak"}
+{"id": "world-of-warcraft|224099", "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Greatcloak", "t": "Unchained Gladiator's Greatcloak", "b": 2, "k": "armor", "n": "Unchained Gladiator's Greatcloak", "m": 1, "q": "Unchained Gladiator's Greatcloak is sold by Zo'sorg in Oribos for 525.", "c": "m", "p": [], "s": "Unchained Gladiator's Greatcloak is sold by Zo'sorg in Oribos for 525."}
 {"id": "world-of-warcraft|224100", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Warglaive", "t": "Unchained Gladiator's Warglaive"}
 {"id": "world-of-warcraft|224101", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Aspirant%27s_Sigil_of_Adaptation", "t": "Unchained Aspirant's Sigil of Adaptation"}
 {"id": "world-of-warcraft|224102", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Aspirant%27s_Relentless_Brooch", "t": "Unchained Aspirant's Relentless Brooch"}
@@ -244,7 +244,7 @@
 {"id": "world-of-warcraft|224105", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Aspirant%27s_Blackjack", "t": "Unchained Aspirant's Blackjack"}
 {"id": "world-of-warcraft|224106", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Sigil_of_Adaptation", "t": "Unchained Gladiator's Sigil of Adaptation"}
 {"id": "world-of-warcraft|224107", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Relentless_Brooch", "t": "Unchained Gladiator's Relentless Brooch"}
-{"id": "world-of-warcraft|224110", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Greataxe", "t": "Unchained Gladiator's Greataxe"}
+{"id": "world-of-warcraft|224110", "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Greataxe", "t": "Unchained Gladiator's Greataxe", "b": 2, "k": "weapon", "n": "Unchained Gladiator's Greataxe", "m": 1, "q": "Unchained Gladiator's Greataxe is sold by Zo'sorg in Oribos for 1800.", "c": "m", "p": [], "s": "Unchained Gladiator's Greataxe is sold by Zo'sorg in Oribos for 1800."}
 {"id": "world-of-warcraft|224111", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Gladiator%27s_Vesper", "t": "Unchained Gladiator's Vesper"}
-{"id": "world-of-warcraft|224112", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Aspirant%27s_Blade", "t": "Unchained Aspirant's Blade"}
+{"id": "world-of-warcraft|224112", "u": "https://wowpedia.fandom.com/wiki/Unchained_Aspirant%27s_Blade", "t": "Unchained Aspirant's Blade", "b": 2, "k": "weapon", "n": "Unchained Aspirant's Blade", "m": 1, "q": "Unchained Aspirant's Blade is sold by Purveyor Zo'kuul in Oribos for 875.", "c": "m", "p": [], "s": "Unchained Aspirant's Blade is sold by Purveyor Zo'kuul in Oribos for 875."}
 {"id": "world-of-warcraft|224113", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unchained_Aspirant%27s_Longspear", "t": "Unchained Aspirant's Longspear"}

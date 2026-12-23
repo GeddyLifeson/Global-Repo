@@ -15,7 +15,7 @@
 {"id": "world-of-warcraft|146643", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oath_Cry", "t": "Oath Cry"}
 {"id": "world-of-warcraft|146644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nozzlerust_Supply_Runner", "t": "Nozzlerust Supply Runner"}
 {"id": "world-of-warcraft|146646", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nozzlerust_Post", "t": "Nozzlerust Post"}
-{"id": "world-of-warcraft|146648", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oath_Signet", "t": "Oath Signet"}
+{"id": "world-of-warcraft|146648", "u": "https://wowpedia.fandom.com/wiki/Oath_Signet", "t": "Oath Signet", "b": 2, "k": "armor", "n": "Oath Signet", "m": 1, "q": "Oath Signet is a quest reward from: Leave Nothing to Chance All Hail Roanauk!", "c": "m", "p": [], "s": "Oath Signet is a quest reward from: Leave Nothing to Chance All Hail Roanauk!"}
 {"id": "world-of-warcraft|146650", "u": "https://wowpedia.fandom.com/wiki/Oacha%27noa", "t": "Oacha'noa", "b": 1, "n": "Oacha'noa", "p": [], "x": ["wind magic", "ice magic"], "f": [], "z": "", "st": "game", "s": ".]] Oacha'noa, the goddess of wisdom, is a kraken-like sea-goddess worshipped by the tuskarr.", "fq": ""}
 {"id": "world-of-warcraft|146653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nurtured_Penguin_Egg", "t": "Nurtured Penguin Egg"}
 {"id": "world-of-warcraft|146654", "u": "https://wowpedia.fandom.com/wiki/Nurse_Applewood", "t": "Nurse Applewood", "b": 1, "n": "Nurse Applewood", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Nurse Applewood is a Forsaken bandage trainer found in Warsong Hold in the Borean Tundra.", "fq": ""}
@@ -29,15 +29,15 @@
 {"id": "world-of-warcraft|146667", "u": "https://wowpedia.fandom.com/wiki/Nurse_Lillian", "t": "Nurse Lillian", "b": 1, "n": "Nurse Lillian", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Nurse Lillian is a human quest giver found in Stormwind Stockade.", "fq": ""}
 {"id": "world-of-warcraft|146669", "u": "https://wowpedia.fandom.com/wiki/Nyxondra", "t": "Nyxondra", "b": 1, "n": "Nyxondra", "p": [{"id": "flight", "m": 1, "q": "found circling over the Ruins of Kargath in the Badlands", "c": "l"}], "x": ["bellowing roar", "flame breath", "flame buffet"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Nyxondra is a black dragon found circling over the Ruins of Kargath in the Badlands.", "fq": ""}
 {"id": "world-of-warcraft|146674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/ON_GUARD%21", "t": "ON GUARD!"}
-{"id": "world-of-warcraft|146676", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nubly_Bracers", "t": "Nubly Bracers"}
-{"id": "world-of-warcraft|146677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nub%27s_Wand", "t": "Nub's Wand"}
-{"id": "world-of-warcraft|146678", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nubish_Cloak", "t": "Nubish Cloak"}
+{"id": "world-of-warcraft|146676", "u": "https://wowpedia.fandom.com/wiki/Nubly_Bracers", "t": "Nubly Bracers", "b": 2, "k": "armor", "n": "Nubly Bracers", "m": 1, "q": "Nubly Bracers are a quest reward from The Gilneas Liberation Front.", "c": "m", "p": [], "s": "Nubly Bracers are a quest reward from The Gilneas Liberation Front."}
+{"id": "world-of-warcraft|146677", "u": "https://wowpedia.fandom.com/wiki/Nub%27s_Wand", "t": "Nub's Wand", "b": 2, "k": "weapon", "n": "Nub's Wand", "m": 1, "q": "Nub's Wand is a quest reward from The Gilneas Liberation Front.", "c": "m", "p": [], "s": "Nub's Wand is a quest reward from The Gilneas Liberation Front."}
+{"id": "world-of-warcraft|146678", "u": "https://wowpedia.fandom.com/wiki/Nubish_Cloak", "t": "Nubish Cloak", "b": 2, "k": "armor", "n": "Nubish Cloak", "m": 1, "q": "Nubish Cloak is a quest reward from The Gilneas Liberation Front.", "c": "m", "p": [], "s": "Nubish Cloak is a quest reward from The Gilneas Liberation Front."}
 {"id": "world-of-warcraft|146679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxxious_Scion", "t": "Noxxious Scion"}
 {"id": "world-of-warcraft|146680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nyxondra%27s_Egg", "t": "Nyxondra's Egg"}
 {"id": "world-of-warcraft|146681", "u": "https://wowpedia.fandom.com/wiki/Nunaha_Grasshoof", "t": "Nunaha Grasshoof", "b": 1, "n": "Nunaha Grasshoof", "p": [], "x": [], "f": [], "z": "none stated: leatherworking supplier, no ability stated", "st": "game", "s": "Nunaha Grasshoof is a level 81 tauren leatherworking supplier located at the Shrine of Aviana in the contested territory of Mount Hyjal.", "fq": ""}
 {"id": "world-of-warcraft|146682", "u": "https://wowpedia.fandom.com/wiki/Nuzo", "t": "Nuzo", "b": 1, "n": "Nuzo", "p": [], "x": [], "f": [], "z": "none stated: banker NPC, no ability stated", "st": "game", "s": "Nuzo was, along with Zerit, one of two bankers located in the Goblin Slums of Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|146683", "u": "https://wowpedia.fandom.com/wiki/Nuri", "t": "Nuri", "b": 1, "n": "Nuri", "p": [], "x": [], "f": [], "z": "none stated: draenei guild vendor, no ability stated", "st": "game", "s": "Nuuri Nuri is a draenei guild vendor located at the Trader's Tier in the Exodar.", "fq": ""}
-{"id": "world-of-warcraft|146692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nozzlepot_Leggings", "t": "Nozzlepot Leggings"}
+{"id": "world-of-warcraft|146692", "u": "https://wowpedia.fandom.com/wiki/Nozzlepot_Leggings", "t": "Nozzlepot Leggings", "b": 2, "k": "armor", "n": "Nozzlepot Leggings", "m": 1, "q": "Nozzlepot Leggings are a quest reward from The Escape (Horde).", "c": "m", "p": [], "s": "Nozzlepot Leggings are a quest reward from The Escape (Horde)."}
 {"id": "world-of-warcraft|146695", "u": "https://wowpedia.fandom.com/wiki/Nozzlepot", "t": "Nozzlepot", "b": 1, "n": "Nozzlepot", "p": [], "x": [], "f": [], "z": "none stated: goblin quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Nozzlepot is a goblin quest giver located at Nozzlepot's Outpost in the Northern Barrens.", "fq": ""}
 {"id": "world-of-warcraft|146696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oaf_Lackey", "t": "Oaf Lackey"}
 {"id": "world-of-warcraft|146698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nyorloth", "t": "Nyorloth"}
@@ -45,7 +45,7 @@
 {"id": "world-of-warcraft|146707", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Now_You%27re_Just_Showing_Off_%28Season_1%29", "t": "Now You're Just Showing Off (Season 1)"}
 {"id": "world-of-warcraft|146710", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nyshae", "t": "Nyshae"}
 {"id": "world-of-warcraft|146712", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Now_I_Am_the_Master", "t": "Now I Am the Master"}
-{"id": "world-of-warcraft|146714", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oath-Bound_Gauntlets", "t": "Oath-Bound Gauntlets"}
+{"id": "world-of-warcraft|146714", "u": "https://wowpedia.fandom.com/wiki/Oath-Bound_Gauntlets", "t": "Oath-Bound Gauntlets", "b": 2, "k": "armor", "n": "Oath-Bound Gauntlets", "m": 1, "q": "Oath-Bound Gauntlets are a world drop from level 80 - 86 Cataclysm mobs.", "c": "m", "p": [], "s": "Oath-Bound Gauntlets are a world drop from level 80 - 86 Cataclysm mobs."}
 {"id": "world-of-warcraft|146716", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Now_We_are_the_Paragon", "t": "Now We are the Paragon"}
 {"id": "world-of-warcraft|146717", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oathguard", "t": "Oathguard"}
 {"id": "world-of-warcraft|146718", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Number_Five_Is_Alive", "t": "Number Five Is Alive"}
@@ -117,16 +117,16 @@
 {"id": "world-of-warcraft|146862", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nutcracker_Grenade", "t": "Nutcracker Grenade"}
 {"id": "world-of-warcraft|146863", "u": "https://wowpedia.fandom.com/wiki/Nutrishun", "t": "Nutrishun", "b": 1, "n": "Nutrishun", "p": [], "x": [], "f": [], "z": "none stated: named dredger, no ability stated", "st": "game", "s": "Nutrishun is a dredger located at the Night Market in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|146865", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oat_Pie_Crust", "t": "Oat Pie Crust"}
-{"id": "world-of-warcraft|146866", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Armguards", "t": "Oakheart Armguards"}
+{"id": "world-of-warcraft|146866", "u": "https://wowpedia.fandom.com/wiki/Oakheart_Armguards", "t": "Oakheart Armguards", "b": 2, "k": "armor", "n": "Oakheart Armguards", "m": 1, "q": "Oakheart Armguards are a quest reward from Winter Be Comin'.", "c": "m", "p": [], "s": "Oakheart Armguards are a quest reward from Winter Be Comin'."}
 {"id": "world-of-warcraft|146867", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Vestment", "t": "Oakheart Vestment"}
-{"id": "world-of-warcraft|146868", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Tunic", "t": "Oakheart Tunic"}
+{"id": "world-of-warcraft|146868", "u": "https://wowpedia.fandom.com/wiki/Oakheart_Tunic", "t": "Oakheart Tunic", "b": 2, "k": "armor", "n": "Oakheart Tunic", "m": 1, "q": "Oakheart Tunic is a quest reward from Their New Home.", "c": "m", "p": [], "s": "__NOTOC__ Oakheart Tunic is a quest reward from Their New Home."}
 {"id": "world-of-warcraft|146869", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Anklewraps", "t": "Oakheart Anklewraps"}
-{"id": "world-of-warcraft|146871", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Bracers", "t": "Oakheart Bracers"}
-{"id": "world-of-warcraft|146872", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Belt", "t": "Oakheart Belt"}
+{"id": "world-of-warcraft|146871", "u": "https://wowpedia.fandom.com/wiki/Oakheart_Bracers", "t": "Oakheart Bracers", "b": 2, "k": "armor", "n": "Oakheart Bracers", "m": 1, "q": "Oakheart Bracers are a quest reward from Report to Lord Herne.", "c": "m", "p": [], "s": "Oakheart Bracers are a quest reward from Report to Lord Herne."}
+{"id": "world-of-warcraft|146872", "u": "https://wowpedia.fandom.com/wiki/Oakheart_Belt", "t": "Oakheart Belt", "b": 2, "k": "armor", "n": "Oakheart Belt", "m": 1, "q": "Oakheart Belt is a quest reward from Return to the Den.", "c": "m", "p": [], "s": "Oakheart Belt is a quest reward from Return to the Den."}
 {"id": "world-of-warcraft|146874", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Britches", "t": "Oakheart Britches"}
-{"id": "world-of-warcraft|146875", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Cape", "t": "Oakheart Cape"}
+{"id": "world-of-warcraft|146875", "u": "https://wowpedia.fandom.com/wiki/Oakheart_Cape", "t": "Oakheart Cape", "b": 2, "k": "armor", "n": "Oakheart Cape", "m": 1, "q": "Oakheart Cape is a quest reward from One Little Whisper.", "c": "m", "p": [], "s": "Oakheart Cape is a quest reward from One Little Whisper."}
 {"id": "world-of-warcraft|146876", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Crest", "t": "Oakheart Crest"}
-{"id": "world-of-warcraft|146877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Mantle", "t": "Oakheart Mantle"}
+{"id": "world-of-warcraft|146877", "u": "https://wowpedia.fandom.com/wiki/Oakheart_Mantle", "t": "Oakheart Mantle", "b": 2, "k": "armor", "n": "Oakheart Mantle", "m": 1, "q": "Oakheart Mantle is a quest reward from Unbroken Bonds.", "c": "m", "p": [], "s": "Oakheart Mantle is a quest reward from Unbroken Bonds."}
 {"id": "world-of-warcraft|146879", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nurgash%27s_Belt_of_Many_Sinstones", "t": "Nurgash's Belt of Many Sinstones"}
 {"id": "world-of-warcraft|146880", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxious_Sproutling", "t": "Noxious Sproutling"}
 {"id": "world-of-warcraft|146882", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nullification_Dynamo", "t": "Nullification Dynamo"}
@@ -137,7 +137,7 @@
 {"id": "world-of-warcraft|146890", "u": "https://wowpedia.fandom.com/wiki/Nurgash_Muckformed", "t": "Nurgash Muckformed", "b": 1, "n": "Nurgash Muckformed", "p": [{"id": "super_strength", "m": 1, "q": "his fists can crush castles", "c": "m"}], "x": ["hail of stone", "deep slumber", "dark magic"], "f": [], "z": "", "st": "game", "s": "Nurgash Muckformed is a biggun world boss located at Dominance Keep in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|146894", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oaken_Assembly", "t": "Oaken Assembly"}
 {"id": "world-of-warcraft|146895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxious_Pass", "t": "Noxious Pass"}
-{"id": "world-of-warcraft|146896", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nozzlepot_Legwraps", "t": "Nozzlepot Legwraps"}
+{"id": "world-of-warcraft|146896", "u": "https://wowpedia.fandom.com/wiki/Nozzlepot_Legwraps", "t": "Nozzlepot Legwraps", "b": 2, "k": "armor", "n": "Nozzlepot Legwraps", "m": 1, "q": "Nozzlepot Legwraps is a quest reward from The Escape (Horde).", "c": "m", "p": [], "s": "Nozzlepot Legwraps is a quest reward from The Escape (Horde)."}
 {"id": "world-of-warcraft|146897", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nuisance_of_Stone_Fiends", "t": "Nuisance of Stone Fiends"}
 {"id": "world-of-warcraft|146901", "u": "https://wowpedia.fandom.com/wiki/Nyemi", "t": "Nyemi", "b": 1, "n": "Nyemi", "p": [], "x": ["pulverize", "sharpened hide", "stun"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Nyemi is a shardhide located at the Windswept Aerie in Korthia.", "fq": ""}
 {"id": "world-of-warcraft|146904", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oasis_Guest", "t": "Oasis Guest"}
@@ -145,7 +145,7 @@
 {"id": "world-of-warcraft|146906", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oasis_Host", "t": "Oasis Host"}
 {"id": "world-of-warcraft|146908", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Soul-Eater", "t": "Oakheart Soul-Eater"}
 {"id": "world-of-warcraft|146910", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakheart_Drust-Taken", "t": "Oakheart Drust-Taken"}
-{"id": "world-of-warcraft|146932", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nuke_Resistant_Gauntlets", "t": "Nuke Resistant Gauntlets"}
+{"id": "world-of-warcraft|146932", "u": "https://wowpedia.fandom.com/wiki/Nuke_Resistant_Gauntlets", "t": "Nuke Resistant Gauntlets", "b": 2, "k": "armor", "n": "Nuke Resistant Gauntlets", "m": 1, "q": "Nuke Resistant Gauntlets are a quest reward from Stormpike Apocalypse.", "c": "m", "p": [], "s": "Nuke Resistant Gauntlets are a quest reward from Stormpike Apocalypse."}
 {"id": "world-of-warcraft|146938", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oathsworn_Greatsword", "t": "Oathsworn Greatsword"}
 {"id": "world-of-warcraft|146940", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nullification_Aura", "t": "Nullification Aura"}
 {"id": "world-of-warcraft|146941", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oathsworn_Breastplate", "t": "Oathsworn Breastplate"}
@@ -172,11 +172,11 @@
 {"id": "world-of-warcraft|146963", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oathsworn_Headchopper", "t": "Oathsworn Headchopper"}
 {"id": "world-of-warcraft|146964", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oathsworn_Axe", "t": "Oathsworn Axe"}
 {"id": "world-of-warcraft|146965", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Breastplate", "t": "Numerus Breastplate"}
-{"id": "world-of-warcraft|146966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Sabatons", "t": "Numerus Sabatons"}
+{"id": "world-of-warcraft|146966", "u": "https://wowpedia.fandom.com/wiki/Numerus_Sabatons", "t": "Numerus Sabatons", "b": 2, "k": "armor", "n": "Numerus Sabatons", "m": 1, "q": "Numerus Sabatons are looted from Tribute of the Enlightened Elders and Damaged Jiro Stash.", "c": "m", "p": [], "s": "Numerus Sabatons are looted from Tribute of the Enlightened Elders and Damaged Jiro Stash."}
 {"id": "world-of-warcraft|146967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Handguards", "t": "Numerus Handguards"}
 {"id": "world-of-warcraft|146968", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Crown", "t": "Numerus Crown"}
 {"id": "world-of-warcraft|146969", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Greaves", "t": "Numerus Greaves"}
-{"id": "world-of-warcraft|146970", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Shoulderplates", "t": "Numerus Shoulderplates"}
+{"id": "world-of-warcraft|146970", "u": "https://wowpedia.fandom.com/wiki/Numerus_Shoulderplates", "t": "Numerus Shoulderplates", "b": 2, "k": "armor", "n": "Numerus Shoulderplates", "m": 1, "q": "Numerus Shoulderplates are looted from Tribute of the Enlightened Elders and Gnawed Valise.", "c": "m", "p": [], "s": "Numerus Shoulderplates are looted from Tribute of the Enlightened Elders and Gnawed Valise."}
 {"id": "world-of-warcraft|146971", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Girdle", "t": "Numerus Girdle"}
 {"id": "world-of-warcraft|146972", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Numerus_Cuffs", "t": "Numerus Cuffs"}
 {"id": "world-of-warcraft|146973", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxious_Maggot", "t": "Noxious Maggot"}
@@ -191,18 +191,18 @@
 {"id": "world-of-warcraft|146991", "u": "https://wowpedia.fandom.com/wiki/Nuna", "t": "Nuna", "b": 1, "n": "Nuna", "p": [], "x": [], "f": [], "z": "none stated: tuskarr child, no ability stated", "st": "game", "s": "Nuna is a tuskarr child located in Iskaara in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|146992", "u": "https://wowpedia.fandom.com/wiki/Nunvuq", "t": "Nunvuq", "b": 1, "n": "Nunvuq", "p": [], "x": [], "f": [], "z": "none stated: fishing trainer, trade only, no ability stated", "st": "game", "s": "__NOTOC__ Nunvuq is a tuskarr fishing trainer located in Iskaara in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|146996", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nurse_Shark", "t": "Nurse Shark"}
-{"id": "world-of-warcraft|146998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oathbreaker%27s_Obsessive_Gauntlets", "t": "Oathbreaker's Obsessive Gauntlets"}
+{"id": "world-of-warcraft|146998", "u": "https://wowpedia.fandom.com/wiki/Oathbreaker%27s_Obsessive_Gauntlets", "t": "Oathbreaker's Obsessive Gauntlets", "b": 2, "k": "armor", "n": "Oathbreaker's Obsessive Gauntlets", "m": 1, "q": "Oathbreaker's Obsessive Gauntlets drops from Scalecommander Sarkareth in Aberrus, the Shadowed Crucible.", "c": "m", "p": [], "s": "Oathbreaker's Obsessive Gauntlets drops from Scalecommander Sarkareth in Aberrus, the Shadowed Crucible."}
 {"id": "world-of-warcraft|147001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxious_Flayer", "t": "Noxious Flayer"}
 {"id": "world-of-warcraft|147002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxious_Reaver", "t": "Noxious Reaver"}
 {"id": "world-of-warcraft|147006", "u": "https://wowpedia.fandom.com/wiki/Oakentooth", "t": "Oakentooth", "b": 1, "n": "Oakentooth", "p": [], "x": [], "f": [], "z": "none stated: named ancient of war, no ability stated", "st": "game", "s": "Oakentooth is an ancient of war located in the Wildling Garden in the Emerald Dream.", "fq": ""}
 {"id": "world-of-warcraft|147009", "b": 0, "u": "https://wowpedia.fandom.com/wiki/OOC", "t": "OOC"}
-{"id": "world-of-warcraft|147011", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oakthrush_Staff", "t": "Oakthrush Staff"}
+{"id": "world-of-warcraft|147011", "u": "https://wowpedia.fandom.com/wiki/Oakthrush_Staff", "t": "Oakthrush Staff", "b": 2, "k": "weapon", "n": "Oakthrush Staff", "m": 1, "q": "Oakthrush Staff is a quest reward from The Fragments Within.", "c": "m", "p": [], "s": "Oakthrush Staff is a quest reward from The Fragments Within."}
 {"id": "world-of-warcraft|147013", "u": "https://wowpedia.fandom.com/wiki/Nullyn", "t": "Nullyn", "b": 1, "n": "Nullyn", "p": [], "x": [], "f": [], "z": "none stated: goblin henchman, no ability stated", "st": "game", "s": "Nullyn was one of two goblins hired by Kryll to work for Deathwing.", "fq": ""}
 {"id": "world-of-warcraft|147014", "u": "https://wowpedia.fandom.com/wiki/Nyuni", "t": "Nyuni", "b": 1, "n": "Nyuni", "p": [], "x": [], "f": [], "z": "none stated: pet of First Mate Hapana, no ability stated", "st": "game", "s": "Nyuni is the pet of First Mate Hapana, and appears on the roof of the Booty Bay bank the 19th of September every year as a part of Pirates' Day.", "fq": ""}
 {"id": "world-of-warcraft|147015", "b": 0, "u": "https://wowpedia.fandom.com/wiki/OS", "t": "OS"}
 {"id": "world-of-warcraft|147017", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidian", "t": "Obsidian"}
 {"id": "world-of-warcraft|147019", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oblivion_Orb", "t": "Oblivion Orb"}
-{"id": "world-of-warcraft|147020", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidian_Plate_Tunic", "t": "Obsidian Plate Tunic"}
+{"id": "world-of-warcraft|147020", "u": "https://wowpedia.fandom.com/wiki/Obsidian_Plate_Tunic", "t": "Obsidian Plate Tunic", "b": 2, "k": "armor", "n": "Obsidian Plate Tunic", "m": 1, "q": "Obsidian Plate Tunic is crafted with Blacksmithing (300); taught by plans: Obsidian Mail Tunic, sold by Lieutenant General Andorov in the Ruins of Ahn'Qiraj as a Cenarion Circle reputation reward.", "c": "m", "p": [], "s": "Obsidian Plate Tunic is crafted with Blacksmithing (300); taught by plans: Obsidian Mail Tunic, sold by Lieutenant General Andorov in the Ruins of Ahn'Qiraj as a Cenarion Circle reputation reward."}
 {"id": "world-of-warcraft|147022", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidian_Scaled_Leggings", "t": "Obsidian Scaled Leggings"}
 {"id": "world-of-warcraft|147023", "u": "https://wowpedia.fandom.com/wiki/Oben_Rageclaw", "t": "Oben Rageclaw", "b": 1, "n": "Oben Rageclaw", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Oben Rageclaw is a night elf ghost quest giver located in Ban'ethil Barrow Den in Teldrassil.", "fq": ""}
 {"id": "world-of-warcraft|147024", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE: no source page resolved for Object of Beckoning row"}
@@ -210,14 +210,14 @@
 {"id": "world-of-warcraft|147027", "u": "https://wowpedia.fandom.com/wiki/Obsidian_Sentinel", "t": "Obsidian Sentinel", "b": 1, "n": "Obsidian Sentinel", "p": [], "x": ["spell reflection", "damage reduction", "summoning"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Obsidian Sentinel is a stone keeper built by titans to help protect Uldaman from would-be invaders and to oversee daily operations while Ironaya and Archaedas slumber.", "fq": ""}
 {"id": "world-of-warcraft|147028", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidian_Clodstompers", "t": "Obsidian Clodstompers"}
 {"id": "world-of-warcraft|147029", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidian_Golem", "t": "Obsidian Golem"}
-{"id": "world-of-warcraft|147031", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Observer%27s_Shield", "t": "Observer's Shield"}
+{"id": "world-of-warcraft|147031", "u": "https://wowpedia.fandom.com/wiki/Observer%27s_Shield", "t": "Observer's Shield", "b": 2, "k": "armor", "n": "Observer's Shield", "m": 1, "q": "Observer's Shield drops from Cho'Rush the Observer in Dire Maul.", "c": "m", "p": [], "s": "Observer's Shield drops from Cho'Rush the Observer in Dire Maul."}
 {"id": "world-of-warcraft|147037", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Object-oriented_programming", "t": "Object-oriented programming"}
 {"id": "world-of-warcraft|147040", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidia_Scale", "t": "Obsidia Scale"}
 {"id": "world-of-warcraft|147043", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oblivion_Mage", "t": "Oblivion Mage"}
 {"id": "world-of-warcraft|147050", "u": "https://wowpedia.fandom.com/wiki/Oberer_van_Weerik", "t": "Oberer van Weerik", "b": 1, "n": "Oberer van Weerik", "p": [], "x": [], "f": [], "z": "none stated: aristocratic chairman, no ability stated", "st": "game", "s": "Oberer van Weerik of the Gnomeregan van Weeriks is a rather aristocratic fellow who leans on a cane.", "fq": ""}
 {"id": "world-of-warcraft|147053", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Observance_Hall", "t": "Observance Hall"}
 {"id": "world-of-warcraft|147054", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Observed", "t": "Observed"}
-{"id": "world-of-warcraft|147056", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Observer%27s_Mantle", "t": "Observer's Mantle"}
+{"id": "world-of-warcraft|147056", "u": "https://wowpedia.fandom.com/wiki/Observer%27s_Mantle", "t": "Observer's Mantle", "b": 2, "k": "armor", "n": "Observer's Mantle", "m": 1, "q": "The Observer's Mantle can be looted from the Gift of the Observer after defeating Algalon the Observer in the 10-man version of Ulduar.", "c": "m", "p": [], "s": "The Observer's Mantle can be looted from the Gift of the Observer after defeating Algalon the Observer in the 10-man version of Ulduar."}
 {"id": "world-of-warcraft|147057", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidian_Hatchling", "t": "Obsidian Hatchling"}
 {"id": "world-of-warcraft|147058", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Observation_Grounds", "t": "Observation Grounds"}
 {"id": "world-of-warcraft|147059", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Obsidian_Consort", "t": "Obsidian Consort"}

@@ -9,7 +9,7 @@
 {"id": "world-of-warcraft|171300", "b": 2, "k": "armor", "n": "Ringed Buckler", "m": 1, "q": "Ringed Buckler can be purchased for 24 47 at several shield and armor vendors throughout the world.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ringed_Buckler", "s": "Ringed Buckler can be purchased for at several shield and armor vendors throughout the world.", "t": "Ringed Buckler"}
 {"id": "world-of-warcraft|171303", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Stalker", "t": "Risen Stalker"}
 {"id": "world-of-warcraft|171307", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rise_of_the_Zandalari_quest_chain", "t": "Rise of the Zandalari quest chain"}
-{"id": "world-of-warcraft|171309", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ritssyn%27s_Ruminous_Drape", "t": "Ritssyn's Ruminous Drape"}
+{"id": "world-of-warcraft|171309", "u": "https://wowpedia.fandom.com/wiki/Ritssyn%27s_Ruminous_Drape", "t": "Ritssyn's Ruminous Drape", "b": 2, "k": "armor", "n": "Ritssyn's Ruminous Drape", "m": 1, "q": "Ritssyn's Ruminous Drape is a world drop from Cataclysm mobs.", "c": "m", "p": [], "s": "Ritssyn's Ruminous Drape is a world drop from Cataclysm mobs."}
 {"id": "world-of-warcraft|171311", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Guard", "t": "Risen Guard"}
 {"id": "world-of-warcraft|171312", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Conjuror", "t": "Risen Conjuror"}
 {"id": "world-of-warcraft|171314", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Guardsman", "t": "Risen Guardsman"}
@@ -60,7 +60,7 @@
 {"id": "world-of-warcraft|171413", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Reaver", "t": "Risen Reaver"}
 {"id": "world-of-warcraft|171417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Thorignir", "t": "Risen Thorignir"}
 {"id": "world-of-warcraft|171418", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rite-Blessed_Sheath", "t": "Rite-Blessed Sheath"}
-{"id": "world-of-warcraft|171421", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rise-Breacher%27s_Band", "t": "Rise-Breacher's Band"}
+{"id": "world-of-warcraft|171421", "u": "https://wowpedia.fandom.com/wiki/Rise-Breacher%27s_Band", "t": "Rise-Breacher's Band", "b": 2, "k": "armor", "n": "Rise-Breacher's Band", "m": 1, "q": "Rise-Breacher's Band is a quest reward from The First Watch.", "c": "m", "p": [], "s": "Rise-Breacher's Band is a quest reward from The First Watch."}
 {"id": "world-of-warcraft|171425", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ripped_Satchel", "t": "Ripped Satchel"}
 {"id": "world-of-warcraft|171426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Bloodhound", "t": "Risen Bloodhound"}
 {"id": "world-of-warcraft|171428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Risen_Ravasaur", "t": "Risen Ravasaur"}
@@ -232,7 +232,7 @@
 {"id": "world-of-warcraft|171804", "b": 2, "k": "armor", "n": "Ritual Robes", "m": 1, "q": "Ritual Robes drop from Abyssal Prophets and Fallen Hullwardens in Stormsong Valley.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ritual_Robes", "s": "Ritual Robes drop from Abyssal Prophets and Fallen Hullwardens in Stormsong Valley.", "t": "Ritual Robes"}
 {"id": "world-of-warcraft|171805", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ritual_Powder", "t": "Ritual Powder"}
 {"id": "world-of-warcraft|171809", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Rivett%27s_Rocket_Jumpers", "t": "Rivett's Rocket Jumpers"}
-{"id": "world-of-warcraft|171810", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ritual_Binder%27s_Ring", "t": "Ritual Binder's Ring"}
+{"id": "world-of-warcraft|171810", "u": "https://wowpedia.fandom.com/wiki/Ritual_Binder%27s_Ring", "t": "Ritual Binder's Ring", "b": 2, "k": "armor", "n": "Ritual Binder's Ring", "m": 1, "q": "Ritual Binder's Ring drops from Mchimba the Embalmer in Kings' Rest.", "c": "m", "p": [], "s": "Ritual Binder's Ring drops from Mchimba the Embalmer in Kings' Rest."}
 {"id": "world-of-warcraft|171812", "b": 2, "k": "armor", "n": "Riverwashed Warsong Helm", "m": 1, "q": "Riverwashed Warsong Helm is looted from the Warsong Helm in Nagrand.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Riverwashed_Warsong_Helm", "s": "The Riverwashed Warsong Helm is looted from the Warsong Helm in .", "t": "Riverwashed Warsong Helm"}
 {"id": "world-of-warcraft|171813", "b": 2, "k": "armor", "n": "Ritual Flayer's Gloves", "m": 1, "q": "Ritual Flayer's Gloves are a quest reward from Improper Burial.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ritual_Flayer%27s_Gloves", "s": "Ritual Flayer's Gloves are a quest reward from Improper Burial.", "t": "Ritual Flayer's Gloves"}
 {"id": "world-of-warcraft|171814", "b": 2, "k": "armor", "n": "Ritual Flayer's Trousers", "m": 1, "q": "Ritual Flayer's Trousers are a quest reward from Shoak's on the Menu.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ritual_Flayer%27s_Trousers", "s": "The Ritual Flayer's Trousers are a quest reward from Shoak's on the Menu.", "t": "Ritual Flayer's Trousers"}

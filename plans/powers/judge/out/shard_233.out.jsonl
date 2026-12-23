@@ -30,7 +30,7 @@
 {"id": "world-of-warcraft|70642", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Energy_Focusing_Crystal", "t": "Energy Focusing Crystal"}
 {"id": "world-of-warcraft|70643", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enduring_Spirit", "t": "Enduring Spirit"}
 {"id": "world-of-warcraft|70644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Engorged_Limb", "t": "Engorged Limb"}
-{"id": "world-of-warcraft|70655", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Endlessly_Gluttonous_Greaves", "t": "Endlessly Gluttonous Greaves"}
+{"id": "world-of-warcraft|70655", "u": "https://wowpedia.fandom.com/wiki/Endlessly_Gluttonous_Greaves", "t": "Endlessly Gluttonous Greaves", "b": 2, "k": "armor", "n": "Endlessly Gluttonous Greaves", "m": 1, "q": "Endlessly Gluttonous Greaves are dropped by Hungering Destroyer in Castle Nathria.", "c": "m", "p": [], "s": "Endlessly Gluttonous Greaves are dropped by Hungering Destroyer in Castle Nathria."}
 {"id": "world-of-warcraft|70657", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Endless_Thirst", "t": "Endless Thirst"}
 {"id": "world-of-warcraft|70658", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enduring_Blow", "t": "Enduring Blow"}
 {"id": "world-of-warcraft|70692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enfeebled_Mark", "t": "Enfeebled Mark"}
@@ -150,7 +150,7 @@
 {"id": "world-of-warcraft|72523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eternal_Glory", "t": "Eternal Glory"}
 {"id": "world-of-warcraft|72560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eternal_Guardian", "t": "Eternal Guardian"}
 {"id": "world-of-warcraft|72561", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Essence_of_Order", "t": "Essence of Order"}
-{"id": "world-of-warcraft|72576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eternal_Black_Diamond_Ring", "t": "Eternal Black Diamond Ring"}
+{"id": "world-of-warcraft|72576", "u": "https://wowpedia.fandom.com/wiki/Eternal_Black_Diamond_Ring", "t": "Eternal Black Diamond Ring", "b": 2, "k": "armor", "n": "Eternal Black Diamond Ring", "m": 1, "q": "Eternal Black Diamond Ring is sold by Haris Pilton in Shattrath City for 5000.", "c": "m", "p": [], "s": "Eternal Black Diamond Ring is sold by Haris Pilton in Shattrath City for 5000."}
 {"id": "world-of-warcraft|72583", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Estate_of_the_First_Arcanist", "t": "Estate of the First Arcanist"}
 {"id": "world-of-warcraft|72586", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Essence_of_Wyrmtongue", "t": "Essence of Wyrmtongue"}
 {"id": "world-of-warcraft|72588", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Essence_of_Pure_Spirit", "t": "Essence of Pure Spirit"}
@@ -188,7 +188,7 @@
 {"id": "world-of-warcraft|73079", "u": "https://wowpedia.fandom.com/wiki/Etubrute", "t": "Etubrute", "b": 1, "n": "Etubrute", "p": [], "x": ["charge", "commanding shout", "heroic leap", "shockwave", "sunder armor", "thunderclap"], "f": [], "z": "", "st": "game", "s": "Etubrute is a tauren fighting Iron Horde Grunts alongside many others at the Dark Portal in Blasted Lands and Tanaan Jungle.", "fq": ""}
 {"id": "world-of-warcraft|73107", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ettinwalk", "t": "Ettinwalk"}
 {"id": "world-of-warcraft|73109", "u": "https://wowpedia.fandom.com/wiki/Ethel_Waterwise", "t": "Ethel Waterwise", "b": 1, "n": "Ethel Waterwise", "p": [], "x": [], "f": [], "z": "none stated: elderly tauren escort quest NPC, no ability stated", "st": "game", "s": "Ethel Waterwise is an elderly Highmountain tauren and the mother of Sella Waterwise (and thus the grandmother of Moozy Waterwise), found in a hut on the northern bluff of Thunder Totem.", "fq": ""}
-{"id": "world-of-warcraft|73121", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ettin_Toe_Ring", "t": "Ettin Toe Ring"}
+{"id": "world-of-warcraft|73121", "u": "https://wowpedia.fandom.com/wiki/Ettin_Toe_Ring", "t": "Ettin Toe Ring", "b": 2, "k": "armor", "n": "Ettin Toe Ring", "m": 1, "q": "Ettin Toe Ring is a reward from Freya's Spring: The Mountain.", "c": "m", "p": [], "s": "Ettin Toe Ring is a reward from Freya's Spring: The Mountain."}
 {"id": "world-of-warcraft|73122", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ethereal_Connection", "t": "Ethereal Connection"}
 {"id": "world-of-warcraft|73148", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Evenshade%27s_Note", "t": "Evenshade's Note"}
 {"id": "world-of-warcraft|73150", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eternal_Palace", "t": "Eternal Palace"}
@@ -197,7 +197,7 @@
 {"id": "world-of-warcraft|73244", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Euphoria_Emblem", "t": "Euphoria Emblem"}
 {"id": "world-of-warcraft|73245", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ever-Beating_Heart", "t": "Ever-Beating Heart"}
 {"id": "world-of-warcraft|73246", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ethereal_Wildseed", "t": "Ethereal Wildseed"}
-{"id": "world-of-warcraft|73278", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ettinbone_Bracers", "t": "Ettinbone Bracers"}
+{"id": "world-of-warcraft|73278", "u": "https://wowpedia.fandom.com/wiki/Ettinbone_Bracers", "t": "Ettinbone Bracers", "b": 2, "k": "armor", "n": "Ettinbone Bracers", "m": 1, "q": "Ettinbone Bracers drop from Drugon the Frostblood in Highmountain.", "c": "m", "p": [], "s": "Ettinbone Bracers drop from Drugon the Frostblood in Highmountain."}
 {"id": "world-of-warcraft|73279", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ettin_Fingernail", "t": "Ettin Fingernail"}
 {"id": "world-of-warcraft|73300", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Evasive_Stalk", "t": "Evasive Stalk"}
 {"id": "world-of-warcraft|73309", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Event_Horizon", "t": "Event Horizon"}
@@ -240,7 +240,7 @@
 {"id": "world-of-warcraft|73910", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expansion_Features_achievements", "t": "Expansion Features achievements"}
 {"id": "world-of-warcraft|73929", "u": "https://wowpedia.fandom.com/wiki/Expedition_Officer_Barry", "t": "Expedition Officer Barry", "b": 1, "n": "Expedition Officer Barry", "p": [], "x": [], "f": [], "z": "none stated: human expedition officer, no ability stated", "st": "game", "s": "Zuldazar Expedition Officer Barry is a human located in Zuldazar, Nazmir, and Shatterstone Harbor in Vol'dun during the Faction Assaults.", "fq": ""}
 {"id": "world-of-warcraft|73931", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exodar_Portal-Keeper", "t": "Exodar Portal-Keeper"}
-{"id": "world-of-warcraft|73949", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exiled_Veteran%27s_Bindings", "t": "Exiled Veteran's Bindings"}
+{"id": "world-of-warcraft|73949", "u": "https://wowpedia.fandom.com/wiki/Exiled_Veteran%27s_Bindings", "t": "Exiled Veteran's Bindings", "b": 2, "k": "armor", "n": "Exiled Veteran's Bindings", "m": 1, "q": "Exiled Veteran's Bindings are a quest reward from Shattered and Broken.", "c": "m", "p": [], "s": "Exiled Veteran's Bindings are a quest reward from Shattered and Broken."}
 {"id": "world-of-warcraft|73957", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exhaust_Aromatics", "t": "Exhaust Aromatics"}
 {"id": "world-of-warcraft|73966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expedition_Leader", "t": "Expedition Leader"}
 {"id": "world-of-warcraft|74000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exothermic_Evaporator_Coil", "t": "Exothermic Evaporator Coil"}
