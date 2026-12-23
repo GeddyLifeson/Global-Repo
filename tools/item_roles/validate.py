@@ -1,0 +1,171 @@
+# validate.py: check the generated role recipes and count what is still orphaned.
+# python validate.py jarset.json <pack>/kubejs <plans dir>   (exit 1 on any failure)
+import collections, csv, json, os, sys
+import measure
+from common import Ages, Grid, alternatives, tag_table
+
+JARSET, KUBEJS, PLANS = sys.argv[1:4]
+OUT = os.path.join(KUBEJS, 'data', 'diaithir_roles', 'recipe')
+STATION = {'minecraft:crafting_shapeless': 'minecraft:crafting_table', 'minecraft:crafting_shaped': 'minecraft:crafting_table',
+           'minecraft:smelting': 'minecraft:furnace', 'minecraft:stonecutting': 'minecraft:stonecutter'}
+items, blocks, lang, modids, parsed, use = measure.measure(json.load(open(JARSET))['jars'], KUBEJS)
+ages = Ages(os.path.dirname(os.path.abspath(PLANS)), KUBEJS)
+tags = tag_table(parsed)
+errors = collections.defaultdict(list)
+
+new = {}
+for dp, _, fs in os.walk(OUT):
+    for f in fs:
+        path = os.path.join(dp, f)
+        ns, _, rest = os.path.relpath(path, OUT).replace('\\', '/')[:-5].partition('/')
+        try:
+            with open(path, encoding='utf-8') as h:
+                new[f'{ns}:{rest}'] = json.load(h)
+        except ValueError as e:
+            errors['json'].append(f'{path}: {e}')
+
+
+def parts(j):
+    """(ingredient ids with counts, output id, output count) of a role recipe."""
+    if j['type'] == 'minecraft:crafting_shaped':
+        need = collections.Counter(j['key'][c] for row in j['pattern'] for c in row if c != ' ')
+    else:
+        need = collections.Counter(j['ingredients'] if 'ingredients' in j else [j['ingredient']])
+    return need, j['result']['id'], j['result'].get('count', 1)
+
+
+for target, j in new.items():
+    if j.get('type') not in STATION:
+        errors['type'].append(f'{target}: {j.get("type")}')
+        continue
+    need, out, _ = parts(j)
+    missing = [i for i in [*need, out, target] if i not in items]
+    if missing:
+        errors['missing id'].append(f'{target}: {missing}')
+        continue
+    top, got = max(ages.of(i) for i in need), ages.of(out)
+    if got > top:
+        errors['age'].append(f'{target}: {out} is Age {got} but needs only Age {top}')
+    if out == target and (top > got or ages.of(STATION[j['type']]) > got):
+        errors['age'].append(f'{target}: Age {got} item needs Age {max(top, ages.of(STATION[j["type"]]))}')
+    if out != target and target not in need:
+        errors['role'].append(f'{target}: recipe neither makes nor consumes it')
+
+# the boss loot tables that now drop a trophy
+tables = 0
+for ns in ('aerialhell', 'stellaris'):
+    folder = os.path.join(KUBEJS, 'data', ns, 'loot_table', 'entities')
+    for f in os.listdir(folder) if os.path.isdir(folder) else []:
+        try:
+            with open(os.path.join(folder, f), encoding='utf-8') as h:
+                names = set(measure.loot_names(json.load(h)))
+        except ValueError as e:
+            errors['json'].append(f'{f}: {e}')
+            continue
+        tables += 1
+        for n in names - set(items):
+            errors['missing id'].append(f'{ns}/{f}: {n}')
+        for n in names:
+            if n in items and n.endswith('_trophy') and ages.of(n) < ages.of(ns + ':' + f[:-5] + '_spawn_egg'):
+                errors['age'].append(f'{ns}/{f}: drops {n} of an earlier Age')
+
+# clashes: nothing already in the pack, and no two new recipes, may answer to the same grid or furnace input
+grid = Grid({k: v for k, v in parsed.items() if k[0] != 'diaithir_roles'})
+for target, j in sorted(new.items()):
+    if j['type'] == 'minecraft:crafting_shapeless':
+        if grid.clash_shapeless(j['ingredients']):
+            errors['clash'].append(target)
+        grid.add_shapeless(j['ingredients'])
+    elif j['type'] == 'minecraft:crafting_shaped':
+        if grid.clash_shaped(j['pattern'], j['key']):
+            errors['clash'].append(target)
+        grid.add_shaped(j['pattern'], j['key'])
+    elif j['type'] == 'minecraft:smelting':
+        if j['ingredient'] in grid.smelted:
+            errors['clash'].append(target)
+        grid.smelted.add(j['ingredient'])
+
+
+def stacks(x):
+    """[(accepted ids, count)] for any recipe's input or output field, modded layouts included."""
+    if x is None:
+        return []
+    if isinstance(x, str):
+        return [(alternatives(x, tags), 1)]
+    if isinstance(x, list):
+        return [s for v in x for s in stacks(v)]
+    if isinstance(x, dict):
+        n = x.get('count', x.get('amount', 1))
+        n = n if isinstance(n, int) and n > 0 else 1
+        inner = x.get('id') or x.get('item') or ('#' + x['tag'] if isinstance(x.get('tag'), str) else None)
+        if isinstance(inner, str):
+            return [(alternatives(inner, tags), n)]
+        return [(s, n * c) for s, c in stacks(x.get('ingredient') or x.get('stack') or x.get('children'))]
+    return []
+
+
+def edges(j):
+    """input id -> output id with the most output one unit of that input can give."""
+    if 'pattern' in j and 'key' in j:
+        cells = collections.Counter(c for row in j['pattern'] for c in row if c != ' ')
+        ins = [(alternatives(j['key'][c], tags), n) for c, n in cells.items() if c in j['key']]
+    else:
+        ins = stacks(j.get('ingredients') or j.get('ingredient') or j.get('input') or j.get('inputs'))
+    total = collections.Counter()
+    for ids, n in ins:
+        for i in ids:
+            total[i] += n
+    for ids, m in stacks(j.get('result') or j.get('results') or j.get('output') or j.get('outputs')):
+        for o in ids:
+            for i, n in total.items():
+                yield i, o, m / n
+
+
+graph = collections.defaultdict(dict)
+for (ns, kind, path), (_, j) in parsed.items():
+    if kind == 'recipe' and isinstance(j, dict) and not measure.disabled(j, modids | {'minecraft', 'neoforge', 'c', ns}):
+        for i, o, r in edges(j):
+            if r > graph[i].get(o, 0):
+                graph[i][o] = r
+
+
+def best(start, goal, depth=8):
+    """Largest amount of goal that one start can become within depth recipes."""
+    seen, frontier, top = {start: 1.0}, {start: 1.0}, 0.0
+    for _ in range(depth):
+        step = {}
+        for a, amount in frontier.items():
+            for b, r in graph.get(a, {}).items():
+                v = amount * r
+                if b == goal:
+                    top = max(top, v)
+                if v > seen.get(b, 0) * 1.0001 and v > 1e-4:
+                    seen[b] = step[b] = v
+        frontier = step
+    return top
+
+
+for target, j in new.items():
+    need, out, n = parts(j)
+    for i, c in need.items():
+        gain = n / c * best(out, i)
+        if gain > 1.0001:
+            errors['gain loop'].append(f'{target}: {i} -> {out} -> {i} returns x{gain:.2f}')
+
+with open(os.path.join(PLANS, 'ITEM_ROLES_CLOSE.csv'), encoding='utf-8', newline='') as h:
+    proof = {r['id']: r for r in csv.DictReader(h)}
+strict = [i for i in items if not any(k in use[i] for k in measure.STRICT_EXCLUDES)]
+unexplained = [i for i in strict if i not in proof or proof[i]['status'] in ('OPEN', 'role') or not proof[i]['role_or_proof']]
+boss = [i for i in strict if i.startswith('diaithirbosses:')]
+boss_open = [i for i in unexplained if i.startswith('diaithirbosses:')]
+if unexplained:
+    errors['unexplained'] = unexplained
+
+print('items', len(items), '| boss loot tables', tables, '| new recipes', len(new), '| types', dict(collections.Counter(j['type'].split(':')[1] for j in new.values())))
+print('strict orphans', len(strict), '| with a proof of use', len(strict) - len(unexplained), '| unexplained', len(unexplained))
+print('boss items', sum(1 for i in items if i.startswith('diaithirbosses:')), '| strict', len(boss), '| unexplained', len(boss_open))
+for k in ('json', 'type', 'missing id', 'age', 'role', 'clash', 'gain loop', 'unexplained'):
+    print(f'{k}: {len(errors[k])}')
+    for line in errors[k][:15]:
+        print('   ', line)
+sys.exit(1 if any(errors.values()) else 0)
