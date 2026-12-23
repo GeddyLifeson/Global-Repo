@@ -6,7 +6,7 @@
 {"id": "world-of-warcraft|100681", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Gladiator%27s_Battlegear", "t": "Hateful Gladiator's Battlegear"}
 {"id": "world-of-warcraft|100811", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Gladiator%27s_Libram_of_Fortitude", "t": "Hateful Gladiator's Libram of Fortitude"}
 {"id": "world-of-warcraft|100812", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Gladiator%27s_Libram_of_Justice", "t": "Hateful Gladiator's Libram of Justice"}
-{"id": "world-of-warcraft|100813", "b": 1, "n": "__NOTOC__\nHathyss the Wicked", "p": [], "x": [], "f": [], "z": "none stated: Abilities list only damage spells (Curse of Burning Shadows, Rain of Chaos), no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hathyss_the_Wicked", "s": "__NOTOC__ Hathyss the Wicked is a shivarra found in Shadow Tomb at the Bone Wastes in Terokkar Forest.", "t": "Hathyss the Wicked"}
+{"id": "world-of-warcraft|100813", "u": "https://wowpedia.fandom.com/wiki/Hathyss_the_Wicked", "t": "Hathyss the Wicked", "b": 1, "n": "Hathyss the Wicked", "p": [], "x": ["curse", "chaos magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hathyss the Wicked is a shivarra found in Shadow Tomb at the Bone Wastes in Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|100814", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecrest_Wave_Rider", "t": "Hatecrest Wave Rider"}
 {"id": "world-of-warcraft|100815", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecrest_Myrmidon", "t": "Hatecrest Myrmidon"}
 {"id": "world-of-warcraft|100816", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecrest_Screamer", "t": "Hatecrest Screamer"}
@@ -18,11 +18,11 @@
 {"id": "world-of-warcraft|100824", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvest_Watcher_Heart", "t": "Harvest Watcher Heart"}
 {"id": "world-of-warcraft|100827", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvester_Boots", "t": "Harvester Boots"}
 {"id": "world-of-warcraft|100828", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hasty_Hearth", "t": "Hasty Hearth"}
-{"id": "world-of-warcraft|100832", "b": 1, "n": "__NOTOC__\nHatespark", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hatespark", "s": "__NOTOC__ Hatespark is a firelord that can be found during the Fire in the Skies daily quest.", "t": "Hatespark"}
+{"id": "world-of-warcraft|100832", "u": "https://wowpedia.fandom.com/wiki/Hatespark", "t": "Hatespark", "b": 1, "n": "Hatespark", "p": [], "x": [], "f": [], "z": "none stated: firelord quest enemy, no ability stated", "st": "game", "s": "__NOTOC__ Hatespark is a firelord that can be found during the Fire in the Skies daily quest.", "fq": ""}
 {"id": "world-of-warcraft|100833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvest-witch", "t": "Harvest-witch"}
 {"id": "world-of-warcraft|100834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvest_of_Life", "t": "Harvest of Life"}
 {"id": "world-of-warcraft|100836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatescale_Burrow", "t": "Hatescale Burrow"}
-{"id": "world-of-warcraft|100837", "b": 1, "n": "__NOTOC__\nHateful Ko Ko", "p": [], "x": [], "f": [], "z": "none stated: Abilities are ordinary combat attacks (Pummel, Savage Strikes), no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hateful_Ko_Ko", "s": "__NOTOC__ Hateful Ko Ko is a hozen found in the Deeper in Kun-Lai Summit.", "t": "Hateful Ko Ko"}
+{"id": "world-of-warcraft|100837", "u": "https://wowpedia.fandom.com/wiki/Hateful_Ko_Ko", "t": "Hateful Ko Ko", "b": 1, "n": "Hateful Ko Ko", "p": [], "x": ["melee combat", "shadow magic", "knockback"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hateful Ko Ko is a hozen found in the Deeper in Kun-Lai Summit.", "fq": ""}
 {"id": "world-of-warcraft|100839", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatred%27s_Vice", "t": "Hatred's Vice"}
 {"id": "world-of-warcraft|100840", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hastily_Written_Note", "t": "Hastily Written Note"}
 {"id": "world-of-warcraft|100843", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvester_Swarm", "t": "Harvester Swarm"}
@@ -36,7 +36,7 @@
 {"id": "world-of-warcraft|100856", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Monstrosity", "t": "Hateful Monstrosity"}
 {"id": "world-of-warcraft|100857", "b": 0, "u": "", "t": "", "z": "no source page: no source page: name stripped, Hatock the Gronnmaster row resolves to NO-SOURCE"}
 {"id": "world-of-warcraft|100864", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatespark_the_Tiny", "t": "Hatespark the Tiny"}
-{"id": "world-of-warcraft|100867", "b": 1, "n": "Hati", "p": [], "x": [], "f": [], "z": "none stated: page describes a spirit-bound wolf but states no pool power or feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hati", "s": "Hati is one of Thorim's two pet worgs (the other being Skoll).", "t": "Hati"}
+{"id": "world-of-warcraft|100867", "u": "https://wowpedia.fandom.com/wiki/Hati", "t": "Hati", "b": 1, "n": "Hati", "p": [], "x": ["spirit form"], "f": [], "z": "", "st": "game", "s": "Hati is one of Thorim's two pet worgs (the other being Skoll).", "fq": ""}
 {"id": "world-of-warcraft|100868", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Ravager", "t": "Hatecoil Ravager"}
 {"id": "world-of-warcraft|100869", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Slave_Pen", "t": "Hatecoil Slave Pen"}
 {"id": "world-of-warcraft|100870", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Warcamp", "t": "Hatecoil Warcamp"}
@@ -47,7 +47,7 @@
 {"id": "world-of-warcraft|100889", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Wristwraps", "t": "Hatecoil Wristwraps"}
 {"id": "world-of-warcraft|100890", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Eye", "t": "Hateful Eye"}
 {"id": "world-of-warcraft|100891", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvester_of_Souls_%28artifact_trait%29", "t": "Harvester of Souls (artifact trait)"}
-{"id": "world-of-warcraft|100893", "b": 1, "n": "__NOTOC__\nHatefire the Burning", "p": [], "x": [], "f": [], "z": "none stated: Abilities are fire damage attacks, no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hatefire_the_Burning", "s": "__NOTOC__ Hatefire the Burning is an infernal located in Old Coast Path in Azsuna during the Legion Assaults.", "t": "Hatefire the Burning"}
+{"id": "world-of-warcraft|100893", "u": "https://wowpedia.fandom.com/wiki/Hatefire_the_Burning", "t": "Hatefire the Burning", "b": 1, "n": "Hatefire the Burning", "p": [{"id": "fireball", "m": 1, "q": "Fires a volley of burning fel at enemies, each which burst into multiple gouts of flame", "c": "l"}], "x": ["fire magic", "fire aura"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hatefire the Burning is an infernal located in Old Coast Path in Azsuna during the Legion Assaults.", "fq": ""}
 {"id": "world-of-warcraft|100894", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Stormspeaker", "t": "Hatecoil Stormspeaker"}
 {"id": "world-of-warcraft|100895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Guardian", "t": "Hatecoil Guardian"}
 {"id": "world-of-warcraft|100898", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Crestrider", "t": "Hatecoil Crestrider"}
@@ -61,7 +61,7 @@
 {"id": "world-of-warcraft|100919", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Wavebinder", "t": "Hatecoil Wavebinder"}
 {"id": "world-of-warcraft|100920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Wrangler", "t": "Hatecoil Wrangler"}
 {"id": "world-of-warcraft|100922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Behemoth", "t": "Hatecoil Behemoth"}
-{"id": "world-of-warcraft|100924", "b": 1, "n": "Hatebringer Glaudion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hatebringer_Glaudion", "s": "Hatebringer Glaudion was an annihilan who led an attack on Bronze Dragonshrine in Dragonblight.", "t": "Hatebringer Glaudion"}
+{"id": "world-of-warcraft|100924", "u": "https://wowpedia.fandom.com/wiki/Hatebringer_Glaudion", "t": "Hatebringer Glaudion", "b": 1, "n": "Hatebringer Glaudion", "p": [], "x": [], "f": [], "z": "none stated: annihilan leader, no ability stated", "st": "game", "s": "Hatebringer Glaudion was an annihilan who led an attack on Bronze Dragonshrine in Dragonblight.", "fq": ""}
 {"id": "world-of-warcraft|100930", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hath%27ar_Broodmaster", "t": "Hath'ar Broodmaster"}
 {"id": "world-of-warcraft|100933", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatherford_Guard", "t": "Hatherford Guard"}
 {"id": "world-of-warcraft|100935", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvested_Goods", "t": "Harvested Goods"}
@@ -72,14 +72,14 @@
 {"id": "world-of-warcraft|100945", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatchet_Ridge", "t": "Hatchet Ridge"}
 {"id": "world-of-warcraft|100948", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatherford_Brunost", "t": "Hatherford Brunost"}
 {"id": "world-of-warcraft|100949", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatching_Harpy_Egg", "t": "Hatching Harpy Egg"}
-{"id": "world-of-warcraft|100950", "b": 1, "n": "Island Expedition\nHassan the Bloody Scale", "p": [], "x": [], "f": [], "z": "none stated: Abilities are melee attacks (cleave, slash, shield charge), no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hassan_the_Bloody_Scale", "s": "Hassan the Bloody Scale is a saurok located on the expedition isles.", "t": "Hassan the Bloody Scale"}
+{"id": "world-of-warcraft|100950", "u": "https://wowpedia.fandom.com/wiki/Hassan_the_Bloody_Scale", "t": "Hassan the Bloody Scale", "b": 1, "n": "Hassan the Bloody Scale", "p": [], "x": ["melee combat", "frost magic"], "f": [], "z": "", "st": "game", "s": "Island Expedition Hassan the Bloody Scale is a saurok located on the expedition isles.", "fq": ""}
 {"id": "world-of-warcraft|100951", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvester_Tooth_Necklace", "t": "Harvester Tooth Necklace"}
 {"id": "world-of-warcraft|100952", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hati_Wipe", "t": "Hati Wipe"}
 {"id": "world-of-warcraft|100953", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvestable_Precious_Crystal", "t": "Harvestable Precious Crystal"}
 {"id": "world-of-warcraft|100954", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Gladiator%27s_Longbow", "t": "Hateful Gladiator's Longbow"}
 {"id": "world-of-warcraft|100955", "b": 2, "k": "vehicle", "n": "Hastily-repaired Bike", "m": 1, "q": "Hastily-repaired Bike is a chopper used by Grizzek Fizzwrench and Sapphronetta Flivvers to get out of Tanaris.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Hastily-repaired_Bike", "s": "Hastily-repaired Bike is a chopper used by Grizzek Fizzwrench and Sapphronetta Flivvers to get out of Tanaris.", "t": "Hastily-repaired Bike"}
 {"id": "world-of-warcraft|100958", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvester", "t": "Harvester"}
-{"id": "world-of-warcraft|100959", "b": 1, "n": "Haru", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Haru", "s": "Haru is a pandaren located at the Brewfest Grounds outside Ironforge in Dun Morogh.", "t": "Haru"}
+{"id": "world-of-warcraft|100959", "u": "https://wowpedia.fandom.com/wiki/Haru", "t": "Haru", "b": 1, "n": "Haru", "p": [], "x": [], "f": [], "z": "none stated: pandaren at Brewfest, no ability stated", "st": "game", "s": "Haru is a pandaren located at the Brewfest Grounds outside Ironforge in Dun Morogh.", "fq": ""}
 {"id": "world-of-warcraft|100961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvest_Swarmer", "t": "Harvest Swarmer"}
 {"id": "world-of-warcraft|100964", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatchling%27s_First_Alchemy_Stone", "t": "Hatchling's First Alchemy Stone"}
 {"id": "world-of-warcraft|100967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatecoil_Badge_of_Glory", "t": "Hatecoil Badge of Glory"}
@@ -88,7 +88,7 @@
 {"id": "world-of-warcraft|100973", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hastily_Wrapped_Package", "t": "Hastily Wrapped Package"}
 {"id": "world-of-warcraft|100974", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvester%27s_Bounty_Purse", "t": "Harvester's Bounty Purse"}
 {"id": "world-of-warcraft|100976", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvest_Key", "t": "Harvest Key"}
-{"id": "world-of-warcraft|100977", "b": 1, "n": "Harvey the Bird Man", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Harvey_the_Bird_Man", "s": "Harvey the Bird Man is a human located in Freehold in Tiragarde Sound.", "t": "Harvey the Bird Man"}
+{"id": "world-of-warcraft|100977", "u": "https://wowpedia.fandom.com/wiki/Harvey_the_Bird_Man", "t": "Harvey the Bird Man", "b": 1, "n": "Harvey the Bird Man", "p": [], "x": [], "f": [], "z": "none stated: human in Freehold, no ability stated", "st": "game", "s": "Harvey the Bird Man is a human located in Freehold in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|100982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvesting_Hook", "t": "Harvesting Hook"}
 {"id": "world-of-warcraft|100984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvester_of_Sorrow", "t": "Harvester of Sorrow"}
 {"id": "world-of-warcraft|100985", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hasty_Silver_Hand_Squires", "t": "Hasty Silver Hand Squires"}
@@ -149,7 +149,7 @@
 {"id": "world-of-warcraft|101058", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Gladiator%27s_Idol_of_Steadfastness", "t": "Hateful Gladiator's Idol of Steadfastness"}
 {"id": "world-of-warcraft|101060", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatchready_Gorm_Egg", "t": "Hatchready Gorm Egg"}
 {"id": "world-of-warcraft|101061", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatchling_Plans", "t": "Hatchling Plans"}
-{"id": "world-of-warcraft|101062", "b": 1, "n": "Haruqti", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Haruqti", "s": "Haruqti is a tuskarr fish vendor located in Kauriq Gleamlet in the Azure Span.", "t": "Haruqti"}
+{"id": "world-of-warcraft|101062", "u": "https://wowpedia.fandom.com/wiki/Haruqti", "t": "Haruqti", "b": 1, "n": "Haruqti", "p": [], "x": [], "f": [], "z": "none stated: tuskarr fish vendor, no ability stated", "st": "game", "s": "Haruqti is a tuskarr fish vendor located in Kauriq Gleamlet in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|101063", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hateful_Mojo_Crystal", "t": "Hateful Mojo Crystal"}
 {"id": "world-of-warcraft|101064", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatchling_Feather", "t": "Hatchling Feather"}
 {"id": "world-of-warcraft|101066", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Harvestbot_Assistant", "t": "Harvestbot Assistant"}
@@ -157,10 +157,10 @@
 {"id": "world-of-warcraft|101069", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatchet_of_Raging_Tempests", "t": "Hatchet of Raging Tempests"}
 {"id": "world-of-warcraft|101080", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hastily_Scrawled_Stone", "t": "Hastily Scrawled Stone"}
 {"id": "world-of-warcraft|101082", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hawk_Owl", "t": "Hawk Owl"}
-{"id": "world-of-warcraft|101084", "b": 1, "n": "Zul'Gurub\nHazza'rah", "p": [], "x": ["lightning attacks"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hazza%27rah", "s": "Hazza'rah is troll ghost and is one of four bosses that can spawn during the Cache of Madness event within Zul'Gurub.", "t": "Hazza'rah"}
+{"id": "world-of-warcraft|101084", "u": "https://wowpedia.fandom.com/wiki/Hazza%27rah", "t": "Hazza'rah", "b": 1, "n": "Hazza'rah", "p": [], "x": ["ghost", "nature magic", "sleep magic", "stun", "nightmare summoning", "soul magic"], "f": [], "z": "", "st": "game", "s": "Zul'Gurub Hazza'rah is troll ghost and is one of four bosses that can spawn during the Cache of Madness event within Zul'Gurub.", "fq": ""}
 {"id": "world-of-warcraft|101085", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hatred_of_the_Centaur", "t": "Hatred of the Centaur"}
 {"id": "world-of-warcraft|101086", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Ossirian_the_Unscarred", "t": "Head of Ossirian the Unscarred"}
-{"id": "world-of-warcraft|101087", "b": 1, "n": "Update page with Classic data\n__NOTOC__\nHazzas", "p": [], "x": ["acid breath"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hazzas", "s": "__NOTOC__ Hazzas is an elite green drake and member of the Wardens of the Dream found in the Temple of Atal'Hakkar.", "t": "Hazzas"}
+{"id": "world-of-warcraft|101087", "u": "https://wowpedia.fandom.com/wiki/Hazzas", "t": "Hazzas", "b": 1, "n": "Hazzas", "p": [], "x": ["acid breath", "knockback"], "f": [], "z": "", "st": "game", "s": "Update page with Classic data __NOTOC__ Hazzas is an elite green drake and member of the Wardens of the Dream found in the Temple of Atal'Hakkar.", "fq": ""}
 {"id": "world-of-warcraft|101088", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_VanCleef", "t": "Head of VanCleef"}
 {"id": "world-of-warcraft|101090", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Baron_Rivendare", "t": "Head of Baron Rivendare"}
 {"id": "world-of-warcraft|101092", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Jammal%27an", "t": "Head of Jammal'an"}
@@ -170,7 +170,7 @@
 {"id": "world-of-warcraft|101097", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hazza%27rah%27s_Dream_Thread", "t": "Hazza'rah's Dream Thread"}
 {"id": "world-of-warcraft|101099", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hazza%27rah%27s_Charm_of_Destruction", "t": "Hazza'rah's Charm of Destruction"}
 {"id": "world-of-warcraft|101101", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hazza%27rah%27s_Charm_of_Healing", "t": "Hazza'rah's Charm of Healing"}
-{"id": "world-of-warcraft|101102", "b": 1, "n": "Haughty Modiste", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Haughty_Modiste", "s": "Haughty Modiste is a goblin tailoring vendor found in Gadgetzan of Tanaris.", "t": "Haughty Modiste"}
+{"id": "world-of-warcraft|101102", "u": "https://wowpedia.fandom.com/wiki/Haughty_Modiste", "t": "Haughty Modiste", "b": 1, "n": "Haughty Modiste", "p": [], "x": [], "f": [], "z": "none stated: tailoring vendor, no ability stated", "st": "game", "s": "Haughty Modiste is a goblin tailoring vendor found in Gadgetzan of Tanaris.", "fq": ""}
 {"id": "world-of-warcraft|101105", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Arugal", "t": "Head of Arugal"}
 {"id": "world-of-warcraft|101106", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Rend_Blackhand", "t": "Head of Rend Blackhand"}
 {"id": "world-of-warcraft|101108", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hawkstrider_mounts", "t": "Hawkstrider mounts"}
@@ -180,7 +180,7 @@
 {"id": "world-of-warcraft|101113", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hawk", "t": "Hawk"}
 {"id": "world-of-warcraft|101117", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Headchopper", "t": "Headchopper"}
 {"id": "world-of-warcraft|101129", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hazzik%27s_Bargain", "t": "Hazzik's Bargain"}
-{"id": "world-of-warcraft|101130", "b": 1, "n": "Hazzik", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hazzik", "s": "Hazzik is an arakkoa quest giver located at Blackwind Landing in Terokkar Forest.", "t": "Hazzik"}
+{"id": "world-of-warcraft|101130", "u": "https://wowpedia.fandom.com/wiki/Hazzik", "t": "Hazzik", "b": 1, "n": "Hazzik", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Hazzik is an arakkoa quest giver located at Blackwind Landing in Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|101132", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Headdress_of_the_Sleeper", "t": "Headdress of the Sleeper"}
 {"id": "world-of-warcraft|101134", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Lathoric_the_Black", "t": "Head of Lathoric the Black"}
 {"id": "world-of-warcraft|101135", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Targorr", "t": "Head of Targorr"}
@@ -206,7 +206,7 @@
 {"id": "world-of-warcraft|101178", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Cho%27war", "t": "Head of Cho'war"}
 {"id": "world-of-warcraft|101180", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Kael%27thas", "t": "Head of Kael'thas"}
 {"id": "world-of-warcraft|101182", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Headhunter", "t": "Headhunter"}
-{"id": "world-of-warcraft|101185", "b": 1, "n": "Hazu'Asnab", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hazu%27Asnab", "s": "Hazu'Asnab was a nerubian spiderlord.", "t": "Hazu'Asnab"}
+{"id": "world-of-warcraft|101185", "u": "https://wowpedia.fandom.com/wiki/Hazu%27Asnab", "t": "Hazu'Asnab", "b": 1, "n": "Hazu'Asnab", "p": [], "x": [], "f": [], "z": "none stated: nerubian spiderlord, no ability stated", "st": "game", "s": "Hazu'Asnab was a nerubian spiderlord.", "fq": ""}
 {"id": "world-of-warcraft|101186", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hawks_and_Hares", "t": "Hawks and Hares"}
 {"id": "world-of-warcraft|101187", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Haunted_Gold_Mine_%28Warcraft_III%29", "t": "Haunted Gold Mine (Warcraft III)"}
 {"id": "world-of-warcraft|101188", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Head_of_Alexi_Barov", "t": "Head of Alexi Barov"}
@@ -239,7 +239,7 @@
 {"id": "world-of-warcraft|101228", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hazzali_Worker", "t": "Hazzali Worker"}
 {"id": "world-of-warcraft|101229", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hazzali_Parasite", "t": "Hazzali Parasite"}
 {"id": "world-of-warcraft|101233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hazewood_Bush", "t": "Hazewood Bush"}
-{"id": "world-of-warcraft|101236", "b": 1, "n": "Havoc the Heartless", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Havoc_the_Heartless", "s": "Havoc the Heartless was an especially cruel orc bandit, known for killing men, women, and children alike.", "t": "Havoc the Heartless"}
+{"id": "world-of-warcraft|101236", "u": "https://wowpedia.fandom.com/wiki/Havoc_the_Heartless", "t": "Havoc the Heartless", "b": 1, "n": "Havoc the Heartless", "p": [], "x": [], "f": [], "z": "none stated: orc bandit, no ability stated", "st": "game", "s": "Havoc the Heartless was an especially cruel orc bandit, known for killing men, women, and children alike.", "fq": ""}
 {"id": "world-of-warcraft|101238", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Haunting_Spirit_%28Shadowfang_Keep%29", "t": "Haunting Spirit (Shadowfang Keep)"}
 {"id": "world-of-warcraft|101242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Have_Group%2C_Will_Travel", "t": "Have Group, Will Travel"}
 {"id": "world-of-warcraft|101254", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Headdress_of_the_First_Shaman", "t": "Headdress of the First Shaman"}

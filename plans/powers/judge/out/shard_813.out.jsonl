@@ -9,8 +9,8 @@
 {"id": "world-of-warcraft|302185", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tuskarr_Fishing_Gear_Rack", "t": "Tuskarr Fishing Gear Rack"}
 {"id": "world-of-warcraft|302186", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tuskarr_Hanging_Grill", "t": "Tuskarr Hanging Grill"}
 {"id": "world-of-warcraft|302187", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tuskarr_Fire_Pit", "t": "Tuskarr Fire Pit"}
-{"id": "world-of-warcraft|302188", "b": 1, "n": "Zul'Aman\nTusk Taker", "p": [], "x": ["nature_lifeleech"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tusk_Taker", "s": "Tusk Taker is a gnarldin that can be summoned during the quest Bitter Fury in Bitterbark in Zul'Aman.", "t": "Tusk Taker"}
-{"id": "world-of-warcraft|302189", "b": 1, "n": "npc\nTuu'li", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tuu%27li", "s": "Tuu'li is a jungle troll found alongside Xaphod Bizznox at a small camp near Skywatcher Plateau in the .", "t": "Tuu'li"}
+{"id": "world-of-warcraft|302188", "u": "https://warcraft.wiki.gg/wiki/Tusk_Taker", "t": "Tusk Taker", "b": 1, "n": "Tusk Taker", "p": [], "x": ["nature weapon enchant", "life leech", "damage reduction", "armor reduction"], "f": [], "z": "", "st": "game", "s": "Zul'Aman Tusk Taker is a gnarldin that can be summoned during the quest Bitter Fury in Bitterbark in Zul'Aman.", "fq": ""}
+{"id": "world-of-warcraft|302189", "u": "https://warcraft.wiki.gg/wiki/Tuu%27li", "t": "Tuu'li", "b": 1, "n": "Tuu'li", "p": [], "x": [], "f": [], "z": "none stated: jungle troll vendor, no ability stated", "st": "game", "s": "npc Tuu'li is a jungle troll found alongside Xaphod Bizznox at a small camp near Skywatcher Plateau in the Stonetalon Mountains.", "fq": ""}
 {"id": "world-of-warcraft|302192", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Invoker%27s_Shawl", "t": "Twilight Invoker's Shawl"}
 {"id": "world-of-warcraft|302193", "b": 2, "k": "armor", "n": "Twilight Invoker's Vestments", "m": 1, "q": "Twilight Invoker's Vestments is a cloth set", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Twilight_Invoker%27s_Vestments", "s": "Twilight Invoker's Vestments is a cloth set from the level 25 raid, Blackfathom Deeps.", "t": "Twilight Invoker's Vestments"}
 {"id": "world-of-warcraft|302194", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Invoker%27s_Robes", "t": "Twilight Invoker's Robes"}
@@ -98,7 +98,7 @@
 {"id": "world-of-warcraft|302294", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Journal", "t": "Twilight Journal"}
 {"id": "world-of-warcraft|302295", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Letter", "t": "Twilight Letter"}
 {"id": "world-of-warcraft|302296", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Clues", "t": "Twilight Clues"}
-{"id": "world-of-warcraft|302297", "b": 1, "n": "NPC\nTwiggy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Twiggy", "s": "Twiggy is a house cat located in First to Your Aid in Dalaran in the .", "t": "Twiggy"}
+{"id": "world-of-warcraft|302297", "u": "https://warcraft.wiki.gg/wiki/Twiggy", "t": "Twiggy", "b": 1, "n": "Twiggy", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "NPC Twiggy is a house cat located in First to Your Aid in Dalaran in the Alterac Mountains.", "fq": ""}
 {"id": "world-of-warcraft|302299", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Corruptor", "t": "Twilight Corruptor"}
 {"id": "world-of-warcraft|302300", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twisted_Dreaming_Essence", "t": "Twisted Dreaming Essence"}
 {"id": "world-of-warcraft|302301", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twinfang_of_the_Cian", "t": "Twinfang of the Cian"}
@@ -121,7 +121,7 @@
 {"id": "world-of-warcraft|302318", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Witch%27s_Gloves", "t": "Twilight Witch's Gloves"}
 {"id": "world-of-warcraft|302319", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Witch%27s_Blouse", "t": "Twilight Witch's Blouse"}
 {"id": "world-of-warcraft|302320", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Witch%27s_Boots", "t": "Twilight Witch's Boots"}
-{"id": "world-of-warcraft|302322", "b": 1, "n": "Twill", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Twill", "s": "Twill is a house cat located in the Forgegrounds in Dornogal.", "t": "Twill"}
+{"id": "world-of-warcraft|302322", "u": "https://warcraft.wiki.gg/wiki/Twill", "t": "Twill", "b": 1, "n": "Twill", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "Twill is a house cat located in the Forgegrounds in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|302324", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Warlock", "t": "Twilight Warlock"}
 {"id": "world-of-warcraft|302329", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twisted_Earthen_Signet", "t": "Twisted Earthen Signet"}
 {"id": "world-of-warcraft|302330", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Witch%27s_Sweeper", "t": "Twilight Witch's Sweeper"}
@@ -138,7 +138,7 @@
 {"id": "world-of-warcraft|302341", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Zealot%27s_Bracelets", "t": "Twilight Zealot's Bracelets"}
 {"id": "world-of-warcraft|302342", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_of_the_Oracle", "t": "Twilight of the Oracle"}
 {"id": "world-of-warcraft|302343", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Qiraji_Resonating_Crystal", "t": "Twilight Qiraji Resonating Crystal"}
-{"id": "world-of-warcraft|302344", "b": 1, "n": "Siren Isle\n__NOTOC__\nTwin-Dome Doug", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Twin-Dome_Doug", "s": "__NOTOC__ Twin-Dome Doug is an ettin located in Stormtide Dregs on the Siren Isle.", "t": "Twin-Dome Doug"}
+{"id": "world-of-warcraft|302344", "u": "https://warcraft.wiki.gg/wiki/Twin-Dome_Doug", "t": "Twin-Dome Doug", "b": 1, "n": "Twin-Dome Doug", "p": [], "x": [], "f": [], "z": "none stated: ettin, no ability stated", "st": "game", "s": "Siren Isle __NOTOC__ Twin-Dome Doug is an ettin located in Stormtide Dregs on the Siren Isle.", "fq": ""}
 {"id": "world-of-warcraft|302346", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Seeker%27s_Mount", "t": "Twilight Seeker's Mount"}
 {"id": "world-of-warcraft|302348", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twisted_Skull-Scythe_Handlebars", "t": "Twisted Skull-Scythe Handlebars"}
 {"id": "world-of-warcraft|302349", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twined_Herbs", "t": "Twined Herbs"}
@@ -189,26 +189,26 @@
 {"id": "world-of-warcraft|302420", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tyr%27s_Vanguard", "t": "Tyr's Vanguard"}
 {"id": "world-of-warcraft|302425", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Two_Warband_Mentors%3A_The_War_Within", "t": "Two Warband Mentors: The War Within"}
 {"id": "world-of-warcraft|302427", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twisting_Approach", "t": "Twisting Approach"}
-{"id": "world-of-warcraft|302431", "b": 1, "n": "Siren Isle\nTwo-Skulled Scott", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Two-Skulled_Scott", "s": "Two-Skulled Scott is an ettin located on the Siren Isle while Tides of Greed is active.", "t": "Two-Skulled Scott"}
+{"id": "world-of-warcraft|302431", "u": "https://warcraft.wiki.gg/wiki/Two-Skulled_Scott", "t": "Two-Skulled Scott", "b": 1, "n": "Two-Skulled Scott", "p": [], "x": [], "f": [], "z": "none stated: ettin, no ability stated", "st": "game", "s": "Siren Isle Two-Skulled Scott is an ettin located on the Siren Isle while Tides of Greed is active.", "fq": ""}
 {"id": "world-of-warcraft|302432", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Two_Ranks_Higher", "t": "Two Ranks Higher"}
-{"id": "world-of-warcraft|302433", "b": 1, "n": "Twixki Gearshot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Twixki_Gearshot", "s": "Twixki Gearshot is a goblin located just outside the Vatworks in Undermine.", "t": "Twixki Gearshot"}
+{"id": "world-of-warcraft|302433", "u": "https://warcraft.wiki.gg/wiki/Twixki_Gearshot", "t": "Twixki Gearshot", "b": 1, "n": "Twixki Gearshot", "p": [], "x": [], "f": [], "z": "none stated: goblin, flight only in gossip lines, no ability", "st": "game", "s": "Twixki Gearshot is a goblin located just outside the Vatworks in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|302434", "b": 2, "k": "armor", "n": "Tyrannical Gladiator's Plate Armor", "m": 1, "q": "an 8-piece plate transmog set for Warriors", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Tyrannical_Gladiator%27s_Plate_Armor", "s": "Tyrannical Gladiator's Plate Armor is an 8-piece plate transmog set for Warriors.", "t": "Tyrannical Gladiator's Plate Armor"}
 {"id": "world-of-warcraft|302435", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tyr%27s_Hand_Refugee", "t": "Tyr's Hand Refugee"}
 {"id": "world-of-warcraft|302436", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tyr%27s_Guard_Titan_Disc", "t": "Tyr's Guard Titan Disc"}
 {"id": "world-of-warcraft|302437", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Two_of_Ascension", "t": "Two of Ascension"}
 {"id": "world-of-warcraft|302438", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Two_of_Radiance", "t": "Two of Radiance"}
 {"id": "world-of-warcraft|302439", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Two_of_Symbiosis", "t": "Two of Symbiosis"}
-{"id": "world-of-warcraft|302441", "b": 1, "n": "Infernal Flaskataur, Esq.", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infernal_Flaskataur%2C_Esq.", "s": "Tyrannical Flaskataur, Esq.", "t": "Infernal Flaskataur, Esq."}
+{"id": "world-of-warcraft|302441", "u": "https://wowpedia.fandom.com/wiki/Infernal_Flaskataur%2C_Esq.", "t": "Infernal Flaskataur, Esq.", "b": 1, "n": "Infernal Flaskataur, Esq.", "p": [], "x": [], "f": [], "z": "none stated: tauren, no ability stated", "st": "game", "s": "Infernal Flaskataur, Esq.", "fq": ""}
 {"id": "world-of-warcraft|302443", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Two_Warband_Mentors%3A_Midnight", "t": "Two Warband Mentors: Midnight"}
 {"id": "world-of-warcraft|302445", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twitching_Snack", "t": "Twitching Snack"}
 {"id": "world-of-warcraft|302446", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twisted_Twilight_Sash", "t": "Twisted Twilight Sash"}
 {"id": "world-of-warcraft|302449", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twisted_Tetra", "t": "Twisted Tetra"}
 {"id": "world-of-warcraft|302455", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Two_Thousand_and_Two_Nights", "t": "Two Thousand and Two Nights"}
-{"id": "world-of-warcraft|302458", "b": 1, "n": "Twitchy If'tish", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Twitchy_If%27tish", "s": "Twitchy If'tish is a nerubian located in Silken Ward in Azj-Kahet.", "t": "Twitchy If'tish"}
-{"id": "world-of-warcraft|302459", "b": 1, "n": "Eversong Woods\nTycho", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tycho", "s": "Tycho is a house cat located on the second floor of the Tranquillien inn in Eversong Woods.", "t": "Tycho"}
+{"id": "world-of-warcraft|302458", "u": "https://warcraft.wiki.gg/wiki/Twitchy_If%27tish", "t": "Twitchy If'tish", "b": 1, "n": "Twitchy If'tish", "p": [], "x": [], "f": [], "z": "none stated: nerubian, no ability stated", "st": "game", "s": "Twitchy If'tish is a nerubian located in Silken Ward in Azj-Kahet.", "fq": ""}
+{"id": "world-of-warcraft|302459", "u": "https://warcraft.wiki.gg/wiki/Tycho", "t": "Tycho", "b": 1, "n": "Tycho", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "Eversong Woods Tycho is a house cat located on the second floor of the Tranquillien inn in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|302460", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tyrande%2C_High_Priestess_of_Elune", "t": "Tyrande, High Priestess of Elune"}
 {"id": "world-of-warcraft|302464", "b": 0, "u": "https://warcraft.wiki.gg/wiki/UIHANDLER_OnTabPressed", "t": "UIHANDLER OnTabPressed"}
-{"id": "world-of-warcraft|302467", "b": 1, "n": "Azure Span\nUjni", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ujni", "s": "Ujni is a tuskarr located at the Drifter's Dive in the Azure Span.", "t": "Ujni"}
+{"id": "world-of-warcraft|302467", "u": "https://warcraft.wiki.gg/wiki/Ujni", "t": "Ujni", "b": 1, "n": "Ujni", "p": [], "x": [], "f": [], "z": "none stated: tuskarr guard, no ability stated", "st": "game", "s": "Azure Span Ujni is a tuskarr located at the Drifter's Dive in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|302468", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uktulut_Whaling_Spear", "t": "Uktulut Whaling Spear"}
 {"id": "world-of-warcraft|302474", "b": 0, "u": "https://warcraft.wiki.gg/wiki/UIOBJECT_ModelSceneActor", "t": "UIOBJECT ModelSceneActor"}
 {"id": "world-of-warcraft|302477", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uktulut_Backwater", "t": "Uktulut Backwater"}
@@ -219,13 +219,13 @@
 {"id": "world-of-warcraft|302488", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ultimate_Purification_Protocols", "t": "Ultimate Purification Protocols"}
 {"id": "world-of-warcraft|302489", "b": 0, "u": "https://warcraft.wiki.gg/wiki/UIHANDLER_OnDressModel", "t": "UIHANDLER OnDressModel"}
 {"id": "world-of-warcraft|302491", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ulgrax%27s_Morsel-Masher", "t": "Ulgrax's Morsel-Masher"}
-{"id": "world-of-warcraft|302492", "b": 1, "n": "U'llort the Self-Exiled", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/U%27llort_the_Self-Exiled", "s": "U'llort the Self-Exiled is a fungarian located in Boskroot Basin on the Isle of Dorn.", "t": "U'llort the Self-Exiled"}
+{"id": "world-of-warcraft|302492", "u": "https://warcraft.wiki.gg/wiki/U%27llort_the_Self-Exiled", "t": "U'llort the Self-Exiled", "b": 1, "n": "U'llort the Self-Exiled", "p": [], "x": [], "f": [], "z": "none stated: fungarian, no ability stated", "st": "game", "s": "U'llort the Self-Exiled is a fungarian located in Boskroot Basin on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|302495", "b": 0, "u": "https://warcraft.wiki.gg/wiki/UIHANDLER_OnCharComposition", "t": "UIHANDLER OnCharComposition"}
-{"id": "world-of-warcraft|302496", "b": 1, "n": "Uisgaz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Uisgaz", "s": "Uisgaz is a stasis-locked earthen located in the Lost Mines in the Ringing Deeps.", "t": "Uisgaz"}
+{"id": "world-of-warcraft|302496", "u": "https://warcraft.wiki.gg/wiki/Uisgaz", "t": "Uisgaz", "b": 1, "n": "Uisgaz", "p": [], "x": [], "f": [], "z": "none stated: stasis-locked earthen beside a plaque; no ability stated", "st": "game", "s": "Uisgaz is a stasis-locked earthen located in the Lost Mines in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|302497", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ugly_White_Boots", "t": "Ugly White Boots"}
 {"id": "world-of-warcraft|302499", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ugly_Black_Boots", "t": "Ugly Black Boots"}
 {"id": "world-of-warcraft|302500", "b": 0, "u": "https://warcraft.wiki.gg/wiki/U.D.E.D._Dispenser", "t": "U.D.E.D. Dispenser"}
-{"id": "world-of-warcraft|302504", "b": 1, "n": "Ullna", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ullna", "s": "Ullna is an earthen located in Dornogal.", "t": "Ullna"}
+{"id": "world-of-warcraft|302504", "u": "https://warcraft.wiki.gg/wiki/Ullna", "t": "Ullna", "b": 1, "n": "Ullna", "p": [], "x": [], "f": [], "z": "none stated: quest giver for Children's Week, no ability stated", "st": "game", "s": "Ullna is an earthen located in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|302505", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uisgaz%27s_Plaque", "t": "Uisgaz's Plaque"}
 {"id": "world-of-warcraft|302506", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uldir_sets", "t": "Uldir sets"}
 {"id": "world-of-warcraft|302507", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tyrannically_Fortified", "t": "Tyrannically Fortified"}

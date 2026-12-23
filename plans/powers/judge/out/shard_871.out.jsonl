@@ -17,17 +17,17 @@
 {"id": "xenoblade|13617", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pawn_Pugilith", "t": "Pawn Pugilith"}
 {"id": "xenoblade|13618", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pawn_Puge", "t": "Pawn Puge"}
 {"id": "xenoblade|13619", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Orphean", "t": "Orphean"}
-{"id": "xenoblade|13620", "b": 1, "n": "Oskar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Oskar%2C_the_Summer_Squall", "s": "Oskar, the Summer Squall (Japanese: Ryokuu no Osukaru) is a Tyrant in Xenoblade Chronicles X.", "t": "Oskar, the Summer Squall"}
+{"id": "xenoblade|13620", "u": "https://xenoblade.fandom.com/wiki/Oskar%2C_the_Summer_Squall", "t": "Oskar, the Summer Squall", "b": 1, "n": "Oskar, the Summer Squall", "p": [{"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged 8 Multiple", "c": "l"}], "x": ["tyrant stomp", "wood horn", "antler scream", "ether field"], "f": [], "z": "", "st": "game", "s": "Oskar, the Summer Squall (Japanese: Ryokuu no Osukaru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|13621", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Partners_in_Pearls", "t": "Partners in Pearls"}
-{"id": "xenoblade|13622", "b": 1, "n": "Panyar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Panyar", "s": "Panyar is an NPC in Xenoblade Chronicles X.", "t": "Panyar"}
+{"id": "xenoblade|13622", "u": "https://xenoblade.fandom.com/wiki/Panyar", "t": "Panyar", "b": 1, "n": "Panyar", "p": [], "x": [], "f": [], "z": "none stated: NPC Ma-non, no ability stated", "st": "game", "s": "Panyar is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|13623", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Overwhelm", "t": "Overwhelm"}
 {"id": "xenoblade|13624", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Origin_Mortifole", "t": "Origin Mortifole"}
 {"id": "xenoblade|13625", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Outfitters_Test_Hangar", "t": "Outfitters Test Hangar"}
 {"id": "xenoblade|13626", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pathogen_Blast", "t": "Pathogen Blast"}
 {"id": "xenoblade|13628", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Palace_Knight_Qmoeva_%28normal%29", "t": "Palace Knight Qmoeva (normal)"}
-{"id": "xenoblade|13629", "b": 1, "n": "Ornella", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ornella", "s": "Ornella (Japanese: , Orunera, English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Ornella"}
-{"id": "xenoblade|13630", "b": 1, "n": "Pauline", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pauline", "s": "Pauline is an NPC in Xenoblade Chronicles X.", "t": "Pauline"}
-{"id": "xenoblade|13631", "b": 1, "n": "Otis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Otis", "s": "Otis (Japanese: , Obusu, English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Otis"}
+{"id": "xenoblade|13629", "u": "https://xenoblade.fandom.com/wiki/Ornella", "t": "Ornella", "b": 1, "n": "Ornella", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Ornella (Japanese: , Orunera, English dub: /ˌɔːrˈnɛl.ə/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|13630", "u": "https://xenoblade.fandom.com/wiki/Pauline", "t": "Pauline", "b": 1, "n": "Pauline", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Pauline is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|13631", "u": "https://xenoblade.fandom.com/wiki/Otis", "t": "Otis", "b": 1, "n": "Otis", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Otis (Japanese: , Obusu, English dub: /ˈoʊ.tᵻs/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|13632", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Palace_Queen_Qmoeva", "t": "Palace Queen Qmoeva"}
 {"id": "xenoblade|13633", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Orochi%27s_Belly", "t": "Orochi's Belly"}
 {"id": "xenoblade|13634", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pardo_Spider", "t": "Pardo Spider"}
@@ -47,12 +47,12 @@
 {"id": "xenoblade|13648", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Palace_King_Qmoeva", "t": "Palace King Qmoeva"}
 {"id": "xenoblade|13649", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Overdrive%3A_Recover_HP", "t": "Overdrive: Recover HP"}
 {"id": "xenoblade|13650", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Palace_Barrager_Zig", "t": "Palace Barrager Zig"}
-{"id": "xenoblade|13651", "b": 1, "n": "Paqu Qadossi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Paqu_Qadossi", "s": "Paqu Qadossi is a NPC in Xenoblade Chronicles X.", "t": "Paqu Qadossi"}
+{"id": "xenoblade|13651", "u": "https://xenoblade.fandom.com/wiki/Paqu_Qadossi", "t": "Paqu Qadossi", "b": 1, "n": "Paqu Qadossi", "p": [], "x": [], "f": [], "z": "none stated: NPC Tree Clan Prone, no ability stated", "st": "game", "s": "Paqu Qadossi is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|13652", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ovah_and_Out", "t": "Ovah and Out"}
 {"id": "xenoblade|13653", "b": 2, "k": "vehicle", "n": "Ozuchi Caladar", "m": 2, "q": "a Caladar Skell piloted by Zo Ozuchi", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Ozuchi_Caladar", "s": "The Ozuchi Caladar (Japanese: , Zo Ozuchi) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Ozuchi Caladar"}
 {"id": "xenoblade|13654", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pastimes_and_Pride", "t": "Pastimes and Pride"}
 {"id": "xenoblade|13655", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Peacekeeping", "t": "Peacekeeping"}
-{"id": "xenoblade|13656", "b": 1, "n": "Orleron", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Orleron", "s": "Orleron (Japanese: , Ōreron) is an NPC in Xenoblade Chronicles X.", "t": "Orleron"}
+{"id": "xenoblade|13656", "u": "https://xenoblade.fandom.com/wiki/Orleron", "t": "Orleron", "b": 1, "n": "Orleron", "p": [], "x": [], "f": [], "z": "none stated: NPC Zaruboggan, no ability stated", "st": "game", "s": "Orleron (Japanese: , Ōreron) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|13657", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ornate_Petramand_Claw", "t": "Ornate Petramand Claw"}
 {"id": "xenoblade|13658", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Orphean_Pluck", "t": "Orphean Pluck"}
 {"id": "xenoblade|13659", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Passions", "t": "Passions"}
@@ -64,7 +64,7 @@
 {"id": "xenoblade|13665", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Partner_Wanted%21", "t": "Partner Wanted!"}
 {"id": "xenoblade|13666", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Party_Procurement", "t": "Party Procurement"}
 {"id": "xenoblade|13667", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Parenting", "t": "Parenting"}
-{"id": "xenoblade|13668", "b": 1, "n": "Orton", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Orton", "s": "Orton (Japanese: , Ōruto, English dub: ) is an NPC in Xenoblade Chronicles X.", "t": "Orton"}
+{"id": "xenoblade|13668", "u": "https://xenoblade.fandom.com/wiki/Orton", "t": "Orton", "b": 1, "n": "Orton", "p": [], "x": [], "f": [], "z": "none stated: NPC Human, no ability stated", "st": "game", "s": "Orton (Japanese: , Ōruto, English dub: /ˈɔːr.tən/) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|13669", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ornate_Insidia_Claw", "t": "Ornate Insidia Claw"}
 {"id": "xenoblade|13670", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Parasitic_Capsule", "t": "Parasitic Capsule"}
 {"id": "xenoblade|13671", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Orange_Tequila", "t": "Orange Tequila"}
@@ -180,7 +180,7 @@
 {"id": "xenoblade|13796", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Passion_Fruit_Shake", "t": "Passion Fruit Shake"}
 {"id": "xenoblade|13797", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Patron_King%27s_Carving", "t": "Patron King's Carving"}
 {"id": "xenoblade|13798", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Paulio_Deeds", "t": "Paulio Deeds"}
-{"id": "xenoblade|13799", "b": 1, "n": "Parasite Aplacus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Parasite_Aplacus", "s": "Parasite Aplacus (Japanese: , Shukushugoroshi no Apurakasu) is a Unique Monster in .", "t": "Parasite Aplacus"}
+{"id": "xenoblade|13799", "u": "https://xenoblade.fandom.com/wiki/Parasite_Aplacus", "t": "Parasite Aplacus", "b": 1, "n": "Parasite Aplacus", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Parasite Aplacus (Japanese: , Shukushugoroshi no Apurakasu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|13800", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pan-Fried_Tartari", "t": "Pan-Fried Tartari"}
 {"id": "xenoblade|13801", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Panda_Pansy_%28XC2%29", "t": "Panda Pansy (XC2)"}
 {"id": "xenoblade|13802", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Partners", "t": "Partners"}
@@ -193,36 +193,36 @@
 {"id": "xenoblade|13809", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pearl_Lobster", "t": "Pearl Lobster"}
 {"id": "xenoblade|13810", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Passion_Thread", "t": "Passion Thread"}
 {"id": "xenoblade|13812", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pain_Cone", "t": "Pain Cone"}
-{"id": "xenoblade|13813", "b": 1, "n": "Padraig", "p": [], "x": [], "f": [], "z": "none stated: only battle arts listed, no pool powers", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Padraig", "s": "Padraig (Japanese: , Pakusu) is an NPC in .", "t": "Padraig"}
+{"id": "xenoblade|13813", "u": "https://xenoblade.fandom.com/wiki/Padraig", "t": "Padraig", "b": 1, "n": "Padraig", "p": [], "x": ["auto-attack", "grenade attack", "stock beat", "swordsmanship"], "f": [], "z": "", "st": "game", "s": "Padraig (Japanese: , Pakusu) is an NPC in .", "fq": ""}
 {"id": "xenoblade|13814", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Organl_Griffox", "t": "Organl Griffox"}
 {"id": "xenoblade|13815", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pactusk_Brog", "t": "Pactusk Brog"}
 {"id": "xenoblade|13816", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Parady_Tirkin", "t": "Parady Tirkin"}
-{"id": "xenoblade|13817", "b": 1, "n": "Oryette", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Oryette", "s": "Oryette is an NPC in .", "t": "Oryette"}
+{"id": "xenoblade|13817", "u": "https://xenoblade.fandom.com/wiki/Oryette", "t": "Oryette", "b": 1, "n": "Oryette", "p": [], "x": [], "f": [], "z": "none stated: NPC Indoline, no ability stated", "st": "game", "s": "Oryette is an NPC in .", "fq": ""}
 {"id": "xenoblade|13818", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Orbital_Skyreader", "t": "Orbital Skyreader"}
 {"id": "xenoblade|13819", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Outdoor_Attack_Up", "t": "Outdoor Attack Up"}
 {"id": "xenoblade|13821", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ophion%27s_Data_Terminal", "t": "Ophion's Data Terminal"}
-{"id": "xenoblade|13822", "b": 1, "n": "Osqo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Osqo", "s": "Osqo is an NPC in .", "t": "Osqo"}
-{"id": "xenoblade|13823", "b": 1, "n": "Pawli", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pawli", "s": "Pawli is an NPC in .", "t": "Pawli"}
+{"id": "xenoblade|13822", "u": "https://xenoblade.fandom.com/wiki/Osqo", "t": "Osqo", "b": 1, "n": "Osqo", "p": [], "x": [], "f": [], "z": "none stated: NPC Urayan, no ability stated", "st": "game", "s": "Osqo is an NPC in . Osqo is an Urayan who can be found at Aldomar Books in the Kingdom of Uraya.", "fq": ""}
+{"id": "xenoblade|13823", "u": "https://xenoblade.fandom.com/wiki/Pawli", "t": "Pawli", "b": 1, "n": "Pawli", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti, no ability stated", "st": "game", "s": "Pawli is an NPC in . He is a Gormotti who can be found on the western side of Torigoth Market after the completion of Concerned Carpenter.", "fq": ""}
 {"id": "xenoblade|13824", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Paying_It_Forward", "t": "Paying It Forward"}
 {"id": "xenoblade|13825", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Passion_of_the_Artisan", "t": "Passion of the Artisan"}
-{"id": "xenoblade|13826", "b": 1, "n": "Otto", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Otto", "s": "Otto is an NPC in .", "t": "Otto"}
+{"id": "xenoblade|13826", "u": "https://xenoblade.fandom.com/wiki/Otto", "t": "Otto", "b": 1, "n": "Otto", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti at timber site, no ability stated", "st": "game", "s": "Otto is an NPC in . He is a Gormotti who is the only named character found at the Nocclia Timber Site in the Gormott Province outside of quests.", "fq": ""}
 {"id": "xenoblade|13827", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Passion_Fruit_Contract", "t": "Passion Fruit Contract"}
-{"id": "xenoblade|13829", "b": 1, "n": "Parelene", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Parelene", "s": "Parelene is an NPC in .", "t": "Parelene"}
+{"id": "xenoblade|13829", "u": "https://xenoblade.fandom.com/wiki/Parelene", "t": "Parelene", "b": 1, "n": "Parelene", "p": [], "x": [], "f": [], "z": "none stated: NPC shopkeeper, no ability stated", "st": "game", "s": "Parelene is an NPC in .", "fq": ""}
 {"id": "xenoblade|13831", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Our_Daily_Bread", "t": "Our Daily Bread"}
 {"id": "xenoblade|13832", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Patroka%27s_Predilections", "t": "Patroka's Predilections"}
 {"id": "xenoblade|13833", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Our_Eternal_Land", "t": "Our Eternal Land"}
-{"id": "xenoblade|13834", "b": 1, "n": "Packle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Packle", "s": "Packle is an NPC in .", "t": "Packle"}
+{"id": "xenoblade|13834", "u": "https://xenoblade.fandom.com/wiki/Packle", "t": "Packle", "b": 1, "n": "Packle", "p": [], "x": [], "f": [], "z": "none stated: botanist who makes a poison, no combat ability stated", "st": "game", "s": "Packle is an NPC in .", "fq": ""}
 {"id": "xenoblade|13835", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pandoria%27s_Troubles", "t": "Pandoria's Troubles"}
-{"id": "xenoblade|13836", "b": 1, "n": "Patisque", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Patisque", "s": "Patisque is an NPC in .", "t": "Patisque"}
+{"id": "xenoblade|13836", "u": "https://xenoblade.fandom.com/wiki/Patisque", "t": "Patisque", "b": 1, "n": "Patisque", "p": [], "x": [], "f": [], "z": "none stated: NPC Indoline, no ability stated", "st": "game", "s": "Patisque is an NPC in .", "fq": ""}
 {"id": "xenoblade|13837", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pavisse_Tirkin", "t": "Pavisse Tirkin"}
 {"id": "xenoblade|13838", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Panic_at_the_Seaside", "t": "Panic at the Seaside"}
 {"id": "xenoblade|13839", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Otherworldly_Fighter", "t": "Otherworldly Fighter"}
-{"id": "xenoblade|13840", "b": 1, "n": "The Orderly's Orderly", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Orderly%27s_Orderly", "s": "The Orderly's Orderly is an NPC in .", "t": "Orderly's Orderly"}
+{"id": "xenoblade|13840", "u": "https://xenoblade.fandom.com/wiki/Orderly%27s_Orderly", "t": "Orderly's Orderly", "b": 1, "n": "The Orderly's Orderly", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon assistant, no ability stated", "st": "game", "s": "The Orderly's Orderly is an NPC in .", "fq": ""}
 {"id": "xenoblade|13841", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Panther_Edge", "t": "Panther Edge"}
-{"id": "xenoblade|13842", "b": 1, "n": "Overaffectionate Murph", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Overaffectionate_Murph", "s": "Overaffectionate Murph (Japanese: , Jiai no Merubī) is a Unique Monster in .", "t": "Overaffectionate Murph"}
+{"id": "xenoblade|13842", "u": "https://xenoblade.fandom.com/wiki/Overaffectionate_Murph", "t": "Overaffectionate Murph", "b": 1, "n": "Overaffectionate Murph", "p": [], "x": ["dino storm", "dino thunder", "dino flash", "elemental awakening"], "f": [], "z": "", "st": "game", "s": "Overaffectionate Murph (Japanese: , Jiai no Merubī) is a Unique Monster in full.", "fq": ""}
 {"id": "xenoblade|13843", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Outrider%27s_Forest_Trail", "t": "Outrider's Forest Trail"}
 {"id": "xenoblade|13844", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ossum_Magnum", "t": "Ossum Magnum"}
-{"id": "xenoblade|13845", "b": 1, "n": "Palva", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Palva", "s": "Palva is an NPC in .", "t": "Palva"}
+{"id": "xenoblade|13845", "u": "https://xenoblade.fandom.com/wiki/Palva", "t": "Palva", "b": 1, "n": "Palva", "p": [], "x": [], "f": [], "z": "none stated: adventurer NPC, no ability stated", "st": "game", "s": "Palva is an NPC in full.", "fq": ""}
 {"id": "xenoblade|13846", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Parole_Tirkin", "t": "Parole Tirkin"}
 {"id": "xenoblade|13848", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pantarhei_Tower", "t": "Pantarhei Tower"}
 {"id": "xenoblade|13849", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ordia_Great_Plains", "t": "Ordia Great Plains"}

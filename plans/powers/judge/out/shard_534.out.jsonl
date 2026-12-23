@@ -19,7 +19,7 @@
 {"id": "world-of-warcraft|179257", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenged_Pandaren_Knuckles", "t": "Scavenged Pandaren Knuckles"}
 {"id": "world-of-warcraft|179258", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenged_Pandaren_Axe", "t": "Scavenged Pandaren Axe"}
 {"id": "world-of-warcraft|179259", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenging_Mite", "t": "Scavenging Mite"}
-{"id": "world-of-warcraft|179262", "b": 1, "n": "Scathely", "p": [], "x": ["frost damage spells"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scathely", "s": "Scathely is a lich found inside a hidden dwelling behind a slime waterfall in Glutharn's Decay in Maldraxxus.", "t": "Scathely"}
+{"id": "world-of-warcraft|179262", "u": "https://wowpedia.fandom.com/wiki/Scathely", "t": "Scathely", "b": 1, "n": "Scathely", "p": [], "x": ["undead", "death magic", "death tempest", "frost magic", "frosty shard", "icy rift"], "f": [], "z": "", "st": "game", "s": "Scathely is a lich found inside a hidden dwelling behind a slime waterfall in Glutharn's Decay in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|179263", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Bronze_Helicid", "t": "Schematic: Bronze Helicid"}
 {"id": "world-of-warcraft|179264", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scars_of_Fraternal_Strife", "t": "Scars of Fraternal Strife"}
 {"id": "world-of-warcraft|179265", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Heartbond_Lupine", "t": "Schematic: Heartbond Lupine"}
@@ -27,7 +27,7 @@
 {"id": "world-of-warcraft|179267", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Ambystan_Darter", "t": "Schematic: Ambystan Darter"}
 {"id": "world-of-warcraft|179268", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Fierce_Scarabid", "t": "Schematic: Fierce Scarabid"}
 {"id": "world-of-warcraft|179270", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Deathrunner", "t": "Schematic: Deathrunner"}
-{"id": "world-of-warcraft|179271", "b": 1, "n": "Korthia\nScavenger Niale", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scavenger_Niale", "s": "Scavenger Niale is an abomination leftover located in Keeper's Respite in Korthia.", "t": "Scavenger Niale"}
+{"id": "world-of-warcraft|179271", "u": "https://wowpedia.fandom.com/wiki/Scavenger_Niale", "t": "Scavenger Niale", "b": 1, "n": "Scavenger Niale", "p": [], "x": [], "f": [], "z": "none stated: abomination leftover, no ability stated", "st": "game", "s": "Korthia Scavenger Niale is an abomination leftover located in Keeper's Respite in Korthia.", "fq": ""}
 {"id": "world-of-warcraft|179272", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenging_Leaper", "t": "Scavenging Leaper"}
 {"id": "world-of-warcraft|179273", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenging_Cub", "t": "Scavenging Cub"}
 {"id": "world-of-warcraft|179277", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scepter_of_Final_Authority", "t": "Scepter of Final Authority"}
@@ -115,7 +115,7 @@
 {"id": "world-of-warcraft|179472", "b": 0, "u": "", "t": "", "z": "no source page: no source page: schematic row, page not found"}
 {"id": "world-of-warcraft|179473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scimitar", "t": "Scimitar"}
 {"id": "world-of-warcraft|179475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scintillating_Fragment", "t": "Scintillating Fragment"}
-{"id": "world-of-warcraft|179476", "b": 1, "n": "Schembari \"Uncle Sal\" Shearbolt", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Schembari_%22Uncle_Sal%22_Shearbolt", "s": "Schembari \"Uncle Sal\" Shearbolt is a goblin Arena battlemaster located in the Underbelly of Dalaran.", "t": "Schembari \"Uncle Sal\" Shearbolt"}
+{"id": "world-of-warcraft|179476", "u": "https://wowpedia.fandom.com/wiki/Schembari_%22Uncle_Sal%22_Shearbolt", "t": "Schembari \"Uncle Sal\" Shearbolt", "b": 1, "n": "Schembari \"Uncle Sal\" Shearbolt", "p": [], "x": [], "f": [], "z": "none stated: goblin arena battlemaster, no ability stated", "st": "game", "s": "Schembari \"Uncle Sal\" Shearbolt is a goblin Arena battlemaster located in the Underbelly of Dalaran.", "fq": ""}
 {"id": "world-of-warcraft|179477", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Mechano-Hog", "t": "Schematic: Mechano-Hog"}
 {"id": "world-of-warcraft|179478", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schooner_Wreckage", "t": "Schooner Wreckage"}
 {"id": "world-of-warcraft|179479", "b": 0, "u": "https://wowpedia.fandom.com/wiki/School_of_Hard_Knocks", "t": "School of Hard Knocks"}
@@ -138,7 +138,7 @@
 {"id": "world-of-warcraft|179510", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Soil", "t": "Scorched Soil"}
 {"id": "world-of-warcraft|179512", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scion_of_Quetz%27lun", "t": "Scion of Quetz'lun"}
 {"id": "world-of-warcraft|179513", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scholomance_Guild_Run", "t": "Scholomance Guild Run"}
-{"id": "world-of-warcraft|179516", "b": 1, "n": "Scoot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scoot", "s": "Scoot is a critter black bear in Loch Modan.", "t": "Scoot"}
+{"id": "world-of-warcraft|179516", "u": "https://wowpedia.fandom.com/wiki/Scoot", "t": "Scoot", "b": 1, "n": "Scoot", "p": [], "x": [], "f": [], "z": "none stated: critter black bear, no ability stated", "st": "game", "s": "Scoot is a critter black bear in Loch Modan.", "fq": ""}
 {"id": "world-of-warcraft|179518", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Scarlet_Key", "t": "Scorched Scarlet Key"}
 {"id": "world-of-warcraft|179520", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scholomance_Challenger", "t": "Scholomance Challenger"}
 {"id": "world-of-warcraft|179521", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scholomance%3A_Bronze", "t": "Scholomance: Bronze"}
@@ -147,18 +147,18 @@
 {"id": "world-of-warcraft|179524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Sky_Claw", "t": "Schematic: Sky Claw"}
 {"id": "world-of-warcraft|179525", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Pierre", "t": "Schematic: Pierre"}
 {"id": "world-of-warcraft|179526", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Stabilized_Lightning_Source", "t": "Schematic: Stabilized Lightning Source"}
-{"id": "world-of-warcraft|179530", "b": 1, "n": "Scintillex", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scintillex", "s": "Scintillex is a rare shale spider that can be found inside Emberstrife's Den in Dustwallow Marsh.", "t": "Scintillex"}
+{"id": "world-of-warcraft|179530", "u": "https://wowpedia.fandom.com/wiki/Scintillex", "t": "Scintillex", "b": 1, "n": "Scintillex", "p": [], "x": [], "f": [], "z": "none stated: rare shale spider, no ability stated", "st": "game", "s": "Scintillex is a rare shale spider that can be found inside Emberstrife's Den in Dustwallow Marsh.", "fq": ""}
 {"id": "world-of-warcraft|179532", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorchburn_Cloak", "t": "Scorchburn Cloak"}
 {"id": "world-of-warcraft|179533", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Snake_Firework", "t": "Schematic: Snake Firework"}
 {"id": "world-of-warcraft|179539", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Leather_Cap", "t": "Scorched Leather Cap"}
 {"id": "world-of-warcraft|179546", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Reinforced_Headgun_%28Rank_3%29", "t": "Schematic: Reinforced Headgun (Rank 3)"}
 {"id": "world-of-warcraft|179548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Sawed-Off_Cranial_Cannon_%28Rank_3%29", "t": "Schematic: Sawed-Off Cranial Cannon (Rank 3)"}
-{"id": "world-of-warcraft|179550", "b": 1, "n": "Scion of Fire", "p": [], "x": ["fire damage spells"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scion_of_Fire", "s": "The Scion of Fire is one of three Ethereum ethereals keeping Azuregos captive at the Axis of Alignment in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).", "t": "Scion of Fire"}
-{"id": "world-of-warcraft|179551", "b": 1, "n": "Scion of Ice", "p": [], "x": ["frost damage spells"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scion_of_Ice", "s": "The Scion of Ice is one of three Ethereum ethereals keeping Azuregos captive at the Axis of Alignment in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).", "t": "Scion of Ice"}
+{"id": "world-of-warcraft|179550", "u": "https://wowpedia.fandom.com/wiki/Scion_of_Fire", "t": "Scion of Fire", "b": 1, "n": "Scion of Fire", "p": [{"id": "fireball", "m": 1, "q": "Fireball — Inflicts Fire damage to an enemy.", "c": "h"}], "x": ["blaze", "dark empowerment"], "f": [], "z": "", "st": "game", "s": "The Scion of Fire is one of three Ethereum ethereals keeping Azuregos captive at the Axis of Alignment in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).", "fq": ""}
+{"id": "world-of-warcraft|179551", "u": "https://wowpedia.fandom.com/wiki/Scion_of_Ice", "t": "Scion of Ice", "b": 1, "n": "Scion of Ice", "p": [{"id": "barrage", "m": 1, "q": "Creating a barrage of icicles.", "c": "m"}], "x": ["dark empowerment", "frost magic"], "f": [], "z": "", "st": "game", "s": "The Scion of Ice is one of three Ethereum ethereals keeping Azuregos captive at the Axis of Alignment in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).", "fq": ""}
 {"id": "world-of-warcraft|179553", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Reaves_Module%3A_Bling_Mode", "t": "Schematic: Reaves Module: Bling Mode"}
-{"id": "world-of-warcraft|179554", "b": 1, "n": "March of the Tadpoles\nSchmurky", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Schmurky", "s": "Schmurky is a murloc located at the Winterfin Retreat in the Borean Tundra.", "t": "Schmurky"}
+{"id": "world-of-warcraft|179554", "u": "https://wowpedia.fandom.com/wiki/Schmurky", "t": "Schmurky", "b": 1, "n": "Schmurky", "p": [], "x": [], "f": [], "z": "none stated: murloc, no ability stated", "st": "game", "s": "March of the Tadpoles Schmurky is a murloc located at the Winterfin Retreat in the Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|179555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schnottz%27_Hot_Air_Balloon", "t": "Schnottz' Hot Air Balloon"}
-{"id": "world-of-warcraft|179556", "b": 1, "n": "Schuyler Li", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Schuyler_Li", "s": "Schuyler Li was a deckhand on the Wavestrider, killed by Captain Malus himself.", "t": "Schuyler Li"}
+{"id": "world-of-warcraft|179556", "u": "https://wowpedia.fandom.com/wiki/Schuyler_Li", "t": "Schuyler Li", "b": 1, "n": "Schuyler Li", "p": [], "x": [], "f": [], "z": "none stated: deckhand, no ability stated", "st": "game", "s": "Schuyler Li was a deckhand on the Wavestrider, killed by Captain Malus himself.", "fq": ""}
 {"id": "world-of-warcraft|179557", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematics%3A_Better_Headguns", "t": "Schematics: Better Headguns"}
 {"id": "world-of-warcraft|179558", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Trigger", "t": "Schematic: Trigger"}
 {"id": "world-of-warcraft|179559", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Reaves_Module%3A_Failure_Detection_Mode", "t": "Schematic: Reaves Module: Failure Detection Mode"}
@@ -180,7 +180,7 @@
 {"id": "world-of-warcraft|179600", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Monelite_Scope_of_Alacrity", "t": "Schematic: Monelite Scope of Alacrity"}
 {"id": "world-of-warcraft|179601", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Precision_Attitude_Adjuster", "t": "Schematic: Precision Attitude Adjuster"}
 {"id": "world-of-warcraft|179602", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Sands_Outcast", "t": "Scorched Sands Outcast"}
-{"id": "world-of-warcraft|179603", "b": 1, "n": "Scion of Rakjan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scion_of_Rakjan", "s": "__NOTOC__ The Scion of Rakjan is a young pterrordax initially found locked in the Beastbreaker Cage in Beastbreaker Hakid's cave on the Crackling Ridge in Vol'dun.", "t": "Scion of Rakjan"}
+{"id": "world-of-warcraft|179603", "u": "https://wowpedia.fandom.com/wiki/Scion_of_Rakjan", "t": "Scion of Rakjan", "b": 1, "n": "Scion of Rakjan", "p": [], "x": [], "f": [], "z": "none stated: young pterrordax, no ability stated", "st": "game", "s": "__NOTOC__ The Scion of Rakjan is a young pterrordax initially found locked in the Beastbreaker Cage in Beastbreaker Hakid's cave on the Crackling Ridge in Vol'dun.", "fq": ""}
 {"id": "world-of-warcraft|179605", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Sands_Outpost", "t": "Scorched Sands Outpost"}
 {"id": "world-of-warcraft|179606", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scintillating_Murloc_Skin_Lotion", "t": "Scintillating Murloc Skin Lotion"}
 {"id": "world-of-warcraft|179608", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Skyhorn_Shawl", "t": "Scorched Skyhorn Shawl"}
@@ -192,7 +192,7 @@
 {"id": "world-of-warcraft|179615", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schnottz%27s_Hostel", "t": "Schnottz's Hostel"}
 {"id": "world-of-warcraft|179616", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Super-Charged_Engine", "t": "Schematic: Super-Charged Engine"}
 {"id": "world-of-warcraft|179617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scheming_Street_Scamp", "t": "Scheming Street Scamp"}
-{"id": "world-of-warcraft|179618", "b": 1, "n": "Scooch", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scooch", "s": "Scooch is a saurolisk found next to Vud'ka and Wees'ki in Predator Pass in Zuldazar.", "t": "Scooch"}
+{"id": "world-of-warcraft|179618", "u": "https://wowpedia.fandom.com/wiki/Scooch", "t": "Scooch", "b": 1, "n": "Scooch", "p": [], "x": [], "f": [], "z": "none stated: saurolisk, no ability stated", "st": "game", "s": "Scooch is a saurolisk found next to Vud'ka and Wees'ki in Predator Pass in Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|179621", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Sands_Arena", "t": "Scorched Sands Arena"}
 {"id": "world-of-warcraft|179631", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Plateau_Defender", "t": "Scorched Plateau Defender"}
 {"id": "world-of-warcraft|179632", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Ultra_Time_Enhancer_MK_2", "t": "Schematic: Ultra Time Enhancer MK 2"}
@@ -207,9 +207,9 @@
 {"id": "world-of-warcraft|179645", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_PHA7-YNX", "t": "Schematic: PHA7-YNX"}
 {"id": "world-of-warcraft|179646", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Crypt", "t": "Scorched Crypt"}
 {"id": "world-of-warcraft|179647", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Roc", "t": "Scorched Roc"}
-{"id": "world-of-warcraft|179648", "b": 1, "n": "Scooter", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scooter_%28cat%29", "s": "Scooter is a house cat located in the Mystic Ward in Ironforge.", "t": "Scooter (cat)"}
+{"id": "world-of-warcraft|179648", "u": "https://wowpedia.fandom.com/wiki/Scooter_%28cat%29", "t": "Scooter (cat)", "b": 1, "n": "Scooter", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "Scooter is a house cat located in the Mystic Ward in Ironforge.", "fq": ""}
 {"id": "world-of-warcraft|179649", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Crypt_Key", "t": "Scorched Crypt Key"}
-{"id": "world-of-warcraft|179651", "b": 1, "n": "MoP\nScholar Shue", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scholar_Shue", "s": "Scholar Shue is a pandaren.", "t": "Scholar Shue"}
+{"id": "world-of-warcraft|179651", "u": "https://wowpedia.fandom.com/wiki/Scholar_Shue", "t": "Scholar Shue", "b": 1, "n": "Scholar Shue", "p": [], "x": [], "f": [], "z": "none stated: pandaren scholar, no ability stated", "st": "game", "s": "MoP Scholar Shue is a pandaren.", "fq": ""}
 {"id": "world-of-warcraft|179653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorched_Mirror_Fragment", "t": "Scorched Mirror Fragment"}
 {"id": "world-of-warcraft|179654", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scorch-Sear_Necklace", "t": "Scorch-Sear Necklace"}
 {"id": "world-of-warcraft|179655", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scholar%27s_Den", "t": "Scholar's Den"}

@@ -7,8 +7,8 @@
 {"id": "world-of-warcraft|141673", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystwood", "t": "Mystwood"}
 {"id": "world-of-warcraft|141676", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic%27s_Slippers", "t": "Mystic's Slippers"}
 {"id": "world-of-warcraft|141688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hillman%27s_collection", "t": "Hillman's collection"}
-{"id": "world-of-warcraft|141700", "b": 1, "n": "Mystic Makittuq", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mystic_Makittuq", "s": "Mystic Makittuq is a tuskarr poison and reagent vendor located at the Moa'ki Harbor in the Dragonblight.", "t": "Mystic Makittuq"}
-{"id": "world-of-warcraft|141713", "b": 1, "n": "Mystic Tomkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mystic_Tomkin", "s": "Mystic Tomkin is a tuskarr mystic found in Unu'pe in the Borean Tundra.", "t": "Mystic Tomkin"}
+{"id": "world-of-warcraft|141700", "u": "https://wowpedia.fandom.com/wiki/Mystic_Makittuq", "t": "Mystic Makittuq", "b": 1, "n": "Mystic Makittuq", "p": [], "x": [], "f": [], "z": "none stated: poison and reagent vendor, no ability stated", "st": "game", "s": "Mystic Makittuq is a tuskarr poison and reagent vendor located at the Moa'ki Harbor in the Dragonblight.", "fq": ""}
+{"id": "world-of-warcraft|141713", "u": "https://wowpedia.fandom.com/wiki/Mystic_Tomkin", "t": "Mystic Tomkin", "b": 1, "n": "Mystic Tomkin", "p": [], "x": [], "f": [], "z": "none stated: tuskarr storyteller, no ability stated", "st": "game", "s": "Mystic Tomkin is a tuskarr mystic found in Unu'pe in the Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|141718", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythical_Mana_Potion", "t": "Mythical Mana Potion"}
 {"id": "world-of-warcraft|141719", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythical_Healing_Potion", "t": "Mythical Healing Potion"}
 {"id": "world-of-warcraft|141726", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractured_Cogwheel", "t": "Fractured Cogwheel"}
@@ -31,7 +31,7 @@
 {"id": "world-of-warcraft|141751", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Sha_of_Pride", "t": "Mythic: Sha of Pride"}
 {"id": "world-of-warcraft|141752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Immerseus", "t": "Mythic: Immerseus"}
 {"id": "world-of-warcraft|141753", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic_mode", "t": "Mythic mode"}
-{"id": "world-of-warcraft|141755", "b": 1, "n": "Mystic Birdhat", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mystic_Birdhat", "s": "Mystic Birdhat is the left-hand rider of the Grand Expedition Yak and was originally added to the game to provide a mobile reforging service, titled .", "t": "Mystic Birdhat"}
+{"id": "world-of-warcraft|141755", "u": "https://wowpedia.fandom.com/wiki/Mystic_Birdhat", "t": "Mystic Birdhat", "b": 1, "n": "Mystic Birdhat", "p": [], "x": [], "f": [], "z": "none stated: transmogrification vendor, no ability stated", "st": "game", "s": "Mystic Birdhat is the left-hand rider of the Grand Expedition Yak and was originally added to the game to provide a mobile reforging service, titled Arcane Reforger.", "fq": ""}
 {"id": "world-of-warcraft|141758", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Gruul", "t": "Mythic: Gruul"}
 {"id": "world-of-warcraft|141759", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Flamebender_Ka%27graz", "t": "Mythic: Flamebender Ka'graz"}
 {"id": "world-of-warcraft|141760", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Blast_Furnace", "t": "Mythic: Blast Furnace"}
@@ -55,8 +55,8 @@
 {"id": "world-of-warcraft|141779", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystical_Spring_Bouquet", "t": "Mystical Spring Bouquet"}
 {"id": "world-of-warcraft|141780", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystical_Cap_of_Skill", "t": "Mystical Cap of Skill"}
 {"id": "world-of-warcraft|141781", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Heroic%3A_Bloodmaul_Slag_Mines", "t": "Heroic: Bloodmaul Slag Mines"}
-{"id": "world-of-warcraft|141782", "b": 1, "n": "Mystic Aaran", "p": [], "x": [], "f": [], "z": "none stated: only Soulbane shadow damage debuff", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mystic_Aaran", "s": "Mystic Aaran is an eredar located at the Halls of the Sargerei in .", "t": "Mystic Aaran"}
-{"id": "world-of-warcraft|141783", "b": 1, "n": "Mystic Velruun", "p": [{"id": "blink", "m": 1, "q": "Teleports nearby a player", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mystic_Velruun", "s": "Mystic Velruun is an eredar located at the Halls of the Sargerei in .", "t": "Mystic Velruun"}
+{"id": "world-of-warcraft|141782", "u": "https://wowpedia.fandom.com/wiki/Mystic_Aaran", "t": "Mystic Aaran", "b": 1, "n": "Mystic Aaran", "p": [], "x": ["soulbane"], "f": [], "z": "", "st": "game", "s": "Mystic Aaran is an eredar located at the Halls of the Sargerei in Hellfire Citadel.", "fq": ""}
+{"id": "world-of-warcraft|141783", "u": "https://wowpedia.fandom.com/wiki/Mystic_Velruun", "t": "Mystic Velruun", "b": 1, "n": "Mystic Velruun", "p": [{"id": "blink", "m": 1, "q": "Teleports nearby a player and channels a cone of Shadow energy", "c": "m"}], "x": ["soulblaze"], "f": [], "z": "", "st": "game", "s": "Mystic Velruun is an eredar located at the Halls of the Sargerei in Hellfire Citadel.", "fq": ""}
 {"id": "world-of-warcraft|141784", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Hellfire_Assault", "t": "Mythic: Hellfire Assault"}
 {"id": "world-of-warcraft|141785", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Iron_Reaver", "t": "Mythic: Iron Reaver"}
 {"id": "world-of-warcraft|141786", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Kormrok", "t": "Mythic: Kormrok"}
@@ -86,7 +86,7 @@
 {"id": "world-of-warcraft|141816", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Neltharion%27s_Lair", "t": "Mythic: Neltharion's Lair"}
 {"id": "world-of-warcraft|141817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Assault_on_Violet_Hold", "t": "Mythic: Assault on Violet Hold"}
 {"id": "world-of-warcraft|141821", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_The_Arcway", "t": "Mythic: The Arcway"}
-{"id": "world-of-warcraft|141822", "b": 1, "n": "__NOTOC__\nMythandros Irongrove", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mythandros_Irongrove", "s": "__NOTOC__ Mythandros Irongrove is a night elf located at the Irongrove Retreat in Suramar.", "t": "Mythandros Irongrove"}
+{"id": "world-of-warcraft|141822", "u": "https://wowpedia.fandom.com/wiki/Mythandros_Irongrove", "t": "Mythandros Irongrove", "b": 1, "n": "Mythandros Irongrove", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Mythandros Irongrove is a night elf located at the Irongrove Retreat in Suramar.", "fq": ""}
 {"id": "world-of-warcraft|141824", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Elerethe_Renferal", "t": "Mythic: Elerethe Renferal"}
 {"id": "world-of-warcraft|141825", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Il%27gynoth", "t": "Mythic: Il'gynoth"}
 {"id": "world-of-warcraft|141826", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Nythendra", "t": "Mythic: Nythendra"}
@@ -117,7 +117,7 @@
 {"id": "world-of-warcraft|141859", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic_Dungeon_International", "t": "Mythic Dungeon International"}
 {"id": "world-of-warcraft|141860", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Assault_on_Violet_Hold_Guild_Run", "t": "Mythic: Assault on Violet Hold Guild Run"}
 {"id": "world-of-warcraft|141861", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Argus_the_Unmaker", "t": "Mythic: Argus the Unmaker"}
-{"id": "world-of-warcraft|141862", "b": 1, "n": "Mythrax", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mythrax", "s": "Mythrax is a C'Thraxxi warbringer who, long ago, assaulted Zandalar.", "t": "Mythrax"}
+{"id": "world-of-warcraft|141862", "u": "https://wowpedia.fandom.com/wiki/Mythrax", "t": "Mythrax", "b": 1, "n": "Mythrax", "p": [], "x": [], "f": [], "z": "none stated: C'Thraxxi warbringer, no ability stated", "st": "game", "s": "Mythrax is a C'Thraxxi warbringer who, long ago, assaulted Zandalar.", "fq": ""}
 {"id": "world-of-warcraft|141863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Waycrest_Manor", "t": "Mythic: Waycrest Manor"}
 {"id": "world-of-warcraft|141865", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Seat_of_the_Triumvirate", "t": "Mythic: Seat of the Triumvirate"}
 {"id": "world-of-warcraft|141866", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Aggramar", "t": "Mythic: Aggramar"}
@@ -157,10 +157,10 @@
 {"id": "world-of-warcraft|141900", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Zul", "t": "Mythic: Zul"}
 {"id": "world-of-warcraft|141902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystical_Cauldron", "t": "Mystical Cauldron"}
 {"id": "world-of-warcraft|141903", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%2B", "t": "Mythic+"}
-{"id": "world-of-warcraft|141904", "b": 1, "n": "Myxle \"The Searat\" Gutwrench", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Myxle_%22The_Searat%22_Gutwrench", "s": "Myxle \"The Searat\" Gutwrench is a goblin located in Searat's Volitile Valuables at the Terrace of Crafters in Dazar'alor.", "t": "Myxle \"The Searat\" Gutwrench"}
+{"id": "world-of-warcraft|141904", "u": "https://wowpedia.fandom.com/wiki/Myxle_%22The_Searat%22_Gutwrench", "t": "Myxle \"The Searat\" Gutwrench", "b": 1, "n": "Myxle \"The Searat\" Gutwrench", "p": [], "x": [], "f": [], "z": "none stated: shop vendor, no ability stated", "st": "game", "s": "Myxle \"The Searat\" Gutwrench is a goblin located in Searat's Volitile Valuables at the Terrace of Crafters in Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|141905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/N%27raqi_Eradicator", "t": "N'raqi Eradicator"}
-{"id": "world-of-warcraft|141906", "b": 1, "n": "Mythrax the Unraveler", "p": [], "x": [], "f": [], "z": "none stated: shadow damage and health-reduction abilities, no pool power or physical scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mythrax_the_Unraveler", "s": "Mythrax the Unraveler is the seventh boss in Uldir in the Heart of Corruption wing.", "t": "Mythrax the Unraveler"}
-{"id": "world-of-warcraft|141907", "b": 1, "n": "Mythana", "p": [], "x": [], "f": [], "z": "none stated: only Mirror Image", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mythana", "s": "Mythana is a saber cat located at The Rotting Grotto in the Darkheart Thicket.", "t": "Mythana"}
+{"id": "world-of-warcraft|141906", "u": "https://wowpedia.fandom.com/wiki/Mythrax_the_Unraveler", "t": "Mythrax the Unraveler", "b": 1, "n": "Mythrax the Unraveler", "p": [], "x": ["annihilation", "existence fragment", "obliteration blast", "obliteration beam", "oblivion sphere", "essence shear", "imminent ruin", "living weapon", "void echoes", "essence shatter", "oblivion veil", "visions of madness", "mind flay", "void volley", "critical mass", "crashing oblivion", "xalzaix's awakening", "shadow magic", "mind control", "void magic"], "f": [], "z": "", "st": "game", "s": "Mythrax the Unraveler is the seventh boss in Uldir in the Heart of Corruption wing.", "fq": ""}
+{"id": "world-of-warcraft|141907", "u": "https://wowpedia.fandom.com/wiki/Mythana", "t": "Mythana", "b": 1, "n": "Mythana", "p": [], "x": ["mirror image", "corruption"], "f": [], "z": "", "st": "game", "s": "Mythana is a saber cat located at The Rotting Grotto in the Darkheart Thicket.", "fq": ""}
 {"id": "world-of-warcraft|141908", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Stormwall_Blockade", "t": "Mythic: Stormwall Blockade"}
 {"id": "world-of-warcraft|141909", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Jadefire_Masters", "t": "Mythic: Jadefire Masters"}
 {"id": "world-of-warcraft|141910", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Grong", "t": "Mythic: Grong"}
@@ -170,7 +170,7 @@
 {"id": "world-of-warcraft|141914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_King_Rastakhan", "t": "Mythic: King Rastakhan"}
 {"id": "world-of-warcraft|141915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Lady_Jaina_Proudmoore", "t": "Mythic: Lady Jaina Proudmoore"}
 {"id": "world-of-warcraft|141916", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Lady_Jaina_Proudmoore_Guild_Run", "t": "Mythic: Lady Jaina Proudmoore Guild Run"}
-{"id": "world-of-warcraft|141917", "b": 1, "n": "N'chala the Egg Thief", "p": [], "x": [], "f": [], "z": "none stated: physical attacks and a rage buff", "st": "game", "u": "https://wowpedia.fandom.com/wiki/N%27chala_the_Egg_Thief", "s": "N'chala the Egg Thief is a raptor located in the Savagelands of Zuldazar.", "t": "N'chala the Egg Thief"}
+{"id": "world-of-warcraft|141917", "u": "https://wowpedia.fandom.com/wiki/N%27chala_the_Egg_Thief", "t": "N'chala the Egg Thief", "b": 1, "n": "N'chala the Egg Thief", "p": [], "x": ["talon attacks", "leaping attack", "rage", "fatal bite"], "f": [], "z": "", "st": "game", "s": "N'chala the Egg Thief is a raptor located in the Savagelands of Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|141918", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystically_Sealed_Olive_Oil", "t": "Mystically Sealed Olive Oil"}
 {"id": "world-of-warcraft|141920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_The_Restless_Cabal", "t": "Mythic: The Restless Cabal"}
 {"id": "world-of-warcraft|141921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Uu%27nat%2C_Harbinger_of_the_Void_Guild_Run", "t": "Mythic: Uu'nat, Harbinger of the Void Guild Run"}
@@ -214,7 +214,7 @@
 {"id": "world-of-warcraft|141976", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Crestfall", "t": "Mythic: Crestfall"}
 {"id": "world-of-warcraft|141977", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Jorundall", "t": "Mythic: Jorundall"}
 {"id": "world-of-warcraft|141980", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Queen_Azshara_Guild_Run", "t": "Mythic: Queen Azshara Guild Run"}
-{"id": "world-of-warcraft|141981", "b": 1, "n": "__NOTOC__\nMystic Rainbowhorn", "p": [], "x": [], "f": [], "z": "none stated: only a physical charge", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mystic_Rainbowhorn", "s": "__NOTOC__ Mystic Rainbowhorn is a runestag located north of the Banks of Life in Ardenweald.", "t": "Mystic Rainbowhorn"}
+{"id": "world-of-warcraft|141981", "u": "https://wowpedia.fandom.com/wiki/Mystic_Rainbowhorn", "t": "Mystic Rainbowhorn", "b": 1, "n": "Mystic Rainbowhorn", "p": [], "x": ["charge attack"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Mystic Rainbowhorn is a runestag located north of the Banks of Life in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|141982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Spires_of_Ascension", "t": "Mythic: Spires of Ascension"}
 {"id": "world-of-warcraft|141983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic_Gulper", "t": "Mystic Gulper"}
 {"id": "world-of-warcraft|141984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Shriekwing", "t": "Mythic: Shriekwing"}
@@ -230,7 +230,7 @@
 {"id": "world-of-warcraft|141995", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_De_Other_Side_Guild_Run", "t": "Mythic: De Other Side Guild Run"}
 {"id": "world-of-warcraft|141997", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic_Anima_Spherule", "t": "Mystic Anima Spherule"}
 {"id": "world-of-warcraft|141998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystical_Orb_of_Meditation", "t": "Mystical Orb of Meditation"}
-{"id": "world-of-warcraft|141999", "b": 1, "n": "Mythresh", "p": [], "x": [], "f": [], "z": "none stated: talon attack and a fear wail", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mythresh%2C_Sky%27s_Talons", "s": "Mythresh, Sky's Talons is a veilwing located next to the corpse of Meikothe, Clutch Guardian in the Hidden Glade in de Other Side.", "t": "Mythresh, Sky's Talons"}
+{"id": "world-of-warcraft|141999", "u": "https://wowpedia.fandom.com/wiki/Mythresh%2C_Sky%27s_Talons", "t": "Mythresh, Sky's Talons", "b": 1, "n": "Mythresh, Sky's Talons", "p": [], "x": ["claw attack", "shadow wail"], "f": [], "z": "", "st": "game", "s": "Mythresh, Sky's Talons is a veilwing located next to the corpse of Meikothe, Clutch Guardian in the Hidden Glade in de Other Side.", "fq": ""}
 {"id": "world-of-warcraft|142000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mystic_Water_Font", "t": "Mystic Water Font"}
 {"id": "world-of-warcraft|142001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Castle_Nathria", "t": "Mythic: Castle Nathria"}
 {"id": "world-of-warcraft|142002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mythic%3A_Halls_of_Atonement_Guild_Run", "t": "Mythic: Halls of Atonement Guild Run"}

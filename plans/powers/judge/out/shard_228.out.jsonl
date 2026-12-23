@@ -17,7 +17,7 @@
 {"id": "world-of-warcraft|299121", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tenebrous_Ren%27dorei_Armillary", "t": "Tenebrous Ren'dorei Armillary"}
 {"id": "world-of-warcraft|299123", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Terrace_Terror", "t": "Terrace Terror"}
 {"id": "world-of-warcraft|299151", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Test_Run", "t": "Test Run"}
-{"id": "world-of-warcraft|299170", "b": 1, "n": "Thadrion", "p": [], "x": [], "f": [], "z": "none stated: abilities are game damage effects only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Thadrion", "s": "Thadrion is a black drakonid located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.", "t": "Thadrion"}
+{"id": "world-of-warcraft|299170", "u": "https://warcraft.wiki.gg/wiki/Thadrion", "t": "Thadrion", "b": 1, "n": "Thadrion", "p": [], "x": ["arcane magic", "unstable essence", "erratic burst", "volatile spew", "violent eruption", "infused strikes", "infused explosion"], "f": [], "z": "", "st": "game", "s": "Thadrion is a black drakonid located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.", "fq": ""}
 {"id": "world-of-warcraft|299178", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Academic", "t": "Thalassian Academic"}
 {"id": "world-of-warcraft|299179", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_University", "t": "Thalassian University"}
 {"id": "world-of-warcraft|299192", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Leatherworker%27s_Journal", "t": "Thalassian Leatherworker's Journal"}
@@ -39,7 +39,7 @@
 {"id": "world-of-warcraft|299668", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Gloves_Are_Off_%28Alliance%29", "t": "The Gloves Are Off (Alliance)"}
 {"id": "world-of-warcraft|299711", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Hope_of_K%27aresh", "t": "The Hope of K'aresh"}
 {"id": "world-of-warcraft|299808", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Ingress", "t": "The Ingress"}
-{"id": "world-of-warcraft|299974", "b": 1, "n": "The Raging Tempest", "p": [], "x": [], "f": [], "z": "none stated: abilities are game damage effects only", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Raging_Tempest", "s": "The Raging Tempest is an air elemental boss in the Nokhud Offensive, located in the Ohn'iri Springs.", "t": "Raging Tempest"}
+{"id": "world-of-warcraft|299974", "u": "https://wowpedia.fandom.com/wiki/Raging_Tempest", "t": "Raging Tempest", "b": 1, "n": "Raging Tempest", "p": [], "x": ["air elemental", "lightning magic", "uncontrollable energy", "surge of power", "electrical storm", "lightning strike", "electrical overload", "energy surge", "wind burst"], "f": [], "z": "", "st": "game", "s": "The Raging Tempest is an air elemental boss in the Nokhud Offensive, located in the Ohn'iri Springs.", "fq": ""}
 {"id": "world-of-warcraft|299981", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Ritual_Chamber", "t": "The Ritual Chamber"}
 {"id": "world-of-warcraft|300078", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|300224", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Uncrowned_Conqueror", "t": "The Uncrowned Conqueror"}
@@ -70,11 +70,11 @@
 {"id": "world-of-warcraft|301873", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Traveling_Trainee", "t": "Traveling Trainee"}
 {"id": "world-of-warcraft|301875", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Travelling_Ore_Trader", "t": "Travelling Ore Trader"}
 {"id": "world-of-warcraft|301966", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trick_Bracers_of_the_Grim_Jest", "t": "Trick Bracers of the Grim Jest"}
-{"id": "world-of-warcraft|301984", "b": 1, "n": "Silvermoon City\nTrickies", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trickies", "s": "Trickies is a dog located in the Missing Lynx in Silvermoon City.", "t": "Trickies"}
-{"id": "world-of-warcraft|302034", "b": 1, "n": "Trixit", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trixit", "s": "Trixit is Celoenus' imp located in Falconwing Square in Silvermoon City.", "t": "Trixit"}
+{"id": "world-of-warcraft|301984", "u": "https://warcraft.wiki.gg/wiki/Trickies", "t": "Trickies", "b": 1, "n": "Trickies", "p": [], "x": [], "f": [], "z": "none stated: dog NPC, no ability stated", "st": "game", "s": "Silvermoon City Trickies is a dog located in the Missing Lynx in Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|302034", "u": "https://warcraft.wiki.gg/wiki/Trixit", "t": "Trixit", "b": 1, "n": "Trixit", "p": [], "x": [], "f": [], "z": "none stated: imp companion, no ability stated", "st": "game", "s": "Trixit is Celoenus' imp located in Falconwing Square in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|302104", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trunk_of_the_Luminous_Bloom", "t": "Trunk of the Luminous Bloom"}
 {"id": "world-of-warcraft|302147", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Turbo-Boost%3A_Powerhouse_Challenges", "t": "Turbo-Boost: Powerhouse Challenges"}
-{"id": "world-of-warcraft|302202", "b": 1, "n": "Tuyuki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tuyuki", "s": "Tuyuki is a dead tuskarr located in Brackenhide Brambles in the Azure Span who planned to set sail to Northrend to reconnect with their kin.", "t": "Tuyuki"}
+{"id": "world-of-warcraft|302202", "u": "https://warcraft.wiki.gg/wiki/Tuyuki", "t": "Tuyuki", "b": 1, "n": "Tuyuki", "p": [], "x": ["ghost", "totem empowerment"], "f": [], "z": "", "st": "game", "s": "Tuyuki is a dead tuskarr located in Brackenhide Brambles in the Azure Span who planned to set sail to Northrend to reconnect with their kin.", "fq": ""}
 {"id": "world-of-warcraft|302272", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Angler%27s_Medley", "t": "Twilight Angler's Medley"}
 {"id": "world-of-warcraft|302280", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Magus%27s_Cowl", "t": "Twilight Magus's Cowl"}
 {"id": "world-of-warcraft|302393", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Twilight_Tabernacle", "t": "Twilight Tabernacle"}
@@ -108,7 +108,7 @@
 {"id": "world-of-warcraft|303036", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unraveling", "t": "Unraveling"}
 {"id": "world-of-warcraft|303428", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_of_Tyr", "t": "Vault of Tyr"}
 {"id": "world-of-warcraft|303533", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vantus_Rune%3A_Radiant", "t": "Vantus Rune: Radiant"}
-{"id": "world-of-warcraft|303561", "b": 1, "n": "Vembrion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vembrion", "s": "Vembrion was the one-eyed seneschal of the Obsidian Guard.", "t": "Vembrion"}
+{"id": "world-of-warcraft|303561", "u": "https://warcraft.wiki.gg/wiki/Vembrion", "t": "Vembrion", "b": 1, "n": "Vembrion", "p": [], "x": [], "f": [], "z": "none stated: Obsidian Guard seneschal, no ability stated", "st": "game", "s": "Vembrion was the one-eyed seneschal of the Obsidian Guard.", "fq": ""}
 {"id": "world-of-warcraft|303640", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vaunted_Preyhunter%27s_Plumed_Helm", "t": "Vaunted Preyhunter's Plumed Helm"}
 {"id": "world-of-warcraft|303641", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vaunted_Preyhunter%27s_Shoulder-Spikes", "t": "Vaunted Preyhunter's Shoulder-Spikes"}
 {"id": "world-of-warcraft|303642", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vaunted_Preyhunter%27s_Knapsack", "t": "Vaunted Preyhunter's Knapsack"}
@@ -129,7 +129,7 @@
 {"id": "world-of-warcraft|304326", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vial_of_Intrepid_Lemonade", "t": "Vial of Intrepid Lemonade"}
 {"id": "world-of-warcraft|304349", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vicious_Skyflayer", "t": "Vicious Skyflayer"}
 {"id": "world-of-warcraft|304378", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vile_Abomination", "t": "Vile Abomination"}
-{"id": "world-of-warcraft|304394", "b": 1, "n": "mop\nViktor Felhallow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Viktor_Felhallow", "s": "Viktor Felhallow is a Forsaken located in the Hall of the Crescent Moon in the Shrine of Two Moons.", "t": "Viktor Felhallow"}
+{"id": "world-of-warcraft|304394", "u": "https://warcraft.wiki.gg/wiki/Viktor_Felhallow", "t": "Viktor Felhallow", "b": 1, "n": "Viktor Felhallow", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "mop Viktor Felhallow is a Forsaken located in the Hall of the Crescent Moon in the Shrine of Two Moons.", "fq": ""}
 {"id": "world-of-warcraft|304410", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vindicators", "t": "Vindicators"}
 {"id": "world-of-warcraft|304437", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Villager%27s_City_Sabatons", "t": "Villager's City Sabatons"}
 {"id": "world-of-warcraft|304438", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Villager%27s_City_Skirt", "t": "Villager's City Skirt"}
@@ -171,8 +171,8 @@
 {"id": "world-of-warcraft|305173", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voidbreaker%27s_Treads", "t": "Voidbreaker's Treads"}
 {"id": "world-of-warcraft|305251", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voidscar_Champion", "t": "Voidscar Champion"}
 {"id": "world-of-warcraft|305280", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vorrik%27s_Bulwark", "t": "Vorrik's Bulwark"}
-{"id": "world-of-warcraft|305317", "b": 1, "n": "Companion\nVoldy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Voldy", "s": "Voldy is a voidwalker companion sold by Construct E'nui in Astalor's Sanctum in Silvermoon City for 800 Remnant of Anguish.", "t": "Voldy"}
-{"id": "world-of-warcraft|305355", "b": 1, "n": "Silvermoon City\nVyrin the Supplier", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vyrin_the_Supplier", "s": "Vyrin the Supplier is a blood elf located in the Silver Chalice in Silvermoon City and in Saltheril's Haven in Eversong Woods.", "t": "Vyrin the Supplier"}
+{"id": "world-of-warcraft|305317", "u": "https://warcraft.wiki.gg/wiki/Voldy", "t": "Voldy", "b": 1, "n": "Voldy", "p": [], "x": [], "f": [], "z": "none stated: voidwalker companion pet, no ability stated", "st": "game", "s": "Companion Voldy is a voidwalker companion sold by Construct E'nui in Astalor's Sanctum in Silvermoon City for 800 Remnant of Anguish.", "fq": ""}
+{"id": "world-of-warcraft|305355", "u": "https://warcraft.wiki.gg/wiki/Vyrin_the_Supplier", "t": "Vyrin the Supplier", "b": 1, "n": "Vyrin the Supplier", "p": [], "x": [], "f": [], "z": "none stated: vendor and quest giver, no ability stated", "st": "game", "s": "Silvermoon City Vyrin the Supplier is a blood elf located in the Silver Chalice in Silvermoon City and in Saltheril's Haven in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|305395", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waistband_of_the_Shattered_Vale", "t": "Waistband of the Shattered Vale"}
 {"id": "world-of-warcraft|305461", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Walker_%28disambiguation%29", "t": "Walker (disambiguation)"}
 {"id": "world-of-warcraft|305469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/War_of_Light_and_Shadow", "t": "War of Light and Shadow"}
@@ -193,16 +193,16 @@
 {"id": "world-of-warcraft|305594", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warcraft_III_Reforged%3A_Forsaken_Kingdom", "t": "Warcraft III Reforged: Forsaken Kingdom"}
 {"id": "world-of-warcraft|305681", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ward_Fragment", "t": "Ward Fragment"}
 {"id": "world-of-warcraft|305689", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warhelm_of_the_Consecrated_Flame", "t": "Warhelm of the Consecrated Flame"}
-{"id": "world-of-warcraft|305741", "b": 1, "n": "Warlord Grazla", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warlord_Grazla", "s": "Warlord Grazla was the Warlord of the Dark Horde by the time of the War of Light and Shadow.", "t": "Warlord Grazla"}
+{"id": "world-of-warcraft|305741", "u": "https://warcraft.wiki.gg/wiki/Warlord_Grazla", "t": "Warlord Grazla", "b": 1, "n": "Warlord Grazla", "p": [], "x": [], "f": [], "z": "none stated: Dark Horde warlord, no ability stated", "st": "game", "s": "Warlord Grazla was the Warlord of the Dark Horde by the time of the War of Light and Shadow.", "fq": ""}
 {"id": "world-of-warcraft|305744", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warmonger_gear", "t": "Warmonger gear"}
 {"id": "world-of-warcraft|305769", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsculptor%27s_Furred_Plastron", "t": "Warsculptor's Furred Plastron"}
 {"id": "world-of-warcraft|305770", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsculptor%27s_Crushers", "t": "Warsculptor's Crushers"}
 {"id": "world-of-warcraft|305771", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsculptor%27s_Barbute", "t": "Warsculptor's Barbute"}
 {"id": "world-of-warcraft|305772", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsculptor%27s_Cuisses", "t": "Warsculptor's Cuisses"}
 {"id": "world-of-warcraft|305773", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsculptor%27s_Horned_Spaulders", "t": "Warsculptor's Horned Spaulders"}
-{"id": "world-of-warcraft|305805", "b": 1, "n": "Warpweaver Diveera", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Diveera", "s": "Warpweaver Diveera is an ethereal located in Silvermoon City.", "t": "Warpweaver Diveera"}
+{"id": "world-of-warcraft|305805", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Diveera", "t": "Warpweaver Diveera", "b": 1, "n": "Warpweaver Diveera", "p": [], "x": [], "f": [], "z": "none stated: transmog vendor, no ability stated", "st": "game", "s": "Warpweaver Diveera is an ethereal located in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|305810", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warped_Wise_Wings", "t": "Warped Wise Wings"}
-{"id": "world-of-warcraft|305811", "b": 1, "n": "Warpweaver Ay'efsee", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Ay%27efsee", "s": "Warpweaver Ay'efsee is an ethereal located at the Thalassian University in Silvermoon City.", "t": "Warpweaver Ay'efsee"}
+{"id": "world-of-warcraft|305811", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Ay%27efsee", "t": "Warpweaver Ay'efsee", "b": 1, "n": "Warpweaver Ay'efsee", "p": [], "x": [], "f": [], "z": "none stated: transmog vendor, no ability stated", "st": "game", "s": "Warpweaver Ay'efsee is an ethereal located at the Thalassian University in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|305842", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wasting", "t": "Wasting"}
 {"id": "world-of-warcraft|305939", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Water_of_Elune%27ara", "t": "Water of Elune'ara"}
 {"id": "world-of-warcraft|306013", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wayward_Chronomancer%27s_Patchwork", "t": "Wayward Chronomancer's Patchwork"}
@@ -220,13 +220,13 @@
 {"id": "world-of-warcraft|306427", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Whelpling%27s_Awakened_Crest", "t": "Whelpling's Awakened Crest"}
 {"id": "world-of-warcraft|306773", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wilds_Deck", "t": "Wilds Deck"}
 {"id": "world-of-warcraft|306776", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wildhammer_Skyfighter", "t": "Wildhammer Skyfighter"}
-{"id": "world-of-warcraft|306881", "b": 1, "n": "Silvermoon City\nWilhelmina", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wilhelmina", "s": "Wilhelmina is an elfhound located in the Missing Lynx in Silvermoon City.", "t": "Wilhelmina"}
+{"id": "world-of-warcraft|306881", "u": "https://warcraft.wiki.gg/wiki/Wilhelmina", "t": "Wilhelmina", "b": 1, "n": "Wilhelmina", "p": [], "x": [], "f": [], "z": "none stated: named elfhound NPC, no ability stated", "st": "game", "s": "Silvermoon City Wilhelmina is an elfhound located in the Missing Lynx in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|306891", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winding_Slitherdrake%3A_Embodiment_of_the_Verdant_Gladiator", "t": "Winding Slitherdrake: Embodiment of the Verdant Gladiator"}
 {"id": "world-of-warcraft|306923", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windsteed", "t": "Windsteed"}
 {"id": "world-of-warcraft|306933", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windrunner_Mediator", "t": "Windrunner Mediator"}
 {"id": "world-of-warcraft|306992", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winged_Carrier", "t": "Winged Carrier"}
 {"id": "world-of-warcraft|307026", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windwrap_of_Ra-den%27s_Chosen", "t": "Windwrap of Ra-den's Chosen"}
-{"id": "world-of-warcraft|307039", "b": 1, "n": "Silvermoon City\nWinona", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Winona", "s": "Winona is a retriever located in the Bazaar in Silvermoon City.", "t": "Winona"}
+{"id": "world-of-warcraft|307039", "u": "https://warcraft.wiki.gg/wiki/Winona", "t": "Winona", "b": 1, "n": "Winona", "p": [], "x": [], "f": [], "z": "none stated: named retriever NPC, no ability stated", "st": "game", "s": "Silvermoon City Winona is a retriever located in the Bazaar in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|307073", "b": 0, "u": "https://warcraft.wiki.gg/wiki/With_Flying_Colors", "t": "With Flying Colors"}
 {"id": "world-of-warcraft|307076", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wise_Tails", "t": "Wise Tails"}
 {"id": "world-of-warcraft|307109", "b": 0, "u": "https://warcraft.wiki.gg/wiki/WoW_Remix", "t": "WoW Remix"}
@@ -241,10 +241,10 @@
 {"id": "world-of-warcraft|307656", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Yellabon", "t": "Yellabon"}
 {"id": "world-of-warcraft|307774", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|307820", "b": 0, "u": "https://warcraft.wiki.gg/wiki/You%27ve_Seen_it_All_Before", "t": "You've Seen it All Before"}
-{"id": "world-of-warcraft|307835", "b": 1, "n": "Dagran Thaurissan II\nZZ-01-47", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/ZZ-01-47", "s": "Dagran Thaurissan II ZZ-01-47, also called Zee-Zee, is a cogwalker and the last maintenance machine of the Deepforge Golemworks.", "t": "ZZ-01-47"}
-{"id": "world-of-warcraft|307852", "b": 1, "n": "Zalani", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zalani", "s": "Zalani is a jungle troll located in the Bazaar in the Midnight version of Silvermoon City.", "t": "Zalani"}
-{"id": "world-of-warcraft|307913", "b": 1, "n": "Zandelvari", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zandelvari", "s": "Zandelvari is a Zandalari troll who teleports players to delves and offers a boost to delve progression during testing for .", "t": "Zandelvari"}
-{"id": "world-of-warcraft|308177", "b": 1, "n": "Silvermoon City\nZesta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zesta", "s": "Zesta is fox located in the Missing Lynx in Silvermoon City.", "t": "Zesta"}
-{"id": "world-of-warcraft|308210", "b": 1, "n": "Zul'jan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zul%27jan", "s": "Zul'jan ( ) was a forest troll of Zul'Aman, the grandson of Zul'jin and the adviser to his sister Zul'jarra, chieftain of the Amani trolls.", "t": "Zul'jan"}
-{"id": "world-of-warcraft|308217", "b": 1, "n": "Zolaar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zolaar", "s": "Zolaar is a draenei wandering the Bazaar in Silvermoon City.", "t": "Zolaar"}
+{"id": "world-of-warcraft|307835", "u": "https://warcraft.wiki.gg/wiki/ZZ-01-47", "t": "ZZ-01-47", "b": 1, "n": "ZZ-01-47", "p": [], "x": [], "f": [], "z": "none stated: maintenance machine cogwalker, no ability stated", "st": "game", "s": "Dagran Thaurissan II ZZ-01-47, also called Zee-Zee, is a cogwalker and the last maintenance machine of the Deepforge Golemworks.", "fq": ""}
+{"id": "world-of-warcraft|307852", "u": "https://warcraft.wiki.gg/wiki/Zalani", "t": "Zalani", "b": 1, "n": "Zalani", "p": [], "x": [], "f": [], "z": "none stated: jungle troll trader, no ability stated", "st": "game", "s": "Zalani is a jungle troll located in the Bazaar in the Midnight version of Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|307913", "u": "https://warcraft.wiki.gg/wiki/Zandelvari", "t": "Zandelvari", "b": 1, "n": "Zandelvari", "p": [{"id": "blink", "m": 1, "q": "Zandelvari is a Zandalari troll who teleports players to delves", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Zandelvari is a Zandalari troll who teleports players to delves and offers a boost to delve progression during testing for The War Within.", "fq": ""}
+{"id": "world-of-warcraft|308177", "u": "https://warcraft.wiki.gg/wiki/Zesta", "t": "Zesta", "b": 1, "n": "Zesta", "p": [], "x": [], "f": [], "z": "none stated: named fox NPC, no ability stated", "st": "game", "s": "Silvermoon City Zesta is fox located in the Missing Lynx in Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|308210", "u": "https://warcraft.wiki.gg/wiki/Zul%27jan", "t": "Zul'jan", "b": 1, "n": "Zul'jan", "p": [], "x": ["shapeshifting", "poison", "ballista"], "f": [], "z": "", "st": "game", "s": "Zul'jan (/ˈzuːl.ˈdʒɑːn/ ZOOL-JAHN) was a forest troll of Zul'Aman, the grandson of Zul'jin and the adviser to his sister Zul'jarra, chieftain of the Amani trolls.", "fq": ""}
+{"id": "world-of-warcraft|308217", "u": "https://warcraft.wiki.gg/wiki/Zolaar", "t": "Zolaar", "b": 1, "n": "Zolaar", "p": [], "x": [], "f": [], "z": "none stated: Draenei wanderer in Silvermoon Bazaar, no ability stated.", "st": "game", "s": "Zolaar is a draenei wandering the Bazaar in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|308235", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zul%27Aman_Burning_Pinecone", "t": "Zul'Aman Burning Pinecone"}

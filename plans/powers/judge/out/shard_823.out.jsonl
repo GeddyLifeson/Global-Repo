@@ -6,11 +6,11 @@
 {"id": "world-of-warcraft|305732", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlord%27s_Mail_Hauberk", "t": "Warlord's Mail Hauberk"}
 {"id": "world-of-warcraft|305733", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlord%27s_Mail_Breastplate", "t": "Warlord's Mail Breastplate"}
 {"id": "world-of-warcraft|305734", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlord%27s_Mail_Chestguard", "t": "Warlord's Mail Chestguard"}
-{"id": "world-of-warcraft|305735", "b": 1, "n": "Siren Isle\nWarlord Thresh'jin\nWarlord Thresh", "p": [], "x": ["net immobilize"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warlord_Thresh", "s": "Warlord Thresh is a naga located at the Stormtide Dregs on the Siren Isle while Serpent's Wrath is active.", "t": "Warlord Thresh"}
+{"id": "world-of-warcraft|305735", "u": "https://warcraft.wiki.gg/wiki/Warlord_Thresh", "t": "Warlord Thresh", "b": 1, "n": "Warlord Thresh", "p": [], "x": ["double strike", "net immobilize"], "f": [], "z": "", "st": "game", "s": "Siren Isle Warlord Thresh'jin Warlord Thresh is a naga located at the Stormtide Dregs on the Siren Isle while Serpent's Wrath is active.", "fq": ""}
 {"id": "world-of-warcraft|305736", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warm_Sunrise_Bracers", "t": "Warm Sunrise Bracers"}
 {"id": "world-of-warcraft|305737", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlords_of_Draenor_campaign", "t": "Warlords of Draenor campaign"}
 {"id": "world-of-warcraft|305739", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warm_Teak_Dye", "t": "Warm Teak Dye"}
-{"id": "world-of-warcraft|305740", "b": 1, "n": "Warmonger Zarjesh", "p": [], "x": ["enrage"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warmonger_Zarjesh", "s": "Warmonger Zarjesh is a naga who spawns as part of an event involving waves of naga when Murloco is caged at Murloco's Hideaway in Nazjatar.", "t": "Warmonger Zarjesh"}
+{"id": "world-of-warcraft|305740", "u": "https://warcraft.wiki.gg/wiki/Warmonger_Zarjesh", "t": "Warmonger Zarjesh", "b": 1, "n": "Warmonger Zarjesh", "p": [], "x": ["deep slice", "enrage", "waveslash"], "f": [], "z": "", "st": "game", "s": "Warmonger Zarjesh is a naga who spawns as part of an event involving waves of naga when Murloco is caged at Murloco's Hideaway in Nazjatar.", "fq": ""}
 {"id": "world-of-warcraft|305742", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warmaul_Ogre", "t": "Warmaul Ogre"}
 {"id": "world-of-warcraft|305745", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warmonger%27s_Voidplate", "t": "Warmonger's Voidplate"}
 {"id": "world-of-warcraft|305746", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warm_Haranir_Blanket", "t": "Warm Haranir Blanket"}
@@ -18,17 +18,17 @@
 {"id": "world-of-warcraft|305750", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warning%3A_Collapsed_Tunnel", "t": "Warning: Collapsed Tunnel"}
 {"id": "world-of-warcraft|305751", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warmslink_Gator", "t": "Warmslink Gator"}
 {"id": "world-of-warcraft|305752", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warn_the_Detective", "t": "Warn the Detective"}
-{"id": "world-of-warcraft|305753", "b": 1, "n": "Isle of Dorn\nWarmother Ogli", "p": [], "x": ["self-enrage"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warmother_Ogli", "s": "Warmother Ogli is the worldsoul memory of a dire troll located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.", "t": "Warmother Ogli"}
+{"id": "world-of-warcraft|305753", "u": "https://warcraft.wiki.gg/wiki/Warmother_Ogli", "t": "Warmother Ogli", "b": 1, "n": "Warmother Ogli", "p": [], "x": ["sanguine rage", "warmother's cry", "brutal charge", "jagged maw"], "f": [], "z": "", "st": "game", "s": "Isle of Dorn Warmother Ogli is the worldsoul memory of a dire troll located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.", "fq": ""}
 {"id": "world-of-warcraft|305755", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Grunts_%28Rumble%29", "t": "Warsong Grunts (Rumble)"}
 {"id": "world-of-warcraft|305756", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Outrider%27s_Garb", "t": "Warsong Outrider's Garb"}
 {"id": "world-of-warcraft|305759", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Battle_Drum", "t": "Warsong Battle Drum"}
 {"id": "world-of-warcraft|305760", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Outrider_Mark", "t": "Warsong Outrider Mark"}
 {"id": "world-of-warcraft|305761", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warped_Drakonid_Jar", "t": "Warped Drakonid Jar"}
-{"id": "world-of-warcraft|305764", "b": 1, "n": "Dazzerian\nWarpweaver Dezeeran", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Dezeeran", "s": "Warpweaver Dezeeran is an ethereal located in the Ether House in the Fissure in Dornogal.", "t": "Warpweaver Dezeeran"}
-{"id": "world-of-warcraft|305765", "b": 1, "n": "Warpweaver Voxin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Voxin", "s": "Warpweaver Voxin is an ethereal located in the Forgegrounds in Dornogal.", "t": "Warpweaver Voxin"}
+{"id": "world-of-warcraft|305764", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Dezeeran", "t": "Warpweaver Dezeeran", "b": 1, "n": "Warpweaver Dezeeran", "p": [], "x": [], "f": [], "z": "none stated: ethereal transmogrifier, no ability stated", "st": "game", "s": "Dazzerian Warpweaver Dezeeran is an ethereal located in the Ether House in the Fissure in Dornogal.", "fq": ""}
+{"id": "world-of-warcraft|305765", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Voxin", "t": "Warpweaver Voxin", "b": 1, "n": "Warpweaver Voxin", "p": [], "x": [], "f": [], "z": "none stated: ethereal transmogrifier, no ability stated", "st": "game", "s": "Warpweaver Voxin is an ethereal located in the Forgegrounds in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|305766", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warrens", "t": "Warrens"}
 {"id": "world-of-warcraft|305767", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warrior%27s_First_Sword", "t": "Warrior's First Sword"}
-{"id": "world-of-warcraft|305775", "b": 1, "n": "Warphorn", "p": [], "x": ["bleed charge"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warphorn", "s": "Warphorn is a big shalehorn located between Rambleshire and Dornogal on the Isle of Dorn.", "t": "Warphorn"}
+{"id": "world-of-warcraft|305775", "u": "https://warcraft.wiki.gg/wiki/Warphorn", "t": "Warphorn", "b": 1, "n": "Warphorn", "p": [], "x": ["goring charge", "stampeding bellow"], "f": [], "z": "", "st": "game", "s": "Warphorn is a big shalehorn located between Rambleshire and Dornogal on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|305776", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warphorn%27s_Resilient_Chestplate", "t": "Warphorn's Resilient Chestplate"}
 {"id": "world-of-warcraft|305777", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warphorn%27s_Resilient_Vest", "t": "Warphorn's Resilient Vest"}
 {"id": "world-of-warcraft|305778", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warphorn%27s_Resilient_Chainmail", "t": "Warphorn's Resilient Chainmail"}
@@ -43,10 +43,10 @@
 {"id": "world-of-warcraft|305787", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warp_Crystal", "t": "Warp Crystal"}
 {"id": "world-of-warcraft|305789", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warped_Wing", "t": "Warped Wing"}
 {"id": "world-of-warcraft|305790", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Raider%27s_Longbow", "t": "Warsong Raider's Longbow"}
-{"id": "world-of-warcraft|305791", "b": 1, "n": "Warpweaver Ja'dun", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Ja%27dun", "s": "Warpweaver Ja'dun is a broker located in Tazarest in Tazavesh, the Veiled Market in K'aresh.", "t": "Warpweaver Ja'dun"}
+{"id": "world-of-warcraft|305791", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Ja%27dun", "t": "Warpweaver Ja'dun", "b": 1, "n": "Warpweaver Ja'dun", "p": [], "x": [], "f": [], "z": "none stated: broker vendor, no ability stated", "st": "game", "s": "Warpweaver Ja'dun is a broker located in Tazarest in Tazavesh, the Veiled Market in K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|305799", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warp_Monstrosity", "t": "Warp Monstrosity"}
 {"id": "world-of-warcraft|305804", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Overseer", "t": "Warsong Overseer"}
-{"id": "world-of-warcraft|305807", "b": 1, "n": "Warpweaver Razeem", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Razeem", "s": "Warpweaver Razeem is an ethereal transmogrifier located in any neighborhood where Consortium Consternation is the active endeavor.", "t": "Warpweaver Razeem"}
+{"id": "world-of-warcraft|305807", "u": "https://warcraft.wiki.gg/wiki/Warpweaver_Razeem", "t": "Warpweaver Razeem", "b": 1, "n": "Warpweaver Razeem", "p": [], "x": [], "f": [], "z": "none stated: transmogrifier vendor, no ability stated", "st": "game", "s": "Warpweaver Razeem is an ethereal transmogrifier located in any neighborhood where Consortium Consternation is the active endeavor.", "fq": ""}
 {"id": "world-of-warcraft|305812", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Workbench", "t": "Warsong Workbench"}
 {"id": "world-of-warcraft|305813", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Footrest", "t": "Warsong Footrest"}
 {"id": "world-of-warcraft|305814", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warsong_Outriders_Flag", "t": "Warsong Outriders Flag"}
@@ -62,8 +62,8 @@
 {"id": "world-of-warcraft|305824", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wastewander_Tracker%27s_Spaulders", "t": "Wastewander Tracker's Spaulders"}
 {"id": "world-of-warcraft|305825", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wastewander_Tracker%27s_Rebreather", "t": "Wastewander Tracker's Rebreather"}
 {"id": "world-of-warcraft|305826", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wastewander_Tracker%27s_Cloak", "t": "Wastewander Tracker's Cloak"}
-{"id": "world-of-warcraft|305828", "b": 1, "n": "Time Rift\nWatcher Hallen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Watcher_Hallen", "s": "Watcher Hallen is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "t": "Watcher Hallen"}
-{"id": "world-of-warcraft|305829", "b": 1, "n": "Time Rift\nWatcher Aurablya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Watcher_Aurablya", "s": "Watcher Aurablya is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "t": "Watcher Aurablya"}
+{"id": "world-of-warcraft|305828", "u": "https://warcraft.wiki.gg/wiki/Watcher_Hallen", "t": "Watcher Hallen", "b": 1, "n": "Watcher Hallen", "p": [{"id": "giant_size", "m": 1, "q": "Watcher Hallen is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Time Rift Watcher Hallen is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "fq": ""}
+{"id": "world-of-warcraft|305829", "u": "https://warcraft.wiki.gg/wiki/Watcher_Aurablya", "t": "Watcher Aurablya", "b": 1, "n": "Watcher Aurablya", "p": [{"id": "giant_size", "m": 1, "q": "Watcher Aurablya is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Time Rift Watcher Aurablya is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "fq": ""}
 {"id": "world-of-warcraft|305830", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waste_Water_Elemental", "t": "Waste Water Elemental"}
 {"id": "world-of-warcraft|305832", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wastewander_Cipher", "t": "Wastewander Cipher"}
 {"id": "world-of-warcraft|305835", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wasteland_Tallstrider", "t": "Wasteland Tallstrider"}
@@ -155,11 +155,11 @@
 {"id": "world-of-warcraft|305928", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warspear_of_Akil%27zon%27s_Chosen", "t": "Warspear of Akil'zon's Chosen"}
 {"id": "world-of-warcraft|305929", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Watchful_Gladehind", "t": "Watchful Gladehind"}
 {"id": "world-of-warcraft|305930", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Water%27s_Beating_Heart", "t": "Water's Beating Heart"}
-{"id": "world-of-warcraft|305935", "b": 1, "n": "Time Rift\nWatcher Phoelanides", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Watcher_Phoelanides", "s": "Watcher Phoelanides is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "t": "Watcher Phoelanides"}
+{"id": "world-of-warcraft|305935", "u": "https://warcraft.wiki.gg/wiki/Watcher_Phoelanides", "t": "Watcher Phoelanides", "b": 1, "n": "Watcher Phoelanides", "p": [{"id": "giant_size", "m": 1, "q": "Watcher Phoelanides is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Time Rift Watcher Phoelanides is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.", "fq": ""}
 {"id": "world-of-warcraft|305936", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|305937", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Watching_Corpsewing", "t": "Watching Corpsewing"}
 {"id": "world-of-warcraft|305938", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waterproof_Scarf", "t": "Waterproof Scarf"}
-{"id": "world-of-warcraft|305940", "b": 1, "n": "Watchmaster Leonar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Watchmaster_Leonar", "s": "Watchmaster Leonar is an Ascended kyrian located in Bastion.", "t": "Watchmaster Leonar"}
+{"id": "world-of-warcraft|305940", "u": "https://warcraft.wiki.gg/wiki/Watchmaster_Leonar", "t": "Watchmaster Leonar", "b": 1, "n": "Watchmaster Leonar", "p": [], "x": [], "f": [], "z": "none stated: ascended kyrian officer, no ability stated", "st": "game", "s": "Watchmaster Leonar is an Ascended kyrian located in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|305941", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wave_of_Souls", "t": "Wave of Souls"}
 {"id": "world-of-warcraft|305942", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Water_Blaster_B.L.", "t": "Water Blaster B.L."}
 {"id": "world-of-warcraft|305943", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waterlogged_Shaman%27s_Notes", "t": "Waterlogged Shaman's Notes"}
@@ -172,7 +172,7 @@
 {"id": "world-of-warcraft|305950", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waterburst_Breastplate", "t": "Waterburst Breastplate"}
 {"id": "world-of-warcraft|305951", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waterburst_Wristguards", "t": "Waterburst Wristguards"}
 {"id": "world-of-warcraft|305952", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wave_of_Debilitation", "t": "Wave of Debilitation"}
-{"id": "world-of-warcraft|305953", "b": 1, "n": "Watcher Toki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Watcher_Toki", "s": "Watcher Toki is an earthen located in Gundargaz in the Ringing Deeps.", "t": "Watcher Toki"}
+{"id": "world-of-warcraft|305953", "u": "https://warcraft.wiki.gg/wiki/Watcher_Toki", "t": "Watcher Toki", "b": 1, "n": "Watcher Toki", "p": [], "x": [], "f": [], "z": "none stated: earthen watcher and ambassador, no ability stated", "st": "game", "s": "Watcher Toki is an earthen located in Gundargaz in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|305954", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Watchful_Somnowl", "t": "Watchful Somnowl"}
 {"id": "world-of-warcraft|305957", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waterlogged_Refuse", "t": "Waterlogged Refuse", "z": ""}
 {"id": "world-of-warcraft|305960", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Water_Testing_Flask", "t": "Water Testing Flask"}
@@ -201,7 +201,7 @@
 {"id": "world-of-warcraft|305990", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waterproof_Pants", "t": "Waterproof Pants"}
 {"id": "world-of-warcraft|305994", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Water_Blast", "t": "Water Blast"}
 {"id": "world-of-warcraft|305996", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waterworks_kobolds", "t": "Waterworks kobolds"}
-{"id": "world-of-warcraft|305998", "b": 1, "n": "Isle of Dorn\nWavecrasher Jurvak", "p": [], "x": ["bleed slash"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wavecrasher_Jurvak", "s": "Wavecrasher Jurvak is the worldsoul memory of a vrykul located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.", "t": "Wavecrasher Jurvak"}
+{"id": "world-of-warcraft|305998", "u": "https://warcraft.wiki.gg/wiki/Wavecrasher_Jurvak", "t": "Wavecrasher Jurvak", "b": 1, "n": "Wavecrasher Jurvak", "p": [], "x": ["bleed", "frost scream", "movement slow", "leap attack", "stun"], "f": [], "z": "", "st": "game", "s": "Isle of Dorn Wavecrasher Jurvak is the worldsoul memory of a vrykul located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.", "fq": ""}
 {"id": "world-of-warcraft|306002", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Watering_Can", "t": "Watering Can"}
 {"id": "world-of-warcraft|306003", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Watcher_Raven", "t": "Watcher Raven"}
 {"id": "world-of-warcraft|306004", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Watha%27nan_Crypts", "t": "Watha'nan Crypts"}
@@ -216,22 +216,22 @@
 {"id": "world-of-warcraft|306089", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waylaid_Supplies%3A_Compact_Harvest_Reaper_Kits", "t": "Waylaid Supplies: Compact Harvest Reaper Kits"}
 {"id": "world-of-warcraft|306096", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waylaid_Supplies%3A_Elixirs_of_Greater_Defense", "t": "Waylaid Supplies: Elixirs of Greater Defense"}
 {"id": "world-of-warcraft|306098", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Way_of_a_Thousand_Strikes", "t": "Way of a Thousand Strikes"}
-{"id": "world-of-warcraft|306101", "b": 1, "n": "Waxmonger Squick", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Waxmonger_Squick", "s": "Waxmonger Squick is a kobold located in Gundargaz in the Ringing Deeps.", "t": "Waxmonger Squick"}
+{"id": "world-of-warcraft|306101", "u": "https://warcraft.wiki.gg/wiki/Waxmonger_Squick", "t": "Waxmonger Squick", "b": 1, "n": "Waxmonger Squick", "p": [], "x": [], "f": [], "z": "none stated: kobold vendor and quest giver, no ability stated", "st": "game", "s": "Waxmonger Squick is a kobold located in Gundargaz in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|306113", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waylaid_Supplies%3A_Black_Mageweave_Headbands", "t": "Waylaid Supplies: Black Mageweave Headbands"}
 {"id": "world-of-warcraft|306128", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wax-Drenched_Sign", "t": "Wax-Drenched Sign"}
 {"id": "world-of-warcraft|306130", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waxy_Lump", "t": "Waxy Lump"}
-{"id": "world-of-warcraft|306131", "b": 1, "n": "Waxmonger Quiwik", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Waxmonger_Quiwik", "s": "Waxmonger Quiwik is a kobold located in Foundation Hall in Dornogal.", "t": "Waxmonger Quiwik"}
+{"id": "world-of-warcraft|306131", "u": "https://warcraft.wiki.gg/wiki/Waxmonger_Quiwik", "t": "Waxmonger Quiwik", "b": 1, "n": "Waxmonger Quiwik", "p": [], "x": [], "f": [], "z": "none stated: kobold quest giver, no ability stated", "st": "game", "s": "Waxmonger Quiwik is a kobold located in Foundation Hall in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|306132", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wax-Sealed_Records", "t": "Wax-Sealed Records"}
 {"id": "world-of-warcraft|306133", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wax-Sealed_Weathered_Crests", "t": "Wax-Sealed Weathered Crests"}
 {"id": "world-of-warcraft|306135", "b": 0, "u": "https://warcraft.wiki.gg/wiki/We%27re_Here_All_Night", "t": "We're Here All Night"}
 {"id": "world-of-warcraft|306137", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wavering_Candle", "t": "Wavering Candle"}
-{"id": "world-of-warcraft|306138", "b": 1, "n": "Waximus", "p": [], "x": ["wax clump summon"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Waximus", "s": "Waximus is a large wax golem located in the Waxatory in Darkflame Cleft.", "t": "Waximus"}
+{"id": "world-of-warcraft|306138", "u": "https://warcraft.wiki.gg/wiki/Waximus", "t": "Waximus", "b": 1, "n": "Waximus", "p": [], "x": ["wax extraction", "summoning", "lava spout", "molten spew", "disguise detection"], "f": [], "z": "", "st": "game", "s": "Waximus is a large wax golem located in the Waxatory in Darkflame Cleft.", "fq": ""}
 {"id": "world-of-warcraft|306139", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wax_Arsenal", "t": "Wax Arsenal"}
 {"id": "world-of-warcraft|306141", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wavering_Drone", "t": "Wavering Drone"}
-{"id": "world-of-warcraft|306142", "b": 1, "n": "Wayne", "p": [], "x": ["flame melee"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wayne", "s": "Wayne is a large-sized wax golem and is one of the few guardian pets summoned by the Candle Confidant trinket.", "t": "Wayne"}
-{"id": "world-of-warcraft|306143", "b": 1, "n": "Waxx", "p": [], "x": ["flame caster"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Waxx", "s": "Waxx is a small-sized wax golem and is one of the few guardian pets summoned by the Candle Confidant trinket.", "t": "Waxx"}
+{"id": "world-of-warcraft|306142", "u": "https://warcraft.wiki.gg/wiki/Wayne", "t": "Wayne", "b": 1, "n": "Wayne", "p": [], "x": ["melee combat", "flame attack"], "f": [], "z": "", "st": "game", "s": "Wayne is a large-sized wax golem and is one of the few guardian pets summoned by the Candle Confidant trinket.", "fq": ""}
+{"id": "world-of-warcraft|306143", "u": "https://warcraft.wiki.gg/wiki/Waxx", "t": "Waxx", "b": 1, "n": "Waxx", "p": [], "x": ["light up"], "f": [], "z": "", "st": "game", "s": "Waxx is a small-sized wax golem and is one of the few guardian pets summoned by the Candle Confidant trinket.", "fq": ""}
 {"id": "world-of-warcraft|306144", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wayward_Vrykul%27s_Lantern", "t": "Wayward Vrykul's Lantern"}
-{"id": "world-of-warcraft|306145", "b": 1, "n": "Undermine\nWaxle Bangsaw", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Waxle_Bangsaw", "s": "Waxle Bangsaw is a goblin located at Venturewood in the Undermine.", "t": "Waxle Bangsaw"}
+{"id": "world-of-warcraft|306145", "u": "https://warcraft.wiki.gg/wiki/Waxle_Bangsaw", "t": "Waxle Bangsaw", "b": 1, "n": "Waxle Bangsaw", "p": [], "x": [], "f": [], "z": "none stated: goblin, no ability stated", "st": "game", "s": "Undermine Waxle Bangsaw is a goblin located at Venturewood in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|306149", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waygate_the_Upper_Floor", "t": "Waygate the Upper Floor"}
 {"id": "world-of-warcraft|306150", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waywatcher_Eclipse", "t": "Waywatcher Eclipse"}
 {"id": "world-of-warcraft|306152", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waywatcher_Guardian", "t": "Waywatcher Guardian"}

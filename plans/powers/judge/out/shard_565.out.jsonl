@@ -21,14 +21,14 @@
 {"id": "world-of-warcraft|195383", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spaulders_of_the_Ogre-Nabber", "t": "Spaulders of the Ogre-Nabber"}
 {"id": "world-of-warcraft|195384", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Specialized_Gutting_Knife", "t": "Specialized Gutting Knife"}
 {"id": "world-of-warcraft|195385", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spaulders_of_Coagulated_Viscera", "t": "Spaulders of Coagulated Viscera"}
-{"id": "world-of-warcraft|195386", "b": 1, "n": "Sparkz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sparkz", "s": "Sparkz is a mechanical raptor located in the Eye of Azshara.", "t": "Sparkz"}
+{"id": "world-of-warcraft|195386", "u": "https://wowpedia.fandom.com/wiki/Sparkz", "t": "Sparkz", "b": 1, "n": "Sparkz", "p": [], "x": [], "f": [], "z": "none stated: mechanical raptor pet, no ability stated", "st": "game", "s": "Sparkz is a mechanical raptor located in the Eye of Azshara.", "fq": ""}
 {"id": "world-of-warcraft|195387", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spatial_Opener", "t": "Spatial Opener"}
 {"id": "world-of-warcraft|195389", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spaulders_of_Vile_Determination", "t": "Spaulders of Vile Determination"}
 {"id": "world-of-warcraft|195390", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spaulders_of_Wild_Growth", "t": "Spaulders of Wild Growth"}
 {"id": "world-of-warcraft|195394", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spear_of_the_Archon", "t": "Spear of the Archon"}
-{"id": "world-of-warcraft|195395", "b": 1, "n": "Spearmaker Kileqa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spearmaker_Kileqa", "s": "Spearmaker Kileqa is a tuskarr located at Apex Canopy in the Waking Shores.", "t": "Spearmaker Kileqa"}
+{"id": "world-of-warcraft|195395", "u": "https://wowpedia.fandom.com/wiki/Spearmaker_Kileqa", "t": "Spearmaker Kileqa", "b": 1, "n": "Spearmaker Kileqa", "p": [], "x": [], "f": [], "z": "none stated: tuskarr vendor, no ability stated", "st": "game", "s": "Spearmaker Kileqa is a tuskarr located at Apex Canopy in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|195396", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Champion", "t": "Spectral Champion"}
-{"id": "world-of-warcraft|195397", "b": 1, "n": "Maldraxxus\n__NOTOC__\nSpecialist Entra", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Specialist_Entra", "s": "__NOTOC__ Specialist Entra is a Maldraxxi gladiator located in Maldraxxus.", "t": "Specialist Entra"}
+{"id": "world-of-warcraft|195397", "u": "https://wowpedia.fandom.com/wiki/Specialist_Entra", "t": "Specialist Entra", "b": 1, "n": "Specialist Entra", "p": [], "x": [], "f": [], "z": "none stated: gladiator, no ability stated", "st": "game", "s": "Maldraxxus __NOTOC__ Specialist Entra is a Maldraxxi gladiator located in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|195398", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spearbreaker_Vambraces", "t": "Spearbreaker Vambraces"}
 {"id": "world-of-warcraft|195399", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spearbreaker_Footguards", "t": "Spearbreaker Footguards"}
 {"id": "world-of-warcraft|195419", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Speck_of_Arcane_Awareness", "t": "Speck of Arcane Awareness"}
@@ -36,7 +36,7 @@
 {"id": "world-of-warcraft|195422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sparring_Vorquin", "t": "Sparring Vorquin"}
 {"id": "world-of-warcraft|195425", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Speck_of_Bronze_Dust", "t": "Speck of Bronze Dust"}
 {"id": "world-of-warcraft|195426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spearbreaker_Belt", "t": "Spearbreaker Belt"}
-{"id": "world-of-warcraft|195427", "b": 1, "n": "Ohn'ahran Plains\nSparkspitter Vrak", "p": [], "x": ["nature-lightning-proc"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sparkspitter_Vrak", "s": "Sparkspitter Vrak is a tarasek located in the Ohn'ahran Plains.", "t": "Sparkspitter Vrak"}
+{"id": "world-of-warcraft|195427", "u": "https://wowpedia.fandom.com/wiki/Sparkspitter_Vrak", "t": "Sparkspitter Vrak", "b": 1, "n": "Sparkspitter Vrak", "p": [], "x": ["spit attack", "lightning"], "f": [], "z": "", "st": "game", "s": "Ohn'ahran Plains Sparkspitter Vrak is a tarasek located in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|195428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spaulders_of_the_Enveloping_Maw", "t": "Spaulders of the Enveloping Maw"}
 {"id": "world-of-warcraft|195429", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Consul%27s_Broadsword", "t": "Spectral Consul's Broadsword"}
 {"id": "world-of-warcraft|195430", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Consul%27s_Quickblade", "t": "Spectral Consul's Quickblade"}
@@ -46,7 +46,7 @@
 {"id": "world-of-warcraft|195440", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellstone", "t": "Spellstone"}
 {"id": "world-of-warcraft|195443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiced_Wolf_Meat", "t": "Spiced Wolf Meat"}
 {"id": "world-of-warcraft|195444", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider_Ichor", "t": "Spider Ichor"}
-{"id": "world-of-warcraft|195445", "b": 1, "n": "Spellmaw", "p": [], "x": ["devour-magic", "frost-breath"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spellmaw", "s": "Spellmaw is a blue drake often found wandering the area immediately outside Mazthoril in Winterspring prior to the Cataclysm.", "t": "Spellmaw"}
+{"id": "world-of-warcraft|195445", "u": "https://wowpedia.fandom.com/wiki/Spellmaw", "t": "Spellmaw", "b": 1, "n": "Spellmaw", "p": [{"id": "freeze_breath", "m": 1, "q": "Inflicts Frost damage to enemies in a cone in front of the caster, stealing their mana and reducing their movement speed for 10 sec.", "c": "l"}], "x": ["dispel", "healing magic"], "f": [], "z": "", "st": "game", "s": "Spellmaw is a blue drake often found wandering the area immediately outside Mazthoril in Winterspring prior to the Cataclysm.", "fq": ""}
 {"id": "world-of-warcraft|195448", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider%27s_Silk", "t": "Spider's Silk"}
 {"id": "world-of-warcraft|195449", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellthread", "t": "Spellthread"}
 {"id": "world-of-warcraft|195450", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spicy_Crawdad", "t": "Spicy Crawdad"}
@@ -70,8 +70,8 @@
 {"id": "world-of-warcraft|195497", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spice_Bread", "t": "Spice Bread"}
 {"id": "world-of-warcraft|195498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiced_Chili_Crab", "t": "Spiced Chili Crab"}
 {"id": "world-of-warcraft|195499", "b": 0, "u": "", "t": "", "z": "no source page: no source page: gem spell penetration fragment"}
-{"id": "world-of-warcraft|195502", "b": 1, "n": "__NOTOC__\nSpellbinder Maryana", "p": [], "x": ["arcane-blast", "fire-magic"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spellbinder_Maryana", "s": "__NOTOC__ Spellbinder Maryana is a lieutenant of Kael'thas Sunstrider, based at Manaforge Coruu in the Netherstorm.", "t": "Spellbinder Maryana"}
-{"id": "world-of-warcraft|195503", "b": 1, "n": "__NOTOC__\nSpellreaver Marathelle", "p": [], "x": ["arcane-magic", "frost-proc"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spellreaver_Marathelle", "s": "__NOTOC__ Spellreaver Marathelle is a blood elf Sunfury, one of Kael'thas Sunstrider's lieutenants who stole the Heliotrope Oculus during the attack on Kirin'Var Village.", "t": "Spellreaver Marathelle"}
+{"id": "world-of-warcraft|195502", "u": "https://wowpedia.fandom.com/wiki/Spellbinder_Maryana", "t": "Spellbinder Maryana", "b": 1, "n": "Spellbinder Maryana", "p": [], "x": ["arcane magic", "fire magic", "arcane blast", "blast wave", "fiery intellect"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Spellbinder Maryana is a lieutenant of Kael'thas Sunstrider, based at Manaforge Coruu in the Netherstorm.", "fq": ""}
+{"id": "world-of-warcraft|195503", "u": "https://wowpedia.fandom.com/wiki/Spellreaver_Marathelle", "t": "Spellreaver Marathelle", "b": 1, "n": "Spellreaver Marathelle", "p": [{"id": "whirlwind", "m": 1, "q": "Attacks nearby enemies in a whirlwind of steel that lasts 2 sec.", "c": "m"}], "x": ["frost damage", "flame aura"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Spellreaver Marathelle is a blood elf Sunfury, one of Kael'thas Sunstrider's lieutenants who stole the Heliotrope Oculus during the attack on Kirin'Var Village.", "fq": ""}
 {"id": "world-of-warcraft|195505", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Spirit", "t": "Spectral Spirit"}
 {"id": "world-of-warcraft|195506", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spells_of_Shadow", "t": "Spells of Shadow"}
 {"id": "world-of-warcraft|195507", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellbound_Cloak", "t": "Spellbound Cloak"}
@@ -99,14 +99,14 @@
 {"id": "world-of-warcraft|195542", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Footman", "t": "Spectral Footman"}
 {"id": "world-of-warcraft|195543", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Tiger_Cub", "t": "Spectral Tiger Cub"}
 {"id": "world-of-warcraft|195544", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellstorm_Blade", "t": "Spellstorm Blade"}
-{"id": "world-of-warcraft|195548", "b": 1, "n": "Spider-Handler Sarus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spider-Handler_Sarus", "s": "Spider-Handler Sarus is a level 20 quest giver located at the Azurelode Mine in Hillsbrad Foothills.", "t": "Spider-Handler Sarus"}
+{"id": "world-of-warcraft|195548", "u": "https://wowpedia.fandom.com/wiki/Spider-Handler_Sarus", "t": "Spider-Handler Sarus", "b": 1, "n": "Spider-Handler Sarus", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Spider-Handler Sarus is a level 20 quest giver located at the Azurelode Mine in Hillsbrad Foothills.", "fq": ""}
 {"id": "world-of-warcraft|195549", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Speed_of_Light_%28paladin_talent%29", "t": "Speed of Light (paladin talent)"}
 {"id": "world-of-warcraft|195553", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider_Frier", "t": "Spider Frier"}
 {"id": "world-of-warcraft|195554", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spell_Axe_of_the_Speaker", "t": "Spell Axe of the Speaker"}
 {"id": "world-of-warcraft|195555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Speedbarge_Bar", "t": "Speedbarge Bar"}
 {"id": "world-of-warcraft|195559", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Wind_Rider", "t": "Spectral Wind Rider"}
 {"id": "world-of-warcraft|195560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Mount_Crate", "t": "Spectral Mount Crate"}
-{"id": "world-of-warcraft|195562", "b": 1, "n": "Spicemaster Jin Jao", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spicemaster_Jin_Jao", "s": "Spicemaster Jin Jao is a resident of Halfhill in the Valley of the Four Winds.", "t": "Spicemaster Jin Jao"}
+{"id": "world-of-warcraft|195562", "u": "https://wowpedia.fandom.com/wiki/Spicemaster_Jin_Jao", "t": "Spicemaster Jin Jao", "b": 1, "n": "Spicemaster Jin Jao", "p": [], "x": [], "f": [], "z": "none stated: Halfhill resident, no ability stated", "st": "game", "s": "Spicemaster Jin Jao is a resident of Halfhill in the Valley of the Four Winds.", "fq": ""}
 {"id": "world-of-warcraft|195563", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spewed_Larva", "t": "Spewed Larva"}
 {"id": "world-of-warcraft|195564", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider_Mite", "t": "Spider Mite"}
 {"id": "world-of-warcraft|195568", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spicy_Salmon", "t": "Spicy Salmon"}
@@ -114,7 +114,7 @@
 {"id": "world-of-warcraft|195570", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Porcupette", "t": "Spectral Porcupette"}
 {"id": "world-of-warcraft|195571", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellsails", "t": "Spellsails"}
 {"id": "world-of-warcraft|195574", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spell_Axe_of_the_Farseer", "t": "Spell Axe of the Farseer"}
-{"id": "world-of-warcraft|195576", "b": 1, "n": "Speegle Blasttorch", "p": [], "x": ["explosives", "rocket-charge"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Speegle_Blasttorch", "s": "Speegle Blasttorch was a level 92 Kor'kron Commander goblin located at Northern Barrens.", "t": "Speegle Blasttorch"}
+{"id": "world-of-warcraft|195576", "u": "https://wowpedia.fandom.com/wiki/Speegle_Blasttorch", "t": "Speegle Blasttorch", "b": 1, "n": "Speegle Blasttorch", "p": [{"id": "dash", "m": 1, "q": "Charges towards a targetted enemy.", "c": "l"}, {"id": "barrage", "m": 1, "q": "Fires a barrage of rockets at random enemies", "c": "h"}], "x": ["explosives", "fire attacks"], "f": [], "z": "", "st": "game", "s": "Speegle Blasttorch was a level 92 Kor'kron Commander goblin located at Northern Barrens.", "fq": ""}
 {"id": "world-of-warcraft|195579", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Pirate", "t": "Spectral Pirate"}
 {"id": "world-of-warcraft|195580", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Swashbuckler", "t": "Spectral Swashbuckler"}
 {"id": "world-of-warcraft|195581", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Mistweaver", "t": "Spectral Mistweaver"}
@@ -128,7 +128,7 @@
 {"id": "world-of-warcraft|195611", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider_Broodling", "t": "Spider Broodling"}
 {"id": "world-of-warcraft|195617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellbound_Jewelry_Box", "t": "Spellbound Jewelry Box"}
 {"id": "world-of-warcraft|195620", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellstalker", "t": "Spellstalker"}
-{"id": "world-of-warcraft|195621", "b": 1, "n": "Spellblade Aluriel", "p": [], "x": ["fire-frost-arcane-magic", "swordsmanship"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spellblade_Aluriel", "s": "Spellblade Aluriel is a boss that is located in the Nighthold.", "t": "Spellblade Aluriel"}
+{"id": "world-of-warcraft|195621", "u": "https://wowpedia.fandom.com/wiki/Spellblade_Aluriel", "t": "Spellblade Aluriel", "b": 1, "n": "Spellblade Aluriel", "p": [{"id": "barrage", "m": 1, "q": "Aluriel unleashes a barrage of attacks, annihilating up to 2 frontal enemies for 445995 to 455005 Physical damage each round", "c": "h"}, {"id": "fireball", "m": 1, "q": "Fiery Enchantments blast a random enemy for 1462500 to 1537500 Fire damage.", "c": "l"}], "x": ["swordsmanship", "frost magic", "fire magic", "arcane magic", "fel magic", "mark of frost", "searing brand", "arcane orb", "frozen tempest", "burst of ice", "armageddon", "fel soul", "decimate", "whirling barrage", "fel stomp", "fel lash", "annihilate", "detonate", "replicate", "animate", "severed soul", "bound in flame", "pool of frost", "burning ground", "arcane fog", "burst of flame", "burst of magic", "charge"], "f": [], "z": "", "st": "game", "s": "Spellblade Aluriel is a boss that is located in the Nighthold.", "fq": ""}
 {"id": "world-of-warcraft|195622", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Recovery", "t": "Spectral Recovery"}
 {"id": "world-of-warcraft|195623", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellfiend_Devourer", "t": "Spellfiend Devourer"}
 {"id": "world-of-warcraft|195626", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Knight", "t": "Spectral Knight"}
@@ -169,7 +169,7 @@
 {"id": "world-of-warcraft|195677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Thurible", "t": "Spectral Thurible"}
 {"id": "world-of-warcraft|195679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Trainee", "t": "Spectral Trainee"}
 {"id": "world-of-warcraft|195684", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Soldier", "t": "Spectral Soldier"}
-{"id": "world-of-warcraft|195685", "b": 1, "n": "Spider Crab Leviathan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spider_Crab_Leviathan", "s": "Spider Crab Leviathan is a giant spider crab, even bigger than the Spider Crab Behemoths.", "t": "Spider Crab Leviathan"}
+{"id": "world-of-warcraft|195685", "u": "https://wowpedia.fandom.com/wiki/Spider_Crab_Leviathan", "t": "Spider Crab Leviathan", "b": 1, "n": "Spider Crab Leviathan", "p": [{"id": "giant_size", "m": 1, "q": "Spider Crab Leviathan is a giant spider crab, even bigger than the Spider Crab Behemoths.", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Spider Crab Leviathan is a giant spider crab, even bigger than the Spider Crab Behemoths.", "fq": ""}
 {"id": "world-of-warcraft|195686", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Miasma_of_Fortitude", "t": "Spectral Miasma of Fortitude"}
 {"id": "world-of-warcraft|195687", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellmask_of_Azsylla", "t": "Spellmask of Azsylla"}
 {"id": "world-of-warcraft|195688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellmask_of_Alla%27onus", "t": "Spellmask of Alla'onus"}
@@ -179,11 +179,11 @@
 {"id": "world-of-warcraft|195694", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Savager", "t": "Spectral Savager"}
 {"id": "world-of-warcraft|195695", "b": 0, "u": "https://wowpedia.fandom.com/wiki/SpellMixin", "t": "SpellMixin"}
 {"id": "world-of-warcraft|195710", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellstone_Delight", "t": "Spellstone Delight"}
-{"id": "world-of-warcraft|195711", "b": 1, "n": "Tiragarde Sound\nThe Speeding Yeti", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Speeding_Yeti", "s": "The Speeding Yeti is a yeti located in Tiragarde Sound.", "t": "Speeding Yeti"}
+{"id": "world-of-warcraft|195711", "u": "https://wowpedia.fandom.com/wiki/Speeding_Yeti", "t": "Speeding Yeti", "b": 1, "n": "Speeding Yeti", "p": [], "x": [], "f": [], "z": "none stated: yeti that gives chase; no ability stated", "st": "game", "s": "Tiragarde Sound The Speeding Yeti is a yeti located in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|195712", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Raven", "t": "Spectral Raven"}
 {"id": "world-of-warcraft|195713", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spheres_of_Influence", "t": "Spheres of Influence"}
 {"id": "world-of-warcraft|195714", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Key", "t": "Spectral Key"}
-{"id": "world-of-warcraft|195715", "b": 1, "n": "Spen'cer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spen%27cer", "s": "Spen'cer is a Zandalari troll whose skull can be found at the Head Shop in Dazar'alor.", "t": "Spen'cer"}
+{"id": "world-of-warcraft|195715", "u": "https://wowpedia.fandom.com/wiki/Spen%27cer", "t": "Spen'cer", "b": 1, "n": "Spen'cer", "p": [], "x": [], "f": [], "z": "none stated: Zandalari troll; no ability stated", "st": "game", "s": "Spen'cer is a Zandalari troll whose skull can be found at the Head Shop in Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|195717", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Speedbarge_Diving_Helm", "t": "Speedbarge Diving Helm"}
 {"id": "world-of-warcraft|195721", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider_Jerky", "t": "Spider Jerky"}
 {"id": "world-of-warcraft|195724", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spicy_Scorchshrooms", "t": "Spicy Scorchshrooms"}
@@ -194,12 +194,12 @@
 {"id": "world-of-warcraft|195729", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sphere_of_Incandescent_Neutralization", "t": "Sphere of Incandescent Neutralization"}
 {"id": "world-of-warcraft|195730", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Speedboat", "t": "Speedboat"}
 {"id": "world-of-warcraft|195732", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Summoner", "t": "Spectral Summoner"}
-{"id": "world-of-warcraft|195733", "b": 1, "n": "Island Expedition\n__NOTOC__\nSpellbinder Ohnazae", "p": [], "x": ["lightning-magic"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spellbinder_Ohnazae", "s": "__NOTOC__ Spellbinder Ohnazae is a taunka located in Jorundall.", "t": "Spellbinder Ohnazae"}
-{"id": "world-of-warcraft|195735", "b": 1, "n": "Stormsong Valley\n__NOTOC__\nSpelltwister Moephus", "p": [], "x": ["arcane-magic", "polymorph"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spelltwister_Moephus", "s": "__NOTOC__ Spelltwister Moephus is a Forsaken located in a basement in Brennadam Square in Stormsong Valley where he is torturing a Frightened Villager.", "t": "Spelltwister Moephus"}
+{"id": "world-of-warcraft|195733", "u": "https://wowpedia.fandom.com/wiki/Spellbinder_Ohnazae", "t": "Spellbinder Ohnazae", "b": 1, "n": "Spellbinder Ohnazae", "p": [], "x": ["lightning magic", "nature magic"], "f": [], "z": "", "st": "game", "s": "Island Expedition __NOTOC__ Spellbinder Ohnazae is a taunka located in Jorundall.", "fq": ""}
+{"id": "world-of-warcraft|195735", "u": "https://wowpedia.fandom.com/wiki/Spelltwister_Moephus", "t": "Spelltwister Moephus", "b": 1, "n": "Spelltwister Moephus", "p": [{"id": "barrage", "m": 1, "q": "Arcane Barrage — Inflicts Arcane damage to an enemy.", "c": "h"}], "x": ["arcane missiles", "polymorph", "undead"], "f": [], "z": "", "st": "game", "s": "Stormsong Valley __NOTOC__ Spelltwister Moephus is a Forsaken located in a basement in Brennadam Square in Stormsong Valley where he is torturing a Frightened Villager.", "fq": ""}
 {"id": "world-of-warcraft|195739", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spicemaster_Jin_Jao%27s_Payment", "t": "Spicemaster Jin Jao's Payment"}
 {"id": "world-of-warcraft|195750", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Wrathcaster", "t": "Spectral Wrathcaster"}
 {"id": "world-of-warcraft|195752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellwarden", "t": "Spellwarden"}
-{"id": "world-of-warcraft|195753", "b": 1, "n": "Tazavesh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spice_Trader_Au%27saar", "s": "Spice Trader Au'saar is a broker located just past Tazavesh Customs Enforcement in Tazavesh, the Veiled Market.", "t": "Spice Trader Au'saar"}
+{"id": "world-of-warcraft|195753", "u": "https://wowpedia.fandom.com/wiki/Spice_Trader_Au%27saar", "t": "Spice Trader Au'saar", "b": 1, "n": "Spice Trader Au'saar", "p": [], "x": [], "f": [], "z": "none stated: broker, no ability stated", "st": "game", "s": "Tazavesh, the Veiled Market Spice Trader Au'saar is a broker located just past Tazavesh Customs Enforcement in Tazavesh, the Veiled Market.", "fq": ""}
 {"id": "world-of-warcraft|195754", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Headhunter", "t": "Spectral Headhunter"}
 {"id": "world-of-warcraft|195755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Hex_Priest", "t": "Spectral Hex Priest"}
 {"id": "world-of-warcraft|195756", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Witch_Doctor", "t": "Spectral Witch Doctor"}
@@ -212,7 +212,7 @@
 {"id": "world-of-warcraft|195782", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider-Eye_Ring", "t": "Spider-Eye Ring"}
 {"id": "world-of-warcraft|195783", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Mawrat%27s_Tail", "t": "Spectral Mawrat's Tail"}
 {"id": "world-of-warcraft|195784", "b": 0, "u": "https://wowpedia.fandom.com/wiki/SpellArg", "t": "SpellArg"}
-{"id": "world-of-warcraft|195787", "b": 1, "n": "Spelunker Lazee", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spelunker_Lazee", "s": "Spelunker Lazee is a goblin located at Wingrest Embassy in the Waking Shores.", "t": "Spelunker Lazee"}
+{"id": "world-of-warcraft|195787", "u": "https://wowpedia.fandom.com/wiki/Spelunker_Lazee", "t": "Spelunker Lazee", "b": 1, "n": "Spelunker Lazee", "p": [], "x": [], "f": [], "z": "none stated: goblin, no ability stated", "st": "game", "s": "Spelunker Lazee is a goblin located at Wingrest Embassy in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|195790", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spectral_Stalker", "t": "Spectral Stalker"}
 {"id": "world-of-warcraft|195795", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellsculptor%27s_Sandals", "t": "Spellsculptor's Sandals"}
 {"id": "world-of-warcraft|195796", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellsculptor%27s_Leggings", "t": "Spellsculptor's Leggings"}
@@ -221,7 +221,7 @@
 {"id": "world-of-warcraft|195799", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellsculptor%27s_Robe", "t": "Spellsculptor's Robe"}
 {"id": "world-of-warcraft|195800", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spicy_Lava_Spice", "t": "Spicy Lava Spice"}
 {"id": "world-of-warcraft|195801", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spell_Block", "t": "Spell Block"}
-{"id": "world-of-warcraft|195803", "b": 1, "n": "Spencer \"Boots\" Read", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spencer_%22Boots%22_Read", "s": "Spencer \"Boots\" Read is a human located on Young Belvo that travels around Azeroth.", "t": "Spencer \"Boots\" Read"}
+{"id": "world-of-warcraft|195803", "u": "https://wowpedia.fandom.com/wiki/Spencer_%22Boots%22_Read", "t": "Spencer \"Boots\" Read", "b": 1, "n": "Spencer \"Boots\" Read", "p": [], "x": [], "f": [], "z": "none stated: human villager, no ability stated", "st": "game", "s": "Spencer \"Boots\" Read is a human located on Young Belvo that travels around Azeroth.", "fq": ""}
 {"id": "world-of-warcraft|195804", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellsworn_Wingcatcher", "t": "Spellsworn Wingcatcher"}
 {"id": "world-of-warcraft|195805", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spellbound_Musken-Hide_Satchel", "t": "Spellbound Musken-Hide Satchel"}
 {"id": "world-of-warcraft|195806", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spelunking_the_Den", "t": "Spelunking the Den"}
@@ -243,8 +243,8 @@
 {"id": "world-of-warcraft|195828", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spined_Crawler", "t": "Spined Crawler"}
 {"id": "world-of-warcraft|195829", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spiked_Stegodon", "t": "Spiked Stegodon"}
 {"id": "world-of-warcraft|195831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spirit_Den", "t": "Spirit Den"}
-{"id": "world-of-warcraft|195832", "b": 1, "n": "Spigot Operator Luglunket of the Gadgetzan Water Company", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spigot_Operator_Luglunket", "s": "Spigot Operator Luglunket of the Gadgetzan Water Company, is a goblin quest giver located in Gadgetzan in Tanaris.", "t": "Spigot Operator Luglunket"}
+{"id": "world-of-warcraft|195832", "u": "https://wowpedia.fandom.com/wiki/Spigot_Operator_Luglunket", "t": "Spigot Operator Luglunket", "b": 1, "n": "Spigot Operator Luglunket", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Spigot Operator Luglunket of the Gadgetzan Water Company, is a goblin quest giver located in Gadgetzan in Tanaris.", "fq": ""}
 {"id": "world-of-warcraft|195833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spider_crab", "t": "Spider crab"}
 {"id": "world-of-warcraft|195836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Spire_Spiderling", "t": "Spire Spiderling"}
-{"id": "world-of-warcraft|195839", "b": 1, "n": "Spike", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Spike_%28darkhound%29", "s": "Spike is a darkhound critter, being chased by Underfoot around the Blacksmith in Arathi Basin.", "t": "Spike (darkhound)"}
+{"id": "world-of-warcraft|195839", "u": "https://wowpedia.fandom.com/wiki/Spike_%28darkhound%29", "t": "Spike (darkhound)", "b": 1, "n": "Spike", "p": [], "x": [], "f": [], "z": "none stated: named darkhound critter, no ability stated", "st": "game", "s": "Spike is a darkhound critter, being chased by Underfoot around the Blacksmith in Arathi Basin.", "fq": ""}
 {"id": "world-of-warcraft|195840", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Spinebreaker Pass page absent"}

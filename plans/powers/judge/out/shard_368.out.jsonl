@@ -13,7 +13,7 @@
 {"id": "world-of-warcraft|92162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Thunder", "t": "Glyph of Thunder"}
 {"id": "world-of-warcraft|92164", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Unholy_Blight", "t": "Glyph of Unholy Blight"}
 {"id": "world-of-warcraft|92165", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Vigilance", "t": "Glyph of Vigilance"}
-{"id": "world-of-warcraft|92169", "b": 1, "n": "__NOTOC__\nGnarlhide", "p": [], "x": ["fire spells"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnarlhide", "s": "__NOTOC__ Gnarlhide is a gnoll mystic and the leader of the Savage Hill gnolls in the Storm Peaks.", "t": "Gnarlhide"}
+{"id": "world-of-warcraft|92169", "u": "https://wowpedia.fandom.com/wiki/Gnarlhide", "t": "Gnarlhide", "b": 1, "n": "Gnarlhide", "p": [{"id": "fireball", "m": 1, "q": "Fire Blast — Inflicts Fire damage to an enemy.", "c": "l"}], "x": ["mystic magic", "blast wave", "fire breath", "scorch"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gnarlhide is a gnoll mystic and the leader of the Savage Hill gnolls in the Storm Peaks.", "fq": ""}
 {"id": "world-of-warcraft|92170", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnarled_Thistleshrub", "t": "Gnarled Thistleshrub"}
 {"id": "world-of-warcraft|92171", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnarlpine_Necklace", "t": "Gnarlpine Necklace"}
 {"id": "world-of-warcraft|92172", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Rapid_Rejuvenation", "t": "Glyph of Rapid Rejuvenation"}
@@ -47,18 +47,18 @@
 {"id": "world-of-warcraft|92275", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Porcupine", "t": "Glyph of the Porcupine"}
 {"id": "world-of-warcraft|92279", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Rising_Tiger_Kick", "t": "Glyph of Rising Tiger Kick"}
 {"id": "world-of-warcraft|92282", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Spinning_Crane_Kick", "t": "Glyph of Spinning Crane Kick"}
-{"id": "world-of-warcraft|92295", "b": 1, "n": "__NOTOC__\nGmurgl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gmurgl", "s": "__NOTOC__ Gmurgl is a Saltscale murloc located at Hardwrench Hideaway in the Cape of Stranglethorn.", "t": "Gmurgl"}
+{"id": "world-of-warcraft|92295", "u": "https://wowpedia.fandom.com/wiki/Gmurgl", "t": "Gmurgl", "b": 1, "n": "Gmurgl", "p": [], "x": [], "f": [], "z": "none stated: murloc held prisoner, no ability stated", "st": "game", "s": "__NOTOC__ Gmurgl is a Saltscale murloc located at Hardwrench Hideaway in the Cape of Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|92300", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Long_Winter", "t": "Glyph of the Long Winter"}
 {"id": "world-of-warcraft|92306", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Unbound_Elemental", "t": "Glyph of the Unbound Elemental"}
 {"id": "world-of-warcraft|92311", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Sha", "t": "Glyph of the Sha"}
 {"id": "world-of-warcraft|92317", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Rain_of_Frogs", "t": "Glyph of Rain of Frogs"}
 {"id": "world-of-warcraft|92322", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Weaponmaster", "t": "Glyph of the Weaponmaster"}
 {"id": "world-of-warcraft|92345", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Play_Dead", "t": "Glyph of Play Dead"}
-{"id": "world-of-warcraft|92346", "b": 1, "n": "Gnarlhoof the Rabid", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnarlhoof_the_Rabid", "s": "Gnarlhoof the Rabid is found at on a cliff above Stonecrag Gorge in .", "t": "Gnarlhoof the Rabid"}
-{"id": "world-of-warcraft|92348", "b": 1, "n": "Gnarlroot", "p": [], "x": ["nature breath"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnarlroot_%28Everbloom%29", "s": "Gnarlroot is a Draenor ancient wandering the road leading to the Pools of Life in the Everbloom.", "t": "Gnarlroot (Everbloom)"}
+{"id": "world-of-warcraft|92346", "u": "https://wowpedia.fandom.com/wiki/Gnarlhoof_the_Rabid", "t": "Gnarlhoof the Rabid", "b": 1, "n": "Gnarlhoof the Rabid", "p": [], "x": [], "f": [], "z": "none stated: named talbuk on a cliff, no ability stated", "st": "game", "s": "Gnarlhoof the Rabid is found at 66.7 56.4 Nagrand (alternate universe) on a cliff above Stonecrag Gorge in Nagrand.", "fq": ""}
+{"id": "world-of-warcraft|92348", "u": "https://wowpedia.fandom.com/wiki/Gnarlroot_%28Everbloom%29", "t": "Gnarlroot (Everbloom)", "b": 1, "n": "Gnarlroot", "p": [], "x": ["gasp"], "f": [], "z": "", "st": "game", "s": "Gnarlroot (Hearthstone) Gnarlroot Gnarlroot is a Draenor ancient wandering the road leading to the Pools of Life in the Everbloom.", "fq": ""}
 {"id": "world-of-warcraft|92352", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_the_Sun", "t": "Glyph of the Sun"}
 {"id": "world-of-warcraft|92361", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnarled%2C_Splintering_Staff", "t": "Gnarled, Splintering Staff"}
-{"id": "world-of-warcraft|92363", "b": 1, "n": "__NOTOC__\nGnarljaw", "p": [], "x": ["corrosive bite"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnarljaw", "s": "__NOTOC__ Gnarljaw is a goren located in a cave at upper Highpass in Gorgrond.", "t": "Gnarljaw"}
+{"id": "world-of-warcraft|92363", "u": "https://wowpedia.fandom.com/wiki/Gnarljaw", "t": "Gnarljaw", "b": 1, "n": "Gnarljaw", "p": [], "x": ["corrosive bite", "fire shards", "rolling charge"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gnarljaw is a goren located in a cave at upper Highpass in Gorgrond.", "fq": ""}
 {"id": "world-of-warcraft|92368", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnarled", "t": "Gnarled"}
 {"id": "world-of-warcraft|92369", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnarled_Ancient", "t": "Gnarled Ancient"}
 {"id": "world-of-warcraft|92370", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Wrathguard", "t": "Glyph of Wrathguard"}
@@ -112,7 +112,7 @@
 {"id": "world-of-warcraft|92451", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_%28language%29", "t": "Gnomish (language)"}
 {"id": "world-of-warcraft|92452", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Engineering", "t": "Gnome Engineering"}
 {"id": "world-of-warcraft|92453", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Universal_Remote", "t": "Gnomish Universal Remote"}
-{"id": "world-of-warcraft|92454", "b": 1, "n": "__NOTOC__\nGobbler", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gobbler", "s": "__NOTOC__ Gobbler is a murloc found in the Bluegill Marsh of the Wetlands.", "t": "Gobbler"}
+{"id": "world-of-warcraft|92454", "u": "https://wowpedia.fandom.com/wiki/Gobbler", "t": "Gobbler", "b": 1, "n": "Gobbler", "p": [], "x": [], "f": [], "z": "none stated: murloc quest target, presumed tribe leader, no ability stated", "st": "game", "s": "__NOTOC__ Gobbler is a murloc found in the Bluegill Marsh of the Wetlands.", "fq": ""}
 {"id": "world-of-warcraft|92455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Cloaking_Device", "t": "Gnomish Cloaking Device"}
 {"id": "world-of-warcraft|92456", "b": 2, "k": "weapon", "n": "Gnomish Death Ray", "m": 1, "q": "Gnomish Death Ray is one of the deadliest trinkets a Gnomish Engineer can craft", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomish_Death_Ray", "s": "Gnomish Death Ray is one of the deadliest trinkets a Gnomish Engineer can craft.", "t": "Gnomish Death Ray"}
 {"id": "world-of-warcraft|92457", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Mind_Control_Cap", "t": "Gnomish Mind Control Cap"}
@@ -126,16 +126,16 @@
 {"id": "world-of-warcraft|92468", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Engineer", "t": "Gnomish Engineer"}
 {"id": "world-of-warcraft|92469", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|92470", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Go%27Shek_Farm", "t": "Go'Shek Farm"}
-{"id": "world-of-warcraft|92471", "b": 1, "n": "Gnoarn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnoarn", "s": "Gnoarn is a gnome quest giver located in Tinker Town in Ironforge.", "t": "Gnoarn"}
+{"id": "world-of-warcraft|92471", "u": "https://wowpedia.fandom.com/wiki/Gnoarn", "t": "Gnoarn", "b": 1, "n": "Gnoarn", "p": [], "x": [], "f": [], "z": "none stated: gnome quest giver, no ability stated", "st": "game", "s": "Gnoarn is a gnome quest giver located in Tinker Town in Ironforge.", "fq": ""}
 {"id": "world-of-warcraft|92472", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Commendation_Officer", "t": "Gnomeregan Commendation Officer"}
 {"id": "world-of-warcraft|92473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoam_Sprecklesprocket", "t": "Gnoam Sprecklesprocket"}
 {"id": "world-of-warcraft|92474", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_engineering_schematics", "t": "Goblin engineering schematics"}
-{"id": "world-of-warcraft|92475", "b": 1, "n": "Gnaz Blunderflame", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnaz_Blunderflame", "s": "Gnaz Blunderflame is a gnome engineering vendor located on a hidden hill south of the Mosh'Ogg Ogre Mound in Northern Stranglethorn.", "t": "Gnaz Blunderflame"}
+{"id": "world-of-warcraft|92475", "u": "https://wowpedia.fandom.com/wiki/Gnaz_Blunderflame", "t": "Gnaz Blunderflame", "b": 1, "n": "Gnaz Blunderflame", "p": [], "x": [], "f": [], "z": "none stated: gnome engineering vendor, no ability stated", "st": "game", "s": "Gnaz Blunderflame is a gnome engineering vendor located on a hidden hill south 67.66 61.18 Northern Stranglethorn of the Mosh'Ogg Ogre Mound in Northern Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|92476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Engineer", "t": "Gnome Engineer"}
 {"id": "world-of-warcraft|92478", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Engineer_Membership_Card", "t": "Gnome Engineer Membership Card"}
 {"id": "world-of-warcraft|92479", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Engineer%27s_Renewal_Gift", "t": "Gnome Engineer's Renewal Gift"}
-{"id": "world-of-warcraft|92480", "b": 1, "n": "Gnashjaw can be found in Blackrock Depths. He", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnashjaw", "s": "Gnashjaw can be found in Blackrock Depths.", "t": "Gnashjaw"}
-{"id": "world-of-warcraft|92481", "b": 1, "n": "Gnasher", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnasher_%28trogg%29", "s": "Gnasher was a trogg who lived with Brawler and Grawmug in the innermost cave in Stonesplinter Valley in Loch Modan.", "t": "Gnasher (trogg)"}
+{"id": "world-of-warcraft|92480", "u": "https://wowpedia.fandom.com/wiki/Gnashjaw", "t": "Gnashjaw", "b": 1, "n": "Gnashjaw", "p": [], "x": [], "f": [], "z": "none stated: pet of Malgen Longspear, no ability stated", "st": "game", "s": "Gnashjaw can be found in Blackrock Depths.", "fq": ""}
+{"id": "world-of-warcraft|92481", "u": "https://wowpedia.fandom.com/wiki/Gnasher_%28trogg%29", "t": "Gnasher (trogg)", "b": 1, "n": "Gnasher", "p": [], "x": [], "f": [], "z": "none stated: trogg quest target, no ability stated", "st": "game", "s": "Gnasher was a trogg who lived with Brawler and Grawmug in the innermost cave in Stonesplinter Valley in Loch Modan.", "fq": ""}
 {"id": "world-of-warcraft|92483", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomebot_Operating_Boots", "t": "Gnomebot Operating Boots"}
 {"id": "world-of-warcraft|92484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Turban_of_Psychic_Might", "t": "Gnomish Turban of Psychic Might"}
 {"id": "world-of-warcraft|92486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Zapper", "t": "Gnomish Zapper"}
@@ -145,7 +145,7 @@
 {"id": "world-of-warcraft|92496", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Mechanic%27s_Gloves", "t": "Gnomish Mechanic's Gloves"}
 {"id": "world-of-warcraft|92499", "b": 2, "k": "armor", "n": "Gnomish Battle Goggles", "m": 1, "q": "Gnomish Battle Goggles is a craftable epic headpiece for leather wearers", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomish_Battle_Goggles", "s": "Gnomish Battle Goggles is a craftable headpiece for leather wearers.", "t": "Gnomish Battle Goggles"}
 {"id": "world-of-warcraft|92501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Poultryizer", "t": "Gnomish Poultryizer"}
-{"id": "world-of-warcraft|92504", "b": 1, "n": "Gnorog German Community Representative de\nGnorog", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnorog", "s": "Gnorog is the loveable furbolg-avatared Community Representative of the german WoW-Community.", "t": "Gnorog"}
+{"id": "world-of-warcraft|92504", "u": "https://wowpedia.fandom.com/wiki/Gnorog", "t": "Gnorog", "b": 1, "n": "Gnorog", "p": [], "x": [], "f": [], "z": "none stated: community representative, no ability stated", "st": "game", "s": "Gnorog German Community Representative de Gnorog is the loveable furbolg-avatared Community Representative of the german WoW-Community.", "fq": ""}
 {"id": "world-of-warcraft|92505", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Flame_Turret", "t": "Gnomish Flame Turret"}
 {"id": "world-of-warcraft|92508", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Gnews_Gnetwork", "t": "Gnomeregan Gnews Gnetwork"}
 {"id": "world-of-warcraft|92511", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gni%27kiv_Medallion", "t": "Gni'kiv Medallion"}
@@ -161,7 +161,7 @@
 {"id": "world-of-warcraft|92535", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_inventor", "t": "Gnomish inventor"}
 {"id": "world-of-warcraft|92537", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Grenade", "t": "Gnomish Grenade"}
 {"id": "world-of-warcraft|92539", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Army_Knife", "t": "Gnomish Army Knife"}
-{"id": "world-of-warcraft|92541", "b": 1, "n": "Gnimo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnimo", "s": "Gnimo is one of two vendors that are preloaded with the three-person mammoth mount, the Reins of the Traveler's Tundra Mammoth.", "t": "Gnimo"}
+{"id": "world-of-warcraft|92541", "u": "https://wowpedia.fandom.com/wiki/Gnimo", "t": "Gnimo", "b": 1, "n": "Gnimo", "p": [], "x": [], "f": [], "z": "none stated: vendor on a mammoth mount, no ability stated", "st": "game", "s": "Gnimo is one of two vendors that are preloaded with the three-person mammoth mount, the Reins of the Traveler's Tundra Mammoth.", "fq": ""}
 {"id": "world-of-warcraft|92543", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Assassin", "t": "Gnoll Assassin"}
 {"id": "world-of-warcraft|92547", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin%27s_Guide_to_Elementium", "t": "Goblin's Guide to Elementium"}
 {"id": "world-of-warcraft|92551", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
@@ -201,9 +201,9 @@
 {"id": "world-of-warcraft|92608", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin%27s_Lock_Pick", "t": "Goblin's Lock Pick"}
 {"id": "world-of-warcraft|92609", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Slayer", "t": "Gnome Slayer"}
 {"id": "world-of-warcraft|92610", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnash%27s_Head", "t": "Gnash's Head"}
-{"id": "world-of-warcraft|92611", "b": 1, "n": "__NOTOC__\nGnaws", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnaws", "s": "__NOTOC__ Gnaws is an enormous great white shark found swimming in the Kelp'thar Forest guarding some treasure that Budd wants.", "t": "Gnaws"}
-{"id": "world-of-warcraft|92613", "b": 1, "n": "__NOTOC__\nGnash", "p": [], "x": ["frost splash"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnash", "s": "__NOTOC__ Gnash is an elite sea giant that wanders Kelp'thar Forest.", "t": "Gnash"}
-{"id": "world-of-warcraft|92614", "b": 1, "n": "Gobber", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gobber", "s": "Gobber is a hobgoblin first found in Bilgewater Port.", "t": "Gobber"}
+{"id": "world-of-warcraft|92611", "u": "https://wowpedia.fandom.com/wiki/Gnaws", "t": "Gnaws", "b": 1, "n": "Gnaws", "p": [], "x": [], "f": [], "z": "none stated: named giant shark, no ability stated", "st": "game", "s": "__NOTOC__ Gnaws is an enormous great white shark found swimming in the Kelp'thar Forest guarding some treasure that Budd wants.", "fq": ""}
+{"id": "world-of-warcraft|92613", "u": "https://wowpedia.fandom.com/wiki/Gnash", "t": "Gnash", "b": 1, "n": "Gnash", "p": [], "x": ["frost attack"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gnash is an elite sea giant that wanders Kelp'thar Forest.", "fq": ""}
+{"id": "world-of-warcraft|92614", "u": "https://wowpedia.fandom.com/wiki/Gobber", "t": "Gobber", "b": 1, "n": "Gobber", "p": [], "x": [], "f": [], "z": "none stated: banker hobgoblin companion, no combat ability stated", "st": "game", "s": "Gobber is a hobgoblin first found in Bilgewater Port.", "fq": ""}
 {"id": "world-of-warcraft|92615", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Barbecue", "t": "Goblin Barbecue"}
 {"id": "world-of-warcraft|92616", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gob_Squad", "t": "Gob Squad"}
 {"id": "world-of-warcraft|92617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Covert_Ops", "t": "Gnomeregan Covert Ops"}
@@ -211,24 +211,24 @@
 {"id": "world-of-warcraft|92624", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Gravity_Well", "t": "Gnomish Gravity Well"}
 {"id": "world-of-warcraft|92626", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Guild_Run", "t": "Gnomeregan Guild Run"}
 {"id": "world-of-warcraft|92630", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Blaster", "t": "Goblin Blaster"}
-{"id": "world-of-warcraft|92632", "b": 1, "n": "Gnombus the X-Terminator", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnombus_the_X-Terminator", "s": "Gnombus the X-Terminator is gnome quest giver found at Stardust Spire in Ashenvale.", "t": "Gnombus the X-Terminator"}
+{"id": "world-of-warcraft|92632", "u": "https://wowpedia.fandom.com/wiki/Gnombus_the_X-Terminator", "t": "Gnombus the X-Terminator", "b": 1, "n": "Gnombus the X-Terminator", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Gnombus the X-Terminator is gnome quest giver found at Stardust Spire in Ashenvale.", "fq": ""}
 {"id": "world-of-warcraft|92635", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goat_mounts", "t": "Goat mounts"}
-{"id": "world-of-warcraft|92637", "b": 1, "n": "Go-Kan", "p": [], "x": [], "f": [], "z": "none stated: abilities section empty", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Go-Kan", "s": "Go-Kan is a level 87 rare yaungol found in Krasarang Wilds, in a small boat north of Crane Wing Refuge.", "t": "Go-Kan"}
+{"id": "world-of-warcraft|92637", "u": "https://wowpedia.fandom.com/wiki/Go-Kan", "t": "Go-Kan", "b": 1, "n": "Go-Kan", "p": [], "x": [], "f": [], "z": "none stated: rare champion yaungol, no ability stated", "st": "game", "s": "Go-Kan is a level 87 rare yaungol found in Krasarang Wilds, in a small boat north of Crane Wing Refuge.", "fq": ""}
 {"id": "world-of-warcraft|92642", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Go_Long", "t": "Go Long"}
 {"id": "world-of-warcraft|92643", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Field_Medic", "t": "Gnomeregan Field Medic"}
 {"id": "world-of-warcraft|92644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Grenadier", "t": "Gnomeregan Grenadier"}
-{"id": "world-of-warcraft|92645", "b": 1, "n": "Gnath", "p": [], "x": ["armor reduction"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnath", "s": "Gnath is a rare rock borer located underneath the bridge of the main path just southwest of Valgan's Field in Silverpine Forest.", "t": "Gnath"}
+{"id": "world-of-warcraft|92645", "u": "https://wowpedia.fandom.com/wiki/Gnath", "t": "Gnath", "b": 1, "n": "Gnath", "p": [], "x": ["armor reduction"], "f": [], "z": "", "st": "game", "s": "Gnath is a rare rock borer located underneath the bridge of the main path just southwest of Valgan's Field in Silverpine Forest.", "fq": ""}
 {"id": "world-of-warcraft|92646", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Spider_Tank", "t": "Gnome Spider Tank"}
 {"id": "world-of-warcraft|92647", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Operative", "t": "Gnomeregan Operative"}
 {"id": "world-of-warcraft|92648", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomebot_Siren", "t": "Gnomebot Siren"}
-{"id": "world-of-warcraft|92653", "b": 1, "n": "Go Go", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Go_Go", "s": "Go Go is a hozen located at the Sri-La Village in Jade Forest.", "t": "Go Go"}
-{"id": "world-of-warcraft|92654", "b": 1, "n": "__NOTOC__\nGobblefin", "p": [], "x": ["bleed bite"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gobblefin", "s": "__NOTOC__ Gobblefin is a grouper found under a mushroom south of the Writhing Mire, offshore of Admiral Taylor's Garrison in western Spires of Arak.", "t": "Gobblefin"}
+{"id": "world-of-warcraft|92653", "u": "https://wowpedia.fandom.com/wiki/Go_Go", "t": "Go Go", "b": 1, "n": "Go Go", "p": [], "x": [], "f": [], "z": "none stated: hozen NPC, no ability stated", "st": "game", "s": "Go Go is a hozen located at the Sri-La Village in Jade Forest.", "fq": ""}
+{"id": "world-of-warcraft|92654", "u": "https://wowpedia.fandom.com/wiki/Gobblefin", "t": "Gobblefin", "b": 1, "n": "Gobblefin", "p": [], "x": ["bleeding attack"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gobblefin is a grouper found under a mushroom south of the Writhing Mire, offshore of Admiral Taylor's Garrison in western Spires of Arak.", "fq": ""}
 {"id": "world-of-warcraft|92657", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_Gold_Miser", "t": "Gnoll Gold Miser"}
 {"id": "world-of-warcraft|92661", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnawed_Photograph", "t": "Gnawed Photograph"}
 {"id": "world-of-warcraft|92662", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Gearworks%2C_Level_2", "t": "Gnomish Gearworks, Level 2"}
 {"id": "world-of-warcraft|92663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Gearworks%2C_Level_3", "t": "Gnomish Gearworks, Level 3"}
-{"id": "world-of-warcraft|92667", "b": 1, "n": "Goahn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goahn", "s": "Goahn is a tauren follower located at Frostwall in Frostfire Ridge.", "t": "Goahn"}
-{"id": "world-of-warcraft|92668", "b": 1, "n": "Thrall\nThe infant Go'el", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Go%27el_%28film_universe%29", "s": "The infant Go'el is the orphaned son of and , born shortly after his mother's passage through the .", "t": "Go'el (film universe)"}
+{"id": "world-of-warcraft|92667", "u": "https://wowpedia.fandom.com/wiki/Goahn", "t": "Goahn", "b": 1, "n": "Goahn", "p": [], "x": [], "f": [], "z": "none stated: recruitable tauren follower, no ability stated", "st": "game", "s": "Goahn is a tauren follower located at Frostwall in Frostfire Ridge.", "fq": ""}
+{"id": "world-of-warcraft|92668", "u": "https://wowpedia.fandom.com/wiki/Go%27el_%28film_universe%29", "t": "Go'el (film universe)", "b": 1, "n": "Go'el", "p": [], "x": ["fel touched"], "f": [], "z": "", "st": "game", "s": "Thrall The infant Go'el is the orphaned son of Durotan and Draka, born shortly after his mother's passage through the Great Gate.", "fq": ""}
 {"id": "world-of-warcraft|92671", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Location_Transponder", "t": "Gnomish Location Transponder"}
 {"id": "world-of-warcraft|92672", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomebane", "t": "Gnomebane"}
 {"id": "world-of-warcraft|92673", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnoll_War", "t": "Gnoll War"}
@@ -236,15 +236,15 @@
 {"id": "world-of-warcraft|92679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnopetto%27s_workshop", "t": "Gnopetto's workshop"}
 {"id": "world-of-warcraft|92680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Gyrocopter", "t": "Gnomeregan Gyrocopter"}
 {"id": "world-of-warcraft|92682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomeregan_Mechano-Mage", "t": "Gnomeregan Mechano-Mage"}
-{"id": "world-of-warcraft|92684", "b": 1, "n": "Gnok the Inept", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnok_the_Inept", "s": "Gnok the Inept is a pandaren who can sell items on the Black Market Auction House.", "t": "Gnok the Inept"}
+{"id": "world-of-warcraft|92684", "u": "https://wowpedia.fandom.com/wiki/Gnok_the_Inept", "t": "Gnok the Inept", "b": 1, "n": "Gnok the Inept", "p": [], "x": [], "f": [], "z": "none stated: auction house vendor, no ability stated", "st": "game", "s": "Gnok the Inept is a pandaren who can sell items on the Black Market Auction House.", "fq": ""}
 {"id": "world-of-warcraft|92686", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomish_Emergency_Toolkit", "t": "Gnomish Emergency Toolkit"}
-{"id": "world-of-warcraft|92688", "b": 1, "n": "Gnolie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnolie", "s": "Gnolie is a gnome located at the Photonic Playground in Dalaran.", "t": "Gnolie"}
-{"id": "world-of-warcraft|92690", "b": 1, "n": "Gnopetto Bizzfuse", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnopetto_Bizzfuse", "s": "Gnopetto Bizzfuse was a gnome inventor who created the Blingtron unit.", "t": "Gnopetto Bizzfuse"}
+{"id": "world-of-warcraft|92688", "u": "https://wowpedia.fandom.com/wiki/Gnolie", "t": "Gnolie", "b": 1, "n": "Gnolie", "p": [], "x": [], "f": [], "z": "none stated: gnome NPC, no ability stated", "st": "game", "s": "Gnolie is a gnome located at the Photonic Playground in Dalaran.", "fq": ""}
+{"id": "world-of-warcraft|92690", "u": "https://wowpedia.fandom.com/wiki/Gnopetto_Bizzfuse", "t": "Gnopetto Bizzfuse", "b": 1, "n": "Gnopetto Bizzfuse", "p": [], "x": [], "f": [], "z": "none stated: gnome inventor who built the Blingtron, no ability stated", "st": "game", "s": "Gnopetto Bizzfuse was a gnome inventor who created the Blingtron unit.", "fq": ""}
 {"id": "world-of-warcraft|92691", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnomebot_Helper", "t": "Gnomebot Helper"}
 {"id": "world-of-warcraft|92694", "b": 2, "k": "vehicle", "n": "Gnomercy", "m": 1, "q": "Gnomercy is a submarine located at the Lunarfall Shipyard", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gnomercy", "s": "Gnomercy is a submarine located at the Lunarfall Shipyard in .", "t": "Gnomercy"}
 {"id": "world-of-warcraft|92695", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Mage", "t": "Gnome Mage"}
 {"id": "world-of-warcraft|92696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gnome_Warlock", "t": "Gnome Warlock"}
-{"id": "world-of-warcraft|92697", "b": 1, "n": "Always looking to devour the largest", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gnosh_the_Greatworm", "s": "Gnosh the Greatworm is a worm warrior featured in the Kobolds & Catacombs expansion for Hearthstone.", "t": "Gnosh the Greatworm"}
+{"id": "world-of-warcraft|92697", "u": "https://wowpedia.fandom.com/wiki/Gnosh_the_Greatworm", "t": "Gnosh the Greatworm", "b": 1, "n": "Gnosh the Greatworm", "p": [], "x": ["devouring", "warrior"], "f": [], "z": "", "st": "game", "s": "Always looking to devour the largest, tastiest minions.", "fq": ""}
 {"id": "world-of-warcraft|92698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gob_Squad_Commando", "t": "Gob Squad Commando"}
 {"id": "world-of-warcraft|92699", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gob_Squad_Recruit", "t": "Gob Squad Recruit"}
 {"id": "world-of-warcraft|92700", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Detonator", "t": "Goblin Detonator"}

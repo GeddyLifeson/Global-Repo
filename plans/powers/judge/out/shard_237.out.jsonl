@@ -1,7 +1,7 @@
 {"id": "world-of-warcraft|82768", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Form", "t": "Form"}
 {"id": "world-of-warcraft|82769", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Formal_Dangui", "t": "Formal Dangui"}
 {"id": "world-of-warcraft|82773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forgotten_Pool", "t": "Forgotten Pool"}
-{"id": "world-of-warcraft|82775", "b": 1, "n": "Forlorn Spirit", "p": [], "x": ["curse_polymorph_spells"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Forlorn_Spirit_%28banshee%29", "s": "The Forlorn Spirit appears a few times throughout The Legend of Stalvan quest chain.", "t": "Forlorn Spirit (banshee)"}
+{"id": "world-of-warcraft|82775", "u": "https://wowpedia.fandom.com/wiki/Forlorn_Spirit_%28banshee%29", "t": "Forlorn Spirit (banshee)", "b": 1, "n": "Forlorn Spirit", "p": [], "x": ["curse", "polymorph", "ghost"], "f": [], "z": "", "st": "game", "s": "The Forlorn Spirit appears a few times throughout The Legend of Stalvan quest chain.", "fq": ""}
 {"id": "world-of-warcraft|82778", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forgotten_Shore_%28Dragonblight%29", "t": "Forgotten Shore (Dragonblight)"}
 {"id": "world-of-warcraft|82806", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forges_and_anvils", "t": "Forges and anvils"}
 {"id": "world-of-warcraft|82835", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forlorn_Spire", "t": "Forlorn Spire"}
@@ -56,8 +56,8 @@
 {"id": "world-of-warcraft|83762", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forsaken_Sergeant", "t": "Forsaken Sergeant"}
 {"id": "world-of-warcraft|83773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Foulwing_Swarmer", "t": "Foulwing Swarmer"}
 {"id": "world-of-warcraft|83792", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fortitude_of_the_Cenarion_Circle", "t": "Fortitude of the Cenarion Circle"}
-{"id": "world-of-warcraft|83819", "b": 1, "n": "Foul Manifestation", "p": [], "x": ["nature_ooze_attacks"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Foul_Manifestation", "s": "The Foul Manifestation is a sludge ooze located in the Heaps on Mechagon Island.", "t": "Foul Manifestation"}
-{"id": "world-of-warcraft|83828", "b": 1, "n": "Island Expedition\nFoulshriek", "p": [], "x": ["foul_breath"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Foulshriek", "s": "Foulshriek is a skeletal bird of prey who can be encountered during Island Expeditions.", "t": "Foulshriek"}
+{"id": "world-of-warcraft|83819", "u": "https://wowpedia.fandom.com/wiki/Foul_Manifestation", "t": "Foul Manifestation", "b": 1, "n": "Foul Manifestation", "p": [], "x": ["nature damage", "summoning", "target designation", "sludge attack", "splatter attack"], "f": [], "z": "", "st": "game", "s": "The Foul Manifestation is a sludge ooze located in the Heaps on Mechagon Island.", "fq": ""}
+{"id": "world-of-warcraft|83828", "u": "https://wowpedia.fandom.com/wiki/Foulshriek", "t": "Foulshriek", "b": 1, "n": "Foulshriek", "p": [], "x": ["breath attack", "shriek attack", "interrupt", "undead"], "f": [], "z": "", "st": "game", "s": "Island Expedition Foulshriek is a skeletal bird of prey who can be encountered during Island Expeditions.", "fq": ""}
 {"id": "world-of-warcraft|83886", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Four_Dons", "t": "Four Dons"}
 {"id": "world-of-warcraft|83891", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forsworn_Feather", "t": "Forsworn Feather"}
 {"id": "world-of-warcraft|83892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fortified_Leg_Braces", "t": "Fortified Leg Braces"}
@@ -65,32 +65,32 @@
 {"id": "world-of-warcraft|83898", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forsworn_Aquilon", "t": "Forsworn Aquilon"}
 {"id": "world-of-warcraft|83926", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Forward_Assault_Camp", "t": "Forward Assault Camp"}
 {"id": "world-of-warcraft|83959", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Four_of_Putrescence", "t": "Four of Putrescence"}
-{"id": "world-of-warcraft|83995", "b": 1, "n": "__NOTOC__\nFranklin Lloyd", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Franklin_Lloyd", "s": "__NOTOC__ Franklin Lloyd is a Forsaken artisan engineering trainer located in the Rogues' Quarter in the Undercity.", "t": "Franklin Lloyd"}
-{"id": "world-of-warcraft|84007", "b": 1, "n": "Franklin Hamar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Franklin_Hamar", "s": "Franklin Hamar is a human tailoring vendor located in the Lakeshire Inn in the Redridge Mountains.", "t": "Franklin Hamar"}
+{"id": "world-of-warcraft|83995", "u": "https://wowpedia.fandom.com/wiki/Franklin_Lloyd", "t": "Franklin Lloyd", "b": 1, "n": "Franklin Lloyd", "p": [], "x": [], "f": [], "z": "none stated: engineering trainer, no ability stated", "st": "game", "s": "__NOTOC__ Franklin Lloyd is a Forsaken artisan engineering trainer located in the Rogues' Quarter in the Undercity.", "fq": ""}
+{"id": "world-of-warcraft|84007", "u": "https://wowpedia.fandom.com/wiki/Franklin_Hamar", "t": "Franklin Hamar", "b": 1, "n": "Franklin Hamar", "p": [], "x": [], "f": [], "z": "none stated: tailoring vendor, no ability stated", "st": "game", "s": "Franklin Hamar is a human tailoring vendor located in the Lakeshire Inn in the Redridge Mountains.", "fq": ""}
 {"id": "world-of-warcraft|84008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragmented_Magic", "t": "Fragmented Magic"}
 {"id": "world-of-warcraft|84009", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frayfeather_Hippogryph", "t": "Frayfeather Hippogryph"}
-{"id": "world-of-warcraft|84016", "b": 1, "n": "Frankal Stonebridge", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frankal_Stonebridge", "s": "Frankal Stonebridge is a dwarf quest giver located at Bronzebeard Encampment in Silithus.", "t": "Frankal Stonebridge"}
+{"id": "world-of-warcraft|84016", "u": "https://wowpedia.fandom.com/wiki/Frankal_Stonebridge", "t": "Frankal Stonebridge", "b": 1, "n": "Frankal Stonebridge", "p": [], "x": [], "f": [], "z": "none stated: dwarf quest giver, no ability stated", "st": "game", "s": "Frankal Stonebridge is a dwarf quest giver located at Bronzebeard Encampment in Silithus.", "fq": ""}
 {"id": "world-of-warcraft|84049", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragrant_Flowers", "t": "Fragrant Flowers"}
 {"id": "world-of-warcraft|84051", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragrant_Cauldron", "t": "Fragrant Cauldron"}
-{"id": "world-of-warcraft|84077", "b": 1, "n": "Frax Bucketdrop", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frax_Bucketdrop", "s": "Frax Bucketdrop is a goblin flight master located at Thondroril River in the Eastern Plaguelands.", "t": "Frax Bucketdrop"}
+{"id": "world-of-warcraft|84077", "u": "https://wowpedia.fandom.com/wiki/Frax_Bucketdrop", "t": "Frax Bucketdrop", "b": 1, "n": "Frax Bucketdrop", "p": [], "x": [], "f": [], "z": "none stated: goblin flight master, no ability stated", "st": "game", "s": "Frax Bucketdrop is a goblin flight master located at Thondroril River in the Eastern Plaguelands.", "fq": ""}
 {"id": "world-of-warcraft|84087", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frazzlecraz_Motherlode", "t": "Frazzlecraz Motherlode"}
-{"id": "world-of-warcraft|84103", "b": 1, "n": "__NOTOC__\nFranny Mertz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Franny_Mertz", "s": "__NOTOC__ Franny Mertz is a Forsaken flight master located at Forsaken Rear Guard in Silverpine Forest.", "t": "Franny Mertz"}
+{"id": "world-of-warcraft|84103", "u": "https://wowpedia.fandom.com/wiki/Franny_Mertz", "t": "Franny Mertz", "b": 1, "n": "Franny Mertz", "p": [], "x": [], "f": [], "z": "none stated: Forsaken flight master, no ability stated", "st": "game", "s": "__NOTOC__ Franny Mertz is a Forsaken flight master located at Forsaken Rear Guard in Silverpine Forest.", "fq": ""}
 {"id": "world-of-warcraft|84179", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragment_of_Anguish", "t": "Fragment of Anguish"}
 {"id": "world-of-warcraft|84201", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragments_of_Memory", "t": "Fragments of Memory"}
 {"id": "world-of-warcraft|84220", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragment_of_Uul", "t": "Fragment of Uul"}
-{"id": "world-of-warcraft|84253", "b": 1, "n": "Franklin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Franklin", "s": "Franklin is a mastiff located in Redridge Pass in Redridge Mountains during Tracking Tipoff.", "t": "Franklin"}
+{"id": "world-of-warcraft|84253", "u": "https://wowpedia.fandom.com/wiki/Franklin", "t": "Franklin", "b": 1, "n": "Franklin", "p": [], "x": [], "f": [], "z": "none stated: mastiff dog, no ability stated", "st": "game", "s": "Franklin is a mastiff located in Redridge Pass in Redridge Mountains during Tracking Tipoff.", "fq": ""}
 {"id": "world-of-warcraft|84264", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractured_Personality_Module", "t": "Fractured Personality Module"}
 {"id": "world-of-warcraft|84267", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragment_of_Zem%27lan%27s_Lost_Treasure_Map", "t": "Fragment of Zem'lan's Lost Treasure Map"}
 {"id": "world-of-warcraft|84269", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Free_T-Shirt", "t": "Free T-Shirt"}
 {"id": "world-of-warcraft|84292", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Foxicopter", "t": "Foxicopter"}
 {"id": "world-of-warcraft|84293", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractured_Obsidian_Claw", "t": "Fractured Obsidian Claw"}
-{"id": "world-of-warcraft|84295", "b": 1, "n": "__NOTOC__\nFrazzle Frostfingers", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frazzle_Frostfingers", "s": "__NOTOC__ Frazzle Frostfingers is a gnome mage trainer located in the Training Hall in Stormwind City.", "t": "Frazzle Frostfingers"}
+{"id": "world-of-warcraft|84295", "u": "https://wowpedia.fandom.com/wiki/Frazzle_Frostfingers", "t": "Frazzle Frostfingers", "b": 1, "n": "Frazzle Frostfingers", "p": [], "x": [], "f": [], "z": "none stated: gnome mage trainer; teaches Blink, no own ability", "st": "game", "s": "__NOTOC__ Frazzle Frostfingers is a gnome mage trainer located in the Training Hall in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|84327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractured_Phantasma_Lure", "t": "Fractured Phantasma Lure"}
 {"id": "world-of-warcraft|84328", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragments_of_Obscurity", "t": "Fragments of Obscurity"}
 {"id": "world-of-warcraft|84329", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractured_Bone_Shards", "t": "Fractured Bone Shards"}
 {"id": "world-of-warcraft|84345", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragments_of_the_Elder_Antlers", "t": "Fragments of the Elder Antlers"}
 {"id": "world-of-warcraft|84371", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fracturing_Rumbler", "t": "Fracturing Rumbler"}
-{"id": "world-of-warcraft|84386", "b": 1, "n": "Fraggel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fraggel", "s": "Fraggel is a goblin located at Zen'shiri Trading Post in the Valley of Strength in Orgrimmar.", "t": "Fraggel"}
+{"id": "world-of-warcraft|84386", "u": "https://wowpedia.fandom.com/wiki/Fraggel", "t": "Fraggel", "b": 1, "n": "Fraggel", "p": [], "x": [], "f": [], "z": "none stated: goblin, no ability stated", "st": "game", "s": "Fraggel is a goblin located at Zen'shiri Trading Post in the Valley of Strength in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|84390", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fragmented_Hakkari_Bijou", "t": "Fragmented Hakkari Bijou"}
 {"id": "world-of-warcraft|84398", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freed_Emberstone_Villager", "t": "Freed Emberstone Villager"}
 {"id": "world-of-warcraft|84412", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fractures_in_Time_campaign", "t": "Fractures in Time campaign"}
@@ -116,7 +116,7 @@
 {"id": "world-of-warcraft|84576", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Frenzied Golem"}
 {"id": "world-of-warcraft|84587", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frightened_Laborer", "t": "Frightened Laborer"}
 {"id": "world-of-warcraft|84598", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freya%27s_Spring_Water", "t": "Freya's Spring Water"}
-{"id": "world-of-warcraft|84599", "b": 1, "n": "Freyja", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Freyja", "s": "Freyja is the pet wolf of Ranger Wain, located at Trueshot Lodge in Highmountain.", "t": "Freyja"}
+{"id": "world-of-warcraft|84599", "u": "https://wowpedia.fandom.com/wiki/Freyja", "t": "Freyja", "b": 1, "n": "Freyja", "p": [], "x": [], "f": [], "z": "none stated: pet wolf, no ability stated", "st": "game", "s": "Freyja is the pet wolf of Ranger Wain, located at Trueshot Lodge in Highmountain.", "fq": ""}
 {"id": "world-of-warcraft|84613", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Plaguewing", "t": "Frenzied Plaguewing"}
 {"id": "world-of-warcraft|84614", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friends_In_Places_Yet_Even_Higher_Than_That", "t": "Friends In Places Yet Even Higher Than That"}
 {"id": "world-of-warcraft|84681", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freshwater_Longfin", "t": "Freshwater Longfin"}
@@ -144,7 +144,7 @@
 {"id": "world-of-warcraft|84974", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Queen%27s_Lair", "t": "Frost Queen's Lair"}
 {"id": "world-of-warcraft|84989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Breath", "t": "Frost Breath"}
 {"id": "world-of-warcraft|85004", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Spit", "t": "Frost Spit"}
-{"id": "world-of-warcraft|85009", "b": 1, "n": "Friz Groundspin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Friz_Groundspin", "s": "Friz Groundspin is a goblin flight master located at Southern Rocketway Terminus in Azshara.", "t": "Friz Groundspin"}
+{"id": "world-of-warcraft|85009", "u": "https://wowpedia.fandom.com/wiki/Friz_Groundspin", "t": "Friz Groundspin", "b": 1, "n": "Friz Groundspin", "p": [], "x": [], "f": [], "z": "none stated: flight master, no ability stated", "st": "game", "s": "Friz Groundspin is a goblin flight master located at Southern Rocketway Terminus in Azshara.", "fq": ""}
 {"id": "world-of-warcraft|85014", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frolick", "t": "Frolick"}
 {"id": "world-of-warcraft|85028", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostboar_Drifts", "t": "Frostboar Drifts"}
 {"id": "world-of-warcraft|85040", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frizzo%27s_Fingertrap", "t": "Frizzo's Fingertrap"}
@@ -152,7 +152,7 @@
 {"id": "world-of-warcraft|85083", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost-Imbued_Gem", "t": "Frost-Imbued Gem"}
 {"id": "world-of-warcraft|85117", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Flayer_Hatchling", "t": "Frost Flayer Hatchling"}
 {"id": "world-of-warcraft|85118", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Flayer", "t": "Frost Flayer"}
-{"id": "world-of-warcraft|85119", "b": 1, "n": "Mechagon Island\nFrizzle Smashcash", "p": [], "x": ["shaman_spells"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frizzle_Smashcash", "s": "Frizzle Smashcash is a goblin located at the Western Spray on Mechagon Island.", "t": "Frizzle Smashcash"}
+{"id": "world-of-warcraft|85119", "u": "https://wowpedia.fandom.com/wiki/Frizzle_Smashcash", "t": "Frizzle Smashcash", "b": 1, "n": "Frizzle Smashcash", "p": [], "x": ["flame shock", "lava burst", "lightning bolt", "water shield"], "f": [], "z": "", "st": "game", "s": "Mechagon Island Frizzle Smashcash is a goblin located at the Western Spray on Mechagon Island.", "fq": ""}
 {"id": "world-of-warcraft|85137", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostbite_Wand", "t": "Frostbite Wand"}
 {"id": "world-of-warcraft|85146", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frigid_Wildseed", "t": "Frigid Wildseed"}
 {"id": "world-of-warcraft|85208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostbrood_Proto-Wyrm", "t": "Frostbrood Proto-Wyrm"}
@@ -160,7 +160,7 @@
 {"id": "world-of-warcraft|85240", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Keep", "t": "Frostwolf Keep"}
 {"id": "world-of-warcraft|85244", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostmane_Hold", "t": "Frostmane Hold"}
 {"id": "world-of-warcraft|85262", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostfire_Hot_Springs", "t": "Frostfire Hot Springs"}
-{"id": "world-of-warcraft|85277", "b": 1, "n": "Frostmaw", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostmaw", "s": "Frostmaw was a level 37 yeti found in the Alterac Mountains.", "t": "Frostmaw"}
+{"id": "world-of-warcraft|85277", "u": "https://wowpedia.fandom.com/wiki/Frostmaw", "t": "Frostmaw", "b": 1, "n": "Frostmaw", "p": [], "x": [], "f": [], "z": "none stated: named yeti, no ability stated", "st": "game", "s": "Frostmaw was a level 37 yeti found in the Alterac Mountains.", "fq": ""}
 {"id": "world-of-warcraft|85309", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostland", "t": "Frostland"}
 {"id": "world-of-warcraft|85322", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostmaw%27s_Mane", "t": "Frostmaw's Mane"}
 {"id": "world-of-warcraft|85327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostfire_Bolt", "t": "Frostfire Bolt"}
@@ -168,9 +168,9 @@
 {"id": "world-of-warcraft|85339", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostpaw_tribe", "t": "Frostpaw tribe"}
 {"id": "world-of-warcraft|85369", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostsabre", "t": "Frostsabre"}
 {"id": "world-of-warcraft|85371", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostfloe_Deep", "t": "Frostfloe Deep"}
-{"id": "world-of-warcraft|85398", "b": 1, "n": "__NOTOC__\nFrostilicus", "p": [], "x": ["frost_spells"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostilicus", "s": "__NOTOC__ Frostilicus is a named unbound water elemental found within Frostwhisper Gorge in Winterspring.", "t": "Frostilicus"}
+{"id": "world-of-warcraft|85398", "u": "https://wowpedia.fandom.com/wiki/Frostilicus", "t": "Frostilicus", "b": 1, "n": "Frostilicus", "p": [], "x": ["blizzard", "chilled", "frost armor", "frost nova", "frostbolt", "ice lance"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frostilicus is a named unbound water elemental found within Frostwhisper Gorge in Winterspring.", "fq": ""}
 {"id": "world-of-warcraft|85400", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostmane_Front", "t": "Frostmane Front"}
-{"id": "world-of-warcraft|85410", "b": 1, "n": "Frostflower", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostflower", "s": "Frostflower is a pandaren located at the Shrine of Seven Stars.", "t": "Frostflower"}
+{"id": "world-of-warcraft|85410", "u": "https://wowpedia.fandom.com/wiki/Frostflower", "t": "Frostflower", "b": 1, "n": "Frostflower", "p": [], "x": [], "f": [], "z": "none stated: pandaren, no ability stated", "st": "game", "s": "Frostflower is a pandaren located at the Shrine of Seven Stars.", "fq": ""}
 {"id": "world-of-warcraft|85427", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostfire_Ridge", "t": "Frostfire Ridge"}
 {"id": "world-of-warcraft|85428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Orcs", "t": "Frostwolf Orcs"}
 {"id": "world-of-warcraft|85445", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwall_Tavern", "t": "Frostwall Tavern"}
@@ -186,7 +186,7 @@
 {"id": "world-of-warcraft|85653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Throne", "t": "Frozen Throne"}
 {"id": "world-of-warcraft|85719", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwoven_Power", "t": "Frostwoven Power"}
 {"id": "world-of-warcraft|85726", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Power", "t": "Frozen Power"}
-{"id": "world-of-warcraft|85745", "b": 1, "n": "Frozo the Renowned", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frozo_the_Renowned", "s": "Frozo the Renowned is a gnome on a flying carpet outside the Forge of Fate in Dalaran.", "t": "Frozo the Renowned"}
+{"id": "world-of-warcraft|85745", "u": "https://wowpedia.fandom.com/wiki/Frozo_the_Renowned", "t": "Frozo the Renowned", "b": 1, "n": "Frozo the Renowned", "p": [], "x": [], "f": [], "z": "none stated: gnome on a carpet, no ability stated", "st": "game", "s": "Frozo the Renowned is a gnome on a flying carpet outside the Forge of Fate in Dalaran.", "fq": ""}
 {"id": "world-of-warcraft|85755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fulmination", "t": "Fulmination"}
 {"id": "world-of-warcraft|85772", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fun_for_the_Little_Ones", "t": "Fun for the Little Ones"}
 {"id": "world-of-warcraft|85802", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Supplies", "t": "Frozen Supplies"}
@@ -201,15 +201,15 @@
 {"id": "world-of-warcraft|85983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Funeral_Prayer_Beads", "t": "Funeral Prayer Beads"}
 {"id": "world-of-warcraft|85984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozenhorn_Rampager", "t": "Frozenhorn Rampager"}
 {"id": "world-of-warcraft|85985", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungret", "t": "Fungret"}
-{"id": "world-of-warcraft|86065", "b": 1, "n": "Furen Longbeard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furen_Longbeard", "s": "Furen Longbeard is a dwarf quest giver located in the Dwarven District in Stormwind City.", "t": "Furen Longbeard"}
+{"id": "world-of-warcraft|86065", "u": "https://wowpedia.fandom.com/wiki/Furen_Longbeard", "t": "Furen Longbeard", "b": 1, "n": "Furen Longbeard", "p": [], "x": [], "f": [], "z": "none stated: dwarf quest giver, no ability stated", "st": "game", "s": "Furen Longbeard is a dwarf quest giver located in the Dwarven District in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|86071", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Funny_Bunny%27s_Egg_Hunt", "t": "Funny Bunny's Egg Hunt"}
-{"id": "world-of-warcraft|86075", "b": 1, "n": "__NOTOC__\nFurnan Skysoar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furnan_Skysoar", "s": "__NOTOC__ Furnan Skysoar is a dwarf gryphon flight master located at Allerian Stronghold in Terokkar Forest.", "t": "Furnan Skysoar"}
-{"id": "world-of-warcraft|86077", "b": 1, "n": "__NOTOC__\nFurgu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furgu", "s": "__NOTOC__ Furgu is a draenei hippogryph flight master located at Telaar in Nagrand.", "t": "Furgu"}
+{"id": "world-of-warcraft|86075", "u": "https://wowpedia.fandom.com/wiki/Furnan_Skysoar", "t": "Furnan Skysoar", "b": 1, "n": "Furnan Skysoar", "p": [], "x": [], "f": [], "z": "none stated: gryphon flight master, no ability stated", "st": "game", "s": "__NOTOC__ Furnan Skysoar is a dwarf gryphon flight master located at Allerian Stronghold in Terokkar Forest.", "fq": ""}
+{"id": "world-of-warcraft|86077", "u": "https://wowpedia.fandom.com/wiki/Furgu", "t": "Furgu", "b": 1, "n": "Furgu", "p": [], "x": [], "f": [], "z": "none stated: hippogryph flight master, no ability stated", "st": "game", "s": "__NOTOC__ Furgu is a draenei hippogryph flight master located at Telaar in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|86098", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Further_Conversions", "t": "Further Conversions"}
 {"id": "world-of-warcraft|86218", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Gladiator%27s_Totem_of_Indomitability", "t": "Furious Gladiator's Totem of Indomitability"}
 {"id": "world-of-warcraft|86229", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Gladiator%27s_Idol_of_Tenacity", "t": "Furious Gladiator's Idol of Tenacity"}
 {"id": "world-of-warcraft|86351", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Stone_Spirit", "t": "Furious Stone Spirit"}
-{"id": "world-of-warcraft|86354", "b": 1, "n": "Furgus Warpwood", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furgus_Warpwood", "s": "Furgus Warpwood is an ancient of lore located in the Warpwood Quarter in Dire Maul.", "t": "Furgus Warpwood"}
+{"id": "world-of-warcraft|86354", "u": "https://wowpedia.fandom.com/wiki/Furgus_Warpwood", "t": "Furgus Warpwood", "b": 1, "n": "Furgus Warpwood", "p": [], "x": [], "f": [], "z": "none stated: ancient of lore quest giver, no ability stated", "st": "game", "s": "Furgus Warpwood is an ancient of lore located in the Warpwood Quarter in Dire Maul.", "fq": ""}
 {"id": "world-of-warcraft|86356", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungus_Among_Us", "t": "Fungus Among Us"}
 {"id": "world-of-warcraft|86361", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furies", "t": "Furies"}
 {"id": "world-of-warcraft|86414", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Funk_Golem", "t": "Funk Golem"}
@@ -219,8 +219,8 @@
 {"id": "world-of-warcraft|86496", "b": 0, "u": "https://wowpedia.fandom.com/wiki/G%27Hanir", "t": "G'Hanir"}
 {"id": "world-of-warcraft|86500", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gadgetzan_Times", "t": "Gadgetzan Times"}
 {"id": "world-of-warcraft|86502", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fused_Wiring", "t": "Fused Wiring"}
-{"id": "world-of-warcraft|86506", "b": 1, "n": "Fyr Mistrunner", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fyr_Mistrunner", "s": "Fyr Mistrunner is a tauren bread vendor located at Breads and Grains on the lower rise in Thunder Bluff.", "t": "Fyr Mistrunner"}
-{"id": "world-of-warcraft|86523", "b": 1, "n": "G'eras", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/G%27eras", "s": "G'eras is a Heroic boss rewards vendor located in the central dome of the Terrace of Light in the neutral Shattrath City.", "t": "G'eras"}
+{"id": "world-of-warcraft|86506", "u": "https://wowpedia.fandom.com/wiki/Fyr_Mistrunner", "t": "Fyr Mistrunner", "b": 1, "n": "Fyr Mistrunner", "p": [], "x": [], "f": [], "z": "none stated: tauren bread vendor, no ability stated", "st": "game", "s": "Fyr Mistrunner is a tauren bread vendor located at Breads and Grains on the lower rise in Thunder Bluff.", "fq": ""}
+{"id": "world-of-warcraft|86523", "u": "https://wowpedia.fandom.com/wiki/G%27eras", "t": "G'eras", "b": 1, "n": "G'eras", "p": [], "x": [], "f": [], "z": "none stated: rewards vendor, no ability stated", "st": "game", "s": "G'eras is a Heroic boss rewards vendor located in the central dome of the Terrace of Light in the neutral Shattrath City.", "fq": ""}
 {"id": "world-of-warcraft|86555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gaea_Seed", "t": "Gaea Seed"}
 {"id": "world-of-warcraft|86563", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Furywing%27s_Egg", "t": "Furywing's Egg"}
 {"id": "world-of-warcraft|86602", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fury_of_1%2C000_Fists", "t": "Fury of 1,000 Fists"}
@@ -240,11 +240,11 @@
 {"id": "world-of-warcraft|86883", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fury_Incarnate_campaign", "t": "Fury Incarnate campaign"}
 {"id": "world-of-warcraft|86888", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gank", "t": "Gank"}
 {"id": "world-of-warcraft|86895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Galvanized_Horn", "t": "Galvanized Horn"}
-{"id": "world-of-warcraft|86898", "b": 1, "n": "Galvan the Ancient", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Galvan_the_Ancient", "s": "Galvan the Ancient is a dwarf quest giver located just south of the entrance to Zul'Gurub in Northern Stranglethorn.", "t": "Galvan the Ancient"}
-{"id": "world-of-warcraft|86899", "b": 1, "n": "Gakin the Darkbinder", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gakin_the_Darkbinder", "s": "Gakin the Darkbinder is a human warlock located in the Slaughtered Lamb in the Mage Quarter of Stormwind City.", "t": "Gakin the Darkbinder"}
+{"id": "world-of-warcraft|86898", "u": "https://wowpedia.fandom.com/wiki/Galvan_the_Ancient", "t": "Galvan the Ancient", "b": 1, "n": "Galvan the Ancient", "p": [], "x": [], "f": [], "z": "none stated: dwarf quest giver, no ability stated", "st": "game", "s": "Galvan the Ancient is a dwarf quest giver located just south of the entrance to Zul'Gurub in Northern Stranglethorn.", "fq": ""}
+{"id": "world-of-warcraft|86899", "u": "https://wowpedia.fandom.com/wiki/Gakin_the_Darkbinder", "t": "Gakin the Darkbinder", "b": 1, "n": "Gakin the Darkbinder", "p": [], "x": ["warlock magic"], "f": [], "z": "", "st": "game", "s": "Gakin the Darkbinder is a human warlock located in the Slaughtered Lamb in the Mage Quarter of Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|86906", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gallows%27_End_Tavern", "t": "Gallows' End Tavern"}
-{"id": "world-of-warcraft|86909", "b": 1, "n": "I", "p": [], "x": ["pride_breaker"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gamon", "s": "Gamon is an elite named tauren found in the Valley of Strength within Orgrimmar.", "t": "Gamon"}
+{"id": "world-of-warcraft|86909", "u": "https://wowpedia.fandom.com/wiki/Gamon", "t": "Gamon", "b": 1, "n": "Gamon", "p": [], "x": ["pride breaker", "demoralizing shout", "hamstring", "heroic strike", "mortal strike", "recklessness", "axe fighting"], "f": [], "z": "", "st": "game", "s": "I, Gamon, will save us!", "fq": ""}
 {"id": "world-of-warcraft|86915", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Gallows' Corner"}
-{"id": "world-of-warcraft|86918", "b": 1, "n": "Gan'zulah", "p": [], "x": ["enrage"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gan%27zulah", "s": "Gan'zulah is a jungle troll found in Zul'Kunda in Northern Stranglethorn.", "t": "Gan'zulah"}
+{"id": "world-of-warcraft|86918", "u": "https://wowpedia.fandom.com/wiki/Gan%27zulah", "t": "Gan'zulah", "b": 1, "n": "Gan'zulah", "p": [], "x": ["enrage", "mutilate"], "f": [], "z": "", "st": "game", "s": "Gan'zulah is a jungle troll found in Zul'Kunda in Northern Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|86926", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gallan_Cuffs", "t": "Gallan Cuffs"}
-{"id": "world-of-warcraft|86927", "b": 1, "n": "Ganoosh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ganoosh", "s": "Ganoosh is a leper gnome found in the Apothecarium in the Undercity.", "t": "Ganoosh"}
+{"id": "world-of-warcraft|86927", "u": "https://wowpedia.fandom.com/wiki/Ganoosh", "t": "Ganoosh", "b": 1, "n": "Ganoosh", "p": [], "x": [], "f": [], "z": "none stated: leper gnome, no ability stated", "st": "game", "s": "Ganoosh is a leper gnome found in the Apothecarium in the Undercity.", "fq": ""}

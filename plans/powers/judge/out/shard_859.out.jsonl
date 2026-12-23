@@ -31,9 +31,9 @@
 {"id": "xenoblade|10017", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jail_Skirmisher", "t": "Jail Skirmisher"}
 {"id": "xenoblade|10018", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jail_Vanguard", "t": "Jail Vanguard"}
 {"id": "xenoblade|10019", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kaalm_Garaffa", "t": "Kaalm Garaffa"}
-{"id": "xenoblade|10020", "b": 1, "n": "Jango", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jango", "s": "Jango is an NPC in .", "t": "Jango"}
-{"id": "xenoblade|10022", "b": 1, "n": "Jhodor", "p": [], "x": [], "f": [], "z": "none stated: only combat stats/arts listed, no supernatural power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jhodor", "s": "Jhodor (Japanese: , Jodou) is an NPC in who can be found in Agnus Castle.", "t": "Jhodor"}
-{"id": "xenoblade|10023", "b": 1, "n": "Kanata", "p": [], "x": [], "f": [], "z": "none stated: only combat stats/arts listed, no supernatural power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kanata", "s": "Kanata (Japanese: , Kanata) is a NPC in .", "t": "Kanata"}
+{"id": "xenoblade|10020", "u": "https://xenoblade.fandom.com/wiki/Jango", "t": "Jango", "b": 1, "n": "Jango", "p": [], "x": [], "f": [], "z": "none stated: squad member, quest figure, no ability stated", "st": "game", "s": "Jango is an NPC in . He was part of Lenny's squad alongside Olivia-Anne and Marlon before being killed by monsters in Yzana Plains.", "fq": ""}
+{"id": "xenoblade|10022", "u": "https://xenoblade.fandom.com/wiki/Jhodor", "t": "Jhodor", "b": 1, "n": "Jhodor", "p": [], "x": [], "f": [], "z": "none stated: quest boss and soldier, no ability stated", "st": "game", "s": "Jhodor (Japanese: , Jodou) is an NPC in who can be found in Agnus Castle.", "fq": ""}
+{"id": "xenoblade|10023", "u": "https://xenoblade.fandom.com/wiki/Kanata", "t": "Kanata", "b": 1, "n": "Kanata", "p": [], "x": [], "f": [], "z": "none stated: quest enemy and Agnus soldier, no ability stated", "st": "game", "s": "Kanata (Japanese: , Kanata) is a NPC in .", "fq": ""}
 {"id": "xenoblade|10024", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keen_Beak", "t": "Keen Beak"}
 {"id": "xenoblade|10025", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kevesi_Infantry_Exosuit", "t": "Kevesi Infantry Exosuit"}
 {"id": "xenoblade|10026", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jeweled_Pebble", "t": "Jeweled Pebble"}
@@ -44,19 +44,19 @@
 {"id": "xenoblade|10032", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Galahad_Fortress_Quests", "t": "Galahad Fortress Quests"}
 {"id": "xenoblade|10034", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kallow_Aries", "t": "Kallow Aries"}
 {"id": "xenoblade|10035", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Karorii_Ories", "t": "Karorii Ories"}
-{"id": "xenoblade|10036", "b": 1, "n": "The Itiya Darbus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Itiya_Darbus", "s": "The Itiya Darbus is a Quest Exclusive Boss in .", "t": "Itiya Darbus"}
+{"id": "xenoblade|10036", "u": "https://xenoblade.fandom.com/wiki/Itiya_Darbus", "t": "Itiya Darbus", "b": 1, "n": "Itiya Darbus", "p": [], "x": [], "f": [], "z": "none stated: quest boss, Darbus family member, no ability stated", "st": "game", "s": "The Itiya Darbus is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|10037", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keves_Rescuer_Elite", "t": "Keves Rescuer Elite"}
 {"id": "xenoblade|10038", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keves_Trooper_Elite", "t": "Keves Trooper Elite"}
-{"id": "xenoblade|10040", "b": 1, "n": "Ix", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ix", "s": "Ix, also known as No.", "t": "Ix"}
-{"id": "xenoblade|10041", "b": 1, "n": "Jumbo Tirkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jumbo_Tirkin", "s": "Jumbo Tirkin is an NPC in who can be found at Ag's Talon on Elaice Highway during Knowing Your Family.", "t": "Jumbo Tirkin"}
+{"id": "xenoblade|10040", "u": "https://xenoblade.fandom.com/wiki/Ix", "t": "Ix", "b": 1, "n": "Ix", "p": [], "x": [], "f": [], "z": "none stated: NPC colony member, no ability stated", "st": "game", "s": "Ix, also known as No.", "fq": ""}
+{"id": "xenoblade|10041", "u": "https://xenoblade.fandom.com/wiki/Jumbo_Tirkin", "t": "Jumbo Tirkin", "b": 1, "n": "Jumbo Tirkin", "p": [], "x": [], "f": [], "z": "none stated: NPC Tirkin father, no ability stated", "st": "game", "s": "Jumbo Tirkin is an NPC in who can be found at Ag's Talon on Elaice Highway during Knowing Your Family.", "fq": ""}
 {"id": "xenoblade|10042", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keves_Deathsapper", "t": "Keves Deathsapper"}
-{"id": "xenoblade|10043", "b": 1, "n": "The Keves Armadillo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Keves_Armadillo", "s": "The Keves Armadillo is a Quest Exclusive Boss in .", "t": "Keves Armadillo"}
+{"id": "xenoblade|10043", "u": "https://xenoblade.fandom.com/wiki/Keves_Armadillo", "t": "Keves Armadillo", "b": 1, "n": "Keves Armadillo", "p": [], "x": [], "f": [], "z": "none stated: quest boss creature, no ability stated", "st": "game", "s": "The Keves Armadillo is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|10045", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kaleidoscopic_Core", "t": "Kaleidoscopic Core"}
-{"id": "xenoblade|10049", "b": 1, "n": "The Kevesi Ferronis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kevesi_Ferronis", "s": "The Kevesi Ferronis is a Boss in .", "t": "Kevesi Ferronis"}
-{"id": "xenoblade|10050", "b": 1, "n": "Jilljill", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jilljill", "s": "Jilljill is a Nopon NPC in .", "t": "Jilljill"}
+{"id": "xenoblade|10049", "u": "https://xenoblade.fandom.com/wiki/Kevesi_Ferronis", "t": "Kevesi Ferronis", "b": 1, "n": "Kevesi Ferronis", "p": [], "x": [], "f": [], "z": "none stated: boss with no arts of its own, no ability stated", "st": "game", "s": "The Kevesi Ferronis is a Boss in .", "fq": ""}
+{"id": "xenoblade|10050", "u": "https://xenoblade.fandom.com/wiki/Jilljill", "t": "Jilljill", "b": 1, "n": "Jilljill", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Jilljill is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|10051", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keves_Patroller", "t": "Keves Patroller"}
-{"id": "xenoblade|10053", "b": 1, "n": "Jethro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jethro", "s": "Jethro is an NPC in .", "t": "Jethro"}
-{"id": "xenoblade|10054", "b": 1, "n": "Kayleigh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kayleigh", "s": "Kayleigh is an NPC in .", "t": "Kayleigh"}
+{"id": "xenoblade|10053", "u": "https://xenoblade.fandom.com/wiki/Jethro", "t": "Jethro", "b": 1, "n": "Jethro", "p": [], "x": [], "f": [], "z": "none stated: NPC in Colony 9, no ability stated", "st": "game", "s": "Jethro is an NPC in .", "fq": ""}
+{"id": "xenoblade|10054", "u": "https://xenoblade.fandom.com/wiki/Kayleigh", "t": "Kayleigh", "b": 1, "n": "Kayleigh", "p": [], "x": [], "f": [], "z": "none stated: former Keves soldier NPC, no ability stated", "st": "game", "s": "Kayleigh is an NPC in .", "fq": ""}
 {"id": "xenoblade|10055", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keves_Emblem", "t": "Keves Emblem"}
 {"id": "xenoblade|10056", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Joggyjoggy%27s_Amulet_-_Silver", "t": "Joggyjoggy's Amulet - Silver"}
 {"id": "xenoblade|10057", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Joggyjoggy%27s_Amulet_-_Gold", "t": "Joggyjoggy's Amulet - Gold"}
@@ -64,27 +64,27 @@
 {"id": "xenoblade|10060", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Joyful_Pippito", "t": "Joyful Pippito"}
 {"id": "xenoblade|10061", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Joyful_Ottil", "t": "Joyful Ottil"}
 {"id": "xenoblade|10064", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Katchafish_DX", "t": "Katchafish DX"}
-{"id": "xenoblade|10065", "b": 1, "n": "Kelemen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kelemen", "s": "Kelemen is a NPC in .", "t": "Kelemen"}
-{"id": "xenoblade|10066", "b": 1, "n": "Kato", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kato", "s": "Kato is a NPC in .", "t": "Kato"}
+{"id": "xenoblade|10065", "u": "https://xenoblade.fandom.com/wiki/Kelemen", "t": "Kelemen", "b": 1, "n": "Kelemen", "p": [], "x": [], "f": [], "z": "none stated: NPC weapon researcher, no ability stated", "st": "game", "s": "Kelemen is a NPC in .", "fq": ""}
+{"id": "xenoblade|10066", "u": "https://xenoblade.fandom.com/wiki/Kato", "t": "Kato", "b": 1, "n": "Kato", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Kato is a NPC in . He can be found at North Founders Street in the Residential District of New Los Angeles.", "fq": ""}
 {"id": "xenoblade|10067", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jammer_Familiv", "t": "Jammer Familiv"}
-{"id": "xenoblade|10068", "b": 1, "n": "Kaelith", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kaelith", "s": "Kaelith is an NPC in .", "t": "Kaelith"}
+{"id": "xenoblade|10068", "u": "https://xenoblade.fandom.com/wiki/Kaelith", "t": "Kaelith", "b": 1, "n": "Kaelith", "p": [], "x": [], "f": [], "z": "none stated: NPC from Mor Ardain, no ability stated", "st": "game", "s": "Kaelith is an NPC in .", "fq": ""}
 {"id": "xenoblade|10069", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jungle_Rumble", "t": "Jungle Rumble"}
 {"id": "xenoblade|10070", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Junk", "t": "Junk"}
 {"id": "xenoblade|10071", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Kaizar row"}
 {"id": "xenoblade|10073", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jovial_Saltat", "t": "Jovial Saltat"}
 {"id": "xenoblade|10074", "b": 2, "k": "weapon", "n": "Katars", "m": 1, "q": "Katars are spare weapon for Skells", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Katar", "s": "Katars are spare weapon for Skells in Xenoblade Chronicles X.", "t": "Katar"}
 {"id": "xenoblade|10075", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kneecap_Rock", "t": "Kneecap Rock"}
-{"id": "xenoblade|10076", "b": 1, "n": "Kilaki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kilaki", "s": "Kilaki (Japanese: , Kika) is a Nopon in Xenoblade Chronicles.", "t": "Kilaki"}
-{"id": "xenoblade|10077", "b": 1, "n": "King Squeeze", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/King_Squeeze", "s": "King Squeeze (Japanese: , Kingu Sukuizu) is a Homs in .", "t": "King Squeeze"}
-{"id": "xenoblade|10078", "b": 1, "n": "Kiroki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kiroki", "s": "Kiroki (Japanese: , Kiroro) is a Nopon in .", "t": "Kiroki"}
-{"id": "xenoblade|10079", "b": 1, "n": "Kokora", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kokora", "s": "Kokora (Japanese: , Kirara) is a Nopon in .", "t": "Kokora"}
-{"id": "xenoblade|10080", "b": 1, "n": "Kuriku", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kuriku", "s": "Kuriku (Japanese: , Kyuri) is a Nopon in Xenoblade Chronicles.", "t": "Kuriku"}
-{"id": "xenoblade|10081", "b": 1, "n": "Kofuko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kofuko", "s": "Kofuko (Japanese: , Fugofugo) is a Nopon in .", "t": "Kofuko"}
-{"id": "xenoblade|10082", "b": 1, "n": "Lalapa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lalapa", "s": "Lalapa (Japanese: , Rapan) is a Nopon in .", "t": "Lalapa"}
-{"id": "xenoblade|10084", "b": 1, "n": "Lar'shen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lar%27shen", "s": "Lar'shen (Japanese: , Chāruzu, Charles) is a High Entia in Xenoblade Chronicles.", "t": "Lar'shen"}
+{"id": "xenoblade|10076", "u": "https://xenoblade.fandom.com/wiki/Kilaki", "t": "Kilaki", "b": 1, "n": "Kilaki", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Kilaki (Japanese: , Kika) is a Nopon in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|10077", "u": "https://xenoblade.fandom.com/wiki/King_Squeeze", "t": "King Squeeze", "b": 1, "n": "King Squeeze", "p": [], "x": [], "f": [], "z": "none stated: loan shark, no ability stated", "st": "game", "s": "King Squeeze (Japanese: , Kingu Sukuizu) is a Homs in .", "fq": ""}
+{"id": "xenoblade|10078", "u": "https://xenoblade.fandom.com/wiki/Kiroki", "t": "Kiroki", "b": 1, "n": "Kiroki", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Kiroki (Japanese: , Kiroro) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|10079", "u": "https://xenoblade.fandom.com/wiki/Kokora", "t": "Kokora", "b": 1, "n": "Kokora", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Kokora (Japanese: , Kirara) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|10080", "u": "https://xenoblade.fandom.com/wiki/Kuriku", "t": "Kuriku", "b": 1, "n": "Kuriku", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Kuriku (Japanese: , Kyuri) is a Nopon in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|10081", "u": "https://xenoblade.fandom.com/wiki/Kofuko", "t": "Kofuko", "b": 1, "n": "Kofuko", "p": [], "x": [], "f": [], "z": "none stated: Nopon in armour shop, no ability stated", "st": "game", "s": "Kofuko (Japanese: , Fugofugo) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|10082", "u": "https://xenoblade.fandom.com/wiki/Lalapa", "t": "Lalapa", "b": 1, "n": "Lalapa", "p": [], "x": [], "f": [], "z": "none stated: Nopon at Chief's Residence, no ability stated", "st": "game", "s": "Lalapa (Japanese: , Rapan) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|10084", "u": "https://xenoblade.fandom.com/wiki/Lar%27shen", "t": "Lar'shen", "b": 1, "n": "Lar'shen", "p": [], "x": [], "f": [], "z": "none stated: High Entia, no ability stated", "st": "game", "s": "Lar'shen (Japanese: , Chāruzu, Charles) is a High Entia in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|10086", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kind_Lupa%27s_Grampypon", "t": "Kind Lupa's Grampypon"}
 {"id": "xenoblade|10087", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Large_Mango", "t": "Large Mango"}
-{"id": "xenoblade|10088", "b": 1, "n": "Lake Magdalena", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lake_Magdalena", "s": "Lake Magdalena (Japanese: , Komen no Magudarēna) is a Unique Monster in .", "t": "Lake Magdalena"}
+{"id": "xenoblade|10088", "u": "https://xenoblade.fandom.com/wiki/Lake_Magdalena", "t": "Lake Magdalena", "b": 1, "n": "Lake Magdalena", "p": [], "x": ["grand uppercut", "big water cannon", "ultra slap", "mega slap combo"], "f": [], "z": "", "st": "game", "s": "Lake Magdalena (Japanese: , Komen no Magudarēna) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|10089", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Krabble", "t": "Krabble"}
 {"id": "xenoblade|10090", "b": 2, "k": "armor", "n": "Lancelot Armour", "m": 1, "q": "Lancelot Armour is medium torso armour", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lancelot_Armour", "s": "Lancelot Armour is medium torso armour in .", "t": "Lancelot Armour"}
 {"id": "xenoblade|10091", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kyn_Shopping_Street", "t": "Kyn Shopping Street"}
@@ -107,7 +107,7 @@
 {"id": "xenoblade|10112", "b": 2, "k": "armor", "n": "Lagoon Gear", "m": 1, "q": "is medium head armour in Xenoblade Chronicles", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lagoon_Gear", "s": "Lagoon Gear (Japanese: , Ragūn Gia) is medium head armour in Xenoblade Chronicles.", "t": "Lagoon Gear"}
 {"id": "xenoblade|10113", "b": 2, "k": "armor", "n": "Lagoon Leggings", "m": 1, "q": "Lagoon Leggings are medium legs armour", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lagoon_Leggings", "s": "Lagoon Leggings are medium legs armour in Xenoblade Chronicles.", "t": "Lagoon Leggings"}
 {"id": "xenoblade|10115", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lakeside", "t": "Lakeside"}
-{"id": "xenoblade|10117", "b": 1, "n": "Lakebed Orthlus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lakebed_Orthlus", "s": "Lakebed Orthlus (Japanese: , Kotei no Ofuresu) is a quest exclusive Unique Monster in .", "t": "Lakebed Orthlus"}
+{"id": "xenoblade|10117", "u": "https://xenoblade.fandom.com/wiki/Lakebed_Orthlus", "t": "Lakebed Orthlus", "b": 1, "n": "Lakebed Orthlus", "p": [], "x": ["crush", "strike", "savage"], "f": [], "z": "", "st": "game", "s": "Lakebed Orthlus (Japanese: , Kotei no Ofuresu) is a quest exclusive Unique Monster in .", "fq": ""}
 {"id": "xenoblade|10118", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Krabble_Back_Moss", "t": "Krabble Back Moss"}
 {"id": "xenoblade|10121", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kilaki%27s_Note", "t": "Kilaki's Note"}
 {"id": "xenoblade|10123", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Laeklit_Mammut", "t": "Laeklit Mammut"}
@@ -132,33 +132,33 @@
 {"id": "xenoblade|10151", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kind_Words", "t": "Kind Words"}
 {"id": "xenoblade|10152", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lake_Terebra", "t": "Lake Terebra"}
 {"id": "xenoblade|10153", "b": 2, "k": "weapon", "n": "Knives", "m": 1, "q": "Knives are melee weapons", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Knife", "s": "Knives are melee weapons in Xenoblade Chronicles X.", "t": "Knife"}
-{"id": "xenoblade|10154", "b": 1, "n": "L'cirufe", "p": [], "x": [], "f": [], "z": "none stated: only combat stats/arts listed, no supernatural power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/L%27cirufe", "s": "L'cirufe (Japanese: , Ru Shirufe; English dub: ), commonly known as L (Japanese: , Rū; English dub: ), is one of the eight main playable characters in .", "t": "L'cirufe"}
+{"id": "xenoblade|10154", "u": "https://xenoblade.fandom.com/wiki/L%27cirufe", "t": "L'cirufe", "b": 1, "n": "L'cirufe", "p": [], "x": ["shield combat", "psycho launchers", "mindstorm", "dual dynamo", "lightning cloak", "flame cloak", "iron prison", "shooting star", "reality rift", "shield wall", "bombardier", "astral protection", "supershield", "starlight kick", "wild smash", "wild down", "stellar ray", "trash talk", "steel flesh", "mighty muscle", "shield screen", "long topple", "stand strong", "mechanoid slayer", "knight's soul", "double reflect"], "f": [], "z": "", "st": "game", "s": "We loathe them. They have ruined our once-peaceful life here.", "fq": ""}
 {"id": "xenoblade|10156", "b": 0, "u": "https://xenoblade.fandom.com/wiki/La_Mancha", "t": "La Mancha"}
-{"id": "xenoblade|10157", "b": 1, "n": "Yeah...I lost it all. Good-bye. Lao\nLao Huang", "p": [], "x": [], "f": [], "z": "none stated: only combat stats/arts listed, no supernatural power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lao", "s": "Lao Huang (Japanese: , Rao; English dub: ) is one of the eight main playable characters in .", "t": "Lao"}
+{"id": "xenoblade|10157", "u": "https://xenoblade.fandom.com/wiki/Lao", "t": "Lao", "b": 1, "n": "Lao", "p": [], "x": ["javelin fighting", "sniping", "shapeshifting", "ghost"], "f": [], "z": "", "st": "game", "s": "Yeah...I lost it all.", "fq": ""}
 {"id": "xenoblade|10158", "b": 2, "k": "vehicle", "n": "Lailah", "m": 2, "q": "Lailah is a Medium Type based Skell unit", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lailah", "s": "Lailah is a Medium Type based Skell unit in Xenoblade Chronicles X.", "t": "Lailah"}
 {"id": "xenoblade|10160", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lake_Falsaxum", "t": "Lake Falsaxum"}
-{"id": "xenoblade|10161", "b": 1, "n": "Kun'luarb", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kun%27luarb", "s": "Kun'luarb (Japanese: , Kun'eibu) is an NPC in Xenoblade Chronicles X.", "t": "Kun'luarb"}
-{"id": "xenoblade|10162", "b": 1, "n": "Langul", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Langul%2C_the_Alien_Payload", "s": "Langul, the Alien Payload (Japanese: , Iseijin Kakudantō Rangure) is a Tyrant in Xenoblade Chronicles X.", "t": "Langul, the Alien Payload"}
+{"id": "xenoblade|10161", "u": "https://xenoblade.fandom.com/wiki/Kun%27luarb", "t": "Kun'luarb", "b": 1, "n": "Kun'luarb", "p": [], "x": [], "f": [], "z": "none stated: NPC Orphean, no ability stated", "st": "game", "s": "Kun'luarb (Japanese: , Kun'eibu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10162", "u": "https://xenoblade.fandom.com/wiki/Langul%2C_the_Alien_Payload", "t": "Langul, the Alien Payload", "b": 1, "n": "Langul, the Alien Payload", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster with stats only, no ability stated", "st": "game", "s": "Langul, the Alien Payload (Japanese: , Iseijin Kakudantō Rangure) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10163", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lake_Mortifole", "t": "Lake Mortifole"}
-{"id": "xenoblade|10164", "b": 1, "n": "Lambert", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lambert%2C_the_Divine_Wind", "s": "Lambert, the Divine Wind (Japanese: , Kamikaze no Ranbāto) is a Tyrant in Xenoblade Chronicles X.", "t": "Lambert, the Divine Wind"}
-{"id": "xenoblade|10165", "b": 1, "n": "Kirsty", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kirsty", "s": "Kirsty (Japanese: , Kāsuti) is a NPC in Xenoblade Chronicles X.", "t": "Kirsty"}
+{"id": "xenoblade|10164", "u": "https://xenoblade.fandom.com/wiki/Lambert%2C_the_Divine_Wind", "t": "Lambert, the Divine Wind", "b": 1, "n": "Lambert, the Divine Wind", "p": [], "x": ["peck", "rock shot", "hyper charge", "drop kick"], "f": [], "z": "", "st": "game", "s": "Lambert, the Divine Wind (Japanese: , Kamikaze no Ranbāto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10165", "u": "https://xenoblade.fandom.com/wiki/Kirsty", "t": "Kirsty", "b": 1, "n": "Kirsty", "p": [], "x": [], "f": [], "z": "none stated: NPC operations manager, no ability stated", "st": "game", "s": "Kirsty (Japanese: , Kāsuti) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10166", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kite_Turba", "t": "Kite Turba"}
 {"id": "xenoblade|10167", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knight_Pugilith", "t": "Knight Pugilith"}
 {"id": "xenoblade|10168", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knight_Puge", "t": "Knight Puge"}
 {"id": "xenoblade|10169", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Killing_Machine", "t": "Killing Machine"}
 {"id": "xenoblade|10170", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Last_Words", "t": "Last Words"}
 {"id": "xenoblade|10171", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Killshot", "t": "Killshot"}
-{"id": "xenoblade|10174", "b": 1, "n": "Koko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Koko", "s": "Koko (Japanese: , Kaka, English dub: ) is an NPC in .", "t": "Koko"}
+{"id": "xenoblade|10174", "u": "https://xenoblade.fandom.com/wiki/Koko", "t": "Koko", "b": 1, "n": "Koko", "p": [], "x": [], "f": [], "z": "none stated: Nopon caravan leader and battle enemy, no ability stated", "st": "game", "s": "Koko (Japanese: , Kaka, English dub: /ˈkoʊˌkoʊ/) is an NPC in .", "fq": ""}
 {"id": "xenoblade|10175", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lapis_Scirpo", "t": "Lapis Scirpo"}
 {"id": "xenoblade|10176", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lark_Turba", "t": "Lark Turba"}
-{"id": "xenoblade|10177", "b": 1, "n": "Lara Nara", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lara_Nara", "s": "Lara Nara (Japanese: , Rāra Nāra) is an NPC in Xenoblade Chronicles X.", "t": "Lara Nara"}
+{"id": "xenoblade|10177", "u": "https://xenoblade.fandom.com/wiki/Lara_Nara", "t": "Lara Nara", "b": 1, "n": "Lara Nara", "p": [], "x": [], "f": [], "z": "none stated: BLADE NPC described by personality, no ability stated", "st": "game", "s": "Lara Nara (Japanese: , Rāra Nāra) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10178", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Laser_Raptor_Seidr", "t": "Laser Raptor Seidr"}
 {"id": "xenoblade|10179", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lake_Dilus", "t": "Lake Dilus"}
 {"id": "xenoblade|10180", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Land_Gerrid", "t": "Land Gerrid"}
 {"id": "xenoblade|10181", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kvass_Scirpo", "t": "Kvass Scirpo"}
 {"id": "xenoblade|10183", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lake_Ciel", "t": "Lake Ciel"}
 {"id": "xenoblade|10184", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lakeview_Stronghold", "t": "Lakeview Stronghold"}
-{"id": "xenoblade|10185", "b": 1, "n": "Kringe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kringe%2C_the_Hunting_Arrow", "s": "Kringe, the Hunting Arrow (Japanese: , Satsuya no Kuringe) is a Tyrant in Xenoblade Chronicles X.", "t": "Kringe, the Hunting Arrow"}
+{"id": "xenoblade|10185", "u": "https://xenoblade.fandom.com/wiki/Kringe%2C_the_Hunting_Arrow", "t": "Kringe, the Hunting Arrow", "b": 1, "n": "Kringe, the Hunting Arrow", "p": [], "x": ["bite", "ether spear", "roar", "sky charge", "puke", "self-destruct"], "f": [], "z": "", "st": "game", "s": "Kringe, the Hunting Arrow (Japanese: , Satsuya no Kuringe) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10186", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kiran_Catnip", "t": "Kiran Catnip"}
 {"id": "xenoblade|10187", "b": 0, "u": "https://xenoblade.fandom.com/wiki/King%27s_Falls", "t": "King's Falls"}
 {"id": "xenoblade|10188", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Land_Caecus", "t": "Land Caecus"}
@@ -174,46 +174,46 @@
 {"id": "xenoblade|10202", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Laser_Light", "t": "Laser Light"}
 {"id": "xenoblade|10203", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kw%27arah_Cloister", "t": "Kw'arah Cloister"}
 {"id": "xenoblade|10205", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kitsune_Stronghold", "t": "Kitsune Stronghold"}
-{"id": "xenoblade|10206", "b": 1, "n": "Lask", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lask%2C_the_Unscrupulous", "s": "Lask, the Unscrupulous (Japanese: , Akuratsu no Rasuku) is a Tyrant in Xenoblade Chronicles X.", "t": "Lask, the Unscrupulous"}
-{"id": "xenoblade|10207", "b": 1, "n": "Latis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Latis%2C_the_Bristle-Scaled", "s": "Latis, the Bristle-Scaled (, Gekirin no Ratisu) is a Tyrant in Xenoblade Chronicles X.", "t": "Latis, the Bristle-Scaled"}
+{"id": "xenoblade|10206", "u": "https://xenoblade.fandom.com/wiki/Lask%2C_the_Unscrupulous", "t": "Lask, the Unscrupulous", "b": 1, "n": "Lask, the Unscrupulous", "p": [], "x": ["tail swing", "yellow gas", "gas explosion", "gas thermal"], "f": [], "z": "", "st": "game", "s": "Lask, the Unscrupulous (Japanese: , Akuratsu no Rasuku) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10207", "u": "https://xenoblade.fandom.com/wiki/Latis%2C_the_Bristle-Scaled", "t": "Latis, the Bristle-Scaled", "b": 1, "n": "Latis, the Bristle-Scaled", "p": [], "x": ["bite", "fire shot", "fire breath", "tail swing", "roar", "thermal ray", "mega bite"], "f": [], "z": "", "st": "game", "s": "Latis, the Bristle-Scaled (, Gekirin no Ratisu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10208", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keycard_%28House_of_Cards%29", "t": "Keycard (House of Cards)"}
 {"id": "xenoblade|10209", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lake_Sacrifole", "t": "Lake Sacrifole"}
 {"id": "xenoblade|10210", "b": 2, "k": "vehicle", "n": "Lailah Queen", "m": 2, "q": "The Lailah Queen is a Medium Skell", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lailah_Queen", "s": "The Lailah Queen is a Medium Skell in .", "t": "Lailah Queen"}
 {"id": "xenoblade|10211", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lake_Visigel", "t": "Lake Visigel"}
 {"id": "xenoblade|10212", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lakeside_Getaway", "t": "Lakeside Getaway"}
-{"id": "xenoblade|10213", "b": 1, "n": "LV757: Lyvia", "p": [], "x": [], "f": [], "z": "none stated: only combat stats/arts listed, no supernatural power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/LV757%3A_Lyvia", "s": "LV757: Lyvia (Japanese: , LV757: Rivia) is an NPC in Xenoblade Chronicles X.", "t": "LV757: Lyvia"}
+{"id": "xenoblade|10213", "u": "https://xenoblade.fandom.com/wiki/LV757%3A_Lyvia", "t": "LV757: Lyvia", "b": 1, "n": "LV757: Lyvia", "p": [], "x": [], "f": [], "z": "none stated: Definian NPC boss, no ability stated", "st": "game", "s": "LV757: Lyvia (Japanese: , LV757: Rivia) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10214", "b": 2, "k": "armor", "n": "L's Bodywear", "m": 1, "q": "L's Bodywear is a casual full body armor", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/L%27s_Bodywear", "s": "L's Bodywear is a casual full body armor in and .", "t": "L's Bodywear"}
 {"id": "xenoblade|10215", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knock_%27n%27_Shock", "t": "Knock 'n' Shock"}
 {"id": "xenoblade|10216", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lance_Puge", "t": "Lance Puge"}
-{"id": "xenoblade|10217", "b": 1, "n": "Kon'luarb", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kon%27luarb", "s": "Kon'luarb (Japanese: , Kon'eibu) is an NPC in ' and .", "t": "Kon'luarb"}
-{"id": "xenoblade|10218", "b": 1, "n": "Lara Mara", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lara_Mara", "s": "Lara Mara (Japanese: , Rāra Mēra) is an NPC in Xenoblade Chronicles X.", "t": "Lara Mara"}
-{"id": "xenoblade|10219", "b": 1, "n": "Kuta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kuta", "s": "Kuta (Japanese: , Kutta) is an NPC in Xenoblade Chronicles X.", "t": "Kuta"}
-{"id": "xenoblade|10220", "b": 1, "n": "Kiefer Cole", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kiefer_Cole", "s": "Kiefer Cole (Japanese: , Kiasu Kōru, English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Kiefer Cole"}
+{"id": "xenoblade|10217", "u": "https://xenoblade.fandom.com/wiki/Kon%27luarb", "t": "Kon'luarb", "b": 1, "n": "Kon'luarb", "p": [], "x": [], "f": [], "z": "none stated: Orphean NPC giving gifts, no ability stated", "st": "game", "s": "Kon'luarb (Japanese: , Kon'eibu) is an NPC in ' and .", "fq": ""}
+{"id": "xenoblade|10218", "u": "https://xenoblade.fandom.com/wiki/Lara_Mara", "t": "Lara Mara", "b": 1, "n": "Lara Mara", "p": [], "x": [], "f": [], "z": "none stated: NPC at Repenta Diner, no ability stated", "st": "game", "s": "Lara Mara (Japanese: , Rāra Mēra) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10219", "u": "https://xenoblade.fandom.com/wiki/Kuta", "t": "Kuta", "b": 1, "n": "Kuta", "p": [], "x": [], "f": [], "z": "none stated: NPC at Dopang Caravan, no ability stated", "st": "game", "s": "Kuta (Japanese: , Kutta) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10220", "u": "https://xenoblade.fandom.com/wiki/Kiefer_Cole", "t": "Kiefer Cole", "b": 1, "n": "Kiefer Cole", "p": [], "x": [], "f": [], "z": "none stated: NPC at BLADE Concourse, no ability stated", "st": "game", "s": "Kiefer Cole (Japanese: , Kiasu Kōru, English dub: /ˈkiː.fər ˈkoʊl/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10221", "b": 0, "u": "https://xenoblade.fandom.com/wiki/King%27s_Decree", "t": "King's Decree"}
 {"id": "xenoblade|10222", "b": 0, "u": "https://xenoblade.fandom.com/wiki/King%27s_Boon", "t": "King's Boon"}
 {"id": "xenoblade|10223", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knight%27s_Soul", "t": "Knight's Soul"}
 {"id": "xenoblade|10224", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Large_Purgovent_Liver", "t": "Large Purgovent Liver"}
-{"id": "xenoblade|10225", "b": 1, "n": "Lana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lana", "s": "Lana is an NPC in Xenoblade Chronicles X.", "t": "Lana"}
+{"id": "xenoblade|10225", "u": "https://xenoblade.fandom.com/wiki/Lana", "t": "Lana", "b": 1, "n": "Lana", "p": [], "x": [], "f": [], "z": "none stated: Caravan merchant NPC, no ability stated", "st": "game", "s": "Lana is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10226", "b": 2, "k": "vehicle", "n": "Ladha Caladar", "m": 2, "q": "It is the Caladar Skell piloted by Gu Ladha", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Ladha_Caladar", "s": "The Ladha Caladar (Japanese: , Gu Rada) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Ladha Caladar"}
-{"id": "xenoblade|10227", "b": 1, "n": "Kupee", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kupee", "s": "Kupee (Japanese: , Kupyi) is an NPC in .", "t": "Kupee"}
+{"id": "xenoblade|10227", "u": "https://xenoblade.fandom.com/wiki/Kupee", "t": "Kupee", "b": 1, "n": "Kupee", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon; no ability stated.", "st": "game", "s": "Kupee (Japanese: , Kupyi) is an NPC in .", "fq": ""}
 {"id": "xenoblade|10228", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kuta%27s_Cargo", "t": "Kuta's Cargo"}
-{"id": "xenoblade|10229", "b": 1, "n": "Lan'cord", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lan%27cord", "s": "Lan'cord (English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Lan'cord"}
+{"id": "xenoblade|10229", "u": "https://xenoblade.fandom.com/wiki/Lan%27cord", "t": "Lan'cord", "b": 1, "n": "Lan'cord", "p": [], "x": [], "f": [], "z": "none stated: NPC Orphean; no ability stated.", "st": "game", "s": "Lan'cord (English dub: /ˈlænˌkɔːrd/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10230", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Large_Lophid_Liver", "t": "Large Lophid Liver"}
-{"id": "xenoblade|10231", "b": 1, "n": "The Lachesis Puge", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lachesis_Puge", "s": "The Lachesis Puge (Japanese: , Rakeshisu Berude) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Lachesis Puge"}
+{"id": "xenoblade|10231", "u": "https://xenoblade.fandom.com/wiki/Lachesis_Puge", "t": "Lachesis Puge", "b": 1, "n": "Lachesis Puge", "p": [], "x": [], "f": [], "z": "none stated: Puge robot enemy; no ability stated.", "st": "game", "s": "The Lachesis Puge (Japanese: , Rakeshisu Berude) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10232", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Large_Saw_Tooth", "t": "Large Saw Tooth"}
 {"id": "xenoblade|10233", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kidnapped%3A_Uzoma_Vassago", "t": "Kidnapped: Uzoma Vassago"}
 {"id": "xenoblade|10234", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kidnapped%3A_Oll_Valdileo", "t": "Kidnapped: Oll Valdileo"}
 {"id": "xenoblade|10235", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kidnapped%3A_Rada_Valdileo", "t": "Kidnapped: Rada Valdileo"}
 {"id": "xenoblade|10236", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kitty_Chow", "t": "Kitty Chow"}
 {"id": "xenoblade|10237", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lab_Rat_Run", "t": "Lab Rat Run"}
-{"id": "xenoblade|10238", "b": 1, "n": "The Last Galdr", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Last_Galdr", "s": "The Last Galdr (Japanese: , Rasuto Garudora) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Last Galdr"}
-{"id": "xenoblade|10239", "b": 1, "n": "Kopopo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kopopo", "s": "Kopopo (Japanese: , Kopopo) is an NPC in .", "t": "Kopopo"}
+{"id": "xenoblade|10238", "u": "https://xenoblade.fandom.com/wiki/Last_Galdr", "t": "Last Galdr", "b": 1, "n": "Last Galdr", "p": [], "x": [], "f": [], "z": "none stated: Galdr machine enemy; no ability stated.", "st": "game", "s": "The Last Galdr (Japanese: , Rasuto Garudora) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10239", "u": "https://xenoblade.fandom.com/wiki/Kopopo", "t": "Kopopo", "b": 1, "n": "Kopopo", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon; no ability stated.", "st": "game", "s": "Kopopo (Japanese: , Kopopo) is an NPC in .", "fq": ""}
 {"id": "xenoblade|10243", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knife_Series", "t": "Knife Series"}
 {"id": "xenoblade|10244", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knife_III_Series", "t": "Knife III Series"}
 {"id": "xenoblade|10245", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knife_II_Series", "t": "Knife II Series"}
 {"id": "xenoblade|10247", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Landing_a_Whopper", "t": "Landing a Whopper"}
 {"id": "xenoblade|10248", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Late-Night_Snack", "t": "Late-Night Snack"}
-{"id": "xenoblade|10249", "b": 1, "n": "Kiliran", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kiliran", "s": "Kiliran (Japanese: , Kiriran) is an NPC in Xenoblade Chronicles X.", "t": "Kiliran"}
+{"id": "xenoblade|10249", "u": "https://xenoblade.fandom.com/wiki/Kiliran", "t": "Kiliran", "b": 1, "n": "Kiliran", "p": [], "x": [], "f": [], "z": "none stated: NPC Zaruboggan; no ability stated.", "st": "game", "s": "Kiliran (Japanese: , Kiriran) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10250", "b": 0, "u": "https://xenoblade.fandom.com/wiki/L%27s_Shop", "t": "L's Shop"}
 {"id": "xenoblade|10251", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knockback_%28XCX%29", "t": "Knockback (XCX)"}
 {"id": "xenoblade|10252", "b": 2, "k": "armor", "n": "Lao's Legwear", "m": 1, "q": "Lao's Legwear is Skell Wear leg armor", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lao%27s_Legwear", "s": "Lao's Legwear is Skell Wear leg armor in and .", "t": "Lao's Legwear"}
@@ -226,11 +226,11 @@
 {"id": "xenoblade|10260", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Large_Hoof_%28XC1%29", "t": "Large Hoof (XC1)"}
 {"id": "xenoblade|10261", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Last_Stand_%28XC1%29", "t": "Last Stand (XC1)"}
 {"id": "xenoblade|10262", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kingdom_of_Uraya", "t": "Kingdom of Uraya"}
-{"id": "xenoblade|10265", "b": 1, "n": "Kynon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kynon", "s": "Kynon is an NPC in .", "t": "Kynon"}
-{"id": "xenoblade|10266", "b": 1, "n": "Kynthia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kynthia", "s": "Kynthia is an NPC in .", "t": "Kynthia"}
-{"id": "xenoblade|10267", "b": 1, "n": "Krujah", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Krujah", "s": "Krujah is an NPC in .", "t": "Krujah"}
-{"id": "xenoblade|10268", "b": 1, "n": "Kitoto", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kitoto", "s": "Kitoto is an NPC in .", "t": "Kitoto"}
-{"id": "xenoblade|10269", "b": 1, "n": "Kokoi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kokoi", "s": "Kokoi is an NPC in .", "t": "Kokoi"}
+{"id": "xenoblade|10265", "u": "https://xenoblade.fandom.com/wiki/Kynon", "t": "Kynon", "b": 1, "n": "Kynon", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti; no ability stated.", "st": "game", "s": "Kynon is an NPC in . Kynon is a Gormotti who can be found near the Central Exchange in the Argentum Trade Guild.", "fq": ""}
+{"id": "xenoblade|10266", "u": "https://xenoblade.fandom.com/wiki/Kynthia", "t": "Kynthia", "b": 1, "n": "Kynthia", "p": [], "x": [], "f": [], "z": "none stated: NPC young Ardainian; no ability stated.", "st": "game", "s": "Kynthia is an NPC in .", "fq": ""}
+{"id": "xenoblade|10267", "u": "https://xenoblade.fandom.com/wiki/Krujah", "t": "Krujah", "b": 1, "n": "Krujah", "p": [], "x": [], "f": [], "z": "none stated: NPC Ardainian; no ability stated.", "st": "game", "s": "Krujah is an NPC in .", "fq": ""}
+{"id": "xenoblade|10268", "u": "https://xenoblade.fandom.com/wiki/Kitoto", "t": "Kitoto", "b": 1, "n": "Kitoto", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon shopkeeper; no ability stated.", "st": "game", "s": "Kitoto is an NPC in .", "fq": ""}
+{"id": "xenoblade|10269", "u": "https://xenoblade.fandom.com/wiki/Kokoi", "t": "Kokoi", "b": 1, "n": "Kokoi", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon; no ability stated.", "st": "game", "s": "Kokoi is an NPC in . She is a Nopon who can be found during the day at the Central Exchange in the Argentum Trade Guild.", "fq": ""}
 {"id": "xenoblade|10271", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kran_Crustip_%28XC2%29", "t": "Kran Crustip (XC2)"}
 {"id": "xenoblade|10273", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kingdom_of_Torna", "t": "Kingdom of Torna"}
 {"id": "xenoblade|10276", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Knocked_About_Nopon", "t": "Knocked About Nopon"}
@@ -241,10 +241,10 @@
 {"id": "xenoblade|10282", "b": 0, "u": "https://xenoblade.fandom.com/wiki/King_Piranhax", "t": "King Piranhax"}
 {"id": "xenoblade|10283", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lance_Tirkin", "t": "Lance Tirkin"}
 {"id": "xenoblade|10284", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kustal_Sovereign", "t": "Kustal Sovereign"}
-{"id": "xenoblade|10285", "b": 1, "n": "Kux", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kux", "s": "Kux is an NPC in .", "t": "Kux"}
+{"id": "xenoblade|10285", "u": "https://xenoblade.fandom.com/wiki/Kux", "t": "Kux", "b": 1, "n": "Kux", "p": [], "x": [], "f": [], "z": "none stated: NPC Phonex; no ability stated.", "st": "game", "s": "Kux is an NPC in . Kux is a Phonex who can be found in Goldmouth in the Argentum Trade Guild, just to the south of the Central Exchange.", "fq": ""}
 {"id": "xenoblade|10286", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Krim_Crustip", "t": "Krim Crustip"}
-{"id": "xenoblade|10287", "b": 1, "n": "Kroto", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kroto", "s": "Kroto is an NPC in .", "t": "Kroto"}
-{"id": "xenoblade|10288", "b": 1, "n": "Larnea", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Larnea", "s": "Larnea is an NPC in .", "t": "Larnea"}
+{"id": "xenoblade|10287", "u": "https://xenoblade.fandom.com/wiki/Kroto", "t": "Kroto", "b": 1, "n": "Kroto", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper NPC, no ability stated", "st": "game", "s": "Kroto is an NPC in . Kroto is a Leftherian who can be found in Fonsett Village in the Leftherian Archipelago.", "fq": ""}
+{"id": "xenoblade|10288", "u": "https://xenoblade.fandom.com/wiki/Larnea", "t": "Larnea", "b": 1, "n": "Larnea", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper NPC, no ability stated", "st": "game", "s": "Larnea is an NPC in .", "fq": ""}
 {"id": "xenoblade|10289", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lafda_Blant", "t": "Lafda Blant"}
 {"id": "xenoblade|10290", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Klim_Anlood", "t": "Klim Anlood"}
 {"id": "xenoblade|10291", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Koror_Skwaror", "t": "Koror Skwaror"}

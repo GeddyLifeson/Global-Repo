@@ -21,7 +21,7 @@
 {"id": "world-of-warcraft|258134", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Demonfire_Barrage", "t": "Demonfire Barrage"}
 {"id": "world-of-warcraft|258143", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Den_of_Transfusion", "t": "Den of Transfusion"}
 {"id": "world-of-warcraft|258144", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Demonic_Gladiator", "t": "Demonic Gladiator"}
-{"id": "world-of-warcraft|258148", "b": 1, "n": "cata\nDenaa Hollowbark", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Denaa_Hollowbark", "s": "Denaa Hollowbark is a tauren located in the Valley of Strength in Orgrimmar.", "t": "Denaa Hollowbark"}
+{"id": "world-of-warcraft|258148", "u": "https://warcraft.wiki.gg/wiki/Denaa_Hollowbark", "t": "Denaa Hollowbark", "b": 1, "n": "Denaa Hollowbark", "p": [], "x": [], "f": [], "z": "none stated: tauren located in Orgrimmar, no ability stated", "st": "game", "s": "cata Denaa Hollowbark is a tauren located in the Valley of Strength in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|258168", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Demont_Orchard_Juicer", "t": "Demont Orchard Juicer"}
 {"id": "world-of-warcraft|258185", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Demonic_Corruption", "t": "Demonic Corruption"}
 {"id": "world-of-warcraft|258186", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Demoralizing_Strike", "t": "Demoralizing Strike"}
@@ -35,7 +35,7 @@
 {"id": "world-of-warcraft|258255", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deputization_Authorization%3A_Hinterlands_Mission_VI", "t": "Deputization Authorization: Hinterlands Mission VI"}
 {"id": "world-of-warcraft|258256", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deputization_Authorization%3A_Hinterlands_Mission_VII", "t": "Deputization Authorization: Hinterlands Mission VII"}
 {"id": "world-of-warcraft|258259", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deputization_Authorization%3A_Hinterlands_Mission_X", "t": "Deputization Authorization: Hinterlands Mission X"}
-{"id": "world-of-warcraft|258271", "b": 1, "n": "Derill Fayn", "p": [], "x": [], "f": [], "z": "none stated: only physical/holy damage strikes, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Derill_Fayn", "s": "Derill Fayn is an Arathi quest giver located in Dunelle's Kindness in Hallowfall, next to his wife Lerrenai.", "t": "Derill Fayn"}
+{"id": "world-of-warcraft|258271", "u": "https://warcraft.wiki.gg/wiki/Derill_Fayn", "t": "Derill Fayn", "b": 1, "n": "Derill Fayn", "p": [], "x": ["holy magic", "swordsmanship", "charge"], "f": [], "z": "", "st": "game", "s": "Derill Fayn is an Arathi quest giver located in Dunelle's Kindness in Hallowfall, next to his wife Lerrenai.", "fq": ""}
 {"id": "world-of-warcraft|258312", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dervashna", "t": "Dervashna"}
 {"id": "world-of-warcraft|258329", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Depthborn_Eelamental", "t": "Depthborn Eelamental"}
 {"id": "world-of-warcraft|258335", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Depleted_Elemental_Core", "t": "Depleted Elemental Core"}
@@ -62,7 +62,7 @@
 {"id": "world-of-warcraft|258559", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devour_the_Weak", "t": "Devour the Weak"}
 {"id": "world-of-warcraft|258560", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devour_X", "t": "Devour X"}
 {"id": "world-of-warcraft|258564", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devious_Dismantle", "t": "Devious Dismantle"}
-{"id": "world-of-warcraft|258618", "b": 1, "n": "Dimensius", "p": [], "x": ["void_lord"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dimensius", "s": "Dimensius the All-Devouring ( ) is one of the Void lords, monstrous entities composed of pure shadow energy who rule over the Void, outside the borders of reality.", "t": "Dimensius"}
+{"id": "world-of-warcraft|258618", "u": "https://warcraft.wiki.gg/wiki/Dimensius", "t": "Dimensius", "b": 1, "n": "Dimensius", "p": [{"id": "invulnerability", "m": 1, "q": "rendering him immune to physical harm", "c": "m"}, {"id": "phase", "m": 1, "q": "the conduit that Dimensius was using to keep himself phased out", "c": "m"}], "x": ["shadow magic", "void magic", "summoning", "shadow spiral", "shadow vault", "shadow rain", "spawn of dimensius", "energy charge"], "f": [], "z": "", "st": "game", "s": "lore and background on Dimensius his Manaforge Omega encounter Dimensius (tactics) Dimensius the All-Devouring (/dɪˈmɛn.si.əs/ dih-MEN-see-əs) is one of the Void lords, monstrous entities composed of ", "fq": ""}
 {"id": "world-of-warcraft|258638", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dingy_Shadecaster", "t": "Dingy Shadecaster"}
 {"id": "world-of-warcraft|258645", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dilution_Solution", "t": "Dilution Solution"}
 {"id": "world-of-warcraft|258662", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Direhorn_Patriarch", "t": "Direhorn Patriarch"}
@@ -91,7 +91,7 @@
 {"id": "world-of-warcraft|258844", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Disorienting_Blow", "t": "Disorienting Blow"}
 {"id": "world-of-warcraft|258845", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Divine_Cleansing", "t": "Divine Cleansing"}
 {"id": "world-of-warcraft|258877", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dominant_Gladiator", "t": "Dominant Gladiator"}
-{"id": "world-of-warcraft|258888", "b": 1, "n": "Doahr", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Doahr", "s": "Doahr is a nerubian spiderlord who acts as a door to Meesk the Venomtongue's home in the City of Threads.", "t": "Doahr"}
+{"id": "world-of-warcraft|258888", "u": "https://warcraft.wiki.gg/wiki/Doahr", "t": "Doahr", "b": 1, "n": "Doahr", "p": [], "x": [], "f": [], "z": "none stated: nerubian spiderlord doorkeeper, no ability stated", "st": "game", "s": "Doahr is a nerubian spiderlord who acts as a door to Meesk the Venomtongue's home in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|258899", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Domanaar", "t": "Domanaar"}
 {"id": "world-of-warcraft|258906", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Domesticated_Screecher", "t": "Domesticated Screecher"}
 {"id": "world-of-warcraft|258918", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dominated_Oracle", "t": "Dominated Oracle"}
@@ -101,9 +101,9 @@
 {"id": "world-of-warcraft|258967", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Doomguard_Incinerator", "t": "Doomguard Incinerator"}
 {"id": "world-of-warcraft|258971", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Doom_Slayer", "t": "Doom Slayer"}
 {"id": "world-of-warcraft|258981", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dormant_Waygate", "t": "Dormant Waygate"}
-{"id": "world-of-warcraft|258995", "b": 1, "n": "Season of Discovery\ndiscovery\nDorac Graves", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dorac_Graves", "s": "Dorac Graves is a Forsaken located at the Apothecarium in the Undercity.", "t": "Dorac Graves"}
+{"id": "world-of-warcraft|258995", "u": "https://warcraft.wiki.gg/wiki/Dorac_Graves", "t": "Dorac Graves", "b": 1, "n": "Dorac Graves", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Season of Discovery discovery Dorac Graves is a Forsaken located at the Apothecarium in the Undercity.", "fq": ""}
 {"id": "world-of-warcraft|259006", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dornogal_Steward", "t": "Dornogal Steward"}
-{"id": "world-of-warcraft|259031", "b": 1, "n": "Dormp", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dormp", "s": "Dormp is a hobgoblin located in front of the Incontinental Hotel in the Undermine.", "t": "Dormp"}
+{"id": "world-of-warcraft|259031", "u": "https://warcraft.wiki.gg/wiki/Dormp", "t": "Dormp", "b": 1, "n": "Dormp", "p": [], "x": [], "f": [], "z": "none stated: hobgoblin NPC, no ability stated", "st": "game", "s": "Dormp is a hobgoblin located in front of the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|259046", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Double-Bladed_Butterfly_Garden_Trowel", "t": "Double-Bladed Butterfly Garden Trowel"}
 {"id": "world-of-warcraft|259070", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Doomsworn_Chaosweaver", "t": "Doomsworn Chaosweaver"}
 {"id": "world-of-warcraft|259078", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dornogal_Framed_Rug", "t": "Dornogal Framed Rug"}
@@ -172,7 +172,7 @@
 {"id": "world-of-warcraft|260274", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Drops_of_Moon_Water", "t": "Drops of Moon Water"}
 {"id": "world-of-warcraft|260275", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Drop_of_Blue_Dragon_Magic", "t": "Drop of Blue Dragon Magic"}
 {"id": "world-of-warcraft|260276", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Drowsed_Shepherd%27s_Gloves", "t": "Drowsed Shepherd's Gloves"}
-{"id": "world-of-warcraft|260291", "b": 1, "n": "Drelda", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Drelda", "s": "Drelda is an earthen flight master located in Durgaz Cabin on the Isle of Dorn.", "t": "Drelda"}
+{"id": "world-of-warcraft|260291", "u": "https://warcraft.wiki.gg/wiki/Drelda", "t": "Drelda", "b": 1, "n": "Drelda", "p": [], "x": [], "f": [], "z": "none stated: flight master, no ability stated", "st": "game", "s": "Drelda is an earthen flight master located in Durgaz Cabin on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|260314", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Drill_Charge", "t": "Drill Charge"}
 {"id": "world-of-warcraft|260333", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dried_Roses", "t": "Dried Roses"}
 {"id": "world-of-warcraft|260341", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Druidism", "t": "Druidism"}
@@ -195,23 +195,23 @@
 {"id": "world-of-warcraft|260432", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Drylands_Colossus", "t": "Drylands Colossus"}
 {"id": "world-of-warcraft|260433", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Drylands_Sentry", "t": "Drylands Sentry"}
 {"id": "world-of-warcraft|260448", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Duke Tectonis not found"}
-{"id": "world-of-warcraft|260449", "b": 1, "n": "Duelist Kahtex", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Duelist_Kahtex", "s": "Duelist Kahtex is an ascended nerubian located in the High Hollows in the City of Threads.", "t": "Duelist Kahtex"}
+{"id": "world-of-warcraft|260449", "u": "https://warcraft.wiki.gg/wiki/Duelist_Kahtex", "t": "Duelist Kahtex", "b": 1, "n": "Duelist Kahtex", "p": [], "x": [], "f": [], "z": "none stated: ascended nerubian NPC, no ability stated", "st": "game", "s": "Duelist Kahtex is an ascended nerubian located in the High Hollows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|260452", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duelist%3A_The_War_Within_Season_1", "t": "Duelist: The War Within Season 1"}
 {"id": "world-of-warcraft|260453", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dune_Squad", "t": "Dune Squad"}
 {"id": "world-of-warcraft|260467", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duelist%3A_The_War_Within_Season_2", "t": "Duelist: The War Within Season 2"}
 {"id": "world-of-warcraft|260468", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duelist%3A_The_War_Within_Season_3", "t": "Duelist: The War Within Season 3"}
 {"id": "world-of-warcraft|260470", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dungeontaur", "t": "Dungeontaur"}
 {"id": "world-of-warcraft|260471", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dumpster_Dive", "t": "Dumpster Dive"}
-{"id": "world-of-warcraft|260481", "b": 1, "n": "Dundun", "p": [], "x": ["loa"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dundun", "s": "Dundun is a rat loa located primarily in Zul'Aman but also present in the Voidstorm, Eversong Woods, and Harandar.", "t": "Dundun"}
+{"id": "world-of-warcraft|260481", "u": "https://warcraft.wiki.gg/wiki/Dundun", "t": "Dundun", "b": 1, "n": "Dundun", "p": [], "x": ["loa"], "f": [], "z": "", "st": "game", "s": "Dundun is a rat loa located primarily in Zul'Aman but also present in the Voidstorm, Eversong Woods, and Harandar.", "fq": ""}
 {"id": "world-of-warcraft|260482", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duelist%3A_Season_6", "t": "Duelist: Season 6"}
 {"id": "world-of-warcraft|260483", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duelist%3A_Season_7", "t": "Duelist: Season 7"}
 {"id": "world-of-warcraft|260484", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duelist%3A_Season_8", "t": "Duelist: Season 8"}
 {"id": "world-of-warcraft|260485", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duelist%3A_Season_9", "t": "Duelist: Season 9"}
 {"id": "world-of-warcraft|260486", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dumped_Grease", "t": "Dumped Grease"}
 {"id": "world-of-warcraft|260487", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duneshell_Harvester", "t": "Duneshell Harvester"}
-{"id": "world-of-warcraft|260530", "b": 1, "n": "Durzan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Durzan", "s": "Durzan is a giant ramolith located on the Isle of Dorn.", "t": "Durzan"}
+{"id": "world-of-warcraft|260530", "u": "https://warcraft.wiki.gg/wiki/Durzan", "t": "Durzan", "b": 1, "n": "Durzan", "p": [{"id": "giant_size", "m": 1, "q": "Durzan is a giant ramolith located on the Isle of Dorn.", "c": "l"}], "x": ["storm summoning"], "f": [], "z": "", "st": "game", "s": "Durzan is a giant ramolith located on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|260559", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Duskytooth_Fel_Snooter", "t": "Duskytooth Fel Snooter"}
-{"id": "world-of-warcraft|260570", "b": 1, "n": "Eversong Woods\nDuskburn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Duskburn", "s": "Duskburn is a mana wyrm located in Sanctum of the Moon in Eversong Woods.", "t": "Duskburn"}
+{"id": "world-of-warcraft|260570", "u": "https://warcraft.wiki.gg/wiki/Duskburn", "t": "Duskburn", "b": 1, "n": "Duskburn", "p": [], "x": ["void gorge"], "f": [], "z": "", "st": "game", "s": "Eversong Woods Duskburn is a mana wyrm located in Sanctum of the Moon in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|260640", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dwarven_Bomber", "t": "Dwarven Bomber"}
 {"id": "world-of-warcraft|260707", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Earthen_Runeweaver", "t": "Earthen Runeweaver"}
 {"id": "world-of-warcraft|260710", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Earthen_Teleporter", "t": "Earthen Teleporter"}

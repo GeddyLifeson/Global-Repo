@@ -60,7 +60,7 @@
 {"id": "world-of-warcraft|291949", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shambling_Rush", "t": "Shambling Rush"}
 {"id": "world-of-warcraft|291957", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shale_Giant", "t": "Shale Giant"}
 {"id": "world-of-warcraft|291967", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shalasar%27s_Notes_on_Sophic_Magic", "t": "Shalasar's Notes on Sophic Magic"}
-{"id": "world-of-warcraft|291989", "b": 1, "n": "Shalba", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shalba", "s": "Shalba is a nerubian found in the Scents & Oils in the City of Threads.", "t": "Shalba"}
+{"id": "world-of-warcraft|291989", "u": "https://warcraft.wiki.gg/wiki/Shalba", "t": "Shalba", "b": 1, "n": "Shalba", "p": [], "x": [], "f": [], "z": "none stated: nerubian NPC, no ability stated", "st": "game", "s": "Shalba is a nerubian found in the Scents & Oils in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|292015", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shambling_Portal-Breacher", "t": "Shambling Portal-Breacher"}
 {"id": "world-of-warcraft|292037", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shattered_Eye_Cincture", "t": "Shattered Eye Cincture"}
 {"id": "world-of-warcraft|292039", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shattered_Crystal", "t": "Shattered Crystal"}
@@ -108,8 +108,8 @@
 {"id": "world-of-warcraft|292573", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shroud_of_the_Archmage", "t": "Shroud of the Archmage"}
 {"id": "world-of-warcraft|292574", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shroud_of_the_High_Priest", "t": "Shroud of the High Priest"}
 {"id": "world-of-warcraft|292575", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shroud_of_the_Nethermancer", "t": "Shroud of the Nethermancer"}
-{"id": "world-of-warcraft|292582", "b": 1, "n": "Sian'Shim", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sian%27Shim", "s": "Sian'Shim is a Zandalari troll in Moonkin Form located at the Central Encampment in the Emerald Dream.", "t": "Sian'Shim"}
-{"id": "world-of-warcraft|292631", "b": 1, "n": "City of Threads\nSiesbarg's Replacement", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Siesbarg%27s_Replacement", "s": "Siesbarg's Replacement is located in Scents & Oils in the City of Threads after Siesbarg's transformation.", "t": "Siesbarg's Replacement"}
+{"id": "world-of-warcraft|292582", "u": "https://warcraft.wiki.gg/wiki/Sian%27Shim", "t": "Sian'Shim", "b": 1, "n": "Sian'Shim", "p": [], "x": ["shapeshifting"], "f": [], "z": "", "st": "game", "s": "Sian'Shim is a Zandalari troll in Moonkin Form located at the Central Encampment in the Emerald Dream.", "fq": ""}
+{"id": "world-of-warcraft|292631", "u": "https://warcraft.wiki.gg/wiki/Siesbarg%27s_Replacement", "t": "Siesbarg's Replacement", "b": 1, "n": "Siesbarg's Replacement", "p": [], "x": [], "f": [], "z": "none stated: vendor replacement NPC, no ability stated", "st": "game", "s": "City of Threads Siesbarg's Replacement is located in Scents & Oils in the City of Threads after Siesbarg's transformation.", "fq": ""}
 {"id": "world-of-warcraft|292632", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sifted_Cave_Sand", "t": "Sifted Cave Sand"}
 {"id": "world-of-warcraft|292651", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siege_Worm", "t": "Siege Worm"}
 {"id": "world-of-warcraft|292660", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siege_of_Crawliac", "t": "Siege of Crawliac"}
@@ -120,7 +120,7 @@
 {"id": "world-of-warcraft|292741", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sign_of_the_Dragonflights", "t": "Sign of the Dragonflights", "z": ""}
 {"id": "world-of-warcraft|292747", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sigil_of_the_Legion", "t": "Sigil of the Legion"}
 {"id": "world-of-warcraft|292778", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Silver_Slaughter_Coin", "t": "Silver Slaughter Coin"}
-{"id": "world-of-warcraft|292782", "b": 1, "n": "City of Threads\nSilki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Silki", "s": "Silki is a stagshell that wanders the High Hollows with its master in City of Threads.", "t": "Silki"}
+{"id": "world-of-warcraft|292782", "u": "https://warcraft.wiki.gg/wiki/Silki", "t": "Silki", "b": 1, "n": "Silki", "p": [], "x": [], "f": [], "z": "none stated: stagshell pet creature, no ability stated", "st": "game", "s": "City of Threads Silki is a stagshell that wanders the High Hollows with its master in City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|292783", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Silksteel_Striders", "t": "Silksteel Striders"}
 {"id": "world-of-warcraft|292798", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siltwing_Hunter", "t": "Siltwing Hunter"}
 {"id": "world-of-warcraft|292823", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Silvermoon_Portal_Shard", "t": "Silvermoon Portal Shard"}
@@ -174,7 +174,7 @@
 {"id": "world-of-warcraft|293192", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skulker_Shot", "t": "Skulker Shot"}
 {"id": "world-of-warcraft|293212", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Swarmite", "t": "Skittering Swarmite"}
 {"id": "world-of-warcraft|293223", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Assistant", "t": "Skittering Assistant"}
-{"id": "world-of-warcraft|293228", "b": 1, "n": "Skitto Screwjack", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skitto_Screwjack", "s": "Skitto Screwjack is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Skitto Screwjack"}
+{"id": "world-of-warcraft|293228", "u": "https://warcraft.wiki.gg/wiki/Skitto_Screwjack", "t": "Skitto Screwjack", "b": 1, "n": "Skitto Screwjack", "p": [], "x": [], "f": [], "z": "none stated: goblin vendor, no ability stated", "st": "game", "s": "Skitto Screwjack is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|293294", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sky_Surfer", "t": "Sky Surfer"}
 {"id": "world-of-warcraft|293372", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skybridge", "t": "Skybridge"}
 {"id": "world-of-warcraft|293377", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyreach_Archaeologist", "t": "Skyreach Archaeologist"}
@@ -191,7 +191,7 @@
 {"id": "world-of-warcraft|293593", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slightly_Magical_Crystal", "t": "Slightly Magical Crystal"}
 {"id": "world-of-warcraft|293606", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Small_Box_of_Vials", "t": "Small Box of Vials"}
 {"id": "world-of-warcraft|293612", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Small_Dreamseed", "t": "Small Dreamseed"}
-{"id": "world-of-warcraft|293635", "b": 1, "n": "Smaks Topskimmer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Smaks_Topskimmer", "s": "Smaks Topskimmer is a goblin located at the Incontinental Hotel in Undermine.", "t": "Smaks Topskimmer"}
+{"id": "world-of-warcraft|293635", "u": "https://warcraft.wiki.gg/wiki/Smaks_Topskimmer", "t": "Smaks Topskimmer", "b": 1, "n": "Smaks Topskimmer", "p": [], "x": [], "f": [], "z": "none stated: renown quartermaster vendor, no ability stated", "st": "game", "s": "Smaks Topskimmer is a goblin located at the Incontinental Hotel in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|293641", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sludge_Claw", "t": "Sludge Claw"}
 {"id": "world-of-warcraft|293642", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sludge_Belch", "t": "Sludge Belch"}
 {"id": "world-of-warcraft|293644", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Small_Charm_of_Adaptability", "t": "Small Charm of Adaptability"}
@@ -201,7 +201,7 @@
 {"id": "world-of-warcraft|293795", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Small_Telogrus_Lamp", "t": "Small Telogrus Lamp"}
 {"id": "world-of-warcraft|293796", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Smoke_Lamppost", "t": "Smoke Lamppost"}
 {"id": "world-of-warcraft|293843", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Snap_Induction", "t": "Snap Induction"}
-{"id": "world-of-warcraft|293854", "b": 1, "n": "Snix Longpocket", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Snix_Longpocket", "s": "Snix Longpocket is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Snix Longpocket"}
+{"id": "world-of-warcraft|293854", "u": "https://warcraft.wiki.gg/wiki/Snix_Longpocket", "t": "Snix Longpocket", "b": 1, "n": "Snix Longpocket", "p": [], "x": [], "f": [], "z": "none stated: goblin vendor, no ability stated", "st": "game", "s": "Snix Longpocket is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|293855", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sniff_Out", "t": "Sniff Out"}
 {"id": "world-of-warcraft|293861", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Snooty%27s_Aviator_Bindings", "t": "Snooty's Aviator Bindings"}
 {"id": "world-of-warcraft|293867", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Snakelets%21", "t": "Snakelets!"}
@@ -210,8 +210,8 @@
 {"id": "world-of-warcraft|293879", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Snickering_Ripple", "t": "Snickering Ripple"}
 {"id": "world-of-warcraft|293885", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Smuggler%27s_Lynxeye", "t": "Smuggler's Lynxeye"}
 {"id": "world-of-warcraft|293887", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sneaky_Servitor", "t": "Sneaky Servitor"}
-{"id": "world-of-warcraft|293889", "b": 1, "n": "Sne'ix the Egg Tender", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sne%27ix_the_Egg_Tender", "s": "Sne'ix the Egg Tender is a skitterling located in the Burrows in the City of Threads.", "t": "Sne'ix the Egg Tender"}
-{"id": "world-of-warcraft|293898", "b": 1, "n": "Emerald Dream\nSnuggle Buddy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Snuggle_Buddy", "s": "Snuggle Buddy is located in a canoe on an island in the western Emerald Dream.", "t": "Snuggle Buddy"}
+{"id": "world-of-warcraft|293889", "u": "https://warcraft.wiki.gg/wiki/Sne%27ix_the_Egg_Tender", "t": "Sne'ix the Egg Tender", "b": 1, "n": "Sne'ix the Egg Tender", "p": [], "x": [], "f": [], "z": "none stated: skitterling NPC, no ability stated", "st": "game", "s": "Sne'ix the Egg Tender is a skitterling located in the Burrows in the City of Threads.", "fq": ""}
+{"id": "world-of-warcraft|293898", "u": "https://warcraft.wiki.gg/wiki/Snuggle_Buddy", "t": "Snuggle Buddy", "b": 1, "n": "Snuggle Buddy", "p": [], "x": [], "f": [], "z": "none stated: canoe NPC, no ability stated", "st": "game", "s": "Emerald Dream Snuggle Buddy is located in a canoe on an island in the western Emerald Dream.40.7 86.2 Emerald Dream (zone) == Patch changes == == External links == 210463 411177", "fq": ""}
 {"id": "world-of-warcraft|293926", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Soaring_Behemoth", "t": "Soaring Behemoth"}
 {"id": "world-of-warcraft|293934", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Snowdrift_Tiger_Talons", "t": "Snowdrift Tiger Talons"}
 {"id": "world-of-warcraft|293938", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Snowy_Darkmoon_Charger", "t": "Snowy Darkmoon Charger"}
@@ -223,7 +223,7 @@
 {"id": "world-of-warcraft|294022", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Somehow_We_Survived", "t": "Somehow We Survived"}
 {"id": "world-of-warcraft|294031", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Soggy_Chest", "t": "Soggy Chest"}
 {"id": "world-of-warcraft|294049", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Solo_Shuffle_Medic%3A_Midnight", "t": "Solo Shuffle Medic: Midnight"}
-{"id": "world-of-warcraft|294060", "b": 1, "n": "Solelo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Solelo", "s": "Solelo is a pandaren located in the Mage Quarter in Stormwind City.", "t": "Solelo"}
+{"id": "world-of-warcraft|294060", "u": "https://warcraft.wiki.gg/wiki/Solelo", "t": "Solelo", "b": 1, "n": "Solelo", "p": [], "x": [], "f": [], "z": "none stated: pandaren book vendor, no ability stated", "st": "game", "s": "Solelo is a pandaren located in the Mage Quarter in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|294062", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Solar_Eclipse", "t": "Solar Eclipse"}
 {"id": "world-of-warcraft|294069", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Soggy_Copy_of_%22Magic_and_You%3A_An_Arcane_Awakening%22", "t": "Soggy Copy of \"Magic and You: An Arcane Awakening\""}
 {"id": "world-of-warcraft|294075", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Soles_of_the_Damned_Necrolyte", "t": "Soles of the Damned Necrolyte"}

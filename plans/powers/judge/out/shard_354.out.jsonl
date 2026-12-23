@@ -19,8 +19,8 @@
 {"id": "world-of-warcraft|84418", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friends_list", "t": "Friends list"}
 {"id": "world-of-warcraft|84422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzy", "t": "Frenzy"}
 {"id": "world-of-warcraft|84423", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Bat", "t": "Frenzied Bat"}
-{"id": "world-of-warcraft|84424", "b": 1, "n": "__NOTOC__\nFreja Nightwing", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Freja_Nightwing", "s": "__NOTOC__ Freja Nightwing is a night elf leather armor vendor located in Aldrassil in Teldrassil.", "t": "Freja Nightwing"}
-{"id": "world-of-warcraft|84426", "b": 1, "n": "Fremal Doohickey", "p": [], "x": [], "f": [], "z": "none stated: trainer with no abilities listed", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fremal_Doohickey", "s": "Fremal Doohickey is a gnome first aid trainer located in Deepwater Tavern in Menethil Harbor, in the Alliance-aligned zone of Wetlands.", "t": "Fremal Doohickey"}
+{"id": "world-of-warcraft|84424", "u": "https://wowpedia.fandom.com/wiki/Freja_Nightwing", "t": "Freja Nightwing", "b": 1, "n": "Freja Nightwing", "p": [], "x": [], "f": [], "z": "none stated: leather armor vendor, no ability stated", "st": "game", "s": "__NOTOC__ Freja Nightwing is a night elf leather armor vendor located in Aldrassil in Teldrassil.", "fq": ""}
+{"id": "world-of-warcraft|84426", "u": "https://wowpedia.fandom.com/wiki/Fremal_Doohickey", "t": "Fremal Doohickey", "b": 1, "n": "Fremal Doohickey", "p": [], "x": [], "f": [], "z": "none stated: first aid trainer, no ability stated", "st": "game", "s": "Fremal Doohickey is a gnome first aid trainer located in Deepwater Tavern in Menethil Harbor, in the Alliance-aligned zone of Wetlands.", "fq": ""}
 {"id": "world-of-warcraft|84427", "b": 2, "k": "armor", "n": "Friar's Robes of the Light", "m": 1, "q": "The Friar's Robes of the Light were a reward from the following quests:", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Friar%27s_Robes_of_the_Light", "s": "The Friar's Robes of the Light were a reward from the following quests: *Garments of the Light (Elwynn Forest) *Garments of the Light (Dun Morogh)", "t": "Friar's Robes of the Light"}
 {"id": "world-of-warcraft|84428", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Plaguehound", "t": "Frenzied Plaguehound"}
 {"id": "world-of-warcraft|84429", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Pterrordax", "t": "Frenzied Pterrordax"}
@@ -45,7 +45,7 @@
 {"id": "world-of-warcraft|84461", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzyheart_Tribe", "t": "Frenzyheart Tribe"}
 {"id": "world-of-warcraft|84462", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzyheart_Hill", "t": "Frenzyheart Hill"}
 {"id": "world-of-warcraft|84463", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freya%27s_Pact", "t": "Freya's Pact"}
-{"id": "world-of-warcraft|84465", "b": 1, "n": "Freya", "p": [], "x": ["healing buff", "life creation"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Freya", "s": "Freya is one of the titanic Keepers.", "t": "Freya"}
+{"id": "world-of-warcraft|84465", "u": "https://wowpedia.fandom.com/wiki/Freya", "t": "Freya", "b": 1, "n": "Freya", "p": [], "x": ["healing magic", "resilience of nature", "sanity wells"], "f": [], "z": "", "st": "game", "s": "Freya is one of the titanic Keepers.", "fq": ""}
 {"id": "world-of-warcraft|84466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freshly_Baked_Pie", "t": "Freshly Baked Pie"}
 {"id": "world-of-warcraft|84467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Goblin_Brewfest_Hops", "t": "Fresh Goblin Brewfest Hops"}
 {"id": "world-of-warcraft|84468", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Dwarven_Brewfest_Hops", "t": "Fresh Dwarven Brewfest Hops"}
@@ -57,7 +57,7 @@
 {"id": "world-of-warcraft|84478", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friend_or_Fowl%3F", "t": "Friend or Fowl?"}
 {"id": "world-of-warcraft|84481", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Barbfish_Bait", "t": "Fresh Barbfish Bait"}
 {"id": "world-of-warcraft|84483", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freya%27s_Sigil_%28quest%29", "t": "Freya's Sigil (quest)"}
-{"id": "world-of-warcraft|84484", "b": 1, "n": "__NOTOC__\nFreka Bloodaxe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Freka_Bloodaxe", "s": "__NOTOC__ Freka Bloodaxe is an orc found in the Sunreaver Pavilion of the Argent Tournament Grounds in Icecrown as part of the Argent Tournament.", "t": "Freka Bloodaxe"}
+{"id": "world-of-warcraft|84484", "u": "https://wowpedia.fandom.com/wiki/Freka_Bloodaxe", "t": "Freka Bloodaxe", "b": 1, "n": "Freka Bloodaxe", "p": [], "x": [], "f": [], "z": "none stated: orc vendor-style quest NPC, no ability stated", "st": "game", "s": "__NOTOC__ Freka Bloodaxe is an orc found in the Sunreaver Pavilion of the Argent Tournament Grounds in Icecrown as part of the Argent Tournament.", "fq": ""}
 {"id": "world-of-warcraft|84485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Dinosaur_Meat", "t": "Fresh Dinosaur Meat"}
 {"id": "world-of-warcraft|84486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Chum", "t": "Fresh Chum"}
 {"id": "world-of-warcraft|84488", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Dalaran_Bread", "t": "Fresh Dalaran Bread"}
@@ -68,7 +68,7 @@
 {"id": "world-of-warcraft|84494", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freya%27s_Ward", "t": "Freya's Ward"}
 {"id": "world-of-warcraft|84495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freya%27s_Horn", "t": "Freya's Horn"}
 {"id": "world-of-warcraft|84496", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friends_In_High_Places", "t": "Friends In High Places"}
-{"id": "world-of-warcraft|84498", "b": 1, "n": "Friar Tuskus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Friar_Tuskus", "s": "Friar Tuskus is a tuskarr found just east of Kaskala in the Borean Tundra.", "t": "Friar Tuskus"}
+{"id": "world-of-warcraft|84498", "u": "https://wowpedia.fandom.com/wiki/Friar_Tuskus", "t": "Friar Tuskus", "b": 1, "n": "Friar Tuskus", "p": [], "x": [], "f": [], "z": "none stated: tuskarr friar, no ability stated", "st": "game", "s": "Friar Tuskus is a tuskarr found just east of Kaskala in the Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|84500", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Brain", "t": "Fresh Brain"}
 {"id": "world-of-warcraft|84501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Stormsnout_Steak", "t": "Fresh Stormsnout Steak"}
 {"id": "world-of-warcraft|84503", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freewheeling_trader", "t": "Freewheeling trader"}
@@ -83,14 +83,14 @@
 {"id": "world-of-warcraft|84526", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Cyclone", "t": "Frenzied Cyclone"}
 {"id": "world-of-warcraft|84532", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freezing_Spirit", "t": "Freezing Spirit"}
 {"id": "world-of-warcraft|84534", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Spirit", "t": "Frenzied Spirit"}
-{"id": "world-of-warcraft|84535", "b": 1, "n": "__NOTOC__\nFrenzyhop", "p": [], "x": ["melee attack"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frenzyhop", "s": "__NOTOC__ Frenzyhop is a virmen located in the Sunsoaked Meadow in the Valley of the Four Winds.", "t": "Frenzyhop"}
+{"id": "world-of-warcraft|84535", "u": "https://wowpedia.fandom.com/wiki/Frenzyhop", "t": "Frenzyhop", "b": 1, "n": "Frenzyhop", "p": [], "x": ["melee", "frenzied hop"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frenzyhop is a virmen located in the Sunsoaked Meadow in the Valley of the Four Winds.", "fq": ""}
 {"id": "world-of-warcraft|84536", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Worgen", "t": "Frenzied Worgen"}
 {"id": "world-of-warcraft|84537", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Test_Subject", "t": "Fresh Test Subject"}
 {"id": "world-of-warcraft|84539", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frightened_Mushan", "t": "Frightened Mushan"}
 {"id": "world-of-warcraft|84541", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Reef_Shark", "t": "Frenzied Reef Shark"}
-{"id": "world-of-warcraft|84554", "b": 1, "n": "Freewheelin' Juntz Fitztittle", "p": [], "x": ["bomb"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Freewheelin%27_Juntz_Fitztittle", "s": "Freewheelin' Juntz Fitztittle is a goblin located at the Crystal Shore in the Cape of Stranglethorn.", "t": "Freewheelin' Juntz Fitztittle"}
+{"id": "world-of-warcraft|84554", "u": "https://wowpedia.fandom.com/wiki/Freewheelin%27_Juntz_Fitztittle", "t": "Freewheelin' Juntz Fitztittle", "b": 1, "n": "Freewheelin' Juntz Fitztittle", "p": [], "x": ["explosives", "throwing"], "f": [], "z": "", "st": "game", "s": "Freewheelin' Juntz Fitztittle is a goblin located at the Crystal Shore in the Cape of Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|84555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fright_Spawn", "t": "Fright Spawn"}
-{"id": "world-of-warcraft|84556", "b": 1, "n": "Frell \"Fixit\" Fastbolt", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frell_%22Fixit%22_Fastbolt", "s": "Frell \"Fixit\" Fastbolt is a gnome engineering vendor located at the Tranquil Wash in the Shimmering Expanse.", "t": "Frell \"Fixit\" Fastbolt"}
+{"id": "world-of-warcraft|84556", "u": "https://wowpedia.fandom.com/wiki/Frell_%22Fixit%22_Fastbolt", "t": "Frell \"Fixit\" Fastbolt", "b": 1, "n": "Frell \"Fixit\" Fastbolt", "p": [], "x": [], "f": [], "z": "none stated: engineering vendor, no ability stated", "st": "game", "s": "Frell \"Fixit\" Fastbolt is a gnome engineering vendor located at the Tranquil Wash in the Shimmering Expanse.", "fq": ""}
 {"id": "world-of-warcraft|84559", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friends_on_the_Farm", "t": "Friends on the Farm"}
 {"id": "world-of-warcraft|84560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friend_on_the_Farm", "t": "Friend on the Farm"}
 {"id": "world-of-warcraft|84561", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Strawberries", "t": "Fresh Strawberries"}
@@ -108,7 +108,7 @@
 {"id": "world-of-warcraft|84586", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Stone_Quilen", "t": "Frenzied Stone Quilen"}
 {"id": "world-of-warcraft|84589", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Nightclaw", "t": "Frenzied Nightclaw"}
 {"id": "world-of-warcraft|84591", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Wound", "t": "Fresh Wound"}
-{"id": "world-of-warcraft|84592", "b": 1, "n": "Friender", "p": [], "x": [], "f": [], "z": "none stated: no abilities listed", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Friender", "s": "Friender is a mechanical wolf that is found sleeping in the Engineering Labs in Gnomeregan.", "t": "Friender"}
+{"id": "world-of-warcraft|84592", "u": "https://wowpedia.fandom.com/wiki/Friender", "t": "Friender", "b": 1, "n": "Friender", "p": [], "x": [], "f": [], "z": "none stated: mechanical wolf, no ability stated", "st": "game", "s": "Friender is a mechanical wolf that is found sleeping in the Engineering Labs in Gnomeregan.", "fq": ""}
 {"id": "world-of-warcraft|84595", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Freshly_Dug_Grave", "t": "Freshly Dug Grave"}
 {"id": "world-of-warcraft|84596", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friends_in_a_Broken_Land", "t": "Friends in a Broken Land"}
 {"id": "world-of-warcraft|84601", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Animus", "t": "Frenzied Animus"}
@@ -151,7 +151,7 @@
 {"id": "world-of-warcraft|84686", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friendly_Foreling", "t": "Friendly Foreling"}
 {"id": "world-of-warcraft|84689", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Water_Barrel", "t": "Fresh Water Barrel"}
 {"id": "world-of-warcraft|84690", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Leyfeeder", "t": "Frenzied Leyfeeder"}
-{"id": "world-of-warcraft|84691", "b": 1, "n": "Nazjatar\n.]]\nFriend Pronk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Friend_Pronk", "s": ".]] Friend Pronk is a sea giant located in Newhome in Nazjatar.", "t": "Friend Pronk"}
+{"id": "world-of-warcraft|84691", "u": "https://wowpedia.fandom.com/wiki/Friend_Pronk", "t": "Friend Pronk", "b": 1, "n": "Friend Pronk", "p": [], "x": [], "f": [], "z": "none stated: sea giant, no ability stated", "st": "game", "s": "Nazjatar .]] Friend Pronk is a sea giant located in Newhome in Nazjatar.", "fq": ""}
 {"id": "world-of-warcraft|84692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frightened_Brutosaur", "t": "Frightened Brutosaur"}
 {"id": "world-of-warcraft|84694", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Elemental", "t": "Frenzied Elemental"}
 {"id": "world-of-warcraft|84698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frenzied_Ancient", "t": "Frenzied Ancient"}
@@ -211,7 +211,7 @@
 {"id": "world-of-warcraft|84809", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Friends_with_Sabellian", "t": "Friends with Sabellian"}
 {"id": "world-of-warcraft|84810", "b": 2, "k": "armor", "n": "Fried Emperor Wraps", "m": 1, "q": "Fried Emperor Wraps are a quest reward from Navigating the Leapmaize.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Fried_Emperor_Wraps", "s": "Fried Emperor Wraps are a quest reward from Navigating the Leapmaize.", "t": "Fried Emperor Wraps"}
 {"id": "world-of-warcraft|84812", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Critter_Carcass", "t": "Fresh Critter Carcass"}
-{"id": "world-of-warcraft|84813", "b": 1, "n": "__NOTOC__\nFrigellus", "p": [], "x": ["ice elemental", "vision obscuring snow"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frigellus", "s": "__NOTOC__ Frigellus is an ice elemental located in the Azure Span.", "t": "Frigellus"}
+{"id": "world-of-warcraft|84813", "u": "https://wowpedia.fandom.com/wiki/Frigellus", "t": "Frigellus", "b": 1, "n": "Frigellus", "p": [], "x": ["heavy whiteout", "ice elemental"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frigellus is an ice elemental located in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|84814", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Game_Meat", "t": "Fresh Game Meat"}
 {"id": "world-of-warcraft|84816", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Plains_Meat", "t": "Fresh Plains Meat"}
 {"id": "world-of-warcraft|84817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fresh_Proto-Dragon_Wings", "t": "Fresh Proto-Dragon Wings"}

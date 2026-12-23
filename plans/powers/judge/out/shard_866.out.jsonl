@@ -12,14 +12,14 @@
 {"id": "xenoblade|12099", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Minion_Potamus", "t": "Minion Potamus"}
 {"id": "xenoblade|12100", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mighty_Mia", "t": "Mighty Mia"}
 {"id": "xenoblade|12101", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Minor_Sabula", "t": "Minor Sabula"}
-{"id": "xenoblade|12102", "b": 1, "n": "Mesgen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mesgen%2C_the_Fairweathered", "s": "Mesgen, the Fairweathered (Japanese: , Hiyori no Mesugen) is a Tyrant in Xenoblade Chronicles X.", "t": "Mesgen, the Fairweathered"}
+{"id": "xenoblade|12102", "u": "https://xenoblade.fandom.com/wiki/Mesgen%2C_the_Fairweathered", "t": "Mesgen, the Fairweathered", "b": 1, "n": "Mesgen, the Fairweathered", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster; no abilities stated on page", "st": "game", "s": "Mesgen, the Fairweathered (Japanese: , Hiyori no Mesugen) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12103", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mimeosome_Maintenance_Center", "t": "Mimeosome Maintenance Center"}
-{"id": "xenoblade|12104", "b": 1, "n": "Mikulas", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mikulas%2C_the_Keystone", "s": "Mikulas, the Keystone (Japanese: , Kanameishi no Mikurāshu) is a Tyrant in Xenoblade Chronicles X.", "t": "Mikulas, the Keystone"}
-{"id": "xenoblade|12105", "b": 1, "n": "Mika", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mika", "s": "Mika (English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Mika"}
+{"id": "xenoblade|12104", "u": "https://xenoblade.fandom.com/wiki/Mikulas%2C_the_Keystone", "t": "Mikulas, the Keystone", "b": 1, "n": "Mikulas, the Keystone", "p": [], "x": ["acid spray", "hyper acid", "poison gas", "stomp"], "f": [], "z": "", "st": "game", "s": "Mikulas, the Keystone (Japanese: , Kanameishi no Mikurāshu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|12105", "u": "https://xenoblade.fandom.com/wiki/Mika", "t": "Mika", "b": 1, "n": "Mika", "p": [], "x": [], "f": [], "z": "none stated: NPC at Hangar; no ability stated", "st": "game", "s": "Mika (English dub: /ˈmiː.kə/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12106", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Milligan_Supply_Base", "t": "Milligan Supply Base"}
 {"id": "xenoblade|12107", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mesa_Fortress", "t": "Mesa Fortress"}
 {"id": "xenoblade|12108", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metal_Blatta", "t": "Metal Blatta"}
-{"id": "xenoblade|12109", "b": 1, "n": "Min'barac", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Min%27barac", "s": "Min'barac (Japanese: , Minboiton) is an Orphean NPC in Xenoblade Chronicles X.", "t": "Min'barac"}
+{"id": "xenoblade|12109", "u": "https://xenoblade.fandom.com/wiki/Min%27barac", "t": "Min'barac", "b": 1, "n": "Min'barac", "p": [], "x": [], "f": [], "z": "none stated: Orphean NPC with missions; no ability stated", "st": "game", "s": "Min'barac (Japanese: , Minboiton) is an Orphean NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12110", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mia_Grows_Up", "t": "Mia Grows Up"}
 {"id": "xenoblade|12111", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mirage_Scope", "t": "Mirage Scope"}
 {"id": "xenoblade|12112", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Meteo_Eater", "t": "Meteo Eater"}
@@ -54,13 +54,13 @@
 {"id": "xenoblade|12144", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mindscape", "t": "Mindscape"}
 {"id": "xenoblade|12145", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mighty_Muscle", "t": "Mighty Muscle"}
 {"id": "xenoblade|12146", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Missile_Barrel", "t": "Missile Barrel"}
-{"id": "xenoblade|12147", "b": 1, "n": "Mikkal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mikkal", "s": "Mikkal is an NPC in Xenoblade Chronicles X.", "t": "Mikkal"}
-{"id": "xenoblade|12148", "b": 1, "n": "Mimiru", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mimiru", "s": "Mimiru is an NPC in Xenoblade Chronicles X.", "t": "Mimiru"}
+{"id": "xenoblade|12147", "u": "https://xenoblade.fandom.com/wiki/Mikkal", "t": "Mikkal", "b": 1, "n": "Mikkal", "p": [], "x": [], "f": [], "z": "none stated: NPC at Ma-non Ship; no ability stated", "st": "game", "s": "Mikkal is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|12148", "u": "https://xenoblade.fandom.com/wiki/Mimiru", "t": "Mimiru", "b": 1, "n": "Mimiru", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC at Dorian Caravan; no ability stated", "st": "game", "s": "Mimiru is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12149", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mia_is_Missing%21", "t": "Mia is Missing!"}
 {"id": "xenoblade|12150", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Miranium_for_Fun_and_Profit", "t": "Miranium for Fun and Profit"}
 {"id": "xenoblade|12151", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Midnight_Inspiration", "t": "Midnight Inspiration"}
 {"id": "xenoblade|12152", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metal_Puge", "t": "Metal Puge"}
-{"id": "xenoblade|12153", "b": 1, "n": "Milly", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Milly", "s": "Milly (Japanese: , Mirī) is an NPC in Xenoblade Chronicles X.", "t": "Milly"}
+{"id": "xenoblade|12153", "u": "https://xenoblade.fandom.com/wiki/Milly", "t": "Milly", "b": 1, "n": "Milly", "p": [], "x": [], "f": [], "z": "none stated: Human NPC at Dorian Caravan; no ability stated", "st": "game", "s": "Milly (Japanese: , Mirī) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12154", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Miranium_Exchange_%28100K_credits%29", "t": "Miranium Exchange (100K credits)"}
 {"id": "xenoblade|12155", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mimeosome_Left_Arm", "t": "Mimeosome Left Arm"}
 {"id": "xenoblade|12156", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mimeosome_Left_Leg", "t": "Mimeosome Left Leg"}
@@ -113,21 +113,21 @@
 {"id": "xenoblade|12208", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Milama_Viewpoint", "t": "Milama Viewpoint"}
 {"id": "xenoblade|12211", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Middle_Worm-Ridden_Cave", "t": "Middle Worm-Ridden Cave"}
 {"id": "xenoblade|12212", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mid_Level", "t": "Mid Level"}
-{"id": "xenoblade|12213", "b": 1, "n": "Mk. VII Arek", "p": [], "x": ["summon"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mk._VII_Arek", "s": "Mk.", "t": "Mk. VII Arek"}
+{"id": "xenoblade|12213", "u": "https://xenoblade.fandom.com/wiki/Mk._VII_Arek", "t": "Mk. VII Arek", "b": 1, "n": "Mk. VII Arek", "p": [], "x": ["summoning", "sword attacks", "blade jamming", "berserk", "transfer gate", "blade virus", "enraged"], "f": [], "z": "", "st": "game", "s": "Mk. VII Arek (Japanese: , Dainanasedai no Areisutā) is one of the Superbosses in .", "fq": ""}
 {"id": "xenoblade|12214", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mizar_Thoroughfare", "t": "Mizar Thoroughfare"}
 {"id": "xenoblade|12215", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mizar%2C_Elevator_8", "t": "Mizar, Elevator 8"}
 {"id": "xenoblade|12216", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mizar%2C_Elevator_20", "t": "Mizar, Elevator 20"}
 {"id": "xenoblade|12217", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mizar%2C_Elevator_5", "t": "Mizar, Elevator 5"}
 {"id": "xenoblade|12218", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mince_%26_Lentil_Stir-Fry", "t": "Mince & Lentil Stir-Fry"}
 {"id": "xenoblade|12219", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mixed_Meat_Platter", "t": "Mixed Meat Platter"}
-{"id": "xenoblade|12220", "b": 1, "n": "Milligan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Milligan", "s": "Milligan is an NPC in .", "t": "Milligan"}
-{"id": "xenoblade|12221", "b": 1, "n": "Merve", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Merve", "s": "Merve is an NPC in .", "t": "Merve"}
-{"id": "xenoblade|12222", "b": 1, "n": "Mimaira", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mimaira", "s": "Mimaira is an NPC in Xenoblade Chronicles 2.", "t": "Mimaira"}
+{"id": "xenoblade|12220", "u": "https://xenoblade.fandom.com/wiki/Milligan", "t": "Milligan", "b": 1, "n": "Milligan", "p": [], "x": [], "f": [], "z": "none stated: Ardainian shopkeeper NPC; no ability stated", "st": "game", "s": "Milligan is an NPC in .", "fq": ""}
+{"id": "xenoblade|12221", "u": "https://xenoblade.fandom.com/wiki/Merve", "t": "Merve", "b": 1, "n": "Merve", "p": [], "x": [], "f": [], "z": "none stated: Urayan shopkeeper NPC; no ability stated", "st": "game", "s": "Merve is an NPC in . Merve is an Urayan who can be found in Fonsa Myma in the Kingdom of Uraya.", "fq": ""}
+{"id": "xenoblade|12222", "u": "https://xenoblade.fandom.com/wiki/Mimaira", "t": "Mimaira", "b": 1, "n": "Mimaira", "p": [], "x": [], "f": [], "z": "none stated: Village vegetable seller NPC; no ability stated", "st": "game", "s": "Mimaira is an NPC in Xenoblade Chronicles 2.", "fq": ""}
 {"id": "xenoblade|12224", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Messar_Taos", "t": "Messar Taos"}
-{"id": "xenoblade|12225", "b": 1, "n": "Mk. VI Familion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mk._VI_Familion", "s": "Mk.", "t": "Mk. VI Familion"}
+{"id": "xenoblade|12225", "u": "https://xenoblade.fandom.com/wiki/Mk._VI_Familion", "t": "Mk. VI Familion", "b": 1, "n": "Mk. VI Familion", "p": [], "x": [], "f": [], "z": "none stated: Unique sovereign monster; no abilities stated", "st": "game", "s": "Mk. VI Familion (Japanese: , Dairokusedai no Fōmyura) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|12226", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mint_Fish", "t": "Mint Fish"}
-{"id": "xenoblade|12227", "b": 1, "n": "Mk. VI Margot", "p": [], "x": ["summon"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mk._VI_Margot", "s": "Mk.", "t": "Mk. VI Margot"}
-{"id": "xenoblade|12229", "b": 1, "n": "Meske", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Meske", "s": "Meske is an NPC in .", "t": "Meske"}
+{"id": "xenoblade|12227", "u": "https://xenoblade.fandom.com/wiki/Mk._VI_Margot", "t": "Mk. VI Margot", "b": 1, "n": "Mk. VI Margot", "p": [], "x": ["swordsmanship", "enrage buff", "summoning", "blade jamming", "shackle", "blade virus"], "f": [], "z": "", "st": "game", "s": "Mk. VI Margot (Japanese: , Dairokusedai no Mirāju) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|12229", "u": "https://xenoblade.fandom.com/wiki/Meske", "t": "Meske", "b": 1, "n": "Meske", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper, no ability stated", "st": "game", "s": "Meske is an NPC in . She is a Leftherian who can be found in Fonsett Village in the Leftherian Archipelago.", "fq": ""}
 {"id": "xenoblade|12230", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mergen_Igna", "t": "Mergen Igna"}
 {"id": "xenoblade|12231", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Misdan_Pippito", "t": "Misdan Pippito"}
 {"id": "xenoblade|12232", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mishgal_Skeeter", "t": "Mishgal Skeeter"}
@@ -144,17 +144,17 @@
 {"id": "xenoblade|12244", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mirror_Matter_Chip", "t": "Mirror Matter Chip"}
 {"id": "xenoblade|12247", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Meson_Griffox", "t": "Meson Griffox"}
 {"id": "xenoblade|12248", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mirrl_Volff", "t": "Mirrl Volff"}
-{"id": "xenoblade|12250", "b": 1, "n": "Mix", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mix", "s": "Mix is a Phonex in .", "t": "Mix"}
-{"id": "xenoblade|12251", "b": 1, "n": "Millod", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Millod", "s": "Millod is an NPC in .", "t": "Millod"}
-{"id": "xenoblade|12252", "b": 1, "n": "Mimin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mimin", "s": "Mimin is an NPC in .", "t": "Mimin"}
-{"id": "xenoblade|12254", "b": 1, "n": "Mochichi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mochichi", "s": "Mochichi is an NPC in .", "t": "Mochichi"}
-{"id": "xenoblade|12255", "b": 1, "n": "Mesulia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mesulia", "s": "Mesulia is an NPC in .", "t": "Mesulia"}
+{"id": "xenoblade|12250", "u": "https://xenoblade.fandom.com/wiki/Mix", "t": "Mix", "b": 1, "n": "Mix", "p": [], "x": [], "f": [], "z": "none stated: Phonex quest giver, no ability stated", "st": "game", "s": "Mix is a Phonex in . She can be found in the Fonsett Residential Area in the Leftherian Archipelago.", "fq": ""}
+{"id": "xenoblade|12251", "u": "https://xenoblade.fandom.com/wiki/Millod", "t": "Millod", "b": 1, "n": "Millod", "p": [], "x": [], "f": [], "z": "none stated: NPC tester of insulated armor, no ability stated", "st": "game", "s": "Millod is an NPC in .", "fq": ""}
+{"id": "xenoblade|12252", "u": "https://xenoblade.fandom.com/wiki/Mimin", "t": "Mimin", "b": 1, "n": "Mimin", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, daughter of Mamumu, no ability stated", "st": "game", "s": "Mimin is an NPC in . She is a Nopon that can be found at the Nharil Central Plaza in the Empire of Mor Ardain after completing The Ties That Bind.", "fq": ""}
+{"id": "xenoblade|12254", "u": "https://xenoblade.fandom.com/wiki/Mochichi", "t": "Mochichi", "b": 1, "n": "Mochichi", "p": [], "x": [], "f": [], "z": "none stated: salvager certificate NPC, no ability stated", "st": "game", "s": "Mochichi is an NPC in .", "fq": ""}
+{"id": "xenoblade|12255", "u": "https://xenoblade.fandom.com/wiki/Mesulia", "t": "Mesulia", "b": 1, "n": "Mesulia", "p": [], "x": [], "f": [], "z": "none stated: Tantalese NPC and teacher, no ability stated", "st": "game", "s": "Mesulia is an NPC in .", "fq": ""}
 {"id": "xenoblade|12256", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mirage_Driver", "t": "Mirage Driver"}
 {"id": "xenoblade|12257", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Meteor_Punch", "t": "Meteor Punch"}
 {"id": "xenoblade|12258", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mighty_Missile", "t": "Mighty Missile"}
 {"id": "xenoblade|12259", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Midnight_Feasting", "t": "Midnight Feasting"}
 {"id": "xenoblade|12260", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metal_Brooch", "t": "Metal Brooch"}
-{"id": "xenoblade|12262", "b": 1, "n": "Mitutu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mitutu", "s": "Mitutu is a Nopon NPC in .", "t": "Mitutu"}
+{"id": "xenoblade|12262", "u": "https://xenoblade.fandom.com/wiki/Mitutu", "t": "Mitutu", "b": 1, "n": "Mitutu", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, one of the Twelve Brothersisterpon", "st": "game", "s": "Mitutu is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|12263", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mighty_Bunnit", "t": "Mighty Bunnit"}
 {"id": "xenoblade|12265", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mob_Tirkin", "t": "Mob Tirkin"}
 {"id": "xenoblade|12266", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Minirosa", "t": "Minirosa"}
@@ -162,24 +162,24 @@
 {"id": "xenoblade|12270", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Millennium_Grotto", "t": "Millennium Grotto"}
 {"id": "xenoblade|12271", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mernes_Falls", "t": "Mernes Falls"}
 {"id": "xenoblade|12272", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Miracle_Parfait", "t": "Miracle Parfait"}
-{"id": "xenoblade|12273", "b": 1, "n": "Mesmer Tlaloc", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mesmer_Tlaloc", "s": "Mesmer Tlaloc (Japanese: , Wakuranten Vajira) is one of the Golden Monsters in .", "t": "Mesmer Tlaloc"}
-{"id": "xenoblade|12274", "b": 1, "n": "Mireille", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mireille", "s": "Mireille is an NPC in .", "t": "Mireille"}
+{"id": "xenoblade|12273", "u": "https://xenoblade.fandom.com/wiki/Mesmer_Tlaloc", "t": "Mesmer Tlaloc", "b": 1, "n": "Mesmer Tlaloc", "p": [{"id": "super_strength", "m": 1, "q": "Super Strength Transforms damage received into health.", "c": "l"}], "x": ["plant magic", "healing magic", "enraged state", "elemental awakening", "seed bomb"], "f": [], "z": "", "st": "game", "s": "Mesmer Tlaloc (Japanese: , Wakuranten Vajira) is one of the Golden Monsters in full.", "fq": ""}
+{"id": "xenoblade|12274", "u": "https://xenoblade.fandom.com/wiki/Mireille", "t": "Mireille", "b": 1, "n": "Mireille", "p": [], "x": [], "f": [], "z": "none stated: Tornan potter NPC, no ability stated", "st": "game", "s": "Mireille is an NPC in full.", "fq": ""}
 {"id": "xenoblade|12275", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mighty_Gust", "t": "Mighty Gust"}
 {"id": "xenoblade|12276", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
-{"id": "xenoblade|12277", "b": 1, "n": "Mini", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mini", "s": "Mini is an NPC in .", "t": "Mini"}
+{"id": "xenoblade|12277", "u": "https://xenoblade.fandom.com/wiki/Mini", "t": "Mini", "b": 1, "n": "Mini", "p": [], "x": [], "f": [], "z": "none stated: Gormotti adventurer NPC, no ability stated", "st": "game", "s": "Mini is an NPC in full.", "fq": ""}
 {"id": "xenoblade|12278", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mirror_of_Vanishing", "t": "Mirror of Vanishing"}
 {"id": "xenoblade|12279", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mireille%27s_Clay_Bell", "t": "Mireille's Clay Bell"}
-{"id": "xenoblade|12280", "b": 1, "n": "Miles", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Miles", "s": "Miles is a Homs child in .", "t": "Miles"}
-{"id": "xenoblade|12281", "b": 1, "n": "Mithril", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mithril", "s": "Mithril is a High Entia NPC in , working for Haemlin at the Companions' Cape.", "t": "Mithril"}
+{"id": "xenoblade|12280", "u": "https://xenoblade.fandom.com/wiki/Miles", "t": "Miles", "b": 1, "n": "Miles", "p": [], "x": [], "f": [], "z": "none stated: Homs child NPC, no ability stated", "st": "game", "s": "Miles is a Homs child in .", "fq": ""}
+{"id": "xenoblade|12281", "u": "https://xenoblade.fandom.com/wiki/Mithril", "t": "Mithril", "b": 1, "n": "Mithril", "p": [], "x": [], "f": [], "z": "none stated: NPC quest giver, no ability stated", "st": "game", "s": "Mithril is a High Entia NPC in , working for Haemlin at the Companions' Cape.", "fq": ""}
 {"id": "xenoblade|12282", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mitra_Drones_L", "t": "Mitra Drones L"}
 {"id": "xenoblade|12283", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Midnight_Sun", "t": "Midnight Sun"}
 {"id": "xenoblade|12284", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Minoth%27s_Dramaturgy", "t": "Minoth's Dramaturgy"}
 {"id": "xenoblade|12286", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Millick_Meadows", "t": "Millick Meadows"}
 {"id": "xenoblade|12287", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Merfrey", "t": "Merfrey"}
 {"id": "xenoblade|12288", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moebius", "t": "Moebius"}
-{"id": "xenoblade|12289", "b": 1, "n": "Migratory Circe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Migratory_Circe", "s": "Migratory Circe (Japanese: , Wataridori no Kīruke) is a Unique Monster in .", "t": "Migratory Circe"}
+{"id": "xenoblade|12289", "u": "https://xenoblade.fandom.com/wiki/Migratory_Circe", "t": "Migratory Circe", "b": 1, "n": "Migratory Circe", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no abilities stated", "st": "game", "s": "Migratory Circe (Japanese: , Wataridori no Kīruke) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|12290", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Millick_Ravine_Way", "t": "Millick Ravine Way"}
-{"id": "xenoblade|12292", "b": 1, "n": "Mobile Vespa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mobile_Vespa", "s": "Mobile Vespa (Japanese: , Kōkidōgata Vesupā) is a Unique Monster in .", "t": "Mobile Vespa"}
+{"id": "xenoblade|12292", "u": "https://xenoblade.fandom.com/wiki/Mobile_Vespa", "t": "Mobile Vespa", "b": 1, "n": "Mobile Vespa", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no abilities stated", "st": "game", "s": "Mobile Vespa (Japanese: , Kōkidōgata Vesupā) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|12293", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metamural_Garden", "t": "Metamural Garden"}
 {"id": "xenoblade|12294", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Milio_Trick_Caverns", "t": "Milio Trick Caverns"}
 {"id": "xenoblade|12295", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mine_No._1", "t": "Mine No. 1"}
@@ -188,7 +188,7 @@
 {"id": "xenoblade|12301", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Misanga", "t": "Misanga"}
 {"id": "xenoblade|12302", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Merigna", "t": "Merigna"}
 {"id": "xenoblade|12303", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Migrow%27s_Rosary", "t": "Migrow's Rosary"}
-{"id": "xenoblade|12304", "b": 1, "n": "Miraging Yuri", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Miraging_Yuri", "s": "Miraging Yuri (Japanese: , Gen'ei no Yuukiri) is a Unique Monster in .", "t": "Miraging Yuri"}
+{"id": "xenoblade|12304", "u": "https://xenoblade.fandom.com/wiki/Miraging_Yuri", "t": "Miraging Yuri", "b": 1, "n": "Miraging Yuri", "p": [], "x": [], "f": [], "z": "none stated: unique monster, quartet member, no abilities stated", "st": "game", "s": "Miraging Yuri (Japanese: , Gen'ei no Yuukiri) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|12305", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Missing_Luggage", "t": "Missing Luggage"}
 {"id": "xenoblade|12307", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Micropuff", "t": "Micropuff"}
 {"id": "xenoblade|12308", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mobility_Thruster", "t": "Mobility Thruster"}
@@ -197,8 +197,8 @@
 {"id": "xenoblade|12311", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Minionion", "t": "Minionion"}
 {"id": "xenoblade|12312", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Million-Leaf_Dill", "t": "Million-Leaf Dill"}
 {"id": "xenoblade|12313", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Milky_Soy", "t": "Milky Soy"}
-{"id": "xenoblade|12315", "b": 1, "n": "Moebius D & J", "p": [{"id": "regeneration", "m": 1, "q": "user regenerates 1% of HP every 3.0s", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Moebius_D_%26_J", "s": "Moebius D & J (Japanese: , Mebiusu Dī & Jei) is a recurring Boss in .", "t": "Moebius D & J"}
-{"id": "xenoblade|12316", "b": 1, "n": "Moebius O & P", "p": [], "x": [], "f": [], "z": "none stated: arts are damage and stance moves only, no pool power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Moebius_O_%26_P", "s": "Moebius O & P (Japanese: ) is a Boss in .", "t": "Moebius O & P"}
+{"id": "xenoblade|12315", "u": "https://xenoblade.fandom.com/wiki/Moebius_D_%26_J", "t": "Moebius D & J", "b": 1, "n": "Moebius D & J", "p": [{"id": "regeneration", "m": 1, "q": "Also sets a stance, during which user regenerates 1% of HP every 3.0s.", "c": "h"}], "x": ["interlink", "spear combat", "melee arts", "ether attacks", "damage field", "fixed damage", "projectile attacks", "air sensing"], "f": [], "z": "", "st": "game", "s": "Moebius D & J (Japanese: , Mebiusu Dī & Jei) is a recurring Boss in .", "fq": ""}
+{"id": "xenoblade|12316", "u": "https://xenoblade.fandom.com/wiki/Moebius_O_%26_P", "t": "Moebius O & P", "b": 1, "n": "Moebius O & P", "p": [{"id": "invulnerability", "m": 1, "q": "When blocking an attack during the stance, annuls all damage dealt to user and deals 50% of Attack as damage back to the attacker.", "c": "l"}], "x": ["august symbol", "grand berserker", "lunar orbit", "empress chariot", "heel stomp", "rose whip", "exalted fist"], "f": [], "z": "", "st": "game", "s": "Moebius O & P (Japanese: ) is a Boss in .", "fq": ""}
 {"id": "xenoblade|12317", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Messier_Actuator", "t": "Messier Actuator"}
 {"id": "xenoblade|12319", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Merfrey_Skull", "t": "Merfrey Skull"}
 {"id": "xenoblade|12324", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mild_Sizzle-Fizzle_Stew", "t": "Mild Sizzle-Fizzle Stew"}
@@ -210,7 +210,7 @@
 {"id": "xenoblade|12331", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Misty_Medooz", "t": "Misty Medooz"}
 {"id": "xenoblade|12332", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mine_No._2", "t": "Mine No. 2"}
 {"id": "xenoblade|12333", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Miso", "t": "Miso"}
-{"id": "xenoblade|12335", "b": 1, "n": "Mikaela", "p": [], "x": [], "f": [], "z": "none stated: NPC with a battle note only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mikaela", "s": "Mikaela (Japanese: , Miharu) is a NPC in .", "t": "Mikaela"}
+{"id": "xenoblade|12335", "u": "https://xenoblade.fandom.com/wiki/Mikaela", "t": "Mikaela", "b": 1, "n": "Mikaela", "p": [], "x": [], "f": [], "z": "none stated: Quest enemy Agnus soldier; no ability stated", "st": "game", "s": "Mikaela (Japanese: , Miharu) is a NPC in .", "fq": ""}
 {"id": "xenoblade|12337", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metal_Foot_Protector", "t": "Metal Foot Protector"}
 {"id": "xenoblade|12338", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metallic_Kneeguard", "t": "Metallic Kneeguard"}
 {"id": "xenoblade|12339", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metessia_Resin", "t": "Metessia Resin"}
@@ -218,16 +218,16 @@
 {"id": "xenoblade|12341", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mj%C3%B6lnir_Celeblade", "t": "Mjölnir Celeblade"}
 {"id": "xenoblade|12342", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Millennial_Clay", "t": "Millennial Clay"}
 {"id": "xenoblade|12343", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Metallothane_Jelly", "t": "Metallothane Jelly"}
-{"id": "xenoblade|12344", "b": 1, "n": "Miimo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Miimo", "s": "Miimo is a Nopon NPC in .", "t": "Miimo"}
+{"id": "xenoblade|12344", "u": "https://xenoblade.fandom.com/wiki/Miimo", "t": "Miimo", "b": 1, "n": "Miimo", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC at camp; no ability stated", "st": "game", "s": "Miimo is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|12345", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Meroko_Kapiba", "t": "Meroko Kapiba"}
 {"id": "xenoblade|12347", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Minstrel_Merigna", "t": "Minstrel Merigna"}
-{"id": "xenoblade|12349", "b": 1, "n": "Mlle. du Tirque", "p": [], "x": [], "f": [], "z": "none stated: NPC with a battle note only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mlle._du_Tirque", "s": "Mlle.", "t": "Mlle. du Tirque"}
+{"id": "xenoblade|12349", "u": "https://xenoblade.fandom.com/wiki/Mlle._du_Tirque", "t": "Mlle. du Tirque", "b": 1, "n": "Mlle. du Tirque", "p": [], "x": [], "f": [], "z": "none stated: Quest boss, Tirkin family member; no ability stated", "st": "game", "s": "Mlle. du Tirque is an NPC in who can be found in The Tirkinhold at High Maktha Wildwood.", "fq": ""}
 {"id": "xenoblade|12350", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Merrosh_Rhogul", "t": "Merrosh Rhogul"}
 {"id": "xenoblade|12351", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moebius_Puppet", "t": "Moebius Puppet"}
 {"id": "xenoblade|12352", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mixed-Veg_Torpedo_Wrap", "t": "Mixed-Veg Torpedo Wrap"}
 {"id": "xenoblade|12353", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mild_Game_Stew", "t": "Mild Game Stew"}
-{"id": "xenoblade|12355", "b": 1, "n": "Mini Tirkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mini_Tirkin", "s": "Mini Tirkin is an NPC in who can be found at Agnus Castle after completing Knowing Your Family.", "t": "Mini Tirkin"}
-{"id": "xenoblade|12356", "b": 1, "n": "Micro Tirkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Micro_Tirkin", "s": "Micro Tirkin is an NPC in who can be found at Agnus Castle after completing Knowing Your Family.", "t": "Micro Tirkin"}
+{"id": "xenoblade|12355", "u": "https://xenoblade.fandom.com/wiki/Mini_Tirkin", "t": "Mini Tirkin", "b": 1, "n": "Mini Tirkin", "p": [], "x": [], "f": [], "z": "none stated: Tirkin NPC, elder brother; no ability stated", "st": "game", "s": "Mini Tirkin is an NPC in who can be found at Agnus Castle after completing Knowing Your Family.", "fq": ""}
+{"id": "xenoblade|12356", "u": "https://xenoblade.fandom.com/wiki/Micro_Tirkin", "t": "Micro Tirkin", "b": 1, "n": "Micro Tirkin", "p": [], "x": [], "f": [], "z": "none stated: Tirkin NPC, younger brother; no ability stated", "st": "game", "s": "Micro Tirkin is an NPC in who can be found at Agnus Castle after completing Knowing Your Family.", "fq": ""}
 {"id": "xenoblade|12357", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Midona_Arachno", "t": "Midona Arachno"}
 {"id": "xenoblade|12358", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mizruto_Bunnit", "t": "Mizruto Bunnit"}
 {"id": "xenoblade|12359", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mirror_Trap", "t": "Mirror Trap"}
@@ -239,12 +239,12 @@
 {"id": "xenoblade|12368", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mighty_Strike", "t": "Mighty Strike"}
 {"id": "xenoblade|12369", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Meteor_Flame", "t": "Meteor Flame"}
 {"id": "xenoblade|12370", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mock-Lobster_Pseudoshell", "t": "Mock-Lobster Pseudoshell"}
-{"id": "xenoblade|12372", "b": 1, "n": "Mickey", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mickey", "s": "Mickey is an NPC in .", "t": "Mickey"}
-{"id": "xenoblade|12373", "b": 1, "n": "Miguel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Miguel", "s": "Miguel is an NPC in .", "t": "Miguel"}
-{"id": "xenoblade|12374", "b": 1, "n": "Miibomii", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Miibomii", "s": "Miibomii is a Nopon NPC in .", "t": "Miibomii"}
+{"id": "xenoblade|12372", "u": "https://xenoblade.fandom.com/wiki/Mickey", "t": "Mickey", "b": 1, "n": "Mickey", "p": [], "x": [], "f": [], "z": "none stated: Colony 9 NPC; no ability stated", "st": "game", "s": "Mickey is an NPC in .", "fq": ""}
+{"id": "xenoblade|12373", "u": "https://xenoblade.fandom.com/wiki/Miguel", "t": "Miguel", "b": 1, "n": "Miguel", "p": [], "x": [], "f": [], "z": "none stated: Lute shop NPC; no ability stated", "st": "game", "s": "Miguel is an NPC in .", "fq": ""}
+{"id": "xenoblade|12374", "u": "https://xenoblade.fandom.com/wiki/Miibomii", "t": "Miibomii", "b": 1, "n": "Miibomii", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC offering amiibo content; no ability", "st": "game", "s": "Miibomii is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|12375", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Misgivings", "t": "Misgivings"}
 {"id": "xenoblade|12376", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moebius_Battle", "t": "Moebius Battle"}
 {"id": "xenoblade|12378", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mind_Shift", "t": "Mind Shift"}
 {"id": "xenoblade|12379", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Milsaadi_Curse", "t": "Milsaadi Curse"}
 {"id": "xenoblade|12380", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Milsaadi_Reaper", "t": "Milsaadi Reaper"}
-{"id": "xenoblade|12381", "b": 1, "n": "Miramis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Miramis%2C_the_Cherished", "s": "Miramis, the Cherished (Japanese: , Chōai no Miramisu) is a Tyrant in .", "t": "Miramis, the Cherished"}
+{"id": "xenoblade|12381", "u": "https://xenoblade.fandom.com/wiki/Miramis%2C_the_Cherished", "t": "Miramis, the Cherished", "b": 1, "n": "Miramis, the Cherished", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster; no ability stated", "st": "game", "s": "Miramis, the Cherished (Japanese: , Chōai no Miramisu) is a Tyrant in .", "fq": ""}

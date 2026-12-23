@@ -5,7 +5,7 @@
 {"id": "world-of-warcraft|146159", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nokhud_Stormlasher", "t": "Nokhud Stormlasher"}
 {"id": "world-of-warcraft|146160", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nokhud_Warhound", "t": "Nokhud Warhound"}
 {"id": "world-of-warcraft|146161", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nokhudon_Hold", "t": "Nokhudon Hold"}
-{"id": "world-of-warcraft|146162", "b": 1, "n": "Norbett", "p": [], "x": ["summoning"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Norbett", "s": "__NOTOC__ Norbett is a beaver located in the Ohn'ahran Plains during Grand Hunts.", "t": "Norbett"}
+{"id": "world-of-warcraft|146162", "u": "https://wowpedia.fandom.com/wiki/Norbett", "t": "Norbett", "b": 1, "n": "Norbett", "p": [], "x": ["summoning", "frost magic"], "f": [], "z": "", "st": "game", "s": "Ohn'ahran Plains __NOTOC__ Norbett is a beaver located in the Ohn'ahran Plains during Grand Hunts.", "fq": ""}
 {"id": "world-of-warcraft|146163", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northern_Ballista", "t": "Northern Ballista"}
 {"id": "world-of-warcraft|146164", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nordrassil_Spiral_Challenge%3A_Bronze", "t": "Nordrassil Spiral Challenge: Bronze"}
 {"id": "world-of-warcraft|146165", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nordrassil_Spiral_Challenge%3A_Gold", "t": "Nordrassil Spiral Challenge: Gold"}
@@ -30,7 +30,7 @@
 {"id": "world-of-warcraft|146189", "b": 2, "k": "armor", "n": "Nokhud Battle Barding", "m": 1, "q": "Nokhud Battle Barding drops from:", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Nokhud_Battle_Barding", "s": "Nokhud Battle Barding drops from: *Relothina *Urglan *Bloodbeak the Ravenous *Lurgan *Graath *Stormcaller Narkena *Huntmaster Kroshk *Ravenous Bloodbeak *Nokhud Stormcaller *Nokhud Apprentice *Nokhud ", "t": "Nokhud Battle Barding"}
 {"id": "world-of-warcraft|146190", "b": 2, "k": "armor", "n": "Nokhud Battle Tunic", "m": 1, "q": "Nokhud Battle Tunic drops from:", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Nokhud_Battle_Tunic", "s": "Nokhud Battle Tunic drops from: *Relothina *Urglan *Lurgan *Stormcaller Narkena *Bloodbeak the Ravenous *Graath *Huntmaster Kroshk *Ravenous Bloodbeak *Nokhud Stormcaller *Nokhud Apprentice *Nokhud Br", "t": "Nokhud Battle Tunic"}
 {"id": "world-of-warcraft|146192", "b": 2, "k": "weapon", "n": "Nokhud Impaling Halberd", "m": 1, "q": "Nokhud Impaling Halberd is contained in:", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Nokhud_Impaling_Halberd", "s": "Nokhud Impaling Halberd is contained in: *Valdrakken Treasures *Dragonbane Keep Strongbox *Supply-Laden Soup Pot *Chest of the Elements", "t": "Nokhud Impaling Halberd"}
-{"id": "world-of-warcraft|146195", "b": 1, "n": "Nolaki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nolaki", "s": "Nolaki is a Zandalari troll located in Brackenhide Hollow in the Azure Span and in Thaldraszus.", "t": "Nolaki"}
+{"id": "world-of-warcraft|146195", "u": "https://wowpedia.fandom.com/wiki/Nolaki", "t": "Nolaki", "b": 1, "n": "Nolaki", "p": [], "x": [], "f": [], "z": "none stated: Tyr's Guard recruit; no ability stated", "st": "game", "s": "Nolaki is a Zandalari troll located in Brackenhide Hollow in the Azure Span and in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|146197", "b": 0, "u": "", "t": "", "z": "no source page: template stub row, no wiki page matches"}
 {"id": "world-of-warcraft|146198", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Not_yet_implemented", "t": "Not yet implemented"}
 {"id": "world-of-warcraft|146199", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northshire_Abbey", "t": "Northshire Abbey"}
@@ -40,12 +40,12 @@
 {"id": "world-of-warcraft|146205", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northfold_Manor", "t": "Northfold Manor"}
 {"id": "world-of-warcraft|146206", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nostro%27s_Compendium_of_Dragon_Slaying", "t": "Nostro's Compendium of Dragon Slaying"}
 {"id": "world-of-warcraft|146207", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nostro%27s_Compendium", "t": "Nostro's Compendium"}
-{"id": "world-of-warcraft|146210", "b": 1, "n": "Novice Elreth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Novice_Elreth", "s": "Novice Elreth is a Forsaken quest giver located in the church in Deathknell in Tirisfal Glades.", "t": "Novice Elreth"}
+{"id": "world-of-warcraft|146210", "u": "https://wowpedia.fandom.com/wiki/Novice_Elreth", "t": "Novice Elreth", "b": 1, "n": "Novice Elreth", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Novice Elreth is a Forsaken quest giver located in the church in Deathknell in Tirisfal Glades.", "fq": ""}
 {"id": "world-of-warcraft|146211", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novel_guide", "t": "Novel guide"}
 {"id": "world-of-warcraft|146212", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northridge_Lumber_Camp", "t": "Northridge Lumber Camp"}
 {"id": "world-of-warcraft|146213", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrock", "t": "Northrock"}
-{"id": "world-of-warcraft|146214", "b": 1, "n": "Novice Thaivand", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Novice_Thaivand", "s": "Novice Thaivand is a Forsaken quest giver located in Tarren Mill in the Hillsbrad Foothills.", "t": "Novice Thaivand"}
-{"id": "world-of-warcraft|146218", "b": 1, "n": "Nova", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nova", "s": "__NOTOC__ Nova is a blood elf child located north of the Sunspire in Eversong Woods.", "t": "Nova"}
+{"id": "world-of-warcraft|146214", "u": "https://wowpedia.fandom.com/wiki/Novice_Thaivand", "t": "Novice Thaivand", "b": 1, "n": "Novice Thaivand", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Novice Thaivand is a Forsaken quest giver located in Tarren Mill in the Hillsbrad Foothills.", "fq": ""}
+{"id": "world-of-warcraft|146218", "u": "https://wowpedia.fandom.com/wiki/Nova", "t": "Nova", "b": 1, "n": "Nova", "p": [], "x": [], "f": [], "z": "none stated: child NPC, no ability stated", "st": "game", "s": "__NOTOC__ Nova is a blood elf child located north of the Sunspire in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|146219", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northwind_Cleft", "t": "Northwind Cleft"}
 {"id": "world-of-warcraft|146224", "b": 2, "k": "armor", "n": "Novice's Pants", "m": 1, "q": "Novice's Pants are the starting legs for night elf, tauren and troll druids.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Novice%27s_Pants", "s": "__NOTOC__ Novice's Pants are the starting legs for night elf, tauren and troll druids.", "t": "Novice's Pants"}
 {"id": "world-of-warcraft|146225", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novice_Astromancer", "t": "Novice Astromancer"}
@@ -55,9 +55,9 @@
 {"id": "world-of-warcraft|146235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novels", "t": "Novels"}
 {"id": "world-of-warcraft|146237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northridge_Lumber_Mill_Crate", "t": "Northridge Lumber Mill Crate"}
 {"id": "world-of-warcraft|146238", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notes_of_Stalvan", "t": "Notes of Stalvan"}
-{"id": "world-of-warcraft|146239", "b": 1, "n": "Nova Terra", "p": [], "x": ["stealth"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nova_Terra", "s": "Nova Terra can be found in Netherstorm.", "t": "Nova Terra"}
+{"id": "world-of-warcraft|146239", "u": "https://wowpedia.fandom.com/wiki/Nova_Terra", "t": "Nova Terra", "b": 1, "n": "Nova Terra", "p": [{"id": "invisibility", "m": 1, "q": "Puts the caster in stealth mode, but slows its movement by 50%. Lasts until cancelled.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Nova Terra can be found in Netherstorm.", "fq": ""}
 {"id": "world-of-warcraft|146241", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrend_Homesteader", "t": "Northrend Homesteader"}
-{"id": "world-of-warcraft|146245", "b": 1, "n": "Novos the Summoner", "p": [], "x": ["summoning", "arcane field immunity"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Novos_the_Summoner", "s": "Novos the Summoner is the second boss of Drak'Tharon Keep.", "t": "Novos the Summoner"}
+{"id": "world-of-warcraft|146245", "u": "https://wowpedia.fandom.com/wiki/Novos_the_Summoner", "t": "Novos the Summoner", "b": 1, "n": "Novos the Summoner", "p": [{"id": "invulnerability", "m": 1, "q": "Novos the Summoner surrounds himself in an Arcane Field, making him immune to damage.", "c": "h"}], "x": ["arcane magic", "frost magic", "shadow magic", "curse", "summoning", "undead"], "f": [], "z": "", "st": "game", "s": "Novos the Summoner is the second boss of Drak'Tharon Keep.", "fq": ""}
 {"id": "world-of-warcraft|146249", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrend_tailoring_patterns", "t": "Northrend tailoring patterns"}
 {"id": "world-of-warcraft|146251", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrend_proficiency", "t": "Northrend proficiency"}
 {"id": "world-of-warcraft|146252", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northsea_Pearl", "t": "Northsea Pearl"}
@@ -103,7 +103,7 @@
 {"id": "world-of-warcraft|146309", "b": 2, "k": "armor", "n": "Northshire Abbot's Shoes", "m": 1, "q": "Northshire Abbot's Shoes are a quest reward from Fear No Evil.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Northshire_Abbot%27s_Shoes", "s": "Northshire Abbot's Shoes are a quest reward from Fear No Evil.", "t": "Northshire Abbot's Shoes"}
 {"id": "world-of-warcraft|146310", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northwatch_Foothold", "t": "Northwatch Foothold"}
 {"id": "world-of-warcraft|146313", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrender%27s_Training_Dummy", "t": "Northrender's Training Dummy"}
-{"id": "world-of-warcraft|146314", "b": 1, "n": "Notera", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Notera", "s": "Notera is a jungle troll of the Darkspear tribe located in Darkspear Isle's raptor pens on the Echo Isles in Durotar.", "t": "Notera"}
+{"id": "world-of-warcraft|146314", "u": "https://wowpedia.fandom.com/wiki/Notera", "t": "Notera", "b": 1, "n": "Notera", "p": [], "x": [], "f": [], "z": "none stated: troll NPC, no ability stated", "st": "game", "s": "Notera is a jungle troll of the Darkspear tribe located in Darkspear Isle's raptor pens on the Echo Isles in Durotar.", "fq": ""}
 {"id": "world-of-warcraft|146320", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nosebleeds", "t": "Nosebleeds"}
 {"id": "world-of-warcraft|146322", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novice_Darkspear_Druid", "t": "Novice Darkspear Druid"}
 {"id": "world-of-warcraft|146323", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Not_Fireflies%2C_Flameflies", "t": "Not Fireflies, Flameflies"}
@@ -123,15 +123,15 @@
 {"id": "world-of-warcraft|146350", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northwatch_Ranger", "t": "Northwatch Ranger"}
 {"id": "world-of-warcraft|146351", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northwatch_Infantryman", "t": "Northwatch Infantryman"}
 {"id": "world-of-warcraft|146353", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nourished_Yak", "t": "Nourished Yak"}
-{"id": "world-of-warcraft|146355", "b": 1, "n": "Norvakess", "p": [], "x": ["sonic field"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Norvakess", "s": "__NOTOC__ Norvakess is a Kyparite worm located in Townlong Steppes.", "t": "Norvakess"}
+{"id": "world-of-warcraft|146355", "u": "https://wowpedia.fandom.com/wiki/Norvakess", "t": "Norvakess", "b": 1, "n": "Norvakess", "p": [], "x": ["sonic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Norvakess is a Kyparite worm located in Townlong Steppes.", "fq": ""}
 {"id": "world-of-warcraft|146356", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northridge_Spider", "t": "Northridge Spider"}
 {"id": "world-of-warcraft|146358", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northwatch_Scout", "t": "Northwatch Scout"}
 {"id": "world-of-warcraft|146363", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notes_on_Lightning_Steel", "t": "Notes on Lightning Steel"}
 {"id": "world-of-warcraft|146364", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notes_on_Lightning_Stabilization", "t": "Notes on Lightning Stabilization"}
 {"id": "world-of-warcraft|146366", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northwatch_Caravan_Leader", "t": "Northwatch Caravan Leader"}
-{"id": "world-of-warcraft|146371", "b": 1, "n": "Nove Rainpaw", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nove_Rainpaw", "s": "Nove Rainpaw is a pandaren located in A Little Patience scenario.", "t": "Nove Rainpaw"}
+{"id": "world-of-warcraft|146371", "u": "https://wowpedia.fandom.com/wiki/Nove_Rainpaw", "t": "Nove Rainpaw", "b": 1, "n": "Nove Rainpaw", "p": [], "x": [], "f": [], "z": "none stated: scenario NPC, no ability stated", "st": "game", "s": "Scenario Nove Rainpaw is a pandaren located in A Little Patience scenario.", "fq": ""}
 {"id": "world-of-warcraft|146372", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Not_yet_released", "t": "Not yet released"}
-{"id": "world-of-warcraft|146373", "b": 1, "n": "Novice Snow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Novice_Snow", "s": "Novice Snow is a pandaren located in the Crypt of Forgotten Kings scenario.", "t": "Novice Snow"}
+{"id": "world-of-warcraft|146373", "u": "https://wowpedia.fandom.com/wiki/Novice_Snow", "t": "Novice Snow", "b": 1, "n": "Novice Snow", "p": [], "x": [], "f": [], "z": "none stated: scenario NPC, no ability stated", "st": "game", "s": "Novice Snow is a pandaren located in the Crypt of Forgotten Kings scenario.", "fq": ""}
 {"id": "world-of-warcraft|146377", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Not-living", "t": "Not-living"}
 {"id": "world-of-warcraft|146378", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notes_of_Natural_Cures", "t": "Notes of Natural Cures"}
 {"id": "world-of-warcraft|146379", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northshire_Guard", "t": "Northshire Guard"}
@@ -145,7 +145,7 @@
 {"id": "world-of-warcraft|146405", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novice_Darkspear_Warlock", "t": "Novice Darkspear Warlock"}
 {"id": "world-of-warcraft|146406", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novice_Darkspear_Priest", "t": "Novice Darkspear Priest"}
 {"id": "world-of-warcraft|146407", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novice_Darkspear_Mage", "t": "Novice Darkspear Mage"}
-{"id": "world-of-warcraft|146410", "b": 1, "n": "Noura, Mother of Flames", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Noura%2C_Mother_of_Flames", "s": "Noura, Mother of Flames is a shivarra boss located in the Temple of Anguish in Antorus, the Burning Throne.", "t": "Noura, Mother of Flames"}
+{"id": "world-of-warcraft|146410", "u": "https://wowpedia.fandom.com/wiki/Noura%2C_Mother_of_Flames", "t": "Noura, Mother of Flames", "b": 1, "n": "Noura, Mother of Flames", "p": [], "x": [], "f": [], "z": "none stated: shivarra boss; no ability stated", "st": "game", "s": "Noura, Mother of Flames is a shivarra boss located in the Temple of Anguish in Antorus, the Burning Throne.", "fq": ""}
 {"id": "world-of-warcraft|146415", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novitiate%27s_Tarnished_Arcanoscope", "t": "Novitiate's Tarnished Arcanoscope"}
 {"id": "world-of-warcraft|146416", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Norwington_Attendant", "t": "Norwington Attendant"}
 {"id": "world-of-warcraft|146417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Norwington_Guard", "t": "Norwington Guard"}
@@ -164,7 +164,7 @@
 {"id": "world-of-warcraft|146442", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northfold_Knight", "t": "Northfold Knight"}
 {"id": "world-of-warcraft|146443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northfold_Miner", "t": "Northfold Miner"}
 {"id": "world-of-warcraft|146445", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Norwington_Equestrian_and_Hunt_Festival", "t": "Norwington Equestrian and Hunt Festival"}
-{"id": "world-of-warcraft|146450", "b": 1, "n": "Not So Friendly Foreling", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Not_So_Friendly_Foreling", "s": "Not So Friendly Foreling is a podling located in .", "t": "Not So Friendly Foreling"}
+{"id": "world-of-warcraft|146450", "u": "https://wowpedia.fandom.com/wiki/Not_So_Friendly_Foreling", "t": "Not So Friendly Foreling", "b": 1, "n": "Not So Friendly Foreling", "p": [], "x": [], "f": [], "z": "none stated: named podling, no ability stated", "st": "game", "s": "wod Not So Friendly Foreling is a podling located in Shadowmoon Valley.", "fq": ""}
 {"id": "world-of-warcraft|146454", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Norwington_Honor_Guard", "t": "Norwington Honor Guard"}
 {"id": "world-of-warcraft|146455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northshire_Peasant", "t": "Northshire Peasant"}
 {"id": "world-of-warcraft|146456", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northgate", "t": "Northgate"}
@@ -196,16 +196,16 @@
 {"id": "world-of-warcraft|146518", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novice%27s_Large_Satchel", "t": "Novice's Large Satchel"}
 {"id": "world-of-warcraft|146519", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Not-Friend", "t": "Not-Friend"}
 {"id": "world-of-warcraft|146520", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Novice_Rylak_Hunter%27s_Horn", "t": "Novice Rylak Hunter's Horn"}
-{"id": "world-of-warcraft|146522", "b": 1, "n": "Nourman", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nourman", "s": "Nourman is a dredger located at Archivam in Revendreth.", "t": "Nourman"}
+{"id": "world-of-warcraft|146522", "u": "https://wowpedia.fandom.com/wiki/Nourman", "t": "Nourman", "b": 1, "n": "Nourman", "p": [], "x": [], "f": [], "z": "none stated: dredger guarding manor entrance, no ability stated", "st": "game", "s": "Nourman is a dredger located at Archivam in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|146523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northshire_Rations", "t": "Northshire Rations"}
 {"id": "world-of-warcraft|146534", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notorious_Combatant%27s_Discombobulator", "t": "Notorious Combatant's Discombobulator"}
 {"id": "world-of-warcraft|146535", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Not_Much_to_Goo_On", "t": "Not Much to Goo On"}
-{"id": "world-of-warcraft|146536", "b": 1, "n": "Norukk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Norukk", "s": "Norukk is a tuskarr located in Iskaara in the Azure Span.", "t": "Norukk"}
-{"id": "world-of-warcraft|146539", "b": 1, "n": "Notfar the Unbearable", "p": [], "x": [], "f": [], "z": "none stated: Abilities are indigestion effects, no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Notfar_the_Unbearable", "s": "Notfar the Unbearable is a furbolg located in a cave at the southern shore of the Azure Span.", "t": "Notfar the Unbearable"}
+{"id": "world-of-warcraft|146536", "u": "https://wowpedia.fandom.com/wiki/Norukk", "t": "Norukk", "b": 1, "n": "Norukk", "p": [], "x": [], "f": [], "z": "none stated: tuskarr quest figure, no ability stated", "st": "game", "s": "Azure Span Norukk is a tuskarr located in Iskaara in the Azure Span.", "fq": ""}
+{"id": "world-of-warcraft|146539", "u": "https://wowpedia.fandom.com/wiki/Notfar_the_Unbearable", "t": "Notfar the Unbearable", "b": 1, "n": "Notfar the Unbearable", "p": [], "x": ["expel slimes", "greasy guts disease"], "f": [], "z": "", "st": "game", "s": "Notfar the Unbearable is a furbolg located in a cave at the southern shore of the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|146540", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notfar%27s_Favorite_Food", "t": "Notfar's Favorite Food"}
 {"id": "world-of-warcraft|146541", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrend_Expedition_Supplies", "t": "Northrend Expedition Supplies"}
-{"id": "world-of-warcraft|146542", "b": 1, "n": "Nothazoral", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nothazoral", "s": "Nothazoral is a dracthyr located in the Valley of Honor in Orgrimmar.", "t": "Nothazoral"}
-{"id": "world-of-warcraft|146543", "b": 1, "n": "Novice Plifa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Novice_Plifa", "s": "Novice Plifa is a tuskarr located at Gelikyr Post in Thaldraszus.", "t": "Novice Plifa"}
+{"id": "world-of-warcraft|146542", "u": "https://wowpedia.fandom.com/wiki/Nothazoral", "t": "Nothazoral", "b": 1, "n": "Nothazoral", "p": [], "x": [], "f": [], "z": "none stated: dracthyr fisher, no ability stated", "st": "game", "s": "Orgrimmar Nothazoral is a dracthyr located in the Valley of Honor in Orgrimmar.", "fq": ""}
+{"id": "world-of-warcraft|146543", "u": "https://wowpedia.fandom.com/wiki/Novice_Plifa", "t": "Novice Plifa", "b": 1, "n": "Novice Plifa", "p": [], "x": [], "f": [], "z": "none stated: novice tuskarr in an inn, no ability stated", "st": "game", "s": "Novice Plifa is a tuskarr located at Gelikyr Post in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|146544", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nothing_But_Air", "t": "Nothing But Air"}
 {"id": "world-of-warcraft|146545", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nourishing_Fertilizer", "t": "Nourishing Fertilizer"}
 {"id": "world-of-warcraft|146546", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notebook_of_Crafting_Knowledge", "t": "Notebook of Crafting Knowledge"}
@@ -216,7 +216,7 @@
 {"id": "world-of-warcraft|146555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Note_for_Mortician_Site", "t": "Note for Mortician Site"}
 {"id": "world-of-warcraft|146556", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrend_Adventuring_Supplies", "t": "Northrend Adventuring Supplies"}
 {"id": "world-of-warcraft|146557", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nothing_Stops_the_Research", "t": "Nothing Stops the Research"}
-{"id": "world-of-warcraft|146559", "b": 1, "n": "Norzko the Proud", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Norzko_the_Proud", "s": "Norzko the Proud is the black dragonspawn emissary of the Valdrakken at Obsidian Rest in Zaralek Cavern.", "t": "Norzko the Proud"}
+{"id": "world-of-warcraft|146559", "u": "https://wowpedia.fandom.com/wiki/Norzko_the_Proud", "t": "Norzko the Proud", "b": 1, "n": "Norzko the Proud", "p": [], "x": [], "f": [], "z": "none stated: gear vendor emissary, no ability stated", "st": "game", "s": "Norzko the Proud is the black dragonspawn emissary of the Valdrakken at Obsidian Rest in Zaralek Cavern.", "fq": ""}
 {"id": "world-of-warcraft|146561", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Northrend_Master_of_All", "t": "Northrend Master of All"}
 {"id": "world-of-warcraft|146562", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Norukk%27s_%22All-Purpose%22_Fish_Powder", "t": "Norukk's \"All-Purpose\" Fish Powder"}
 {"id": "world-of-warcraft|146564", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Notorious_Aspirant%27s_Badge", "t": "Notorious Aspirant's Badge"}
@@ -232,19 +232,19 @@
 {"id": "world-of-warcraft|146587", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nuking", "t": "Nuking"}
 {"id": "world-of-warcraft|146589", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nuke", "t": "Nuke"}
 {"id": "world-of-warcraft|146590", "b": 0, "u": "https://wowpedia.fandom.com/wiki/OOS", "t": "OOS"}
-{"id": "world-of-warcraft|146591", "b": 1, "n": "Oakenscowl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Oakenscowl", "s": "Oakenscowl is a level 10 Timberling found in a cave on the southern bank of Lake Al'Ameth in Teldrassil.", "t": "Oakenscowl"}
+{"id": "world-of-warcraft|146591", "u": "https://wowpedia.fandom.com/wiki/Oakenscowl", "t": "Oakenscowl", "b": 1, "n": "Oakenscowl", "p": [], "x": [], "f": [], "z": "none stated: named timberling drop source, no ability stated", "st": "game", "s": "Oakenscowl is a level 10 Timberling found in a cave on the southern bank of Lake Al'Ameth in Teldrassil.", "fq": ""}
 {"id": "world-of-warcraft|146593", "b": 0, "u": "https://wowpedia.fandom.com/wiki/OMG", "t": "OMG"}
-{"id": "world-of-warcraft|146595", "b": 1, "n": "Noxxion", "p": [], "x": ["summoning", "toxic volley"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Noxxion", "s": "Noxxion is a water elemental boss in Maraudon.", "t": "Noxxion"}
-{"id": "world-of-warcraft|146597", "b": 1, "n": "Nurse Stonefield", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nurse_Stonefield", "s": "Nurse Stonefield was a human quest giver located in the Military Ward in Ironforge.", "t": "Nurse Stonefield"}
-{"id": "world-of-warcraft|146598", "b": 1, "n": "Nyoma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nyoma", "s": "__NOTOC__ Nyoma is a night elf cooking vendor located in Dolanaar in Teldrassil.", "t": "Nyoma"}
+{"id": "world-of-warcraft|146595", "u": "https://wowpedia.fandom.com/wiki/Noxxion", "t": "Noxxion", "b": 1, "n": "Noxxion", "p": [], "x": ["toxic volley", "uppercut", "summon spawn", "spawn splitting", "nature elemental", "poison"], "f": [], "z": "", "st": "game", "s": "Noxxion is a water elemental boss in Maraudon.", "fq": ""}
+{"id": "world-of-warcraft|146597", "u": "https://wowpedia.fandom.com/wiki/Nurse_Stonefield", "t": "Nurse Stonefield", "b": 1, "n": "Nurse Stonefield", "p": [], "x": [], "f": [], "z": "none stated: former quest giver, no ability stated", "st": "game", "s": "Nurse Stonefield was a human quest giver located in the Military Ward in Ironforge.", "fq": ""}
+{"id": "world-of-warcraft|146598", "u": "https://wowpedia.fandom.com/wiki/Nyoma", "t": "Nyoma", "b": 1, "n": "Nyoma", "p": [], "x": [], "f": [], "z": "none stated: cooking vendor, no ability stated", "st": "game", "s": "__NOTOC__ Nyoma is a night elf cooking vendor located in Dolanaar in Teldrassil.", "fq": ""}
 {"id": "world-of-warcraft|146599", "b": 0, "u": "https://wowpedia.fandom.com/wiki/OHKO", "t": "OHKO"}
 {"id": "world-of-warcraft|146600", "b": 0, "u": "", "t": "", "z": "no source page: addon description row, no wiki page matches"}
 {"id": "world-of-warcraft|146601", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nymph", "t": "Nymph"}
 {"id": "world-of-warcraft|146602", "b": 0, "u": "", "t": "", "z": "no source page: Noxious Glade location stub, no wiki page matches"}
-{"id": "world-of-warcraft|146603", "b": 1, "n": "Nurse Neela", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nurse_Neela", "s": "__NOTOC__ Nurse Neela is a Forsaken first aid trainer located in Gallows' End Tavern in Brill in Tirisfal Glades.", "t": "Nurse Neela"}
+{"id": "world-of-warcraft|146603", "u": "https://wowpedia.fandom.com/wiki/Nurse_Neela", "t": "Nurse Neela", "b": 1, "n": "Nurse Neela", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Nurse Neela is a Forsaken first aid trainer located in Gallows' End Tavern in Brill in Tirisfal Glades.", "fq": ""}
 {"id": "world-of-warcraft|146604", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxious_Lair", "t": "Noxious Lair"}
 {"id": "world-of-warcraft|146606", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oasis_Snapjaw", "t": "Oasis Snapjaw"}
-{"id": "world-of-warcraft|146607", "b": 1, "n": "Oakpaw", "p": [], "x": ["stat drain", "healing"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Oakpaw", "s": "Oakpaw is a rare furbolg found roaming throughout Greenpaw Village in Ashenvale.", "t": "Oakpaw"}
+{"id": "world-of-warcraft|146607", "u": "https://wowpedia.fandom.com/wiki/Oakpaw", "t": "Oakpaw", "b": 1, "n": "Oakpaw", "p": [], "x": ["corrupted agility", "corrupted stamina", "corrupted strength", "rejuvenation"], "f": [], "z": "", "st": "game", "s": "Oakpaw is a rare furbolg found roaming throughout Greenpaw Village in Ashenvale.", "fq": ""}
 {"id": "world-of-warcraft|146608", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Noxious_Plaguebat", "t": "Noxious Plaguebat"}
 {"id": "world-of-warcraft|146609", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Null_function", "t": "Null function"}
-{"id": "world-of-warcraft|146611", "b": 1, "n": "O'Reily", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/O%27Reily", "s": "O'Reily is a level 5 owl owned by Narain Soothfancy at Steamwheedle Port in Tanaris.", "t": "O'Reily"}
+{"id": "world-of-warcraft|146611", "u": "https://wowpedia.fandom.com/wiki/O%27Reily", "t": "O'Reily", "b": 1, "n": "O'Reily", "p": [], "x": [], "f": [], "z": "none stated: owl companion, no ability stated", "st": "game", "s": "O'Reily is a friendly level 5 owl owned by Narain Soothfancy at Steamwheedle Port in Tanaris.", "fq": ""}

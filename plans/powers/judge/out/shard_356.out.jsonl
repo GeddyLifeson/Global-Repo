@@ -18,7 +18,7 @@
 {"id": "world-of-warcraft|85446", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwall_Mine", "t": "Frostwall Mine"}
 {"id": "world-of-warcraft|85448", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostplains_Battleboar", "t": "Frostplains Battleboar"}
 {"id": "world-of-warcraft|85451", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwall_Approach", "t": "Frostwall Approach"}
-{"id": "world-of-warcraft|85452", "b": 1, "n": "Frostlighter Hanaa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostlighter_Hanaa", "s": "Frostlighter Hanaa is a draenei located at Lunarfall in .", "t": "Frostlighter Hanaa"}
+{"id": "world-of-warcraft|85452", "u": "https://wowpedia.fandom.com/wiki/Frostlighter_Hanaa", "t": "Frostlighter Hanaa", "b": 1, "n": "Frostlighter Hanaa", "p": [], "x": [], "f": [], "z": "none stated: recruitable draenei NPC, no ability stated", "st": "game", "s": "Frostlighter Hanaa is a draenei located at Lunarfall in Shadowmoon Valley.", "fq": ""}
 {"id": "world-of-warcraft|85453", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostfire_Treasure_Map", "t": "Frostfire Treasure Map", "z": ""}
 {"id": "world-of-warcraft|85454", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Overlook", "t": "Frostwolf Overlook"}
 {"id": "world-of-warcraft|85455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwall_Tavern%2C_Level_2", "t": "Frostwall Tavern, Level 2"}
@@ -52,8 +52,8 @@
 {"id": "world-of-warcraft|85505", "b": 2, "k": "armor", "n": "Frostwolf Ringmail Cap", "m": 1, "q": "Frostwolf Ringmail Cap", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Ringmail_Cap", "s": "The Frostwolf Ringmail Cap is a quest reward from The Battle of Thunder Pass (quest).", "t": "Frostwolf Ringmail Cap"}
 {"id": "world-of-warcraft|85506", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frosted_Mini-Brans", "t": "Frosted Mini-Brans"}
 {"id": "world-of-warcraft|85507", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostleaf_Treant", "t": "Frostleaf Treant"}
-{"id": "world-of-warcraft|85513", "b": 1, "n": "__NOTOC__\nFrostmange", "p": [], "x": [], "f": [], "z": "none stated: game spell or ability effects only, no scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostmange", "s": "__NOTOC__ Frostmange is a yeti located at Alpine Rise in Drustvar.", "t": "Frostmange"}
-{"id": "world-of-warcraft|85514", "b": 1, "n": "__NOTOC__\nFrostfencer Seraphi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostfencer_Seraphi", "s": "__NOTOC__ Frostfencer Seraphi is a high elf frost mage member of Auric's Angels, located at Boralus Harbor in Boralus.", "t": "Frostfencer Seraphi"}
+{"id": "world-of-warcraft|85513", "u": "https://wowpedia.fandom.com/wiki/Frostmange", "t": "Frostmange", "b": 1, "n": "Frostmange", "p": [], "x": ["frost breath", "frosty swipe"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frostmange is a yeti located at Alpine Rise in Drustvar.", "fq": ""}
+{"id": "world-of-warcraft|85514", "u": "https://wowpedia.fandom.com/wiki/Frostfencer_Seraphi", "t": "Frostfencer Seraphi", "b": 1, "n": "Frostfencer Seraphi", "p": [], "x": ["frost magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frostfencer Seraphi is a high elf frost mage member of Auric's Angels, located at Boralus Harbor in Boralus.", "fq": ""}
 {"id": "world-of-warcraft|85517", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwall_Death_Knight", "t": "Frostwall Death Knight"}
 {"id": "world-of-warcraft|85518", "b": 2, "k": "armor", "n": "Frostwolf Clan Helm", "m": 1, "q": "Frostwolf Clan Helm", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Clan_Helm", "s": "The appearance for the Frostwolf Clan Helm is unlocked as a reward from Heritage of the Mag'har (quest).", "t": "Frostwolf Clan Helm"}
 {"id": "world-of-warcraft|85519", "b": 2, "k": "armor", "n": "Frostwolf Clan Pauldrons", "m": 1, "q": "Frostwolf Clan Pauldrons", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Clan_Pauldrons", "s": "The appearance for the Frostwolf Clan Pauldrons is unlocked as a reward from Heritage of the Mag'har (quest).", "t": "Frostwolf Clan Pauldrons"}
@@ -76,7 +76,7 @@
 {"id": "world-of-warcraft|85546", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frosted_Umbernut_Cake", "t": "Frosted Umbernut Cake"}
 {"id": "world-of-warcraft|85547", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostmane_Mourner", "t": "Frostmane Mourner"}
 {"id": "world-of-warcraft|85548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwind_Scorpid", "t": "Frostwind Scorpid"}
-{"id": "world-of-warcraft|85550", "b": 1, "n": "Arathi Basin\nFrostsinger Hayalvi", "p": [], "x": [], "f": [], "z": "none stated: game spell or ability effects only, no scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostsinger_Hayalvi", "s": "Frostsinger Hayalvi is a draenei located in Arathi Basin during Brawl: Comp Stomp for Horde players.", "t": "Frostsinger Hayalvi"}
+{"id": "world-of-warcraft|85550", "u": "https://wowpedia.fandom.com/wiki/Frostsinger_Hayalvi", "t": "Frostsinger Hayalvi", "b": 1, "n": "Frostsinger Hayalvi", "p": [], "x": ["adapted", "blink", "blizzard", "comet storm", "cone of cold", "draenic living action potion", "ebonbolt", "flurry", "frost nova", "frostbolt", "glacial spike", "glacial spike!", "hypothermia", "ice barrier", "ice block", "ice lance", "pvp trinket", "winter's chill", "frost magic"], "f": [], "z": "", "st": "game", "s": "Arathi Basin Frostsinger Hayalvi is a draenei located in Arathi Basin during Brawl: Comp Stomp for Horde players.", "fq": ""}
 {"id": "world-of-warcraft|85551", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Champion", "t": "Frostwolf Champion"}
 {"id": "world-of-warcraft|85552", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Froststeel_Bar", "t": "Froststeel Bar"}
 {"id": "world-of-warcraft|85553", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Froststeel", "t": "Froststeel"}
@@ -125,7 +125,7 @@
 {"id": "world-of-warcraft|85629", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frosted_Rimefin_Tuna", "t": "Frosted Rimefin Tuna"}
 {"id": "world-of-warcraft|85630", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostfire_Alloy", "t": "Frostfire Alloy"}
 {"id": "world-of-warcraft|85631", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostsnout_Bear", "t": "Frostsnout Bear"}
-{"id": "world-of-warcraft|85632", "b": 1, "n": "__NOTOC__\nFrostfist", "p": [], "x": [], "f": [], "z": "none stated: game spell or ability effects only, no scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frostfist", "s": "__NOTOC__ Frostfist is an ice giant located in the Azure Span.", "t": "Frostfist"}
+{"id": "world-of-warcraft|85632", "u": "https://wowpedia.fandom.com/wiki/Frostfist", "t": "Frostfist", "b": 1, "n": "Frostfist", "p": [{"id": "giant_size", "m": 1, "q": "Frostfist is an ice giant located in the Azure Span.", "c": "m"}], "x": ["frozen slam", "giant snowball"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Frostfist is an ice giant located in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|85634", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Froststone_Vault", "t": "Froststone Vault"}
 {"id": "world-of-warcraft|85636", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frosted_Spine", "t": "Frosted Spine"}
 {"id": "world-of-warcraft|85637", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Froststone_Vault_Primal_Storm", "t": "Froststone Vault Primal Storm"}
@@ -155,8 +155,8 @@
 {"id": "world-of-warcraft|85668", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_horror", "t": "Fungal horror"}
 {"id": "world-of-warcraft|85669", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungus", "t": "Fungus"}
 {"id": "world-of-warcraft|85670", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_Ooze", "t": "Fungal Ooze"}
-{"id": "world-of-warcraft|85671", "b": 1, "n": "Fulgorge", "p": [], "x": [], "f": [], "z": "none stated: game spell or ability effects only, no scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fulgorge", "s": "Fulgorge is a rare sand worm.", "t": "Fulgorge"}
-{"id": "world-of-warcraft|85672", "b": 1, "n": "__NOTOC__\nFunaam", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Funaam", "s": "__NOTOC__ Funaam is a draenei guild master located at the Trader's Tier in the Exodar.", "t": "Funaam"}
+{"id": "world-of-warcraft|85671", "u": "https://wowpedia.fandom.com/wiki/Fulgorge", "t": "Fulgorge", "b": 1, "n": "Fulgorge", "p": [], "x": ["poison spit", "burrowing", "volley dot", "mortal strike", "venom"], "f": [], "z": "", "st": "game", "s": "Fulgorge is a rare sand worm.", "fq": ""}
+{"id": "world-of-warcraft|85672", "u": "https://wowpedia.fandom.com/wiki/Funaam", "t": "Funaam", "b": 1, "n": "Funaam", "p": [], "x": [], "f": [], "z": "none stated: draenei guild master, no ability stated", "st": "game", "s": "__NOTOC__ Funaam is a draenei guild master located at the Trader's Tier in the Exodar.", "fq": ""}
 {"id": "world-of-warcraft|85673", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Funggor_Cavern", "t": "Funggor Cavern"}
 {"id": "world-of-warcraft|85674", "b": 2, "k": "armor", "n": "Funeral Cuffs", "m": 1, "q": "Funeral Cuffs are a pair of Rare quality Cloth Cuffs that improve Intellect, Stamina and Critical Strike.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Funeral_Cuffs", "s": "Funeral Cuffs are a pair of quality Cloth Cuffs that improve Intellect, Stamina and Critical Strike.", "t": "Funeral Cuffs"}
 {"id": "world-of-warcraft|85675", "b": 2, "k": "armor", "n": "Frozen Shadoweave Robe", "m": 1, "q": "Frozen Shadoweave Robe", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frozen_Shadoweave_Robe", "s": "Frozen Shadoweave Robe is crafted with Tailoring (375); taught by Pattern: Frozen Shadoweave Robe.", "t": "Frozen Shadoweave Robe"}
@@ -166,7 +166,7 @@
 {"id": "world-of-warcraft|85687", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fruit_vendors", "t": "Fruit vendors"}
 {"id": "world-of-warcraft|85688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Coast", "t": "Frozen Coast"}
 {"id": "world-of-warcraft|85689", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Stable_Master", "t": "Frostwolf Stable Master"}
-{"id": "world-of-warcraft|85691", "b": 1, "n": "Fudgerick", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fudgerick", "s": "Fudgerick was one of the NPCs that could spawn by using an Amani Hex Stick on one of the wandering Forest Frogs within the old version of Zul'Aman.", "t": "Fudgerick"}
+{"id": "world-of-warcraft|85691", "u": "https://wowpedia.fandom.com/wiki/Fudgerick", "t": "Fudgerick", "b": 1, "n": "Fudgerick", "p": [], "x": [], "f": [], "z": "none stated: NPC cheering players, no ability stated", "st": "game", "s": "Fudgerick was one of the NPCs that could spawn by using an Amani Hex Stick on one of the wandering Forest Frogs within the old version of Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|85692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Wolf_Rider_Commander", "t": "Frostwolf Wolf Rider Commander"}
 {"id": "world-of-warcraft|85694", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Full_Vial", "t": "Full Vial"}
 {"id": "world-of-warcraft|85696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fudgerick%27s_Fireworks", "t": "Fudgerick's Fireworks"}
@@ -201,7 +201,7 @@
 {"id": "world-of-warcraft|85759", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Full_Caravan", "t": "Full Caravan"}
 {"id": "world-of-warcraft|85762", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_Frenzy", "t": "Fungal Frenzy"}
 {"id": "world-of-warcraft|85763", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungalophobia", "t": "Fungalophobia"}
-{"id": "world-of-warcraft|85764", "b": 1, "n": "Fungalmancer Glop", "p": [], "x": [], "f": [], "z": "none stated: game spell or ability effects only, no scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fungalmancer_Glop", "s": "Fungalmancer Glop is one the leaders of the stone troggs in Deepholm.", "t": "Fungalmancer Glop"}
+{"id": "world-of-warcraft|85764", "u": "https://wowpedia.fandom.com/wiki/Fungalmancer_Glop", "t": "Fungalmancer Glop", "b": 1, "n": "Fungalmancer Glop", "p": [], "x": ["fungal evolution", "throw boomshroom"], "f": [], "z": "", "st": "game", "s": "Fungalmancer Glop is one the leaders of the stone troggs in Deepholm.", "fq": ""}
 {"id": "world-of-warcraft|85765", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Full_clear", "t": "Full clear"}
 {"id": "world-of-warcraft|85766", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Full_Coverage", "t": "Full Coverage"}
 {"id": "world-of-warcraft|85768", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Arrows", "t": "Frozen Arrows"}
@@ -212,13 +212,13 @@
 {"id": "world-of-warcraft|85774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Soul", "t": "Frozen Soul"}
 {"id": "world-of-warcraft|85775", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fu%27s_Pond", "t": "Fu's Pond"}
 {"id": "world-of-warcraft|85776", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fuel_Tank", "t": "Fuel Tank"}
-{"id": "world-of-warcraft|85777", "b": 1, "n": "Full Flask", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Full_Flask", "s": "Full Flask is a grummle located at the Temple of the White Tiger in Kun-Lai Summit.", "t": "Full Flask"}
-{"id": "world-of-warcraft|85780", "b": 1, "n": "Frugal Gambi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frugal_Gambi", "s": "Frugal Gambi, Strong Assai and Strong Jeemu travel the main roads between Valley of the Four Winds and the Jade Forest.", "t": "Frugal Gambi"}
+{"id": "world-of-warcraft|85777", "u": "https://wowpedia.fandom.com/wiki/Full_Flask", "t": "Full Flask", "b": 1, "n": "Full Flask", "p": [], "x": [], "f": [], "z": "none stated: grummle merchant, no ability stated", "st": "game", "s": "Full Flask is a grummle located at the Temple of the White Tiger in Kun-Lai Summit.", "fq": ""}
+{"id": "world-of-warcraft|85780", "u": "https://wowpedia.fandom.com/wiki/Frugal_Gambi", "t": "Frugal Gambi", "b": 1, "n": "Frugal Gambi", "p": [], "x": [], "f": [], "z": "none stated: barrel-delivery NPC, no ability stated", "st": "game", "s": "Frugal Gambi, Strong Assai and Strong Jeemu travel the main roads between Valley of the Four Winds and the Jade Forest.", "fq": ""}
 {"id": "world-of-warcraft|85785", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_whale", "t": "Fungal whale"}
 {"id": "world-of-warcraft|85788", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Slave", "t": "Frostwolf Slave"}
 {"id": "world-of-warcraft|85789", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Treasure", "t": "Frozen Treasure"}
 {"id": "world-of-warcraft|85790", "b": 2, "k": "weapon", "n": "Frozen Frostwolf Axe", "m": 1, "q": "Frozen Frostwolf Axe", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Frozen_Frostwolf_Axe", "s": "The Frozen Frostwolf Axe is held by a frozen Frostwolf Cold-Singer at in the back of the Forbidden Cave on the Forbidden Glacier in southwestern Frostfire Ridge.", "t": "Frozen Frostwolf Axe"}
-{"id": "world-of-warcraft|85793", "b": 1, "n": "Frozengore", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frozengore", "s": "Frozengore is a magnataur probably captured by the Horde in Borean Tundra.", "t": "Frozengore"}
+{"id": "world-of-warcraft|85793", "u": "https://wowpedia.fandom.com/wiki/Frozengore", "t": "Frozengore", "b": 1, "n": "Frozengore", "p": [], "x": [], "f": [], "z": "none stated: captive magnataur, no ability stated", "st": "game", "s": "Frozengore is a magnataur probably captured by the Horde in Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|85794", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_Lurcher", "t": "Fungal Lurcher"}
 {"id": "world-of-warcraft|85795", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_Stomper", "t": "Fungal Stomper"}
 {"id": "world-of-warcraft|85796", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_Praetorian", "t": "Fungal Praetorian"}
@@ -228,7 +228,7 @@
 {"id": "world-of-warcraft|85805", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frosty_Bulwark", "t": "Frosty Bulwark"}
 {"id": "world-of-warcraft|85808", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frybread", "t": "Frybread"}
 {"id": "world-of-warcraft|85809", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwolf_Tailoring_Kit", "t": "Frostwolf Tailoring Kit"}
-{"id": "world-of-warcraft|85811", "b": 1, "n": "Fungore", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fungore", "s": "Fungore is Ribchewer's boar companion, found standing next to him at Beastwatch in Gorgrond.", "t": "Fungore"}
+{"id": "world-of-warcraft|85811", "u": "https://wowpedia.fandom.com/wiki/Fungore", "t": "Fungore", "b": 1, "n": "Fungore", "p": [], "x": [], "f": [], "z": "none stated: Named boar companion of Ribchewer, no ability stated", "st": "game", "s": "Fungore is Ribchewer's boar companion, found standing next to him at Beastwatch in Gorgrond.", "fq": ""}
 {"id": "world-of-warcraft|85814", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fu_Zan%2C_the_Wanderer%27s_Companion", "t": "Fu Zan, the Wanderer's Companion"}
 {"id": "world-of-warcraft|85815", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Full_Discography", "t": "Full Discography"}
 {"id": "world-of-warcraft|85819", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fruit_Hunter", "t": "Fruit Hunter"}

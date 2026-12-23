@@ -8,7 +8,7 @@
 {"id": "world-of-warcraft|289990", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanctified_Flame_Lantern", "t": "Sanctified Flame Lantern"}
 {"id": "world-of-warcraft|289991", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanctum_of_Light_Hallway_Rug", "t": "Sanctum of Light Hallway Rug"}
 {"id": "world-of-warcraft|289992", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanctification_Regalia", "t": "Sanctification Regalia"}
-{"id": "world-of-warcraft|289993", "b": 1, "n": "Sana the Black Blade", "p": [], "x": [], "f": [], "z": "none stated: hero card with melee damage only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sana_the_Black_Blade", "s": "Sana the Black Blade is a hero card from the Throne of the Tides set.", "t": "Sana the Black Blade"}
+{"id": "world-of-warcraft|289993", "u": "https://warcraft.wiki.gg/wiki/Sana_the_Black_Blade", "t": "Sana the Black Blade", "b": 1, "n": "Sana the Black Blade", "p": [], "x": ["melee combat", "knife throwing"], "f": [], "z": "", "st": "game", "s": "Sana the Black Blade Sana the Black Blade TCG Card Back.png Alliance Hero Worgen 27 \"Clearly, the best option is for you to be the bait, but don’t you worry—I’ll kill him before he kills you.\" Throne ", "fq": ""}
 {"id": "world-of-warcraft|289994", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanctum%27s_Edict", "t": "Sanctum's Edict"}
 {"id": "world-of-warcraft|289995", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandfury_Diplomat%27s_Banner", "t": "Sandfury Diplomat's Banner"}
 {"id": "world-of-warcraft|289996", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanctified_Spoils", "t": "Sanctified Spoils"}
@@ -28,12 +28,12 @@
 {"id": "world-of-warcraft|290024", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sapphire_Bladed_Blunderbuss", "t": "Sapphire Bladed Blunderbuss"}
 {"id": "world-of-warcraft|290025", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sapphire_Axe_of_Asymmetry", "t": "Sapphire Axe of Asymmetry"}
 {"id": "world-of-warcraft|290027", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanguine_Experiment%27s_Bandages", "t": "Sanguine Experiment's Bandages"}
-{"id": "world-of-warcraft|290028", "b": 1, "n": "Sapp Veirhann", "p": [], "x": [], "f": [], "z": "none stated: vendor NPC", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sapp_Veirhann", "s": "Sapp Veirhann is an Arathi located in Dunelle's Kindness in Hallowfall.", "t": "Sapp Veirhann"}
+{"id": "world-of-warcraft|290028", "u": "https://warcraft.wiki.gg/wiki/Sapp_Veirhann", "t": "Sapp Veirhann", "b": 1, "n": "Sapp Veirhann", "p": [], "x": [], "f": [], "z": "none stated: Arathi vendor, sells goods, no ability stated", "st": "game", "s": "Sapp Veirhann is an Arathi located in Dunelle's Kindness in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|290029", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandscale_Riplisk", "t": "Sandscale Riplisk"}
 {"id": "world-of-warcraft|290030", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandy_Scuttler", "t": "Sandy Scuttler"}
 {"id": "world-of-warcraft|290031", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandskin_Sawtooth", "t": "Sandskin Sawtooth"}
 {"id": "world-of-warcraft|290032", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandstone_Mosswool", "t": "Sandstone Mosswool"}
-{"id": "world-of-warcraft|290033", "b": 1, "n": "Sandres the Relicbearer", "p": [], "x": ["sand_attacks"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sandres_the_Relicbearer", "s": "Sandres the Relicbearer is a sand elemental located in Golgrin's Reach on the Isle of Dorn.", "t": "Sandres the Relicbearer"}
+{"id": "world-of-warcraft|290033", "u": "https://warcraft.wiki.gg/wiki/Sandres_the_Relicbearer", "t": "Sandres the Relicbearer", "b": 1, "n": "Sandres the Relicbearer", "p": [], "x": ["sand magic", "nature magic"], "f": [], "z": "", "st": "game", "s": "Sandres the Relicbearer is a sand elemental located in Golgrin's Reach on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|290038", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sapper%27s_Waistplate", "t": "Sapper's Waistplate"}
 {"id": "world-of-warcraft|290039", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandy_Celebration_Crate", "t": "Sandy Celebration Crate"}
 {"id": "world-of-warcraft|290040", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandshell_Hatchling", "t": "Sandshell Hatchling"}
@@ -82,9 +82,9 @@
 {"id": "world-of-warcraft|290091", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandswept_Tol%27vir_Mask", "t": "Sandswept Tol'vir Mask"}
 {"id": "world-of-warcraft|290092", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sandstone_Ramolith", "t": "Sandstone Ramolith"}
 {"id": "world-of-warcraft|290093", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanguine_Garnet_Prism", "t": "Sanguine Garnet Prism"}
-{"id": "world-of-warcraft|290095", "b": 1, "n": "Eversong Woods\nSapmaw the Infestor", "p": [], "x": ["haste_buff"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sapmaw_the_Infestor", "s": "Sapmaw the Infestor is a devilsaptor located in the Tranquil Repose in Eversong Woods.", "t": "Sapmaw the Infestor"}
-{"id": "world-of-warcraft|290096", "b": 1, "n": "Zul'Aman\nSanscar the Dauntless", "p": [], "x": ["wounding_strikes"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sanscar_the_Dauntless", "s": "Sanscar the Dauntless is a snakeoid located in the Witherbark Bluffs in Zul'Aman during the quest All Bark, All Bite.", "t": "Sanscar the Dauntless"}
-{"id": "world-of-warcraft|290098", "b": 1, "n": "Sarge", "p": [], "x": [], "f": [], "z": "none stated: companion pet", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sarge", "s": "Sarge is Harth Stonebrew's mouse companion that has a chance to drop from Dr.", "t": "Sarge"}
+{"id": "world-of-warcraft|290095", "u": "https://warcraft.wiki.gg/wiki/Sapmaw_the_Infestor", "t": "Sapmaw the Infestor", "b": 1, "n": "Sapmaw the Infestor", "p": [], "x": ["haste buff", "knockup", "sap spitting"], "f": [], "z": "", "st": "game", "s": "Eversong Woods Sapmaw the Infestor is a devilsaptor located in the Tranquil Repose in Eversong Woods.", "fq": ""}
+{"id": "world-of-warcraft|290096", "u": "https://warcraft.wiki.gg/wiki/Sanscar_the_Dauntless", "t": "Sanscar the Dauntless", "b": 1, "n": "Sanscar the Dauntless", "p": [], "x": ["venom", "thrown weapon"], "f": [], "z": "", "st": "game", "s": "Zul'Aman Sanscar the Dauntless is a snakeoid located in the Witherbark Bluffs in Zul'Aman during the quest All Bark, All Bite.", "fq": ""}
+{"id": "world-of-warcraft|290098", "u": "https://warcraft.wiki.gg/wiki/Sarge", "t": "Sarge", "b": 1, "n": "Sarge", "p": [], "x": ["windfury", "wild magic", "scratch", "burrow", "survival"], "f": [], "z": "", "st": "game", "s": "Sarge is Harth Stonebrew's mouse companion that has a chance to drop from Dr.", "fq": ""}
 {"id": "world-of-warcraft|290099", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Satchel_of_Dreams", "t": "Satchel of Dreams"}
 {"id": "world-of-warcraft|290101", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sash_of_the_Silver_Hoarder", "t": "Sash of the Silver Hoarder"}
 {"id": "world-of-warcraft|290102", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sash_of_the_Fruit_Thief", "t": "Sash of the Fruit Thief"}
@@ -157,7 +157,7 @@
 {"id": "world-of-warcraft|290181", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sargerei_Commander%27s_Felscorned_Regalia", "t": "Sargerei Commander's Felscorned Regalia"}
 {"id": "world-of-warcraft|290182", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Satchel_of_Carved_Ethereal_Crests", "t": "Satchel of Carved Ethereal Crests"}
 {"id": "world-of-warcraft|290183", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sash_of_the_First_Oath", "t": "Sash of the First Oath"}
-{"id": "world-of-warcraft|290184", "b": 1, "n": "Aberrus", "p": [], "x": ["fire_healing"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sarek_Cinderbreath", "s": "Sarek Cinderbreath is a red drakonid located in the Neltharion's Sanctum in Aberrus, the Shadowed Crucible.", "t": "Sarek Cinderbreath"}
+{"id": "world-of-warcraft|290184", "u": "https://warcraft.wiki.gg/wiki/Sarek_Cinderbreath", "t": "Sarek Cinderbreath", "b": 1, "n": "Sarek Cinderbreath", "p": [{"id": "whirlwind", "m": 1, "q": "Spins violently, inflicting X Physical damage every 0.5 sec to enemies within 10 yards for 6 sec.", "c": "m"}], "x": ["healing magic", "fire magic"], "f": [], "z": "", "st": "game", "s": "Aberrus, the Shadowed Crucible Sarek Cinderbreath is a red drakonid located in the Neltharion's Sanctum in Aberrus, the Shadowed Crucible.", "fq": ""}
 {"id": "world-of-warcraft|290187", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Satchel_of_Stone_Fragments", "t": "Satchel of Stone Fragments"}
 {"id": "world-of-warcraft|290189", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Satchel_of_Flickering_Cowl", "t": "Satchel of Flickering Cowl"}
 {"id": "world-of-warcraft|290190", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Satchel_of_Flickering_Shoulderpads", "t": "Satchel of Flickering Shoulderpads"}
@@ -216,9 +216,9 @@
 {"id": "world-of-warcraft|290264", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Savage_Ebony_Battle_Turtle", "t": "Savage Ebony Battle Turtle"}
 {"id": "world-of-warcraft|290265", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Satyr_Totem", "t": "Satyr Totem"}
 {"id": "world-of-warcraft|290266", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Saurok_Stalker%27s_Wristguards", "t": "Saurok Stalker's Wristguards"}
-{"id": "world-of-warcraft|290267", "b": 1, "n": "Sathilga", "p": [], "x": [], "f": [], "z": "none stated: stasis-locked earthen", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sathilga", "s": "Sathilga is a stasis-locked earthen located in Taelloch in the Ringing Deeps.", "t": "Sathilga"}
+{"id": "world-of-warcraft|290267", "u": "https://warcraft.wiki.gg/wiki/Sathilga", "t": "Sathilga", "b": 1, "n": "Sathilga", "p": [], "x": [], "f": [], "z": "none stated: stasis-locked earthen, no ability stated", "st": "game", "s": "Sathilga is a stasis-locked earthen located in Taelloch in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|290269", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Savage_Alabaster_Battle_Turtle", "t": "Savage Alabaster Battle Turtle"}
-{"id": "world-of-warcraft|290271", "b": 1, "n": "Sathel the Accursed", "p": [], "x": ["necromantic_bolt"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sathel_the_Accursed", "s": "Sathel the Accursed is a boss in the first encounter of the Theater of Pain.", "t": "Sathel the Accursed"}
+{"id": "world-of-warcraft|290271", "u": "https://warcraft.wiki.gg/wiki/Sathel_the_Accursed", "t": "Sathel the Accursed", "b": 1, "n": "Sathel the Accursed", "p": [], "x": ["necromancy", "shadow magic", "healing transfer", "death absorption"], "f": [], "z": "", "st": "game", "s": "Sathel the Accursed is a boss in the first encounter of the Theater of Pain.", "fq": ""}
 {"id": "world-of-warcraft|290272", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sathilga%27s_Plaque", "t": "Sathilga's Plaque"}
 {"id": "world-of-warcraft|290273", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Saturated_Entropic_Core", "t": "Saturated Entropic Core"}
 {"id": "world-of-warcraft|290274", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Saurok_Mystic%27s_Voodoo_Stick", "t": "Saurok Mystic's Voodoo Stick"}
@@ -230,14 +230,14 @@
 {"id": "world-of-warcraft|290284", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sauteed_Fungal_Tubers", "t": "Sauteed Fungal Tubers"}
 {"id": "world-of-warcraft|290285", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Saurolisk_Patriarch", "t": "Saurolisk Patriarch"}
 {"id": "world-of-warcraft|290286", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Saurolisk_Youngling", "t": "Saurolisk Youngling"}
-{"id": "world-of-warcraft|290291", "b": 1, "n": "Sava'gin the Reckless", "p": [], "x": [], "f": [], "z": "none stated: ally card", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sava%27gin_the_Reckless", "s": "Sava'gin the Reckless is an ally card from the Worldbreaker set.", "t": "Sava'gin the Reckless"}
+{"id": "world-of-warcraft|290291", "u": "https://warcraft.wiki.gg/wiki/Sava%27gin_the_Reckless", "t": "Sava'gin the Reckless", "b": 1, "n": "Sava'gin the Reckless", "p": [], "x": ["nature magic", "random strikes"], "f": [], "z": "", "st": "game", "s": "Sava'gin the Reckless Horde Ally 3 Troll 8 Nature Worldbreaker Worldbreaker (TCG) 190 270 Rare John Stanko Sava'gin the Reckless is an ally card from the Worldbreaker set.", "fq": ""}
 {"id": "world-of-warcraft|290293", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scales_of_the_Silver_Hoarder", "t": "Scales of the Silver Hoarder"}
 {"id": "world-of-warcraft|290294", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sawscale_Viper", "t": "Sawscale Viper"}
-{"id": "world-of-warcraft|290299", "b": 1, "n": "Sazh'kel", "p": [], "x": ["web_poison"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sazh%27kel", "s": "Sazh'kel is a nerubian located in a cave in Sunrise Shadow on the Isle of Dorn.", "t": "Sazh'kel"}
+{"id": "world-of-warcraft|290299", "u": "https://warcraft.wiki.gg/wiki/Sazh%27kel", "t": "Sazh'kel", "b": 1, "n": "Sazh'kel", "p": [], "x": ["webbing", "poison"], "f": [], "z": "", "st": "game", "s": "Sazh'kel is a nerubian located in a cave in Sunrise Shadow on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|290300", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Savor_the_Moment", "t": "Savor the Moment"}
 {"id": "world-of-warcraft|290301", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scalebane_Greataxe", "t": "Scalebane Greataxe"}
-{"id": "world-of-warcraft|290304", "b": 1, "n": "Waking Shores\nScalepiercer", "p": [], "x": ["magma_vortex"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Scalepiercer", "s": "Scalepiercer was a djaradin located in Dragonbane Keep in the Waking Shores.", "t": "Scalepiercer"}
-{"id": "world-of-warcraft|290305", "b": 1, "n": "Waking Shores\nScalemelter Dorbane", "p": [], "x": ["magma_bolts"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Scalemelter_Dorbane", "s": "Scalemelter Dorbane is a djaradin located in the Waking Shores.", "t": "Scalemelter Dorbane"}
+{"id": "world-of-warcraft|290304", "u": "https://warcraft.wiki.gg/wiki/Scalepiercer", "t": "Scalepiercer", "b": 1, "n": "Scalepiercer", "p": [], "x": ["fire magic", "volcanic magic", "battle buff"], "f": [], "z": "", "st": "game", "s": "Waking Shores Scalepiercer was a djaradin located in Dragonbane Keep in the Waking Shores.", "fq": ""}
+{"id": "world-of-warcraft|290305", "u": "https://warcraft.wiki.gg/wiki/Scalemelter_Dorbane", "t": "Scalemelter Dorbane", "b": 1, "n": "Scalemelter Dorbane", "p": [], "x": ["magma bolt volley", "molten reforge"], "f": [], "z": "", "st": "game", "s": "Waking Shores Scalemelter Dorbane is a djaradin located in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|290310", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scalding_Queenmaker%27s_Shiv", "t": "Scalding Queenmaker's Shiv"}
 {"id": "world-of-warcraft|290311", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scalebelly_Mackerel_Lure", "t": "Scalebelly Mackerel Lure"}
 {"id": "world-of-warcraft|290316", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sawtail_Thresher", "t": "Sawtail Thresher"}

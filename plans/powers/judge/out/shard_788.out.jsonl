@@ -25,13 +25,13 @@
 {"id": "world-of-warcraft|293096", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Singularian_Cryocore", "t": "Singularian Cryocore"}
 {"id": "world-of-warcraft|293097", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sinstone_Research", "t": "Sinstone Research"}
 {"id": "world-of-warcraft|293098", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sinstone_Cleaver", "t": "Sinstone Cleaver"}
-{"id": "world-of-warcraft|293100", "b": 1, "n": "NPC\nSirocca \"Swimmers\" Starfeather", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sirocca_%22Swimmers%22_Starfeather", "s": "Sirocca \"Swimmers\" Starfeather is a Skyborne located at the Calmbreeze Inn in Valanaar on Zephras Isle.", "t": "Sirocca \"Swimmers\" Starfeather"}
+{"id": "world-of-warcraft|293100", "u": "https://warcraft.wiki.gg/wiki/Sirocca_%22Swimmers%22_Starfeather", "t": "Sirocca \"Swimmers\" Starfeather", "b": 1, "n": "Sirocca \"Swimmers\" Starfeather", "p": [], "x": [], "f": [], "z": "none stated: drunken Skyborne sailor NPC, no ability stated", "st": "game", "s": "NPC Sirocca \"Swimmers\" Starfeather is a Skyborne located at the Calmbreeze Inn in Valanaar on Zephras Isle.", "fq": ""}
 {"id": "world-of-warcraft|293103", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skeletal_Steed_Reins", "t": "Skeletal Steed Reins"}
 {"id": "world-of-warcraft|293105", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|293107", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sister_of_the_Grove", "t": "Sister of the Grove"}
-{"id": "world-of-warcraft|293121", "b": 1, "n": "Waking Shores\nSkald the Impaler", "p": [], "x": ["shockwave attacks"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skald_the_Impaler", "s": "Skald the Impaler is a hornswog located in the Waking Shores.", "t": "Skald the Impaler"}
+{"id": "world-of-warcraft|293121", "u": "https://warcraft.wiki.gg/wiki/Skald_the_Impaler", "t": "Skald the Impaler", "b": 1, "n": "Skald the Impaler", "p": [], "x": ["ground slam", "bile attack"], "f": [], "z": "", "st": "game", "s": "Waking Shores Skald the Impaler is a hornswog located in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|293123", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
-{"id": "world-of-warcraft|293124", "b": 1, "n": "Sitch Montaigne", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sitch_Montaigne", "s": "Sitch Montaigne is a goblin repairer and therapist located at Camp Murroch in south-central Ringing Deeps.", "t": "Sitch Montaigne"}
+{"id": "world-of-warcraft|293124", "u": "https://warcraft.wiki.gg/wiki/Sitch_Montaigne", "t": "Sitch Montaigne", "b": 1, "n": "Sitch Montaigne", "p": [], "x": [], "f": [], "z": "none stated: goblin repairer and therapist, no ability stated", "st": "game", "s": "Sitch Montaigne is a goblin repairer and therapist located at Camp Murroch in south-central Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|293125", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skimmer_Hatchling", "t": "Skimmer Hatchling"}
 {"id": "world-of-warcraft|293126", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skimmer", "t": "Skimmer"}
 {"id": "world-of-warcraft|293127", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sizzling_Cinderpollen", "t": "Sizzling Cinderpollen"}
@@ -39,17 +39,17 @@
 {"id": "world-of-warcraft|293133", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skeletal_Vestige", "t": "Skeletal Vestige"}
 {"id": "world-of-warcraft|293135", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skardyn_Bomber", "t": "Skardyn Bomber"}
 {"id": "world-of-warcraft|293136", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skeinspinner%27s_Duplicitous_Cuffs", "t": "Skeinspinner's Duplicitous Cuffs"}
-{"id": "world-of-warcraft|293139", "b": 1, "n": "Skedgit Cinderbangs", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skedgit_Cinderbangs", "s": "Skedgit Cinderbangs is a goblin located in the Wormlands in Azj-Kahet and in Entrepreneur Inc.", "t": "Skedgit Cinderbangs"}
+{"id": "world-of-warcraft|293139", "u": "https://warcraft.wiki.gg/wiki/Skedgit_Cinderbangs", "t": "Skedgit Cinderbangs", "b": 1, "n": "Skedgit Cinderbangs", "p": [], "x": [], "f": [], "z": "none stated: goblin vendor and quest giver, no ability stated", "st": "game", "s": "Skedgit Cinderbangs is a goblin located in the Wormlands in Azj-Kahet and in Entrepreneur Inc.", "fq": ""}
 {"id": "world-of-warcraft|293140", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skardyn_Husk", "t": "Skardyn Husk"}
 {"id": "world-of-warcraft|293141", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skardyn_Remnants", "t": "Skardyn Remnants"}
 {"id": "world-of-warcraft|293142", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skardyn_Metamorphosis", "t": "Skardyn Metamorphosis"}
-{"id": "world-of-warcraft|293144", "b": 1, "n": "__NOTOC__\nSkalkaz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skalkaz", "s": "__NOTOC__ Skalkaz is an earthen located at Pillarstone Spire in the Ringing Deeps.", "t": "Skalkaz"}
+{"id": "world-of-warcraft|293144", "u": "https://warcraft.wiki.gg/wiki/Skalkaz", "t": "Skalkaz", "b": 1, "n": "Skalkaz", "p": [], "x": [], "f": [], "z": "none stated: earthen vendor at Pillarstone Spire, no ability stated", "st": "game", "s": "__NOTOC__ Skalkaz is an earthen located at Pillarstone Spire in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|293145", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skeletal_Competitor", "t": "Skeletal Competitor"}
 {"id": "world-of-warcraft|293146", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skardyn_Invader", "t": "Skardyn Invader"}
 {"id": "world-of-warcraft|293148", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skardyn_Mercybringer", "t": "Skardyn Mercybringer"}
-{"id": "world-of-warcraft|293149", "b": 1, "n": "Sitch Lowdown", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sitch_Lowdown", "s": "Sitch Lowdown is a goblin located in the Undermine.", "t": "Sitch Lowdown"}
-{"id": "world-of-warcraft|293150", "b": 1, "n": "Undermine\nSkiggy Muckheimer", "p": [], "x": ["black shot", "sonic crush"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skiggy_Muckheimer", "s": "Skiggy Muckheimer is a goblin located at the Bilgewater Flats in the Liberation of Undermine.", "t": "Skiggy Muckheimer"}
-{"id": "world-of-warcraft|293151", "b": 1, "n": "Skibbles", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skibbles", "s": "Skibbles is a kobold child summoned by the Khaz Algar Orphan Whistle while on Bold for a Kobold, part of the Children's Week questline in Dornogal.", "t": "Skibbles"}
+{"id": "world-of-warcraft|293149", "u": "https://warcraft.wiki.gg/wiki/Sitch_Lowdown", "t": "Sitch Lowdown", "b": 1, "n": "Sitch Lowdown", "p": [], "x": [], "f": [], "z": "none stated: goblin quartermaster and dealer, no ability stated", "st": "game", "s": "Sitch Lowdown is a goblin located in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|293150", "u": "https://warcraft.wiki.gg/wiki/Skiggy_Muckheimer", "t": "Skiggy Muckheimer", "b": 1, "n": "Skiggy Muckheimer", "p": [], "x": ["shadow magic", "sonic attack"], "f": [], "z": "", "st": "game", "s": "Undermine Skiggy Muckheimer is a goblin located at the Bilgewater Flats in the Liberation of Undermine.", "fq": ""}
+{"id": "world-of-warcraft|293151", "u": "https://warcraft.wiki.gg/wiki/Skibbles", "t": "Skibbles", "b": 1, "n": "Skibbles", "p": [], "x": ["swordsmanship"], "f": [], "z": "", "st": "game", "s": "Skibbles is a kobold child summoned by the Khaz Algar Orphan Whistle while on Bold for a Kobold, part of the Children's Week questline in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|293152", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Six_of_Ascension", "t": "Six of Ascension"}
 {"id": "world-of-warcraft|293153", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Six_of_Radiance", "t": "Six of Radiance"}
 {"id": "world-of-warcraft|293154", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Six_of_Symbiosis", "t": "Six of Symbiosis"}
@@ -72,20 +72,20 @@
 {"id": "world-of-warcraft|293188", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skeletal_Defender", "t": "Skeletal Defender"}
 {"id": "world-of-warcraft|293190", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sizzling_Venom", "t": "Sizzling Venom"}
 {"id": "world-of-warcraft|293191", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skinner", "t": "Skinner"}
-{"id": "world-of-warcraft|293193", "b": 1, "n": "Skodu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skodu", "s": "Skodu is a Zandalari troll warlock located in the Valley of Spirits in Orgrimmar.", "t": "Skodu"}
-{"id": "world-of-warcraft|293194", "b": 1, "n": "Skitters", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skitters", "s": "Skitters is a fol'ya located near Mylune in the Barrows of Reverie in the Emerald Dream.", "t": "Skitters"}
+{"id": "world-of-warcraft|293193", "u": "https://warcraft.wiki.gg/wiki/Skodu", "t": "Skodu", "b": 1, "n": "Skodu", "p": [], "x": ["warlock magic"], "f": [], "z": "", "st": "game", "s": "Skodu is a Zandalari troll warlock located in the Valley of Spirits in Orgrimmar.", "fq": ""}
+{"id": "world-of-warcraft|293194", "u": "https://warcraft.wiki.gg/wiki/Skitters", "t": "Skitters", "b": 1, "n": "Skitters", "p": [], "x": [], "f": [], "z": "none stated: named fol'ya, no ability stated", "st": "game", "s": "Skitters is a fol'ya located near Mylune in the Barrows of Reverie in the Emerald Dream.", "fq": ""}
 {"id": "world-of-warcraft|293200", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skull-Shaped_Geode", "t": "Skull-Shaped Geode"}
-{"id": "world-of-warcraft|293203", "b": 1, "u": "https://warcraft.wiki.gg/wiki/Skonk", "t": "Skonk", "z": "none stated: page gives no powers", "n": "Skonk", "p": [], "x": [], "f": [], "st": "", "s": "Skonk is an ogre at Boulderfist Hall in the . His fellow ogres laughed at him because he was smaller than them, saying he was weak. As a result, Skonk learned t"}
-{"id": "world-of-warcraft|293205", "b": 1, "n": "Skinnard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skinnard", "s": "Skinnard is the second mate of Keg Leg's Crew at Brew Bay in Plunderstorm.", "t": "Skinnard"}
+{"id": "world-of-warcraft|293203", "u": "https://warcraft.wiki.gg/wiki/Skonk", "t": "Skonk", "b": 1, "n": "Skonk", "p": [], "x": [], "f": [], "z": "none stated: ogre cook; no ability stated", "st": "game", "s": "Skonk is an ogre at Boulderfist Hall in the Arathi Highlands.", "fq": ""}
+{"id": "world-of-warcraft|293205", "u": "https://warcraft.wiki.gg/wiki/Skinnard", "t": "Skinnard", "b": 1, "n": "Skinnard", "p": [], "x": [], "f": [], "z": "none stated: pirate second mate, no ability stated", "st": "game", "s": "Skinnard is the second mate of Keg Leg's Crew at Brew Bay in Plunderstorm.", "fq": ""}
 {"id": "world-of-warcraft|293206", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skulker%27s_Cloak", "t": "Skulker's Cloak"}
 {"id": "world-of-warcraft|293207", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skulking_Gutstabber", "t": "Skulking Gutstabber"}
 {"id": "world-of-warcraft|293210", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skitterling_Chemist", "t": "Skitterling Chemist"}
 {"id": "world-of-warcraft|293211", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skitterling_%28Dalaran%29", "t": "Skitterling (Dalaran)"}
-{"id": "world-of-warcraft|293213", "b": 1, "n": "Skorthuz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skorthuz", "s": "Skorthuz is an earthen located in the Ringing Deeps.", "t": "Skorthuz"}
+{"id": "world-of-warcraft|293213", "u": "https://warcraft.wiki.gg/wiki/Skorthuz", "t": "Skorthuz", "b": 1, "n": "Skorthuz", "p": [], "x": [], "f": [], "z": "none stated: earthen with basilisk pet, no ability stated", "st": "game", "s": "Skorthuz is an earthen located in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|293214", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Breach", "t": "Skittering Breach"}
-{"id": "world-of-warcraft|293215", "b": 1, "n": "Skulldunk", "p": [], "x": ["void eruption"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skulldunk", "s": "Skulldunk is an slime giant located at the Sunless Strand in Hallowfall.", "t": "Skulldunk"}
+{"id": "world-of-warcraft|293215", "u": "https://warcraft.wiki.gg/wiki/Skulldunk", "t": "Skulldunk", "b": 1, "n": "Skulldunk", "p": [], "x": ["healing magic", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Skulldunk is an slime giant located at the Sunless Strand in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|293217", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Cavern", "t": "Skittering Cavern"}
-{"id": "world-of-warcraft|293218", "b": 1, "n": "Skirmisher Sa'zryk", "p": [], "x": ["ice cone attack"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skirmisher_Sa%27zryk", "s": "Skirmisher Sa'zryk is an ascended nerubian located at Arathi's End in Azj-Kahet.", "t": "Skirmisher Sa'zryk"}
+{"id": "world-of-warcraft|293218", "u": "https://warcraft.wiki.gg/wiki/Skirmisher_Sa%27zryk", "t": "Skirmisher Sa'zryk", "b": 1, "n": "Skirmisher Sa'zryk", "p": [{"id": "freeze_breath", "m": 1, "q": "The caster launches a massive cone of ice at their current target", "c": "l"}, {"id": "super_speed", "m": 1, "q": "allowing them to fixate upon and hunt down distant prey at extreme speed", "c": "m"}], "x": ["swordsmanship", "skewer fighting"], "f": [], "z": "", "st": "game", "s": "Skirmisher Sa'zryk is an ascended nerubian located at Arathi's End in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|293219", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skull_Pile", "t": "Skull Pile", "z": ""}
 {"id": "world-of-warcraft|293220", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Breach_Discoveries", "t": "Skittering Breach Discoveries"}
 {"id": "world-of-warcraft|293221", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Breach_Stories", "t": "Skittering Breach Stories"}
@@ -96,7 +96,7 @@
 {"id": "world-of-warcraft|293227", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skipper", "t": "Skipper"}
 {"id": "world-of-warcraft|293229", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skull-Scythe_Handlebars", "t": "Skull-Scythe Handlebars"}
 {"id": "world-of-warcraft|293230", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skullcap_of_Torment", "t": "Skullcap of Torment"}
-{"id": "world-of-warcraft|293231", "b": 1, "n": "npc\nSkullder", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skullder", "s": "Skullder is found alongside Baranar and Ginther at the Forgegrounds in Dornogal during the A Greedy Emissary event.", "t": "Skullder"}
+{"id": "world-of-warcraft|293231", "u": "https://warcraft.wiki.gg/wiki/Skullder", "t": "Skullder", "b": 1, "n": "Skullder", "p": [], "x": [], "f": [], "z": "none stated: NPC at Dornogal event, no ability stated", "st": "game", "s": "npc Skullder is found alongside Baranar and Ginther at the Forgegrounds in Dornogal during the A Greedy Emissary event.", "fq": ""}
 {"id": "world-of-warcraft|293232", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Menace", "t": "Skittering Menace"}
 {"id": "world-of-warcraft|293233", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Ambusher", "t": "Skittering Ambusher"}
 {"id": "world-of-warcraft|293234", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Intruder", "t": "Skittering Intruder"}
@@ -106,7 +106,7 @@
 {"id": "world-of-warcraft|293238", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skumblade_Ritualist", "t": "Skumblade Ritualist"}
 {"id": "world-of-warcraft|293240", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittering_Softshell", "t": "Skittering Softshell"}
 {"id": "world-of-warcraft|293241", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skulking_Lasher", "t": "Skulking Lasher"}
-{"id": "world-of-warcraft|293242", "b": 1, "n": "Zul'Aman\nSkullcrusher Harak", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skullcrusher_Harak", "s": "Skullcrusher Harak is a gnarldin located at Akil'zon's Reach in Zul'Aman.", "t": "Skullcrusher Harak"}
+{"id": "world-of-warcraft|293242", "u": "https://warcraft.wiki.gg/wiki/Skullcrusher_Harak", "t": "Skullcrusher Harak", "b": 1, "n": "Skullcrusher Harak", "p": [], "x": [], "f": [], "z": "none stated: Gnarldin found at Akil'zon's Reach, no ability stated", "st": "game", "s": "Zul'Aman Skullcrusher Harak is a gnarldin located at Akil'zon's Reach in Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|293243", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skullcrusher%27s_Mantle", "t": "Skullcrusher's Mantle"}
 {"id": "world-of-warcraft|293245", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skinning-on-Demand", "t": "Skinning-on-Demand"}
 {"id": "world-of-warcraft|293246", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skittish_Bomb_Bot", "t": "Skittish Bomb Bot"}
@@ -154,11 +154,11 @@
 {"id": "world-of-warcraft|293308", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyrazor", "t": "Skyrazor"}
 {"id": "world-of-warcraft|293309", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sky-Captain_Lancekat%27s_Curse", "t": "Sky-Captain Lancekat's Curse"}
 {"id": "world-of-warcraft|293310", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyrider%27s_Masterwork_Stormhammer", "t": "Skyrider's Masterwork Stormhammer"}
-{"id": "world-of-warcraft|293311", "b": 1, "n": "Skurro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skurro", "s": "Skurro is a kobold located in the Dread Pit.", "t": "Skurro"}
+{"id": "world-of-warcraft|293311", "u": "https://warcraft.wiki.gg/wiki/Skurro", "t": "Skurro", "b": 1, "n": "Skurro", "p": [], "x": [], "f": [], "z": "none stated: Kobold captive in Dread Pit, no ability stated", "st": "game", "s": "Skurro is a kobold located in the Dread Pit.", "fq": ""}
 {"id": "world-of-warcraft|293313", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sky_Witch%27s_Sweeper", "t": "Sky Witch's Sweeper"}
 {"id": "world-of-warcraft|293314", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sky_Witch%27s_Heartfelt_Spaulders", "t": "Sky Witch's Heartfelt Spaulders"}
 {"id": "world-of-warcraft|293315", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sky_Witch%27s_Heartfelt_Shoulder_Cape", "t": "Sky Witch's Heartfelt Shoulder Cape"}
-{"id": "world-of-warcraft|293317", "b": 1, "n": "Skye Ozonefryer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skye_Ozonefryer", "s": "Skye Ozonefryer is a goblin located in the Scrapshop in the Undermine.", "t": "Skye Ozonefryer"}
+{"id": "world-of-warcraft|293317", "u": "https://warcraft.wiki.gg/wiki/Skye_Ozonefryer", "t": "Skye Ozonefryer", "b": 1, "n": "Skye Ozonefryer", "p": [], "x": [], "f": [], "z": "none stated: Goblin found eating in Scrapshop, no ability stated", "st": "game", "s": "Skye Ozonefryer is a goblin located in the Scrapshop in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|293345", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skymane_of_the_Mother_Eagle", "t": "Skymane of the Mother Eagle"}
 {"id": "world-of-warcraft|293347", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyrune_Cover", "t": "Skyrune Cover"}
 {"id": "world-of-warcraft|293348", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyrune_Cinch", "t": "Skyrune Cinch"}
@@ -181,7 +181,7 @@
 {"id": "world-of-warcraft|293365", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyborne_Cloak", "t": "Skyborne Cloak"}
 {"id": "world-of-warcraft|293366", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyborne_Shroud", "t": "Skyborne Shroud"}
 {"id": "world-of-warcraft|293367", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skypaw_Glimmerfur", "t": "Skypaw Glimmerfur"}
-{"id": "world-of-warcraft|293368", "b": 1, "n": "npc\nSky Hunter Perennius", "p": [], "x": ["grants sight of enemies"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sky_Hunter_Perennius", "s": "Sky Hunter Perennius is an infinite drakonid located in the Infinite Bazaar in Legion: Remix.", "t": "Sky Hunter Perennius"}
+{"id": "world-of-warcraft|293368", "u": "https://warcraft.wiki.gg/wiki/Sky_Hunter_Perennius", "t": "Sky Hunter Perennius", "b": 1, "n": "Sky Hunter Perennius", "p": [], "x": ["grants sight of enemies"], "f": [], "z": "", "st": "game", "s": "npc Sky Hunter Perennius is an infinite drakonid located in the Infinite Bazaar in Legion: Remix.", "fq": ""}
 {"id": "world-of-warcraft|293371", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skybox", "t": "Skybox"}
 {"id": "world-of-warcraft|293375", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyreach_Labormaster", "t": "Skyreach Labormaster"}
 {"id": "world-of-warcraft|293376", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyreach_Dawnbreaker", "t": "Skyreach Dawnbreaker"}
@@ -199,8 +199,8 @@
 {"id": "world-of-warcraft|293397", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyborne_Epic_Pack", "t": "Skyborne Epic Pack"}
 {"id": "world-of-warcraft|293398", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyborne_Heroic_Pack", "t": "Skyborne Heroic Pack"}
 {"id": "world-of-warcraft|293399", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Skyborne_%28playable%29", "t": "Skyborne (playable)"}
-{"id": "world-of-warcraft|293401", "b": 1, "n": "mob\nSkypriest Aanders", "p": [], "x": ["lightning bolt"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skypriest_Aanders", "s": "Skypriest Aanders is a skyborne found at the top of the West Pylon Watchtower on Zephras Isle.", "t": "Skypriest Aanders"}
-{"id": "world-of-warcraft|293402", "b": 1, "n": "mob\nSkypriest Faladiel", "p": [], "x": ["fire shock totem"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Skypriest_Faladiel", "s": "Skypriest Faladiel is a skyborne found at the Gustberry Lowlands on Zephras Isle.", "t": "Skypriest Faladiel"}
+{"id": "world-of-warcraft|293401", "u": "https://warcraft.wiki.gg/wiki/Skypriest_Aanders", "t": "Skypriest Aanders", "b": 1, "n": "Skypriest Aanders", "p": [], "x": ["lightning magic", "shielding magic"], "f": [], "z": "", "st": "game", "s": "mob Skypriest Aanders is a skyborne found at the top of the West Pylon Watchtower41 64 Zephras Isle on Zephras Isle.", "fq": ""}
+{"id": "world-of-warcraft|293402", "u": "https://warcraft.wiki.gg/wiki/Skypriest_Faladiel", "t": "Skypriest Faladiel", "b": 1, "n": "Skypriest Faladiel", "p": [], "x": ["fire magic", "totem summoning"], "f": [], "z": "", "st": "game", "s": "mob Skypriest Faladiel is a skyborne found at the Gustberry Lowlands on Zephras Isle.", "fq": ""}
 {"id": "world-of-warcraft|293404", "b": 2, "k": "vehicle", "n": "The Skyseeker", "m": 2, "q": "Alliance two propeller gunship", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/The_Skyseeker", "s": ".]] The Skyseeker is an Alliance two-propeller gunship under the command of Captain Delora Lionheart.", "t": "The Skyseeker"}
 {"id": "world-of-warcraft|293408", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slaghide_Shalewing", "t": "Slaghide Shalewing"}
 {"id": "world-of-warcraft|293410", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slacking_and_Sledding", "t": "Slacking and Sledding"}
@@ -218,7 +218,7 @@
 {"id": "world-of-warcraft|293428", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slate_of_the_Union", "t": "Slate of the Union"}
 {"id": "world-of-warcraft|293429", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slam_Scavenger", "t": "Slam Scavenger"}
 {"id": "world-of-warcraft|293430", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slashback_Reefshark", "t": "Slashback Reefshark"}
-{"id": "world-of-warcraft|293431", "b": 1, "n": "Siren Isle\nSlaughtershell", "p": [], "x": ["claw frenzy"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Slaughtershell", "s": "Slaughtershell is a rare hermit crab located on the Siren Isle during storms.", "t": "Slaughtershell"}
+{"id": "world-of-warcraft|293431", "u": "https://warcraft.wiki.gg/wiki/Slaughtershell", "t": "Slaughtershell", "b": 1, "n": "Slaughtershell", "p": [], "x": ["frenzy", "shell defense", "rage"], "f": [], "z": "", "st": "game", "s": "Siren Isle Slaughtershell is a rare hermit crab located on the Siren Isle during storms.", "fq": ""}
 {"id": "world-of-warcraft|293432", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slain_Hel%27nurathian_Cultist", "t": "Slain Hel'nurathian Cultist"}
 {"id": "world-of-warcraft|293433", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slain_Hel%27nurathian_Defender", "t": "Slain Hel'nurathian Defender"}
 {"id": "world-of-warcraft|293434", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Slain_Sentinel", "t": "Slain Sentinel"}

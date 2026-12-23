@@ -1,18 +1,18 @@
 {"id": "world-of-warcraft|68389", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elementium_Bolt", "t": "Elementium Bolt"}
-{"id": "world-of-warcraft|68398", "b": 1, "n": "__NOTOC__\nElizabeth Birdsong", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elizabeth_Birdsong", "s": "__NOTOC__ Elizabeth Birdsong is a human located in Stormwind City.", "t": "Elizabeth Birdsong"}
-{"id": "world-of-warcraft|68400", "b": 1, "n": "Ellaria", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ellaria", "s": "Ellaria was one of the high elves of Quel'lithien Lodge who succumbed to the corruption of a magical item found by Ranger-Lord Hawkspear, which transformed them into Wretched.", "t": "Ellaria"}
-{"id": "world-of-warcraft|68402", "b": 1, "n": "Eli", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eli", "s": "Eli is a pandaren child first encountered at the Shrine of Two Moons.", "t": "Eli"}
+{"id": "world-of-warcraft|68398", "u": "https://wowpedia.fandom.com/wiki/Elizabeth_Birdsong", "t": "Elizabeth Birdsong", "b": 1, "n": "Elizabeth Birdsong", "p": [], "x": [], "f": [], "z": "none stated: human NPC, no ability stated", "st": "game", "s": "__NOTOC__ Elizabeth Birdsong is a human located in Stormwind City.", "fq": ""}
+{"id": "world-of-warcraft|68400", "u": "https://wowpedia.fandom.com/wiki/Ellaria", "t": "Ellaria", "b": 1, "n": "Ellaria", "p": [], "x": ["corruption"], "f": [], "z": "", "st": "game", "s": "Ellaria was one of the high elves of Quel'lithien Lodge who succumbed to the corruption of a magical item found by Ranger-Lord Hawkspear, which transformed them into Wretched.", "fq": ""}
+{"id": "world-of-warcraft|68402", "u": "https://wowpedia.fandom.com/wiki/Eli", "t": "Eli", "b": 1, "n": "Eli", "p": [], "x": [], "f": [], "z": "none stated: pandaren child, no ability stated", "st": "game", "s": "Eli is a pandaren child first encountered at the Shrine of Two Moons.", "fq": ""}
 {"id": "world-of-warcraft|68413", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elodor_Dig", "t": "Elodor Dig"}
 {"id": "world-of-warcraft|68414", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elodor_Fields", "t": "Elodor Fields"}
-{"id": "world-of-warcraft|68418", "b": 1, "n": "Ellington Moonheart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ellington_Moonheart", "s": "Ellington Moonheart is a worgen located at the Lunarfall in .", "t": "Ellington Moonheart"}
-{"id": "world-of-warcraft|68431", "b": 1, "n": "__NOTOC__\nElerion Bladedancer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elerion_Bladedancer", "s": "__NOTOC__ Elerion Bladedancer is a night elven demon hunter located in Stormwind City overlooking the harbor from the Mage Quarter.", "t": "Elerion Bladedancer"}
+{"id": "world-of-warcraft|68418", "u": "https://wowpedia.fandom.com/wiki/Ellington_Moonheart", "t": "Ellington Moonheart", "b": 1, "n": "Ellington Moonheart", "p": [], "x": [], "f": [], "z": "none stated: recruitable worgen NPC, no ability stated", "st": "game", "s": "Ellington Moonheart is a worgen located at the Lunarfall in Shadowmoon Valley.", "fq": ""}
+{"id": "world-of-warcraft|68431", "u": "https://wowpedia.fandom.com/wiki/Elerion_Bladedancer", "t": "Elerion Bladedancer", "b": 1, "n": "Elerion Bladedancer", "p": [], "x": ["demon hunting"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Elerion Bladedancer is a night elven demon hunter located in Stormwind City overlooking the harbor from the Mage Quarter.", "fq": ""}
 {"id": "world-of-warcraft|68437", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elite_Forsaken_Guard", "t": "Elite Forsaken Guard"}
 {"id": "world-of-warcraft|68443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elisande%27s_Reach", "t": "Elisande's Reach"}
 {"id": "world-of-warcraft|68453", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elite_Gryphon_Rider", "t": "Elite Gryphon Rider"}
 {"id": "world-of-warcraft|68467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elodor_Fisherman", "t": "Elodor Fisherman"}
 {"id": "world-of-warcraft|68471", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elevator_Construction_Chief", "t": "Elevator Construction Chief"}
-{"id": "world-of-warcraft|68477", "b": 1, "n": "__NOTOC__\nElestrae Dawnshard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elestrae_Dawnshard", "s": "__NOTOC__ Elestrae Dawnshard is a void elf Enchanting trainer located behind the Stormwind Embassy building in Stormwind City.", "t": "Elestrae Dawnshard"}
-{"id": "world-of-warcraft|68498", "b": 1, "n": "__NOTOC__\nElisa Veilsong", "p": [], "x": ["arcane_spellcasting"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elisa_Veilsong", "s": "__NOTOC__ Elisa Veilsong is a blood elven Reliquary overseer located at a small Reliquary camp on the northwest side of Atul'Aman in Vol'dun, alongside Daxx Bombhand, who reports to her.", "t": "Elisa Veilsong"}
+{"id": "world-of-warcraft|68477", "u": "https://wowpedia.fandom.com/wiki/Elestrae_Dawnshard", "t": "Elestrae Dawnshard", "b": 1, "n": "Elestrae Dawnshard", "p": [], "x": [], "f": [], "z": "none stated: enchanting trainer, no ability stated", "st": "game", "s": "__NOTOC__ Elestrae Dawnshard is a void elf Enchanting trainer located behind the Stormwind Embassy building in Stormwind City.", "fq": ""}
+{"id": "world-of-warcraft|68498", "u": "https://wowpedia.fandom.com/wiki/Elisa_Veilsong", "t": "Elisa Veilsong", "b": 1, "n": "Elisa Veilsong", "p": [], "x": ["arcane magic", "arcane blast", "arcane missiles"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Elisa Veilsong is a blood elven Reliquary overseer located at a small Reliquary camp on the northwest side of Atul'Aman in Vol'dun, alongside Daxx Bombhand, who reports to her.", "fq": ""}
 {"id": "world-of-warcraft|68513", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elite%3A_Battle_for_Azeroth_Season_2", "t": "Elite: Battle for Azeroth Season 2"}
 {"id": "world-of-warcraft|68514", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elite%3A_Battle_for_Azeroth_Season_3", "t": "Elite: Battle for Azeroth Season 3"}
 {"id": "world-of-warcraft|68515", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elite%3A_Battle_for_Azeroth_Season_1", "t": "Elite: Battle for Azeroth Season 1"}
@@ -33,10 +33,10 @@
 {"id": "world-of-warcraft|68551", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elite%3A_Shadowlands_Season_3", "t": "Elite: Shadowlands Season 3"}
 {"id": "world-of-warcraft|68554", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elite%3A_Shadowlands_Season_4", "t": "Elite: Shadowlands Season 4"}
 {"id": "world-of-warcraft|68580", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elementium_Pocket_Anvil", "t": "Elementium Pocket Anvil"}
-{"id": "world-of-warcraft|68586", "b": 1, "n": "__NOTOC__\nElsharin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elsharin", "s": "__NOTOC__ Elsharin is a high elf mage trainer located at the Wizard's Sanctum in the Mage Quarter within the human city of Stormwind.", "t": "Elsharin"}
-{"id": "world-of-warcraft|68600", "b": 1, "n": "Elysa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elysa", "s": "Elysa was a quest giver located on the top floor of the Dandred's Fold mansion in northwestern Alterac Mountains.", "t": "Elysa"}
+{"id": "world-of-warcraft|68586", "u": "https://wowpedia.fandom.com/wiki/Elsharin", "t": "Elsharin", "b": 1, "n": "Elsharin", "p": [], "x": ["arcane magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Elsharin is a high elf mage trainer located at the Wizard's Sanctum in the Mage Quarter within the human city of Stormwind.", "fq": ""}
+{"id": "world-of-warcraft|68600", "u": "https://wowpedia.fandom.com/wiki/Elysa", "t": "Elysa", "b": 1, "n": "Elysa", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Elysa was a quest giver located on the top floor of the Dandred's Fold mansion in northwestern Alterac Mountains.", "fq": ""}
 {"id": "world-of-warcraft|68608", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elrendar_Falls", "t": "Elrendar Falls"}
-{"id": "world-of-warcraft|68609", "b": 1, "n": "__NOTOC__\nElsaana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elsaana", "s": "__NOTOC__ Elsaana is a draenei quest giver located at Temple of Telhamat in the Hellfire Peninsula.", "t": "Elsaana"}
+{"id": "world-of-warcraft|68609", "u": "https://wowpedia.fandom.com/wiki/Elsaana", "t": "Elsaana", "b": 1, "n": "Elsaana", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Elsaana is a draenei quest giver located at Temple of Telhamat in the Hellfire Peninsula.", "fq": ""}
 {"id": "world-of-warcraft|68623", "b": 0, "u": "", "t": "", "z": "no source page: no source page in dump"}
 {"id": "world-of-warcraft|68635", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elune%27s_Tear_%28original%29", "t": "Elune's Tear (original)"}
 {"id": "world-of-warcraft|68637", "b": 2, "k": "armor", "n": "Emberplate Armguards", "m": 1, "q": "Emberplate Armguards are a pair of Level 52 Rare quality Plate Bracers that improve Strength, Stamina and Dodge.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Emberplate_Armguards", "s": "Emberplate Armguards are a pair of Level 52 quality Plate Bracers that improve Strength, Stamina and Dodge.", "t": "Emberplate Armguards"}
@@ -55,9 +55,9 @@
 {"id": "world-of-warcraft|68738", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elven_Defenders", "t": "Elven Defenders"}
 {"id": "world-of-warcraft|68757", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emberscale_Ironflight", "t": "Emberscale Ironflight"}
 {"id": "world-of-warcraft|68774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emberscale_Jailer", "t": "Emberscale Jailer"}
-{"id": "world-of-warcraft|68776", "b": 1, "n": "Elya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elya", "s": "Elya is a Lightforged draenei located at the Forge in Stormwind City.", "t": "Elya"}
+{"id": "world-of-warcraft|68776", "u": "https://wowpedia.fandom.com/wiki/Elya", "t": "Elya", "b": 1, "n": "Elya", "p": [], "x": [], "f": [], "z": "none stated: Lightforged draenei NPC, no ability stated", "st": "game", "s": "Elya is a Lightforged draenei located at the Forge in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|68789", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emberscale_Sentry", "t": "Emberscale Sentry"}
-{"id": "world-of-warcraft|68810", "b": 1, "n": "Elya Codepunch", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elya_Codepunch", "s": "Elya Codepunch is a Mechagon mechagnome located on Mechagon Island.", "t": "Elya Codepunch"}
+{"id": "world-of-warcraft|68810", "u": "https://wowpedia.fandom.com/wiki/Elya_Codepunch", "t": "Elya Codepunch", "b": 1, "n": "Elya Codepunch", "p": [], "x": [], "f": [], "z": "none stated: mechagnome NPC, no ability stated", "st": "game", "s": "Elya Codepunch is a Mechagon mechagnome located on Mechagon Island.", "fq": ""}
 {"id": "world-of-warcraft|68854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elysian_Dirge", "t": "Elysian Dirge"}
 {"id": "world-of-warcraft|68862", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emberscale_Gloves", "t": "Emberscale Gloves"}
 {"id": "world-of-warcraft|68869", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elysian_Endurance", "t": "Elysian Endurance"}
@@ -71,7 +71,7 @@
 {"id": "world-of-warcraft|68997", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Shores", "t": "Emerald Shores"}
 {"id": "world-of-warcraft|68998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Gardens_%28Warcraft_III%29", "t": "Emerald Gardens (Warcraft III)"}
 {"id": "world-of-warcraft|69029", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Beholder_Eye", "t": "Emerald Beholder Eye"}
-{"id": "world-of-warcraft|69059", "b": 1, "n": "__NOTOC__\nEmilune Winterwind", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emilune_Winterwind", "s": "__NOTOC__ Emilune Winterwind is a night elf flight master assistant to Pricilla Winterwind at Valgarde in the Howling Fjord.", "t": "Emilune Winterwind"}
+{"id": "world-of-warcraft|69059", "u": "https://wowpedia.fandom.com/wiki/Emilune_Winterwind", "t": "Emilune Winterwind", "b": 1, "n": "Emilune Winterwind", "p": [], "x": [], "f": [], "z": "none stated: flight master assistant, no ability stated", "st": "game", "s": "__NOTOC__ Emilune Winterwind is a night elf flight master assistant to Pricilla Winterwind at Valgarde in the Howling Fjord.", "fq": ""}
 {"id": "world-of-warcraft|69072", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Essence", "t": "Emerald Essence"}
 {"id": "world-of-warcraft|69079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Acorn", "t": "Emerald Acorn"}
 {"id": "world-of-warcraft|69100", "b": 2, "k": "vehicle", "n": "Ruby Drake", "m": 2, "q": "This vehicle allows players to assume the role of a tank.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ruby_Drake", "s": "__NOTOC__ Emerald Drake is one of three different drake players can ride in the Oculus.", "t": "Ruby Drake"}
@@ -97,10 +97,10 @@
 {"id": "world-of-warcraft|69328", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Summons", "t": "Emerald Summons"}
 {"id": "world-of-warcraft|69347", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Serpent", "t": "Emerald Serpent"}
 {"id": "world-of-warcraft|69370", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Gardens_Explorer%27s_Notes", "t": "Emerald Gardens Explorer's Notes"}
-{"id": "world-of-warcraft|69409", "b": 1, "n": "Emmithue Smails", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emmithue_Smails", "s": "Emmithue Smails is a gnome candy vendor located in the Trade District in Stormwind City.", "t": "Emmithue Smails"}
+{"id": "world-of-warcraft|69409", "u": "https://wowpedia.fandom.com/wiki/Emmithue_Smails", "t": "Emmithue Smails", "b": 1, "n": "Emmithue Smails", "p": [], "x": [], "f": [], "z": "none stated: candy vendor, no ability stated", "st": "game", "s": "Emmithue Smails is a gnome candy vendor located in the Trade District in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|69416", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emperor%27s_Seal", "t": "Emperor's Seal"}
-{"id": "world-of-warcraft|69417", "b": 1, "n": "__NOTOC__\nEmissary Taluun", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emissary_Taluun", "s": "__NOTOC__ Emissary Taluun is a draenei located in Stormwind Keep in Stormwind City.", "t": "Emissary Taluun"}
-{"id": "world-of-warcraft|69418", "b": 1, "n": "__NOTOC__\nEmissary Valustraa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emissary_Valustraa", "s": "__NOTOC__ Emissary Valustraa is a draenei ambassador to the night elves found next to Tyrande in the Temple of the Moon in Darnassus.", "t": "Emissary Valustraa"}
+{"id": "world-of-warcraft|69417", "u": "https://wowpedia.fandom.com/wiki/Emissary_Taluun", "t": "Emissary Taluun", "b": 1, "n": "Emissary Taluun", "p": [], "x": [], "f": [], "z": "none stated: ambassador, no ability stated", "st": "game", "s": "__NOTOC__ Emissary Taluun is a draenei located in Stormwind Keep in Stormwind City.", "fq": ""}
+{"id": "world-of-warcraft|69418", "u": "https://wowpedia.fandom.com/wiki/Emissary_Valustraa", "t": "Emissary Valustraa", "b": 1, "n": "Emissary Valustraa", "p": [], "x": ["arcane magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Emissary Valustraa is a draenei ambassador to the night elves found next to Tyrande in the Temple of the Moon in Darnassus.", "fq": ""}
 {"id": "world-of-warcraft|69422", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Corruption_%28warlock_talent%29", "t": "Empowered Corruption (warlock talent)"}
 {"id": "world-of-warcraft|69425", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Healing", "t": "Empowered Healing"}
 {"id": "world-of-warcraft|69429", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Quiver", "t": "Empty Quiver"}
@@ -110,7 +110,7 @@
 {"id": "world-of-warcraft|69487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Imp", "t": "Empowered Imp"}
 {"id": "world-of-warcraft|69498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empoor%27s_Bodyguard", "t": "Empoor's Bodyguard"}
 {"id": "world-of-warcraft|69502", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Hands", "t": "Empowered Hands"}
-{"id": "world-of-warcraft|69524", "b": 1, "n": "__NOTOC__\nEmissary Windsong", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emissary_Windsong", "s": "__NOTOC__ Emissary Windsong is a night elf located in Nighthaven of Moonglade.", "t": "Emissary Windsong"}
+{"id": "world-of-warcraft|69524", "u": "https://wowpedia.fandom.com/wiki/Emissary_Windsong", "t": "Emissary Windsong", "b": 1, "n": "Emissary Windsong", "p": [], "x": [], "f": [], "z": "none stated: night elf, no ability stated", "st": "game", "s": "__NOTOC__ Emissary Windsong is a night elf located in Nighthaven of Moonglade.", "fq": ""}
 {"id": "world-of-warcraft|69535", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Soulcore", "t": "Empowered Soulcore"}
 {"id": "world-of-warcraft|69541", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emperor%27s_Strength", "t": "Emperor's Strength"}
 {"id": "world-of-warcraft|69548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Seals", "t": "Empowered Seals"}
@@ -155,17 +155,17 @@
 {"id": "world-of-warcraft|69609", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Ring_of_the_Kirin_Tor", "t": "Empowered Ring of the Kirin Tor"}
 {"id": "world-of-warcraft|69615", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Globule", "t": "Empowered Globule"}
 {"id": "world-of-warcraft|69617", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Soul_Shard", "t": "Empowered Soul Shard"}
-{"id": "world-of-warcraft|69618", "b": 1, "n": "Emily Wells", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emily_Wells", "s": "Emily Wells is a worgen marksman found at Icepine Point in Highmountain.", "t": "Emily Wells"}
+{"id": "world-of-warcraft|69618", "u": "https://wowpedia.fandom.com/wiki/Emily_Wells", "t": "Emily Wells", "b": 1, "n": "Emily Wells", "p": [], "x": ["marksmanship", "firearms"], "f": [], "z": "", "st": "game", "s": "Emily Wells is a worgen marksman found at Icepine Point in Highmountain.", "fq": ""}
 {"id": "world-of-warcraft|69619", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Gronnsbane", "t": "Empowered Gronnsbane"}
 {"id": "world-of-warcraft|69620", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Wrathguard", "t": "Empowered Wrathguard"}
 {"id": "world-of-warcraft|69621", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Arcane_Ward", "t": "Empowered Arcane Ward"}
 {"id": "world-of-warcraft|69624", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Droplets", "t": "Empowered Droplets"}
-{"id": "world-of-warcraft|69626", "b": 1, "n": "Emmara Marie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emmara_Marie", "s": "Emmara Marie is a Forsaken chemist located in the Apothecarium in the Undercity.", "t": "Emmara Marie"}
-{"id": "world-of-warcraft|69627", "b": 1, "n": "Highmountain\nEmissary Azathar", "p": [], "x": ["shadow_magic"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emissary_Azathar", "s": "Emissary Azathar is a doomguard located in Pinerock Basin in Highmountain.", "t": "Emissary Azathar"}
+{"id": "world-of-warcraft|69626", "u": "https://wowpedia.fandom.com/wiki/Emmara_Marie", "t": "Emmara Marie", "b": 1, "n": "Emmara Marie", "p": [], "x": [], "f": [], "z": "none stated: chemist, Forsaken, no ability stated", "st": "game", "s": "Emmara Marie is a Forsaken chemist located in the Apothecarium in the Undercity.", "fq": ""}
+{"id": "world-of-warcraft|69627", "u": "https://wowpedia.fandom.com/wiki/Emissary_Azathar", "t": "Emissary Azathar", "b": 1, "n": "Emissary Azathar", "p": [], "x": ["crippling", "shadow magic", "war stomp"], "f": [], "z": "", "st": "game", "s": "Highmountain Emissary Azathar is a doomguard located in Pinerock Basin in Highmountain.", "fq": ""}
 {"id": "world-of-warcraft|69629", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Life_Tap", "t": "Empowered Life Tap"}
 {"id": "world-of-warcraft|69635", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Elven_Tome", "t": "Empowered Elven Tome"}
 {"id": "world-of-warcraft|69637", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Portal_Stone", "t": "Empowered Portal Stone"}
-{"id": "world-of-warcraft|69672", "b": 1, "n": "Emmoris", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emmoris%2C_Mistress_of_Light", "s": "Emmoris, Mistress of Light was a night elf who died when Queen Azshara flooded the region.", "t": "Emmoris, Mistress of Light"}
+{"id": "world-of-warcraft|69672", "u": "https://wowpedia.fandom.com/wiki/Emmoris%2C_Mistress_of_Light", "t": "Emmoris, Mistress of Light", "b": 1, "n": "Emmoris, Mistress of Light", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Emmoris, Mistress of Light was a night elf who died when Queen Azshara flooded the region.", "fq": ""}
 {"id": "world-of-warcraft|69676", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Servitor", "t": "Empowered Servitor"}
 {"id": "world-of-warcraft|69679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Spellblade", "t": "Empowered Spellblade"}
 {"id": "world-of-warcraft|69688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Shark%27s_Tooth", "t": "Empowered Shark's Tooth"}
@@ -174,7 +174,7 @@
 {"id": "world-of-warcraft|69693", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowerment_Potion", "t": "Empowerment Potion"}
 {"id": "world-of-warcraft|69695", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Totem", "t": "Empowered Totem"}
 {"id": "world-of-warcraft|69698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowering_Totem", "t": "Empowering Totem"}
-{"id": "world-of-warcraft|69702", "b": 1, "n": "Emma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emma", "s": "Emma is a wolf located at the Mage Quarter in Stormwind City.", "t": "Emma"}
+{"id": "world-of-warcraft|69702", "u": "https://wowpedia.fandom.com/wiki/Emma", "t": "Emma", "b": 1, "n": "Emma", "p": [], "x": [], "f": [], "z": "none stated: wolf, can be petted, no ability stated", "st": "game", "s": "Emma is a wolf located at the Mage Quarter in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|69705", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Fire_Mojo", "t": "Empowered Fire Mojo"}
 {"id": "world-of-warcraft|69714", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Mawsworn_Guard", "t": "Empowered Mawsworn Guard"}
 {"id": "world-of-warcraft|69715", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Mawsworn_Shackler", "t": "Empowered Mawsworn Shackler"}
@@ -205,10 +205,10 @@
 {"id": "world-of-warcraft|69789", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Psychic_Horror", "t": "Empowered Psychic Horror"}
 {"id": "world-of-warcraft|69792", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Magma_Shell", "t": "Empty Magma Shell"}
 {"id": "world-of-warcraft|69795", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowerment_Totem", "t": "Empowerment Totem"}
-{"id": "world-of-warcraft|69796", "b": 1, "n": "Emishalan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emishalan", "s": "Emishalan is a dracthyr walking with Alzinathel in Stormwind Harbor in Stormwind City.", "t": "Emishalan"}
+{"id": "world-of-warcraft|69796", "u": "https://wowpedia.fandom.com/wiki/Emishalan", "t": "Emishalan", "b": 1, "n": "Emishalan", "p": [], "x": [], "f": [], "z": "none stated: dracthyr companion, no ability stated", "st": "game", "s": "Emishalan is a dracthyr walking with Alzinathel in Stormwind Harbor in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|69804", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowering_Flame", "t": "Empowering Flame"}
 {"id": "world-of-warcraft|69805", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empowered_Temporal_Gossamer", "t": "Empowered Temporal Gossamer"}
-{"id": "world-of-warcraft|69807", "b": 1, "n": "Zaralek Cavern\nEmpowered Protector Lynaera", "p": [], "x": ["holy_magic"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Empowered_Protector_Lynaera", "s": "Empowered Protector Lynaera is a titan watcher located in Zaralek Cavern.", "t": "Empowered Protector Lynaera"}
+{"id": "world-of-warcraft|69807", "u": "https://wowpedia.fandom.com/wiki/Empowered_Protector_Lynaera", "t": "Empowered Protector Lynaera", "b": 1, "n": "Empowered Protector Lynaera", "p": [], "x": ["holy magic", "damage absorption", "ground smash"], "f": [], "z": "", "st": "game", "s": "Zaralek Cavern Empowered Protector Lynaera is a titan watcher located in Zaralek Cavern.", "fq": ""}
 {"id": "world-of-warcraft|69812", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Rocket_Barrel", "t": "Empty Rocket Barrel"}
 {"id": "world-of-warcraft|69819", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchant_Cloak_-_Minor_Resistance", "t": "Enchant Cloak - Minor Resistance"}
 {"id": "world-of-warcraft|69830", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchant_Ring_-_Healing_Power", "t": "Enchant Ring - Healing Power"}
@@ -230,7 +230,7 @@
 {"id": "world-of-warcraft|69950", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empyrean_Power_%28Azerite_trait%29", "t": "Empyrean Power (Azerite trait)"}
 {"id": "world-of-warcraft|69980", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Thorium_Bar", "t": "Enchanted Thorium Bar"}
 {"id": "world-of-warcraft|69982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/End_of_beta_event", "t": "End of beta event"}
-{"id": "world-of-warcraft|70018", "b": 1, "n": "__NOTOC__\nEnchantress Volali", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Volali", "s": "__NOTOC__ Enchantress Volali is a blood elf artisan enchanting trainer located in the Seer's Library in Shattrath City.", "t": "Enchantress Volali"}
+{"id": "world-of-warcraft|70018", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Volali", "t": "Enchantress Volali", "b": 1, "n": "Enchantress Volali", "p": [], "x": [], "f": [], "z": "none stated: enchanting trainer, no ability stated", "st": "game", "s": "__NOTOC__ Enchantress Volali is a blood elf artisan enchanting trainer located in the Seer's Library in Shattrath City.", "fq": ""}
 {"id": "world-of-warcraft|70023", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Felscale_Gloves", "t": "Enchanted Felscale Gloves"}
 {"id": "world-of-warcraft|70024", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Felscale_Leggings", "t": "Enchanted Felscale Leggings"}
 {"id": "world-of-warcraft|70025", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Felscale_Boots", "t": "Enchanted Felscale Boots"}
@@ -240,11 +240,11 @@
 {"id": "world-of-warcraft|70098", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_tiki", "t": "Enchanted tiki"}
 {"id": "world-of-warcraft|70099", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Conch", "t": "Enchanted Conch"}
 {"id": "world-of-warcraft|70103", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Onyx", "t": "Enchanted Onyx"}
-{"id": "world-of-warcraft|70107", "b": 1, "n": "The high elf Veth'talia the fighting sorceress", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Veth%27talia", "s": "The fighting sorceress Veth'talia was known as much for her combat abilities as her mastery of the arcane arts.", "t": "Veth'talia"}
+{"id": "world-of-warcraft|70107", "u": "https://wowpedia.fandom.com/wiki/Veth%27talia", "t": "Veth'talia", "b": 1, "n": "Veth'talia", "p": [], "x": ["arcane magic", "combat spellcasting"], "f": [], "z": "", "st": "game", "s": "The high elf Veth'talia the fighting sorceress was known as much for her combat abilities as her mastery of the arcane arts.", "fq": ""}
 {"id": "world-of-warcraft|70123", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Magus", "t": "Enchanted Magus"}
 {"id": "world-of-warcraft|70194", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Soup_Stone", "t": "Enchanted Soup Stone"}
 {"id": "world-of-warcraft|70208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Encrusted_Kingscuttler", "t": "Encrusted Kingscuttler"}
 {"id": "world-of-warcraft|70211", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Feywing", "t": "Enchanted Feywing"}
-{"id": "world-of-warcraft|70221", "b": 1, "n": "Island Expedition\nEndalion", "p": [], "x": ["twilight_breath"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Endalion", "s": "Endalion is a twilight dragon that can be encoutered during Island Expeditions.", "t": "Endalion"}
+{"id": "world-of-warcraft|70221", "u": "https://wowpedia.fandom.com/wiki/Endalion", "t": "Endalion", "b": 1, "n": "Endalion", "p": [], "x": ["shadow magic", "fear", "nature magic"], "f": [], "z": "", "st": "game", "s": "Island Expedition Endalion is a twilight dragon that can be encoutered during Island Expeditions.", "fq": ""}
 {"id": "world-of-warcraft|70230", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Encrypted_Ny%27alothan_Text", "t": "Encrypted Ny'alothan Text"}
 {"id": "world-of-warcraft|70240", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Bough", "t": "Enchanted Bough"}

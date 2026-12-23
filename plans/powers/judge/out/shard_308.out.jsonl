@@ -1,8 +1,8 @@
-{"id": "xenoblade|8892", "b": 1, "n": "The Heidel Taos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Heidel_Taos", "s": "The Heidel Taos is a Quest Exclusive Boss in .", "t": "Heidel Taos"}
+{"id": "xenoblade|8892", "u": "https://xenoblade.fandom.com/wiki/Heidel_Taos", "t": "Heidel Taos", "b": 1, "n": "Heidel Taos", "p": [], "x": [], "f": [], "z": "none stated: quest-exclusive boss, no ability stated", "st": "game", "s": "The Heidel Taos is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|8893", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Happy_Camper_Gear", "t": "Happy Camper Gear"}
 {"id": "xenoblade|8896", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heartbreak_Igna", "t": "Heartbreak Igna"}
-{"id": "xenoblade|8898", "b": 1, "n": "Hallowcanter Hazerune", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hallowcanter_Hazerune", "s": "Hallowcanter Hazerune (Japanese: , Teitetsu no Heizurūn) is a Unique Monster in .", "t": "Hallowcanter Hazerune"}
-{"id": "xenoblade|8905", "b": 1, "n": "Hammurabi's Qmoeva", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hammurabi%27s_Qmoeva", "s": "Hammurabi's Qmoeva (Japanese: , Hamurabi Sen'yō Kumūba) is a Tyrant in .", "t": "Hammurabi's Qmoeva"}
+{"id": "xenoblade|8898", "u": "https://xenoblade.fandom.com/wiki/Hallowcanter_Hazerune", "t": "Hallowcanter Hazerune", "b": 1, "n": "Hallowcanter Hazerune", "p": [], "x": ["horn dance", "tank march", "ice breath", "shackle healing", "enraged", "auto-attack"], "f": [], "z": "", "st": "game", "s": "Hallowcanter Hazerune (Japanese: , Teitetsu no Heizurūn) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|8905", "u": "https://xenoblade.fandom.com/wiki/Hammurabi%27s_Qmoeva", "t": "Hammurabi's Qmoeva", "b": 1, "n": "Hammurabi's Qmoeva", "p": [], "x": [], "f": [], "z": "none stated: tyrant machine, no ability stated", "st": "game", "s": "Hammurabi's Qmoeva (Japanese: , Hamurabi Sen'yō Kumūba) is a Tyrant in .", "fq": ""}
 {"id": "xenoblade|8923", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ice_Cabbage_%28XC1%29", "t": "Ice Cabbage (XC1)"}
 {"id": "xenoblade|8926", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hill_Firefly_%28XC1%29", "t": "Hill Firefly (XC1)"}
 {"id": "xenoblade|8932", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ice_Monkey", "t": "Ice Monkey"}
@@ -10,7 +10,7 @@
 {"id": "xenoblade|8956", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hollow_Bone", "t": "Hollow Bone"}
 {"id": "xenoblade|8980", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Homs_Determination", "t": "Homs Determination"}
 {"id": "xenoblade|8993", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hista_Aries", "t": "Hista Aries"}
-{"id": "xenoblade|8994", "b": 1, "n": "Hidden Gamigin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hidden_Gamigin", "s": "Hidden Gamigin (Japanese: , Inpei no Gamijin) is a Unique Monster in Xenoblade Chronicles.", "t": "Hidden Gamigin"}
+{"id": "xenoblade|8994", "u": "https://xenoblade.fandom.com/wiki/Hidden_Gamigin", "t": "Hidden Gamigin", "b": 1, "n": "Hidden Gamigin", "p": [], "x": ["fury horn", "gore", "fire breath", "flame breath"], "f": [], "z": "", "st": "game", "s": "Hidden Gamigin (Japanese: , Inpei no Gamijin) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|8996", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef_9", "t": "Hovering Reef 9"}
 {"id": "xenoblade|9001", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef_5_%28XC1%29", "t": "Hovering Reef 5 (XC1)"}
 {"id": "xenoblade|9003", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef_7_%28XC1%29", "t": "Hovering Reef 7 (XC1)"}
@@ -18,16 +18,16 @@
 {"id": "xenoblade|9016", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Human", "t": "Human"}
 {"id": "xenoblade|9048", "b": 0, "u": "https://xenoblade.fandom.com/wiki/House_of_Cards", "t": "House of Cards"}
 {"id": "xenoblade|9090", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hit_Rate", "t": "Hit Rate"}
-{"id": "xenoblade|9111", "b": 1, "n": "Holy Lancer Efrain", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Holy_Lancer_Efrain", "s": "Holy Lancer Efrain (Japanese: , Seisō no Asupidokeron) is a Unique Monster in .", "t": "Holy Lancer Efrain"}
+{"id": "xenoblade|9111", "u": "https://xenoblade.fandom.com/wiki/Holy_Lancer_Efrain", "t": "Holy Lancer Efrain", "b": 1, "n": "Holy Lancer Efrain", "p": [], "x": ["mega wave", "blowdown", "water jet stream", "lightning storm"], "f": [], "z": "", "st": "game", "s": "Holy Lancer Efrain (Japanese: , Seisō no Asupidokeron) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|9113", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hot_Moonbeam_Salad", "t": "Hot Moonbeam Salad"}
 {"id": "xenoblade|9125", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hide_%27n%27_Creeper_%28XC2%29", "t": "Hide 'n' Creeper (XC2)"}
 {"id": "xenoblade|9130", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Holy_Necklace", "t": "Holy Necklace"}
 {"id": "xenoblade|9144", "b": 0, "u": "https://xenoblade.fandom.com/wiki/History_Teacher", "t": "History Teacher"}
 {"id": "xenoblade|9160", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hot_Nopon", "t": "Hot Nopon"}
 {"id": "xenoblade|9162", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ice_Hunter", "t": "Ice Hunter"}
-{"id": "xenoblade|9165", "b": 1, "n": "Hototo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hototo", "s": "Hototo is an NPC in .", "t": "Hototo"}
+{"id": "xenoblade|9165", "u": "https://xenoblade.fandom.com/wiki/Hototo", "t": "Hototo", "b": 1, "n": "Hototo", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC supply manager, no ability stated", "st": "game", "s": "Hototo is an NPC in .", "fq": ""}
 {"id": "xenoblade|9175", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hot_Spring_Bonanza", "t": "Hot Spring Bonanza"}
-{"id": "xenoblade|9176", "b": 1, "n": "Hurryscurry", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hurryscurry", "s": "Hurryscurry is a Nopon in .", "t": "Hurryscurry"}
+{"id": "xenoblade|9176", "u": "https://xenoblade.fandom.com/wiki/Hurryscurry", "t": "Hurryscurry", "b": 1, "n": "Hurryscurry", "p": [], "x": [], "f": [], "z": "none stated: Nopon courier NPC, no ability stated", "st": "game", "s": "Hurryscurry is a Nopon in .", "fq": ""}
 {"id": "xenoblade|9179", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hyber_Village", "t": "Hyber Village"}
 {"id": "xenoblade|9209", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hover_Stone", "t": "Hover Stone"}
 {"id": "xenoblade|9245", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Highly-Piley_Ocean%27s_Bounty", "t": "Highly-Piley Ocean's Bounty"}
@@ -39,31 +39,31 @@
 {"id": "xenoblade|9311", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Insanity_Moss_%28XC1%29", "t": "Insanity Moss (XC1)"}
 {"id": "xenoblade|9315", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Imperial_Villa", "t": "Imperial Villa"}
 {"id": "xenoblade|9333", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Inferno_Deinos_%28XC1%29", "t": "Inferno Deinos (XC1)"}
-{"id": "xenoblade|9346", "b": 1, "n": "Invited Slobos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Invited_Slobos", "s": "Invited Slobos (Japanese: , Shōrai no Sorobosu) is a quest-exclusive enemy in Xenoblade Chronicles.", "t": "Invited Slobos"}
-{"id": "xenoblade|9348", "b": 1, "n": "Inferno Heinrich", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Inferno_Heinrich", "s": "Inferno Heinrich (Japanese: , Entei no Hainrihi) is a Unique Monster in .", "t": "Inferno Heinrich"}
-{"id": "xenoblade|9351", "b": 1, "n": "Illustrious Golteus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Illustrious_Golteus", "s": "Illustrious Golteus (Japanese: , Ōzora no Goruteusu) is a Unique Monster in .", "t": "Illustrious Golteus"}
+{"id": "xenoblade|9346", "u": "https://xenoblade.fandom.com/wiki/Invited_Slobos", "t": "Invited Slobos", "b": 1, "n": "Invited Slobos", "p": [], "x": ["mountain impact ix", "iron will", "strengthening will", "thrust", "flaying beam"], "f": [], "z": "", "st": "game", "s": "Invited Slobos (Japanese: , Shōrai no Sorobosu) is a quest-exclusive enemy in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|9348", "u": "https://xenoblade.fandom.com/wiki/Inferno_Heinrich", "t": "Inferno Heinrich", "b": 1, "n": "Inferno Heinrich", "p": [], "x": ["corona eruption", "ice eruption", "sand eruption", "corona whip", "elemental bullet", "elemental cannon", "ice whip", "sand whip"], "f": [], "z": "", "st": "game", "s": "Inferno Heinrich (Japanese: , Entei no Hainrihi) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|9351", "u": "https://xenoblade.fandom.com/wiki/Illustrious_Golteus", "t": "Illustrious Golteus", "b": 1, "n": "Illustrious Golteus", "p": [{"id": "flight", "m": 1, "q": "flying around the Precipice Bridge in Makna Forest", "c": "h"}], "x": ["big gore", "roar", "gore", "blazing flare"], "f": [], "z": "", "st": "game", "s": "Illustrious Golteus (Japanese: , Ōzora no Goruteusu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|9354", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Insect_Enemies", "t": "Insect Enemies"}
 {"id": "xenoblade|9361", "b": 0, "u": "https://xenoblade.fandom.com/wiki/In_Ose_Tower", "t": "In Ose Tower"}
-{"id": "xenoblade|9364", "b": 1, "n": "Irina Akulov", "p": [], "x": [], "f": [], "z": "none stated: only game class arts, no pool power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Irina", "s": "Irina Akulov (Japanese: , Irina Akurofu; English dub: ) is one of the eight main playable characters of .", "t": "Irina"}
+{"id": "xenoblade|9364", "u": "https://xenoblade.fandom.com/wiki/Irina", "t": "Irina", "b": 1, "n": "Irina Akulov", "p": [], "x": ["smooth recovery", "quick cannon", "repair burst grenade", "full specs", "furious blast", "screamer", "dispel", "flash grenade", "brainjack", "medic free", "absorber skin", "assault hammer", "servant sacrifice", "energy source", "last stand", "kings decree", "unpleasant dream", "kings boon", "inner search", "feather touch", "healing touch", "high tension", "beauty sleep", "knife combat", "assault rifle combat", "psycorruptor"], "f": [], "z": "", "st": "game", "s": "We threaten them? WE didn't blow up their planet!", "fq": ""}
 {"id": "xenoblade|9382", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Immortal_Ictus", "t": "Immortal Ictus"}
 {"id": "xenoblade|9386", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Island_Saltat", "t": "Island Saltat"}
 {"id": "xenoblade|9389", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Inferno_Ictus", "t": "Inferno Ictus"}
 {"id": "xenoblade|9397", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Idyll_Beach", "t": "Idyll Beach"}
-{"id": "xenoblade|9405", "b": 1, "n": "The Infantry Support Qmoeva", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Infantry_Support_Qmoeva", "s": "The Infantry Support Qmoeva (Japanese: , Hohei Shien-gata Kumūba) is a Tyrant in Xenoblade Chronicles X.", "t": "Infantry Support Qmoeva"}
+{"id": "xenoblade|9405", "u": "https://xenoblade.fandom.com/wiki/Infantry_Support_Qmoeva", "t": "Infantry Support Qmoeva", "b": 1, "n": "Infantry Support Qmoeva", "p": [], "x": [], "f": [], "z": "none stated: Named Tyrant skell boss; no abilities stated", "st": "game", "s": "The Infantry Support Qmoeva (Japanese: , Hohei Shien-gata Kumūba) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9407", "b": 0, "u": "https://xenoblade.fandom.com/wiki/It%27s-a_Mia%21", "t": "It's-a Mia!"}
 {"id": "xenoblade|9424", "b": 0, "u": "https://xenoblade.fandom.com/wiki/In_a_Jam", "t": "In a Jam"}
 {"id": "xenoblade|9480", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Indoline_Praetorium", "t": "Indoline Praetorium"}
 {"id": "xenoblade|9482", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Indoline", "t": "Indoline"}
 {"id": "xenoblade|9486", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Isle_of_Urchon", "t": "Isle of Urchon"}
 {"id": "xenoblade|9488", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Island_Base_Lindwurm", "t": "Island Base Lindwurm"}
-{"id": "xenoblade|9499", "b": 1, "n": "Incandescent Marcus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Incandescent_Marcus", "s": "Incandescent Marcus (Japanese: , Shakunetsu no Joruto) is a Unique Monster in .", "t": "Incandescent Marcus"}
+{"id": "xenoblade|9499", "u": "https://xenoblade.fandom.com/wiki/Incandescent_Marcus", "t": "Incandescent Marcus", "b": 1, "n": "Incandescent Marcus", "p": [], "x": ["auto-attack", "helm bash", "anguished wail", "shackle driver", "hydra gas", "blowdown", "note of repose", "summoning"], "f": [], "z": "", "st": "game", "s": "Incandescent Marcus (Japanese: , Shakunetsu no Joruto) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|9519", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Leftherian_Archipelago_Quests", "t": "Leftherian Archipelago Quests"}
-{"id": "xenoblade|9521", "b": 1, "n": "The Indoline Loyalist", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Indoline_Loyalist_%28boss%29", "s": "The Indoline Loyalist (Japanese: , Ākedia Rāgen) is a boss in .", "t": "Indoline Loyalist (boss)"}
+{"id": "xenoblade|9521", "u": "https://xenoblade.fandom.com/wiki/Indoline_Loyalist_%28boss%29", "t": "Indoline Loyalist (boss)", "b": 1, "n": "Indoline Loyalist", "p": [], "x": [], "f": [], "z": "none stated: Boss guard; no ability stated", "st": "game", "s": "The Indoline Loyalist (Japanese: , Ākedia Rāgen) is a boss in .", "fq": ""}
 {"id": "xenoblade|9531", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Illegal_Dumper", "t": "Illegal Dumper"}
 {"id": "xenoblade|9533", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Insect_Professor", "t": "Insect Professor"}
 {"id": "xenoblade|9535", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Into_the_Open_Sky", "t": "Into the Open Sky"}
-{"id": "xenoblade|9537", "b": 1, "n": "Ilmina", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ilmina", "s": "Ilmina is an NPC in .", "t": "Ilmina"}
-{"id": "xenoblade|9603", "b": 1, "n": "Impregnable Sandhu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Impregnable_Sandhu", "s": "Impregnable Sandhu (Japanese: , Nankōfuraku no Jinguu) is a Unique Monster in .", "t": "Impregnable Sandhu"}
+{"id": "xenoblade|9537", "u": "https://xenoblade.fandom.com/wiki/Ilmina", "t": "Ilmina", "b": 1, "n": "Ilmina", "p": [], "x": [], "f": [], "z": "none stated: NPC cargo worker; no ability stated", "st": "game", "s": "Ilmina is an NPC in .", "fq": ""}
+{"id": "xenoblade|9603", "u": "https://xenoblade.fandom.com/wiki/Impregnable_Sandhu", "t": "Impregnable Sandhu", "b": 1, "n": "Impregnable Sandhu", "p": [], "x": ["auto-attack 1", "auto-attack 2", "prideful call", "valiant tackle", "aerial slice", "guard position", "charge split", "energy shield"], "f": [], "z": "", "st": "game", "s": "Impregnable Sandhu (Japanese: , Nankōfuraku no Jinguu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|9632", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Island_Bunnit", "t": "Island Bunnit"}
 {"id": "xenoblade|9638", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Incense_of_Elegance", "t": "Incense of Elegance"}
 {"id": "xenoblade|9653", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Inferno_Dance", "t": "Inferno Dance"}
@@ -74,14 +74,14 @@
 {"id": "xenoblade|9765", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Junks_Deck", "t": "Junks Deck"}
 {"id": "xenoblade|9776", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jacul", "t": "Jacul"}
 {"id": "xenoblade|9779", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Keegan_Ridge", "t": "Keegan Ridge"}
-{"id": "xenoblade|9795", "b": 1, "n": "Katerina", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Katerina%2C_the_Cliffhanger", "s": "Katerina, the Cliffhanger (Japanese: , Dangai no Katerīna) is a Tyrant in Xenoblade Chronicles X.", "t": "Katerina, the Cliffhanger"}
+{"id": "xenoblade|9795", "u": "https://xenoblade.fandom.com/wiki/Katerina%2C_the_Cliffhanger", "t": "Katerina, the Cliffhanger", "b": 1, "n": "Katerina, the Cliffhanger", "p": [], "x": ["acid shot", "seed shot", "jamming pollen", "spin tackle"], "f": [], "z": "", "st": "game", "s": "Katerina, the Cliffhanger (Japanese: , Dangai no Katerīna) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9802", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jaharmum", "t": "Jaharmum"}
-{"id": "xenoblade|9807", "b": 1, "n": "Jia Mian", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jia_Mian%2C_the_Beloved", "s": "Jia Mian, the Beloved (, Saiai no Jiamien) is a Tyrant in Xenoblade Chronicles X.", "t": "Jia Mian, the Beloved"}
-{"id": "xenoblade|9809", "b": 1, "n": "Joker", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Joker%2C_the_Unknowable", "s": "Joker, the Unknowable (Japanese: , Hiō no Jōkā) is a Tyrant in Xenoblade Chronicles X.", "t": "Joker, the Unknowable"}
+{"id": "xenoblade|9807", "u": "https://xenoblade.fandom.com/wiki/Jia_Mian%2C_the_Beloved", "t": "Jia Mian, the Beloved", "b": 1, "n": "Jia Mian, the Beloved", "p": [{"id": "flight", "m": 1, "q": "flying above a strange structure", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "Jia Mian, the Beloved (, Saiai no Jiamien) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|9809", "u": "https://xenoblade.fandom.com/wiki/Joker%2C_the_Unknowable", "t": "Joker, the Unknowable", "b": 1, "n": "Joker, the Unknowable", "p": [], "x": [], "f": [], "z": "none stated: Tyrant; no ability stated", "st": "game", "s": "Joker, the Unknowable (Japanese: , Hiō no Jōkā) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9823", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jacul_Rage", "t": "Jacul Rage"}
 {"id": "xenoblade|9854", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jagron%27s_Citadel", "t": "Jagron's Citadel"}
 {"id": "xenoblade|9863", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jewel_Krabble_%28XC2%29", "t": "Jewel Krabble (XC2)"}
-{"id": "xenoblade|9887", "b": 1, "n": "Jaruru", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jaruru", "s": "Jaruru is a Nopon NPC in .", "t": "Jaruru"}
+{"id": "xenoblade|9887", "u": "https://xenoblade.fandom.com/wiki/Jaruru", "t": "Jaruru", "b": 1, "n": "Jaruru", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC; no ability stated", "st": "game", "s": "Jaruru is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|9890", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Juppen_Krabble", "t": "Juppen Krabble"}
 {"id": "xenoblade|9898", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Key-Shaped_Lever", "t": "Key-Shaped Lever"}
 {"id": "xenoblade|9906", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Juicy_Ray_Fin", "t": "Juicy Ray Fin"}
@@ -91,13 +91,13 @@
 {"id": "xenoblade|9943", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jubel_Feris", "t": "Jubel Feris"}
 {"id": "xenoblade|10010", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Karifo_Gyaark", "t": "Karifo Gyaark"}
 {"id": "xenoblade|10027", "b": 0, "u": "https://xenoblade.fandom.com/wiki/K%27s_Portrait", "t": "K's Portrait"}
-{"id": "xenoblade|10033", "b": 1, "n": "Joulietta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Joulietta", "s": "Joulietta (Japanese: , Jurietta) is an NPC in who can be found in the City.", "t": "Joulietta"}
-{"id": "xenoblade|10044", "b": 1, "n": "Jaggar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jaggar", "s": "Jaggar (Japanese: , Jougo) is an NPC in who can be found in the City.", "t": "Jaggar"}
-{"id": "xenoblade|10048", "b": 1, "n": "Jake", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Jake", "s": "Jake is a NPC in .", "t": "Jake"}
-{"id": "xenoblade|10052", "b": 1, "n": "Janus", "p": [], "x": [], "f": [], "z": "none stated: battle section lists level only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Janus", "s": "Janus is an NPC in .", "t": "Janus"}
+{"id": "xenoblade|10033", "u": "https://xenoblade.fandom.com/wiki/Joulietta", "t": "Joulietta", "b": 1, "n": "Joulietta", "p": [], "x": [], "f": [], "z": "none stated: NPC soldier, House Doyle; no ability stated", "st": "game", "s": "Joulietta (Japanese: , Jurietta) is an NPC in who can be found in the City.", "fq": ""}
+{"id": "xenoblade|10044", "u": "https://xenoblade.fandom.com/wiki/Jaggar", "t": "Jaggar", "b": 1, "n": "Jaggar", "p": [], "x": [], "f": [], "z": "none stated: NPC who drinks at canteen; no ability stated", "st": "game", "s": "Jaggar (Japanese: , Jougo) is an NPC in who can be found in the City.", "fq": ""}
+{"id": "xenoblade|10048", "u": "https://xenoblade.fandom.com/wiki/Jake", "t": "Jake", "b": 1, "n": "Jake", "p": [], "x": [], "f": [], "z": "none stated: Lost Numbers NPC; no ability stated", "st": "game", "s": "Jake is a NPC in . He is a member of the Lost Numbers who is found at the Memorial Hall in the City after the DLC Quest For the Sake of Keepsakes.", "fq": ""}
+{"id": "xenoblade|10052", "u": "https://xenoblade.fandom.com/wiki/Janus", "t": "Janus", "b": 1, "n": "Janus", "p": [], "x": [], "f": [], "z": "none stated: Quest boss; no ability stated", "st": "game", "s": "Janus is an NPC in . He is a City Survivor who is initially found near the Waypoint Sapling on the Aurora Shelf.", "fq": ""}
 {"id": "xenoblade|10058", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Jump_Towards_the_Morning_Sun", "t": "Jump Towards the Morning Sun"}
 {"id": "xenoblade|10063", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Joanne_Hogg", "t": "Joanne Hogg"}
-{"id": "xenoblade|10083", "b": 1, "n": "Kurralth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kurralth", "s": "Kurralth (Japanese: , Kuraru) is a High Entia in .", "t": "Kurralth"}
+{"id": "xenoblade|10083", "u": "https://xenoblade.fandom.com/wiki/Kurralth", "t": "Kurralth", "b": 1, "n": "Kurralth", "p": [], "x": [], "f": [], "z": "none stated: adventurer quest giver, no ability stated", "st": "game", "s": "Kurralth (Japanese: , Kuraru) is a High Entia in .", "fq": ""}
 {"id": "xenoblade|10085", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Large_Handcuffs", "t": "Large Handcuffs"}
 {"id": "xenoblade|10094", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lacus_Swamp", "t": "Lacus Swamp"}
 {"id": "xenoblade|10098", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lampo_Ponio", "t": "Lampo Ponio"}
@@ -131,17 +131,17 @@
 {"id": "xenoblade|10304", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Latest_Craze", "t": "Latest Craze"}
 {"id": "xenoblade|10310", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Language_Teacher", "t": "Language Teacher"}
 {"id": "xenoblade|10315", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Leftherian_Archipelago_Quests", "t": "Leftherian Archipelago Quests"}
-{"id": "xenoblade|10318", "b": 1, "n": "Khulkhan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Khulkhan", "s": "Khulkhan is an NPC in .", "t": "Khulkhan"}
-{"id": "xenoblade|10321", "b": 1, "n": "The Laplas Driver", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Laplas_Driver", "s": "The Laplas Driver (Japanese: , Rapurasu Doraibā) is a quest-exclusive enemy in .", "t": "Laplas Driver"}
+{"id": "xenoblade|10318", "u": "https://xenoblade.fandom.com/wiki/Khulkhan", "t": "Khulkhan", "b": 1, "n": "Khulkhan", "p": [], "x": [], "f": [], "z": "none stated: delivery NPC, no ability stated", "st": "game", "s": "Khulkhan is an NPC in .", "fq": ""}
+{"id": "xenoblade|10321", "u": "https://xenoblade.fandom.com/wiki/Laplas_Driver", "t": "Laplas Driver", "b": 1, "n": "Laplas Driver", "p": [], "x": ["auto-attack", "muscle spark", "power rays", "blaster"], "f": [], "z": "", "st": "game", "s": "The Laplas Driver (Japanese: , Rapurasu Doraibā) is a quest-exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|10326", "b": 0, "u": "https://xenoblade.fandom.com/wiki/King_of_the_Spring", "t": "King of the Spring"}
 {"id": "xenoblade|10329", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Kingdom_Destroyer", "t": "Kingdom Destroyer"}
 {"id": "xenoblade|10344", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lasaria_Region", "t": "Lasaria Region"}
 {"id": "xenoblade|10350", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lascham_Peninsula", "t": "Lascham Peninsula"}
-{"id": "xenoblade|10398", "b": 1, "n": "Killhappy Brijaidor", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Killhappy_Brijaidor", "s": "Killhappy Brijaidor (Japanese: , Kyoetsu no Burigeidā) is a Unique Monster in .", "t": "Killhappy Brijaidor"}
+{"id": "xenoblade|10398", "u": "https://xenoblade.fandom.com/wiki/Killhappy_Brijaidor", "t": "Killhappy Brijaidor", "b": 1, "n": "Killhappy Brijaidor", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Killhappy Brijaidor (Japanese: , Kyoetsu no Burigeidā) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|10422", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Krammit_Device_Fragment", "t": "Krammit Device Fragment"}
-{"id": "xenoblade|10450", "b": 1, "n": "Kio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kio", "s": "Kio is an NPC and in who can be found in Colony 15, and later in the City.", "t": "Kio"}
-{"id": "xenoblade|10451", "b": 1, "n": "Kotan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kotan", "s": "Kotan is an NPC in who can be found in the City.", "t": "Kotan"}
-{"id": "xenoblade|10454", "b": 1, "n": "Kisame", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Kisame", "s": "Kisame (Japanese: ) is a character in who can be found on Vinisog Holm.", "t": "Kisame"}
+{"id": "xenoblade|10450", "u": "https://xenoblade.fandom.com/wiki/Kio", "t": "Kio", "b": 1, "n": "Kio", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Kio is an NPC and in who can be found in Colony 15, and later in the City.", "fq": ""}
+{"id": "xenoblade|10451", "u": "https://xenoblade.fandom.com/wiki/Kotan", "t": "Kotan", "b": 1, "n": "Kotan", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Kotan is an NPC in who can be found in the City.", "fq": ""}
+{"id": "xenoblade|10454", "u": "https://xenoblade.fandom.com/wiki/Kisame", "t": "Kisame", "b": 1, "n": "Kisame", "p": [], "x": [], "f": [], "z": "none stated: city resident NPC, no ability stated", "st": "game", "s": "Kisame (Japanese: ) is a character in who can be found on Vinisog Holm.", "fq": ""}
 {"id": "xenoblade|10494", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lightning_Weasel", "t": "Lightning Weasel"}
 {"id": "xenoblade|10563", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lexos_Dragon_Elixir", "t": "Lexos Dragon Elixir"}
 {"id": "xenoblade|10564", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lightning_Element", "t": "Lightning Element"}
@@ -158,31 +158,31 @@
 {"id": "xenoblade|10682", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Leftherian_Murals", "t": "Leftherian Murals"}
 {"id": "xenoblade|10690", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Levma_Bunnit", "t": "Levma Bunnit"}
 {"id": "xenoblade|10708", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lifesaving", "t": "Lifesaving"}
-{"id": "xenoblade|10764", "b": 1, "n": "Lavean", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lavean", "s": "Lavean is a High Entia in .", "t": "Lavean"}
-{"id": "xenoblade|10793", "b": 1, "n": "Levialord Empireo", "p": [], "x": [], "f": [], "z": "none stated: battle section lists arts and stats only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Levialord_Empireo", "s": "Levialord Empireo (Japanese: , Hakairyū Enpireo, Supreme Sea Dragon Empireo) is a Superboss in .", "t": "Levialord Empireo"}
+{"id": "xenoblade|10764", "u": "https://xenoblade.fandom.com/wiki/Lavean", "t": "Lavean", "b": 1, "n": "Lavean", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Lavean is a High Entia in .", "fq": ""}
+{"id": "xenoblade|10793", "u": "https://xenoblade.fandom.com/wiki/Levialord_Empireo", "t": "Levialord Empireo", "b": 1, "n": "Levialord Empireo", "p": [], "x": ["aquatic impulse", "oceanic halo", "daedalus web", "arcing leap", "lord of the ocean", "oceans grace", "shackle healing"], "f": [], "z": "", "st": "game", "s": "Levialord Empireo (Japanese: , Hakairyū Enpireo, Supreme Sea Dragon Empireo) is a Superboss in .", "fq": ""}
 {"id": "xenoblade|10805", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Learned_Amulet", "t": "Learned Amulet"}
-{"id": "xenoblade|10815", "b": 1, "n": "Lhukavu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lhukavu", "s": "Lhukavu is an NPC and in and can be found in Colony 15, and later in the City.", "t": "Lhukavu"}
+{"id": "xenoblade|10815", "u": "https://xenoblade.fandom.com/wiki/Lhukavu", "t": "Lhukavu", "b": 1, "n": "Lhukavu", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Lhukavu is an NPC and in and can be found in Colony 15, and later in the City.", "fq": ""}
 {"id": "xenoblade|10836", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lessons_in_Unity%2C_vol._10", "t": "Lessons in Unity, vol. 10"}
 {"id": "xenoblade|10837", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lessons_in_Unity%2C_vol._11", "t": "Lessons in Unity, vol. 11"}
 {"id": "xenoblade|10840", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lessons_in_Unity%2C_vol._14", "t": "Lessons in Unity, vol. 14"}
 {"id": "xenoblade|10843", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lightspeed", "t": "Lightspeed"}
 {"id": "xenoblade|10853", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Light_of_the_Moon_-_Hope", "t": "Light of the Moon - Hope"}
-{"id": "xenoblade|10867", "b": 1, "n": "Yarmos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Yarmos", "s": "Lieselotte is an NPC in .", "t": "Yarmos"}
-{"id": "xenoblade|10902", "b": 1, "n": "Lunara", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lunara", "s": "Lunara (Japanese: , Ruru) is a young High Entia in Xenoblade Chronicles.", "t": "Lunara"}
+{"id": "xenoblade|10867", "u": "https://xenoblade.fandom.com/wiki/Yarmos", "t": "Yarmos", "b": 1, "n": "Yarmos", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Yarmos is an NPC in .", "fq": ""}
+{"id": "xenoblade|10902", "u": "https://xenoblade.fandom.com/wiki/Lunara", "t": "Lunara", "b": 1, "n": "Lunara", "p": [], "x": [], "f": [], "z": "none stated: young NPC, no ability stated", "st": "game", "s": "Lunara (Japanese: , Ruru) is a young High Entia in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|10904", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lucky_Chilkin_Ring", "t": "Lucky Chilkin Ring"}
 {"id": "xenoblade|10905", "b": 0, "u": "https://xenoblade.fandom.com/wiki/M35_Prototype", "t": "M35 Prototype"}
 {"id": "xenoblade|10916", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lograt_Kromar", "t": "Lograt Kromar"}
 {"id": "xenoblade|10917", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lophos_Moramora_%28XC1%29", "t": "Lophos Moramora (XC1)"}
 {"id": "xenoblade|10928", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Long_Barg_Ear", "t": "Long Barg Ear"}
 {"id": "xenoblade|10936", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Little_Suid", "t": "Little Suid"}
-{"id": "xenoblade|10942", "b": 1, "n": "Lord Xe-dom", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lord_Xe-dom", "s": "Lord Xe-dom (Japanese: , Rōdo Ze-raa) is an enemy in Xenoblade Chronicles X.", "t": "Lord Xe-dom"}
+{"id": "xenoblade|10942", "u": "https://xenoblade.fandom.com/wiki/Lord_Xe-dom", "t": "Lord Xe-dom", "b": 1, "n": "Lord Xe-dom", "p": [], "x": [], "f": [], "z": "none stated: enemy, no ability stated", "st": "game", "s": "Lord Xe-dom (Japanese: , Rōdo Ze-raa) is an enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10945", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Little_Caro", "t": "Little Caro"}
 {"id": "xenoblade|10949", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lower_Delusian_Mountains", "t": "Lower Delusian Mountains"}
 {"id": "xenoblade|10968", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lovely_Pom_Pom", "t": "Lovely Pom Pom"}
 {"id": "xenoblade|10971", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lutetia_Petramand", "t": "Lutetia Petramand"}
 {"id": "xenoblade|10972", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lutetium_Petramand", "t": "Lutetium Petramand"}
 {"id": "xenoblade|10973", "b": 2, "k": "vehicle", "n": "Luxaar's Xern", "m": 3, "q": "It is the Xern aircraft of Luxaar", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Luxaar%27s_Xern", "s": "Luxaar's Xern (Japanese: , Rukuzāru Sen'yō Zerun) is a Tyrant in and .", "t": "Luxaar's Xern"}
-{"id": "xenoblade|10976", "b": 1, "n": "Lugalbanda", "p": [], "x": ["summoning"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lugalbanda%2C_the_Wanderer-King", "s": "Lugalbanda, the Wanderer-King (Japanese: , Hōrō-ō Rugarubanda) is a Tyrant in Xenoblade Chronicles X.", "t": "Lugalbanda, the Wanderer-King"}
+{"id": "xenoblade|10976", "u": "https://xenoblade.fandom.com/wiki/Lugalbanda%2C_the_Wanderer-King", "t": "Lugalbanda, the Wanderer-King", "b": 1, "n": "Lugalbanda, the Wanderer-King", "p": [{"id": "energy_beam", "m": 1, "q": "Terrible Eye Beam Ranged 3 Frontal Arc", "c": "m"}], "x": ["lifesteal", "summoning", "fire breath", "acid bomb", "energy drain"], "f": [], "z": "", "st": "game", "s": "Lugalbanda, the Wanderer-King (Japanese: , Hōrō-ō Rugarubanda) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10981", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lofty_Aetrygon", "t": "Lofty Aetrygon"}
 {"id": "xenoblade|11024", "b": 2, "k": "weapon", "n": "M-Laser", "m": 2, "q": "M-Lasers are back weapons for Skells in Xenoblade Chronicles X", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-Laser", "s": "M-Lasers are back weapons for Skells in Xenoblade Chronicles X.", "t": "M-Laser"}
 {"id": "xenoblade|11025", "b": 2, "k": "weapon", "n": "M-Missile", "m": 2, "q": "M-Missiles are shoulder weapons for Skells", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-Missile_%28GA%29", "s": "M-Missiles are shoulder weapons for Skells in .", "t": "M-Missile (GA)"}
@@ -205,8 +205,8 @@
 {"id": "xenoblade|11249", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lost_Numbers_Dormitory", "t": "Lost Numbers Dormitory"}
 {"id": "xenoblade|11256", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lubon_Quarmu", "t": "Lubon Quarmu"}
 {"id": "xenoblade|11257", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lubon_Quardun", "t": "Lubon Quardun"}
-{"id": "xenoblade|11274", "b": 1, "n": "Lottie", "p": [], "x": [], "f": [], "z": "none stated: battle section lists level only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lottie", "s": "Lottie is an NPC in .", "t": "Lottie"}
-{"id": "xenoblade|11276", "b": 1, "n": "Lui", "p": [], "x": [], "f": [], "z": "none stated: battle section lists level only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lui", "s": "Lui is an NPC in .", "t": "Lui"}
+{"id": "xenoblade|11274", "u": "https://xenoblade.fandom.com/wiki/Lottie", "t": "Lottie", "b": 1, "n": "Lottie", "p": [], "x": [], "f": [], "z": "none stated: NPC quest boss, no ability stated", "st": "game", "s": "Lottie is an NPC in .", "fq": ""}
+{"id": "xenoblade|11276", "u": "https://xenoblade.fandom.com/wiki/Lui", "t": "Lui", "b": 1, "n": "Lui", "p": [], "x": [], "f": [], "z": "none stated: NPC quest boss, no ability stated", "st": "game", "s": "Lui is an NPC in . She is a Liberators soldier from the City who can be found around Colony 9's Command Center in Yesterdale.", "fq": ""}
 {"id": "xenoblade|11282", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Loneliness", "t": "Loneliness"}
 {"id": "xenoblade|11289", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Makna_Forest", "t": "Makna Forest"}
 {"id": "xenoblade|11341", "b": 2, "k": "weapon", "n": "Machina Cannon", "m": 1, "q": "They are rifles that Sharla can wield that has the ability to damage Mechon", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Machina_Cannon", "s": "Machina Cannons (Japanese: , Makina Kyanon) are weapons in Xenoblade Chronicles.", "t": "Machina Cannon"}
@@ -215,7 +215,7 @@
 {"id": "xenoblade|11347", "b": 2, "k": "weapon", "n": "Machina Nibbler II", "m": 1, "q": "is one of Riki's Biters, with the ability to damage Mechon", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Machina_Nibbler_II", "s": "The Machina Nibbler II (Japanese: , Makina Bakubaku 2) is one of Riki's Biters, with the ability to damage Mechon.", "t": "Machina Nibbler II"}
 {"id": "xenoblade|11348", "b": 2, "k": "weapon", "n": "Machina Nibbler", "m": 1, "q": "is one of Riki's Biters, with the ability to damage Mechon", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Machina_Nibbler", "s": "Machina Nibbler (Japanese: , Makina Bakubaku) is one of Riki's Biters, with the ability to damage Mechon.", "t": "Machina Nibbler"}
 {"id": "xenoblade|11361", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Magic_Stone", "t": "Magic Stone"}
-{"id": "xenoblade|11362", "b": 1, "n": "Majestic Clone Barg", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Majestic_Clone_Barg", "s": "Majestic Clone Barg (Japanese: , Ifū no Kuron Bōku) is a Unique Monster in Xenoblade Chronicles.", "t": "Majestic Clone Barg"}
+{"id": "xenoblade|11362", "u": "https://xenoblade.fandom.com/wiki/Majestic_Clone_Barg", "t": "Majestic Clone Barg", "b": 1, "n": "Majestic Clone Barg", "p": [], "x": ["barrier", "darkness magic"], "f": [], "z": "", "st": "game", "s": "Majestic Clone Barg (Japanese: , Ifū no Kuron Bōku) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|11371", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Marmor_Apis", "t": "Marmor Apis"}
 {"id": "xenoblade|11393", "b": 0, "u": "https://xenoblade.fandom.com/wiki/M96_Crisis_Unit", "t": "M96 Crisis Unit"}
 {"id": "xenoblade|11409", "b": 0, "u": "https://xenoblade.fandom.com/wiki/MONOX", "t": "MONOX"}
@@ -228,23 +228,23 @@
 {"id": "xenoblade|11508", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Machine_Series", "t": "Machine Series"}
 {"id": "xenoblade|11509", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Machine_II_Series", "t": "Machine II Series"}
 {"id": "xenoblade|11519", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Maelstrom", "t": "Maelstrom"}
-{"id": "xenoblade|11523", "b": 1, "n": "Man-Eating Glenn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Man-Eating_Glenn", "s": "Man-Eating Glenn (Japanese: , Hitogui no Doran) is a Unique Monster in .", "t": "Man-Eating Glenn"}
+{"id": "xenoblade|11523", "u": "https://xenoblade.fandom.com/wiki/Man-Eating_Glenn", "t": "Man-Eating Glenn", "b": 1, "n": "Man-Eating Glenn", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Man-Eating Glenn (Japanese: , Hitogui no Doran) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|11530", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Marrin", "t": "Marrin"}
 {"id": "xenoblade|11551", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Magic_Canvas", "t": "Magic Canvas"}
 {"id": "xenoblade|11554", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Margl_Krabble", "t": "Margl Krabble"}
 {"id": "xenoblade|11556", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mannam_Juice_Delivery", "t": "Mannam Juice Delivery"}
-{"id": "xenoblade|11566", "b": 1, "n": "The Maanus Driver", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Maanus_Driver", "s": "The Maanus Driver (Japanese: , Mānasu Doraibā) is a quest-exclusive enemy in .", "t": "Maanus Driver"}
+{"id": "xenoblade|11566", "u": "https://xenoblade.fandom.com/wiki/Maanus_Driver", "t": "Maanus Driver", "b": 1, "n": "The Maanus Driver", "p": [], "x": ["healing magic"], "f": [], "z": "", "st": "game", "s": "The Maanus Driver (Japanese: , Mānasu Doraibā) is a quest-exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|11583", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Magical_Pink_Pandoria", "t": "Magical Pink Pandoria"}
-{"id": "xenoblade|11586", "b": 1, "n": "MacNeth", "p": [], "x": [], "f": [], "z": "none stated: battle section lists level only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/MacNeth", "s": "MacNeth (Japanese: , Mekunesu) is an NPC in .", "t": "MacNeth"}
+{"id": "xenoblade|11586", "u": "https://xenoblade.fandom.com/wiki/MacNeth", "t": "MacNeth", "b": 1, "n": "MacNeth", "p": [], "x": [], "f": [], "z": "none stated: NPC spy, no ability stated", "st": "game", "s": "MacNeth (Japanese: , Mekunesu) is an NPC in full.", "fq": ""}
 {"id": "xenoblade|11595", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Marga%27s_Weeping", "t": "Marga's Weeping"}
 {"id": "xenoblade|11610", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Malevolent_Hollow", "t": "Malevolent Hollow"}
-{"id": "xenoblade|11649", "b": 1, "n": "Emillian", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Emillian", "s": "Manegal is an NPC in .", "t": "Emillian"}
+{"id": "xenoblade|11649", "u": "https://xenoblade.fandom.com/wiki/Emillian", "t": "Emillian", "b": 1, "n": "Emillian", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Emillian is an NPC in .", "fq": ""}
 {"id": "xenoblade|11650", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Main_Theme", "t": "Main Theme"}
 {"id": "xenoblade|11654", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M31", "t": "Mechon M31"}
 {"id": "xenoblade|11655", "b": 2, "k": "vehicle", "n": "Mechon Carrier", "m": 3, "q": "Mechon Carriers are flying Vehicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Mechon_Carrier", "s": "Mechon Carriers are flying Vehicles in .", "t": "Mechon Carrier"}
 {"id": "xenoblade|11659", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M64X", "t": "Mechon M64X"}
 {"id": "xenoblade|11685", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechonis_Field_Quests", "t": "Mechonis Field Quests"}
-{"id": "xenoblade|11701", "b": 1, "n": "Masterful Gigapur", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Masterful_Gigapur", "s": "Masterful Gigapur (Japanese: , Shiden no Gigasuparu) is a Unique Monster in .", "t": "Masterful Gigapur"}
+{"id": "xenoblade|11701", "u": "https://xenoblade.fandom.com/wiki/Masterful_Gigapur", "t": "Masterful Gigapur", "b": 1, "n": "Masterful Gigapur", "p": [{"id": "freeze_breath", "m": 1, "q": "Freeze Breath Ether 2.3 – 2.5 Frontal Arc Chill", "c": "l"}], "x": ["meteor magic", "darkness magic", "ice magic"], "f": [], "z": "", "st": "game", "s": "Masterful Gigapur (Japanese: , Shiden no Gigasuparu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|11705", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Medium_Skeeter", "t": "Medium Skeeter"}
 {"id": "xenoblade|11715", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mechon_M69X", "t": "Mechon M69X"}
-{"id": "xenoblade|11718", "b": 1, "n": "Master Obart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Master_Obart", "s": "Master Obart (Japanese: , Masutā Hobāto) is a boss in .", "t": "Master Obart"}
+{"id": "xenoblade|11718", "u": "https://xenoblade.fandom.com/wiki/Master_Obart", "t": "Master Obart", "b": 1, "n": "Master Obart", "p": [], "x": ["gravity magic", "taunt"], "f": [], "z": "", "st": "game", "s": "Master Obart (Japanese: , Masutā Hobāto) is a boss in .", "fq": ""}

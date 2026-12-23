@@ -2,36 +2,36 @@
 {"id": "xenoblade|489", "b": 2, "k": "vehicle", "n": "Amdusias", "m": 2, "q": "The Amdusias vehicle is a treaded heavy vehicle, resembling a futuristic army tank.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Amdusias", "s": "Amdusias is a Heavy Type based Skell unit in Xenoblade Chronicles X.", "t": "Amdusias"}
 {"id": "xenoblade|490", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agniratha%2C_Mechonis_Capital", "t": "Agniratha, Mechonis Capital"}
 {"id": "xenoblade|492", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agni_Tablet_Shop", "t": "Agni Tablet Shop"}
-{"id": "xenoblade|493", "b": 1, "n": "Alfombra", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alfombra%2C_the_Transcendent", "s": "Alfombra, the Transcendent (Japanese: , Bodai no Arufonbura) is a Tyrant in Xenoblade Chronicles X.", "t": "Alfombra, the Transcendent"}
-{"id": "xenoblade|494", "b": 1, "n": "Aganeba", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Aganeba", "s": "Aganeba (Japanese: , Aganeba) is an NPC in .", "t": "Aganeba"}
+{"id": "xenoblade|493", "u": "https://xenoblade.fandom.com/wiki/Alfombra%2C_the_Transcendent", "t": "Alfombra, the Transcendent", "b": 1, "n": "Alfombra, the Transcendent", "p": [], "x": ["headbutt", "body press", "ether shot", "antenna jam", "hyper acid", "mega breath"], "f": [], "z": "", "st": "game", "s": "Alfombra, the Transcendent (Japanese: , Bodai no Arufonbura) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|494", "u": "https://xenoblade.fandom.com/wiki/Aganeba", "t": "Aganeba", "b": 1, "n": "Aganeba", "p": [], "x": [], "f": [], "z": "none stated: NPC Ma-non, creator of Aganeba Alloy; no ability stated", "st": "game", "s": "Aganeba (Japanese: , Aganeba) is an NPC in .", "fq": ""}
 {"id": "xenoblade|495", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alba_Lepyx", "t": "Alba Lepyx"}
-{"id": "xenoblade|497", "b": 1, "n": "Alesa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alesa", "s": "Alesa (Japanese: , Aresa) is an NPC in .", "t": "Alesa"}
+{"id": "xenoblade|497", "u": "https://xenoblade.fandom.com/wiki/Alesa", "t": "Alesa", "b": 1, "n": "Alesa", "p": [], "x": [], "f": [], "z": "none stated: NPC in New Los Angeles; no ability stated", "st": "game", "s": "Alesa (Japanese: , Aresa) is an NPC in .", "fq": ""}
 {"id": "xenoblade|498", "b": 2, "k": "vehicle", "n": "Almandal", "m": 3, "q": "What it lacks in maneuverability, this Skell makes up for in firepower.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Almandal_%28boss%29", "s": "Almandal (Japanese: , Arumandaru) is a Ganglion Skell and a Main Boss in Xenoblade Chronicles X.", "t": "Almandal (boss)"}
 {"id": "xenoblade|499", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ajira_Melon", "t": "Ajira Melon"}
 {"id": "xenoblade|500", "b": 2, "k": "vehicle", "n": "Alexa Special", "m": 2, "q": "It is a Human-Made Skell with a Urban frame produced by Sakuraba Industries.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Alexa_Special", "s": "The Alexa Special (Japanese: , Akusena Supesharu) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Alexa Special"}
 {"id": "xenoblade|502", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alba_Femina_Suid", "t": "Alba Femina Suid"}
-{"id": "xenoblade|503", "b": 1, "n": "Ajoa Byers", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ajoa", "s": "Ajoa Byers (Japanese: , Ajoa) is a NPC in Xenoblade Chronicles X.", "t": "Ajoa"}
-{"id": "xenoblade|504", "b": 1, "n": "Alex", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alex", "s": "Alex (Japanese: , Arekkusu) is an NPC in Xenoblade Chronicles X.", "t": "Alex"}
-{"id": "xenoblade|505", "b": 1, "n": "Alan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alan", "s": "Alan (Japanese: , Aran, English dub: ) is an NPC in Xenoblade Chronicles X.", "t": "Alan"}
-{"id": "xenoblade|506", "b": 1, "n": "Alice", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alice", "s": "Alice (Japanese: , Arisu) is a NPC in Xenoblade Chronicles X.", "t": "Alice"}
+{"id": "xenoblade|503", "u": "https://xenoblade.fandom.com/wiki/Ajoa", "t": "Ajoa", "b": 1, "n": "Ajoa Byers", "p": [], "x": [], "f": [], "z": "none stated: NPC water researcher; no ability stated", "st": "game", "s": "Ajoa Byers (Japanese: , Ajoa) is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|504", "u": "https://xenoblade.fandom.com/wiki/Alex", "t": "Alex", "b": 1, "n": "Alex", "p": [], "x": [], "f": [], "z": "none stated: Anti-xeno militia leader NPC; no ability stated", "st": "game", "s": "Alex (Japanese: , Arekkusu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|505", "u": "https://xenoblade.fandom.com/wiki/Alan", "t": "Alan", "b": 1, "n": "Alan", "p": [], "x": [], "f": [], "z": "none stated: NPC in Industrial District; no ability stated", "st": "game", "s": "Alan (Japanese: , Aran, English dub: /ˈæl.ən/) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|506", "u": "https://xenoblade.fandom.com/wiki/Alice", "t": "Alice", "b": 1, "n": "Alice", "p": [], "x": [], "f": [], "z": "none stated: NPC at the Cathedral; no ability stated", "st": "game", "s": "Alice (Japanese: , Arisu) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|507", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Amana_Durian", "t": "Amana Durian"}
 {"id": "xenoblade|508", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_Soulchain", "t": "Affinity Soulchain"}
 {"id": "xenoblade|509", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alba_Blatta", "t": "Alba Blatta"}
-{"id": "xenoblade|510", "b": 1, "n": "Alexei", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alexei%2C_the_Jade", "s": "Alexei, the Jade (Japanese: , Hisui no Arekusei) is a Tyrant in Xenoblade Chronicles X.", "t": "Alexei, the Jade"}
-{"id": "xenoblade|511", "b": 1, "n": "Agnes", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agnes%2C_the_Divine-Scaled", "s": "Agnes, the Divine-Scaled (, Tenrin no Agunisu) is a Tyrant in Xenoblade Chronicles X.", "t": "Agnes, the Divine-Scaled"}
-{"id": "xenoblade|512", "b": 1, "n": "Agito", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agito%2C_the_Golden", "s": "Agito, the Golden (Japanese: , Ōgon no Agito) is a Tyrant in Xenoblade Chronicles X.", "t": "Agito, the Golden"}
-{"id": "xenoblade|513", "b": 1, "n": "Ald", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ald%2C_the_Extravagant", "s": "Ald, the Extravagant (Japanese: , Ōgyoku no Arudo) is a Tyrant in Xenoblade Chronicles X.", "t": "Ald, the Extravagant"}
+{"id": "xenoblade|510", "u": "https://xenoblade.fandom.com/wiki/Alexei%2C_the_Jade", "t": "Alexei, the Jade", "b": 1, "n": "Alexei, the Jade", "p": [], "x": ["horn swing", "thunder flash", "horn collider", "roar", "horse kick"], "f": [], "z": "", "st": "game", "s": "Alexei, the Jade (Japanese: , Hisui no Arekusei) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|511", "u": "https://xenoblade.fandom.com/wiki/Agnes%2C_the_Divine-Scaled", "t": "Agnes, the Divine-Scaled", "b": 1, "n": "Agnes, the Divine-Scaled", "p": [], "x": ["thermal reflection"], "f": [], "z": "", "st": "game", "s": "Agnes, the Divine-Scaled (, Tenrin no Agunisu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|512", "u": "https://xenoblade.fandom.com/wiki/Agito%2C_the_Golden", "t": "Agito, the Golden", "b": 1, "n": "Agito, the Golden", "p": [], "x": [], "f": [], "z": "none stated: Tyrant with stats only; no ability stated", "st": "game", "s": "Agito, the Golden (Japanese: , Ōgon no Agito) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|513", "u": "https://xenoblade.fandom.com/wiki/Ald%2C_the_Extravagant", "t": "Ald, the Extravagant", "b": 1, "n": "Ald, the Extravagant", "p": [], "x": [], "f": [], "z": "none stated: Tyrant with stats only; no ability stated", "st": "game", "s": "Ald, the Extravagant (Japanese: , Ōgyoku no Arudo) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|514", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aeviter", "t": "Aeviter"}
-{"id": "xenoblade|515", "b": 1, "n": "Albin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Albin%2C_the_Wicked_Meddler", "s": "Albin, the Wicked Meddler (Japanese: , Amanojaku Howaiti) is a Tyrant in Xenoblade Chronicles X.", "t": "Albin, the Wicked Meddler"}
-{"id": "xenoblade|516", "b": 1, "n": "Ahama", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ahama%2C_the_Covetous", "s": "Ahama, the Covetous (Japanese: , Katsubō no Ahama) is a Tyrant in Xenoblade Chronicles X.", "t": "Ahama, the Covetous"}
-{"id": "xenoblade|517", "b": 1, "n": "Alithios", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alithios%2C_the_Indignant", "s": "Alithios, the Indignant (Japanese: , Ikidōri no Arisiosu) is a Tyrant in Xenoblade Chronicles X.", "t": "Alithios, the Indignant"}
+{"id": "xenoblade|515", "u": "https://xenoblade.fandom.com/wiki/Albin%2C_the_Wicked_Meddler", "t": "Albin, the Wicked Meddler", "b": 1, "n": "Albin, the Wicked Meddler", "p": [], "x": ["bite", "deep breath", "jam", "fin slash"], "f": [], "z": "", "st": "game", "s": "Albin, the Wicked Meddler (Japanese: , Amanojaku Howaiti) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|516", "u": "https://xenoblade.fandom.com/wiki/Ahama%2C_the_Covetous", "t": "Ahama, the Covetous", "b": 1, "n": "Ahama, the Covetous", "p": [], "x": [], "f": [], "z": "none stated: Tyrant boss, no ability stated", "st": "game", "s": "Ahama, the Covetous (Japanese: , Katsubō no Ahama) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|517", "u": "https://xenoblade.fandom.com/wiki/Alithios%2C_the_Indignant", "t": "Alithios, the Indignant", "b": 1, "n": "Alithios, the Indignant", "p": [], "x": ["tyrant punch", "thermal ray", "lava toss", "roar", "flame bomber", "flame volcano", "guard", "self defending"], "f": [], "z": "", "st": "game", "s": "Alithios, the Indignant (Japanese: , Ikidōri no Arisiosu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|518", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Air_Support_Galdr", "t": "Air Support Galdr"}
 {"id": "xenoblade|519", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ahama%27s_Seidr", "t": "Ahama's Seidr"}
 {"id": "xenoblade|520", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aganeba_Alloy", "t": "Aganeba Alloy"}
 {"id": "xenoblade|521", "b": 2, "k": "vehicle", "n": "Amdusias Hades", "m": 3, "q": "Amdusias Hades is a Heavy Skell in Xenoblade Chronicles X.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Amdusias_Hades", "s": "Amdusias Hades is a Heavy Skell in Xenoblade Chronicles X.", "t": "Amdusias Hades"}
 {"id": "xenoblade|522", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aegis_Raptor_Seidr", "t": "Aegis Raptor Seidr"}
 {"id": "xenoblade|523", "b": 0, "u": "https://xenoblade.fandom.com/wiki/All-Purpose_Plug", "t": "All-Purpose Plug"}
-{"id": "xenoblade|524", "b": 1, "n": "Ajiba Falgo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ajiba_Falgo", "s": "Ajiba Falgo (Japanese: , Ajiba Farugo) is a Mission Exclusive Secondary Bosses in Xenoblade Chronicles X.", "t": "Ajiba Falgo"}
+{"id": "xenoblade|524", "u": "https://xenoblade.fandom.com/wiki/Ajiba_Falgo", "t": "Ajiba Falgo", "b": 1, "n": "Ajiba Falgo", "p": [], "x": [], "f": [], "z": "none stated: Secondary boss Prone, no ability stated", "st": "game", "s": "Ajiba Falgo (Japanese: , Ajiba Farugo) is a Mission Exclusive Secondary Bosses in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|525", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agile_Gunslinger", "t": "Agile Gunslinger"}
 {"id": "xenoblade|526", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aggro_Boost_%28XCX%29", "t": "Aggro Boost (XCX)"}
 {"id": "xenoblade|527", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alex%27s_Last_Stand", "t": "Alex's Last Stand"}
@@ -40,7 +40,7 @@
 {"id": "xenoblade|531", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Amends_for_a_Brother", "t": "Amends for a Brother"}
 {"id": "xenoblade|532", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alluring_Lophid_Extract", "t": "Alluring Lophid Extract"}
 {"id": "xenoblade|533", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Amber_Aetrygon_Horn", "t": "Amber Aetrygon Horn"}
-{"id": "xenoblade|534", "b": 1, "n": "The Ajoa Cantor (Japanese: ", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ajoa_Cantor", "s": "The Ajoa Cantor (Japanese: , Ajoa Imupureka) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Ajoa Cantor"}
+{"id": "xenoblade|534", "u": "https://xenoblade.fandom.com/wiki/Ajoa_Cantor", "t": "Ajoa Cantor", "b": 1, "n": "Ajoa Cantor", "p": [], "x": [], "f": [], "z": "none stated: Mission enemy hatched from egg, no ability stated", "st": "game", "s": "The Ajoa Cantor (Japanese: , Ajoa Imupureka) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|535", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alluring_Papil_Scales", "t": "Alluring Papil Scales"}
 {"id": "xenoblade|536", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ambush_%28XCX%29", "t": "Ambush (XCX)"}
 {"id": "xenoblade|537", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ajiba%27s_Key", "t": "Ajiba's Key"}
@@ -63,7 +63,7 @@
 {"id": "xenoblade|554", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_Chart_%28XCX%29", "t": "Affinity Chart (XCX)"}
 {"id": "xenoblade|555", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alrest", "t": "Alrest"}
 {"id": "xenoblade|556", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aegis", "t": "Aegis"}
-{"id": "xenoblade|561", "b": 1, "n": "Aft", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Aft", "s": "Aft (Japanese: , Afuto) is an NPC in .", "t": "Aft"}
+{"id": "xenoblade|561", "u": "https://xenoblade.fandom.com/wiki/Aft", "t": "Aft", "b": 1, "n": "Aft", "p": [], "x": [], "f": [], "z": "none stated: NPC boy, quest helper, no ability stated", "st": "game", "s": "Aft (Japanese: , Afuto) is an NPC in .", "fq": ""}
 {"id": "xenoblade|562", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aegis_War", "t": "Aegis War"}
 {"id": "xenoblade|566", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aion_Hangar_Entrance", "t": "Aion Hangar Entrance"}
 {"id": "xenoblade|568", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alioth%2C_Elevator_3", "t": "Alioth, Elevator 3"}
@@ -71,7 +71,7 @@
 {"id": "xenoblade|570", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aldomar_Deeds", "t": "Aldomar Deeds"}
 {"id": "xenoblade|571", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Airy_Snowflake_Sherbet", "t": "Airy Snowflake Sherbet"}
 {"id": "xenoblade|572", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aldomar_Books", "t": "Aldomar Books"}
-{"id": "xenoblade|573", "b": 1, "n": "Adwen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Adwen", "s": "Adwen is an NPC in .", "t": "Adwen"}
+{"id": "xenoblade|573", "u": "https://xenoblade.fandom.com/wiki/Adwen", "t": "Adwen", "b": 1, "n": "Adwen", "p": [], "x": [], "f": [], "z": "none stated: Shopkeeper NPC, no ability stated", "st": "game", "s": "Adwen is an NPC in . She is a Gormotti who can be found in the Gormott Province's Torigoth.", "fq": ""}
 {"id": "xenoblade|574", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aion_Hangar", "t": "Aion Hangar"}
 {"id": "xenoblade|575", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aegishammer", "t": "Aegishammer"}
 {"id": "xenoblade|576", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aerial_Slash_%28XC2%29", "t": "Aerial Slash (XC2)"}
@@ -91,9 +91,9 @@
 {"id": "xenoblade|593", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Allies_of_Justice_5", "t": "Allies of Justice 5"}
 {"id": "xenoblade|594", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Altaer_Driver", "t": "Altaer Driver"}
 {"id": "xenoblade|595", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alda_Sentry", "t": "Alda Sentry"}
-{"id": "xenoblade|596", "b": 1, "n": "Alisdeigh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alisdeigh", "s": "Alisdeigh is an NPC in .", "t": "Alisdeigh"}
+{"id": "xenoblade|596", "u": "https://xenoblade.fandom.com/wiki/Alisdeigh", "t": "Alisdeigh", "b": 1, "n": "Alisdeigh", "p": [], "x": [], "f": [], "z": "none stated: Archeologist NPC, quest giver, no ability stated", "st": "game", "s": "Alisdeigh is an NPC in .", "fq": ""}
 {"id": "xenoblade|597", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aegaeon%27s_Core_Crystal", "t": "Aegaeon's Core Crystal"}
-{"id": "xenoblade|598", "b": 1, "n": "Alban", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alban", "s": "Alban is an NPC in .", "t": "Alban"}
+{"id": "xenoblade|598", "u": "https://xenoblade.fandom.com/wiki/Alban", "t": "Alban", "b": 1, "n": "Alban", "p": [], "x": [], "f": [], "z": "none stated: NPC quest giver, no ability stated", "st": "game", "s": "Alban is an NPC in . He is an Urayan who can be found at the Fonsa Myma Port in the Kingdom of Uraya.", "fq": ""}
 {"id": "xenoblade|599", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aerial_Hunter", "t": "Aerial Hunter"}
 {"id": "xenoblade|600", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_MAX_Acc", "t": "Affinity MAX Acc"}
 {"id": "xenoblade|602", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_MAX_Barrier", "t": "Affinity MAX Barrier"}
@@ -101,26 +101,26 @@
 {"id": "xenoblade|604", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aggro_Attack_Up", "t": "Aggro Attack Up"}
 {"id": "xenoblade|605", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ambush_Boost", "t": "Ambush Boost"}
 {"id": "xenoblade|606", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alban%27s_Painting", "t": "Alban's Painting"}
-{"id": "xenoblade|607", "b": 1, "n": "Aki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Aki", "s": "Aki is an NPC in .", "t": "Aki"}
-{"id": "xenoblade|608", "b": 1, "n": "Albina", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Albina", "s": "Albina is an NPC in .", "t": "Albina"}
+{"id": "xenoblade|607", "u": "https://xenoblade.fandom.com/wiki/Aki", "t": "Aki", "b": 1, "n": "Aki", "p": [], "x": [], "f": [], "z": "none stated: NPC boy, quest giver, no ability stated", "st": "game", "s": "Aki is an NPC in . He is a Gormotti boy who can be found at Port Anangham in the Empire of Mor Ardain after leaving Indol.", "fq": ""}
+{"id": "xenoblade|608", "u": "https://xenoblade.fandom.com/wiki/Albina", "t": "Albina", "b": 1, "n": "Albina", "p": [], "x": [], "f": [], "z": "none stated: NPC quest participant, no ability stated", "st": "game", "s": "Albina is an NPC in .", "fq": ""}
 {"id": "xenoblade|609", "b": 0, "u": "https://xenoblade.fandom.com/wiki/All%27s_Fair", "t": "All's Fair"}
-{"id": "xenoblade|611", "b": 1, "n": "Aifil", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Aifil", "s": "Aifil is an NPC in .", "t": "Aifil"}
+{"id": "xenoblade|611", "u": "https://xenoblade.fandom.com/wiki/Aifil", "t": "Aifil", "b": 1, "n": "Aifil", "p": [], "x": [], "f": [], "z": "none stated: Shopkeeper NPC, no ability stated", "st": "game", "s": "Aifil is an NPC in . He is an Ardainian shopkeeper who can be found in Alba Cavanich in the Empire of Mor Ardain.", "fq": ""}
 {"id": "xenoblade|612", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Albatross_Cut", "t": "Albatross Cut"}
-{"id": "xenoblade|613", "b": 1, "n": "Allain", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Allain", "s": "Allain is an NPC in .", "t": "Allain"}
+{"id": "xenoblade|613", "u": "https://xenoblade.fandom.com/wiki/Allain", "t": "Allain", "b": 1, "n": "Allain", "p": [], "x": [], "f": [], "z": "none stated: Shopkeeper NPC, no ability stated", "st": "game", "s": "Allain is an NPC in .", "fq": ""}
 {"id": "xenoblade|614", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ambushing_Flamii", "t": "Ambushing Flamii"}
 {"id": "xenoblade|615", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_Extend", "t": "Affinity Extend"}
 {"id": "xenoblade|616", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agility_Boost", "t": "Agility Boost"}
 {"id": "xenoblade|617", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_Down", "t": "Affinity Down"}
-{"id": "xenoblade|618", "b": 1, "n": "Alemma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alemma", "s": "Alemma is an NPC in .", "t": "Alemma"}
-{"id": "xenoblade|619", "b": 1, "n": "Alulu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alulu", "s": "Alulu is an NPC in .", "t": "Alulu"}
-{"id": "xenoblade|620", "b": 1, "n": "Alicia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alicia_%28XC2%29", "s": "Alicia is an NPC in .", "t": "Alicia (XC2)"}
+{"id": "xenoblade|618", "u": "https://xenoblade.fandom.com/wiki/Alemma", "t": "Alemma", "b": 1, "n": "Alemma", "p": [], "x": [], "f": [], "z": "none stated: NPC Ardainian soldier, no ability stated", "st": "game", "s": "Alemma is an NPC in .", "fq": ""}
+{"id": "xenoblade|619", "u": "https://xenoblade.fandom.com/wiki/Alulu", "t": "Alulu", "b": 1, "n": "Alulu", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon child, Blade driver, no ability stated", "st": "game", "s": "Alulu is an NPC in . She is a Nopon child and a friend of Bonono.", "fq": ""}
+{"id": "xenoblade|620", "u": "https://xenoblade.fandom.com/wiki/Alicia_%28XC2%29", "t": "Alicia (XC2)", "b": 1, "n": "Alicia", "p": [], "x": [], "f": [], "z": "none stated: NPC Ardainian, no ability stated", "st": "game", "s": "Alicia is an NPC in .", "fq": ""}
 {"id": "xenoblade|621", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_Benefits", "t": "Affinity Benefits"}
 {"id": "xenoblade|622", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ambushing_Enemies", "t": "Ambushing Enemies"}
 {"id": "xenoblade|623", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Akatsuki%27s_Hideout", "t": "Akatsuki's Hideout"}
 {"id": "xenoblade|624", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Affinity_Chart_Enemy_%28XC2%29", "t": "Affinity Chart Enemy (XC2)"}
-{"id": "xenoblade|625", "b": 1, "n": "Alistair", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alistair", "s": "Alistair is an NPC in .", "t": "Alistair"}
+{"id": "xenoblade|625", "u": "https://xenoblade.fandom.com/wiki/Alistair", "t": "Alistair", "b": 1, "n": "Alistair", "p": [], "x": [], "f": [], "z": "none stated: NPC Ardainian soldier, no ability stated", "st": "game", "s": "Alistair is an NPC in .", "fq": ""}
 {"id": "xenoblade|628", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alyf_Crog", "t": "Alyf Crog"}
-{"id": "xenoblade|629", "b": 1, "n": "Alec", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alec", "s": "Alec is a Gormotti in .", "t": "Alec"}
+{"id": "xenoblade|629", "u": "https://xenoblade.fandom.com/wiki/Alec", "t": "Alec", "b": 1, "n": "Alec", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti, father of Renate, no ability stated", "st": "game", "s": "Alec is a Gormotti in .", "fq": ""}
 {"id": "xenoblade|631", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aletta_Region", "t": "Aletta Region"}
 {"id": "xenoblade|632", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aletta_Harbor", "t": "Aletta Harbor"}
 {"id": "xenoblade|633", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aletta%3A_Militia_Garrison", "t": "Aletta: Militia Garrison"}
@@ -131,7 +131,7 @@
 {"id": "xenoblade|640", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aletta_Weapons", "t": "Aletta Weapons"}
 {"id": "xenoblade|641", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agni%27s_Birthplace", "t": "Agni's Birthplace"}
 {"id": "xenoblade|642", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aggressor_Andos", "t": "Aggressor Andos"}
-{"id": "xenoblade|643", "b": 1, "n": "Air Marshal Reisenbach", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Air_Marshal_Reisenbach", "s": "Air Marshal Reisenbach (Japanese: , Seikū no Rēzenbahha) is a Unique Monster in .", "t": "Air Marshal Reisenbach"}
+{"id": "xenoblade|643", "u": "https://xenoblade.fandom.com/wiki/Air_Marshal_Reisenbach", "t": "Air Marshal Reisenbach", "b": 1, "n": "Air Marshal Reisenbach", "p": [], "x": [], "f": [], "z": "none stated: Unique monster of the Pterix family, no ability stated", "st": "game", "s": "Air Marshal Reisenbach (Japanese: , Seikū no Rēzenbahha) is a Unique Monster in Xenoblade Chronicles: Future Connected.", "fq": ""}
 {"id": "xenoblade|644", "b": 0, "u": "https://xenoblade.fandom.com/wiki/All_Grown_Up", "t": "All Grown Up"}
 {"id": "xenoblade|645", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aletta_Accessories", "t": "Aletta Accessories"}
 {"id": "xenoblade|646", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aegaeon%27s_Refined_Cuisine", "t": "Aegaeon's Refined Cuisine"}
@@ -144,14 +144,14 @@
 {"id": "xenoblade|656", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Vanguard", "t": "Agnus Vanguard"}
 {"id": "xenoblade|657", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Duoblade", "t": "Agnus Duoblade"}
 {"id": "xenoblade|658", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Defender_%28FR%29", "t": "Agnus Defender (FR)"}
-{"id": "xenoblade|659", "b": 1, "n": "The Agnus Healer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agnus_Healer", "s": "The Agnus Healer (Japanese: , Agunusu Hīrā) is a Boss in .", "t": "Agnus Healer"}
+{"id": "xenoblade|659", "u": "https://xenoblade.fandom.com/wiki/Agnus_Healer", "t": "Agnus Healer", "b": 1, "n": "Agnus Healer", "p": [], "x": ["healing magic", "ether attack", "decoy"], "f": [], "z": "", "st": "game", "s": "The Agnus Healer (Japanese: , Agunusu Hīrā) is a Boss in .", "fq": ""}
 {"id": "xenoblade|660", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aerial_Edge", "t": "Aerial Edge"}
-{"id": "xenoblade|661", "b": 1, "n": "Altruistic Maribel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Altruistic_Maribel", "s": "Altruistic Maribel (Japanese: , Jinji no Mariaberu) is a Unique Monster in .", "t": "Altruistic Maribel"}
+{"id": "xenoblade|661", "u": "https://xenoblade.fandom.com/wiki/Altruistic_Maribel", "t": "Altruistic Maribel", "b": 1, "n": "Altruistic Maribel", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Altruistic Maribel (Japanese: , Jinji no Mariaberu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|662", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Airway_Corridor", "t": "Airway Corridor"}
 {"id": "xenoblade|663", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alfeto_Valley_Mouth", "t": "Alfeto Valley Mouth"}
 {"id": "xenoblade|664", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Castle_Region", "t": "Agnus Castle Region"}
 {"id": "xenoblade|666", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Altar_of_Reception", "t": "Altar of Reception"}
-{"id": "xenoblade|667", "b": 1, "n": "Ambusher Tirion", "p": [], "x": [], "f": [], "z": "none stated: skill only boosts Bleed damage, no pool power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ambusher_Tirion", "s": "Ambusher Tirion (Japanese: , Kishūgata Terion) is a Unique Monster in .", "t": "Ambusher Tirion"}
+{"id": "xenoblade|667", "u": "https://xenoblade.fandom.com/wiki/Ambusher_Tirion", "t": "Ambusher Tirion", "b": 1, "n": "Ambusher Tirion", "p": [], "x": ["bleed damage boost"], "f": [], "z": "", "st": "game", "s": "Ambusher Tirion (Japanese: , Kishūgata Terion) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|669", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alefa_Skysphere", "t": "Alefa Skysphere"}
 {"id": "xenoblade|670", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ag%27s_Talon", "t": "Ag's Talon"}
 {"id": "xenoblade|671", "b": 0, "u": "https://xenoblade.fandom.com/wiki/All-Nighter_Pot", "t": "All-Nighter Pot"}
@@ -171,7 +171,7 @@
 {"id": "xenoblade|686", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alsel_Toray", "t": "Alsel Toray"}
 {"id": "xenoblade|687", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Blaster", "t": "Agnus Blaster"}
 {"id": "xenoblade|691", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ag._Skirmisher_Elite", "t": "Ag. Skirmisher Elite"}
-{"id": "xenoblade|693", "b": 1, "n": "Aggroro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Aggroro", "s": "Aggroro is a Nopon NPC in .", "t": "Aggroro"}
+{"id": "xenoblade|693", "u": "https://xenoblade.fandom.com/wiki/Aggroro", "t": "Aggroro", "b": 1, "n": "Aggroro", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon, no ability stated", "st": "game", "s": "Aggroro is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|694", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Medic_Elite", "t": "Agnus Medic Elite"}
 {"id": "xenoblade|695", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aknis_Aligo", "t": "Aknis Aligo"}
 {"id": "xenoblade|696", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Forces", "t": "Agnus Forces"}
@@ -182,11 +182,11 @@
 {"id": "xenoblade|701", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aggris_Grebel", "t": "Aggris Grebel"}
 {"id": "xenoblade|702", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alderra_Hox", "t": "Alderra Hox"}
 {"id": "xenoblade|703", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alsel_Zetoray", "t": "Alsel Zetoray"}
-{"id": "xenoblade|704", "b": 1, "n": "Agnus Fighter A", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_A", "s": "Agnus Fighter A (Japanese: , Nazo no Agunusu-hei A) is a Quest Exclusive Boss in .", "t": "Agnus Fighter A"}
-{"id": "xenoblade|705", "b": 1, "n": "Agnus Fighter B", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_B", "s": "Agnus Fighter B (Japanese: , Nazo no Agunusu-hei B) is a Quest Exclusive Boss in .", "t": "Agnus Fighter B"}
-{"id": "xenoblade|706", "b": 1, "n": "Agnus Fighter C", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_C", "s": "Agnus Fighter C (Japanese: , Nazo no Agunusu-hei C) is a Quest Exclusive Boss in .", "t": "Agnus Fighter C"}
-{"id": "xenoblade|707", "b": 1, "n": "Agnus Fighter D", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_D", "s": "Agnus Fighter D (Japanese: , Nazo no Agunusu-hei D) is a Quest Exclusive Boss in .", "t": "Agnus Fighter D"}
-{"id": "xenoblade|708", "b": 1, "n": "Agnus Fighter E", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_E", "s": "Agnus Fighter E (Japanese: , Nazo no Agunusu-hei E) is a Quest Exclusive Boss in .", "t": "Agnus Fighter E"}
+{"id": "xenoblade|704", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_A", "t": "Agnus Fighter A", "b": 1, "n": "Agnus Fighter A", "p": [], "x": ["ether attack", "archery"], "f": [], "z": "", "st": "game", "s": "Agnus Fighter A (Japanese: , Nazo no Agunusu-hei A) is a Quest Exclusive Boss in .", "fq": ""}
+{"id": "xenoblade|705", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_B", "t": "Agnus Fighter B", "b": 1, "n": "Agnus Fighter B", "p": [], "x": [], "f": [], "z": "none stated: Quest boss, no ability stated", "st": "game", "s": "Agnus Fighter B (Japanese: , Nazo no Agunusu-hei B) is a Quest Exclusive Boss in .", "fq": ""}
+{"id": "xenoblade|706", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_C", "t": "Agnus Fighter C", "b": 1, "n": "Agnus Fighter C", "p": [], "x": [], "f": [], "z": "none stated: boss, no ability stated", "st": "game", "s": "Agnus Fighter C (Japanese: , Nazo no Agunusu-hei C) is a Quest Exclusive Boss in .", "fq": ""}
+{"id": "xenoblade|707", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_D", "t": "Agnus Fighter D", "b": 1, "n": "Agnus Fighter D", "p": [], "x": [], "f": [], "z": "none stated: boss, no ability stated", "st": "game", "s": "Agnus Fighter D (Japanese: , Nazo no Agunusu-hei D) is a Quest Exclusive Boss in .", "fq": ""}
+{"id": "xenoblade|708", "u": "https://xenoblade.fandom.com/wiki/Agnus_Fighter_E", "t": "Agnus Fighter E", "b": 1, "n": "Agnus Fighter E", "p": [], "x": [], "f": [], "z": "none stated: soldier boss, no ability stated", "st": "game", "s": "Agnus Fighter E (Japanese: , Nazo no Agunusu-hei E) is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|709", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Afterglow", "t": "Afterglow"}
 {"id": "xenoblade|710", "b": 0, "u": "https://xenoblade.fandom.com/wiki/All-Slayer", "t": "All-Slayer"}
 {"id": "xenoblade|712", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Soldier", "t": "Agnus Soldier"}
@@ -202,25 +202,25 @@
 {"id": "xenoblade|725", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Agnus_Battle", "t": "Agnus Battle"}
 {"id": "xenoblade|726", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Against_the_World", "t": "Against the World"}
 {"id": "xenoblade|727", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Airship_Parts", "t": "Airship Parts"}
-{"id": "xenoblade|728", "b": 1, "n": "Alois Bernholt", "p": [], "x": [], "f": [], "z": "none stated: pilot skills only, no pool power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Al", "s": "Alois Bernholt, also known simply as Al, is a recruitable character in .", "t": "Al"}
+{"id": "xenoblade|728", "u": "https://xenoblade.fandom.com/wiki/Al", "t": "Al", "b": 1, "n": "Alois Bernholt", "p": [{"id": "flight", "m": 1, "q": "While evading the Vita, Al flies over Oblivia and notices the party as they are being attacked by Ghosts.", "c": "h"}], "x": ["mech combat"], "f": [], "z": "", "st": "game", "s": "Alois Bernholt, also known simply as Al, is a recruitable character in .", "fq": ""}
 {"id": "xenoblade|729", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Altaar%27s_Breach", "t": "Altaar's Breach"}
 {"id": "xenoblade|730", "b": 2, "k": "armor", "n": "Al's Bodywear", "m": 1, "q": "Al's Bodywear is Casual Wear torso armor", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Al%27s_Bodywear", "s": "Al's Bodywear is Casual Wear torso armor in .", "t": "Al's Bodywear"}
 {"id": "xenoblade|731", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alcamoth_Orbital", "t": "Alcamoth Orbital"}
 {"id": "xenoblade|732", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Alcamoth_at_Dawn", "t": "Alcamoth at Dawn"}
-{"id": "xenoblade|733", "b": 1, "n": "Alemma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Alemma", "s": "Affuma is an NPC in .", "t": "Alemma"}
-{"id": "xenoblade|734", "b": 1, "n": "Aimee Blackschleger", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Aimee_Blackschleger", "s": "Aimee Blackschleger is a vocalist who currently resides in Tokyo.", "t": "Aimee Blackschleger"}
+{"id": "xenoblade|733", "u": "https://xenoblade.fandom.com/wiki/Alemma", "t": "Alemma", "b": 1, "n": "Alemma", "p": [], "x": [], "f": [], "z": "none stated: soldier NPC, no ability stated", "st": "game", "s": "Alemma is an NPC in .", "fq": ""}
+{"id": "xenoblade|734", "u": "https://xenoblade.fandom.com/wiki/Aimee_Blackschleger", "t": "Aimee Blackschleger", "b": 1, "n": "Aimee Blackschleger", "p": [], "x": [], "f": [], "z": "none stated: vocalist, no ability stated", "st": "game", "s": "Aimee Blackschleger is a vocalist who currently resides in Tokyo.", "fq": ""}
 {"id": "xenoblade|735", "b": 0, "u": "https://xenoblade.fandom.com/wiki/All_Attribute_Resist_Up", "t": "All Attribute Resist Up"}
-{"id": "xenoblade|736", "b": 1, "n": "The Arachno Queen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Arachno_Queen_%28XC1%29", "s": "The Arachno Queen is a boss in .", "t": "Arachno Queen (XC1)"}
+{"id": "xenoblade|736", "u": "https://xenoblade.fandom.com/wiki/Arachno_Queen_%28XC1%29", "t": "Arachno Queen (XC1)", "b": 1, "n": "Arachno Queen", "p": [], "x": ["dive impact", "arachno crush", "binding web", "lay tribute", "queen's order", "the queen's fury"], "f": [], "z": "", "st": "game", "s": "The Arachno Queen is a boss in .", "fq": ""}
 {"id": "xenoblade|737", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aqua_Nebula", "t": "Aqua Nebula"}
-{"id": "xenoblade|739", "b": 1, "n": "Andreas", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Andreas", "s": "Andreas (Japanese: , Ādorufu) is a Homs in .", "t": "Andreas"}
-{"id": "xenoblade|741", "b": 1, "n": "Arda", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Arda", "s": "Arda (Japanese: , Āda) is a Homs in Xenoblade Chronicles.", "t": "Arda"}
+{"id": "xenoblade|739", "u": "https://xenoblade.fandom.com/wiki/Andreas", "t": "Andreas", "b": 1, "n": "Andreas", "p": [], "x": [], "f": [], "z": "none stated: Colony 9 Defence Force soldier, no ability stated", "st": "game", "s": "Andreas (Japanese: , Ādorufu) is a Homs in .", "fq": ""}
+{"id": "xenoblade|741", "u": "https://xenoblade.fandom.com/wiki/Arda", "t": "Arda", "b": 1, "n": "Arda", "p": [], "x": [], "f": [], "z": "none stated: Homs trader and quest figure, no ability stated", "st": "game", "s": "Arda (Japanese: , Āda) is a Homs in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|743", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ancient_Sardi_Meat", "t": "Ancient Sardi Meat"}
 {"id": "xenoblade|744", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ardun_Elder_Beard", "t": "Ardun Elder Beard"}
 {"id": "xenoblade|745", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Angel_Engine_X", "t": "Angel Engine X"}
 {"id": "xenoblade|746", "b": 0, "u": "https://xenoblade.fandom.com/wiki/An_Impoverished_Critic", "t": "An Impoverished Critic"}
 {"id": "xenoblade|747", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Anti-Air_Battery_3", "t": "Anti-Air Battery 3"}
 {"id": "xenoblade|748", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Antol", "t": "Antol"}
-{"id": "xenoblade|749", "b": 1, "n": "Ancient Daedala", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ancient_Daedala", "s": "Ancient Daedala (Japanese: , Taiko no Deidara) is one of the five Superbosses in Xenoblade Chronicles.", "t": "Ancient Daedala"}
+{"id": "xenoblade|749", "u": "https://xenoblade.fandom.com/wiki/Ancient_Daedala", "t": "Ancient Daedala", "b": 1, "n": "Ancient Daedala", "p": [{"id": "energy_beam", "m": 1, "q": "Laser ※2 Ether 2.7 - 3.2 Frontal Line", "c": "l"}], "x": ["bolt screw", "rivoluzione", "vento", "strano", "conquista x", "craze aura"], "f": [], "z": "", "st": "game", "s": "Ancient Daedala (Japanese: , Taiko no Deidara) is one of the five Superbosses in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|750", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Angel_Engine_Y", "t": "Angel Engine Y"}
 {"id": "xenoblade|751", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Amethyst_Melon_%28XC1%29", "t": "Amethyst Melon (XC1)"}
 {"id": "xenoblade|753", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Arachno_Silk_Fundraising", "t": "Arachno Silk Fundraising"}

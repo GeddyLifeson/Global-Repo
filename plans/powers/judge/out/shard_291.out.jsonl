@@ -1,5 +1,5 @@
 {"id": "world-of-warcraft|265582", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fel_Summon", "t": "Fel Summon"}
-{"id": "world-of-warcraft|265583", "b": 1, "n": "discovery\nFelore Moonray", "p": [], "x": ["cleave"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Felore_Moonray", "s": "Felore Moonray is one of the Alliance leaders during the Battle for Ashenvale.", "t": "Felore Moonray"}
+{"id": "world-of-warcraft|265583", "u": "https://warcraft.wiki.gg/wiki/Felore_Moonray", "t": "Felore Moonray", "b": 1, "n": "Felore Moonray", "p": [], "x": ["cleave"], "f": [], "z": "", "st": "game", "s": "discovery Felore Moonray is one of the Alliance leaders during the Battle for Ashenvale.", "fq": ""}
 {"id": "world-of-warcraft|265601", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Felguard_Sentinel%27s_Polearm", "t": "Felguard Sentinel's Polearm"}
 {"id": "world-of-warcraft|265604", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Feldruid%27s_Scornwing_Idol", "t": "Feldruid's Scornwing Idol"}
 {"id": "world-of-warcraft|265649", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Felfire_Fiend", "t": "Felfire Fiend"}
@@ -19,7 +19,7 @@
 {"id": "world-of-warcraft|265812", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Festering_Disease", "t": "Festering Disease"}
 {"id": "world-of-warcraft|265817", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ferocious_Cat_Form", "t": "Ferocious Cat Form"}
 {"id": "world-of-warcraft|265819", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fiery_Hearthsteed", "t": "Fiery Hearthsteed"}
-{"id": "world-of-warcraft|265824", "b": 1, "n": "Fig", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Fig", "s": "Fig is a frostsaber located in Mountainview Post in the Ohn'ahran Plains.", "t": "Fig"}
+{"id": "world-of-warcraft|265824", "u": "https://warcraft.wiki.gg/wiki/Fig", "t": "Fig", "b": 1, "n": "Fig", "p": [], "x": [], "f": [], "z": "none stated: named frostsaber, no ability stated", "st": "game", "s": "Fig is a frostsaber located in Mountainview Post in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|265839", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Field_of_Ferocity", "t": "Field of Ferocity"}
 {"id": "world-of-warcraft|265843", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fierce_Gladiator", "t": "Fierce Gladiator"}
 {"id": "world-of-warcraft|265882", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fiery_Dragonhawk", "t": "Fiery Dragonhawk"}
@@ -67,8 +67,8 @@
 {"id": "world-of-warcraft|266450", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flight_of_the_Red_Crane", "t": "Flight of the Red Crane"}
 {"id": "world-of-warcraft|266451", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flight_Club", "t": "Flight Club"}
 {"id": "world-of-warcraft|266452", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flight_of_the_Gold_Hoarder", "t": "Flight of the Gold Hoarder"}
-{"id": "world-of-warcraft|266471", "b": 1, "n": "Flight Observer Viktorina", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Flight_Observer_Viktorina", "s": "Flight Observer Viktorina is an Arathi located in Lightspark in Hallowfall.", "t": "Flight Observer Viktorina"}
-{"id": "world-of-warcraft|266472", "b": 1, "n": "Flight Captain Waetson", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Flight_Captain_Waetson", "s": "Flight Captain Waetson is an Arathi located in Lightspark in Hallowfall.", "t": "Flight Captain Waetson"}
+{"id": "world-of-warcraft|266471", "u": "https://warcraft.wiki.gg/wiki/Flight_Observer_Viktorina", "t": "Flight Observer Viktorina", "b": 1, "n": "Flight Observer Viktorina", "p": [], "x": [], "f": [], "z": "none stated: flight observer, no ability stated", "st": "game", "s": "Flight Observer Viktorina is an Arathi located in Lightspark in Hallowfall.", "fq": ""}
+{"id": "world-of-warcraft|266472", "u": "https://warcraft.wiki.gg/wiki/Flight_Captain_Waetson", "t": "Flight Captain Waetson", "b": 1, "n": "Flight Captain Waetson", "p": [], "x": [], "f": [], "z": "none stated: flight instructor, no ability stated", "st": "game", "s": "Flight Captain Waetson is an Arathi located in Lightspark in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|266473", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flayscale_Camp", "t": "Flayscale Camp"}
 {"id": "world-of-warcraft|266479", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flesh_Connector%27s_Epaulets", "t": "Flesh Connector's Epaulets"}
 {"id": "world-of-warcraft|266486", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flickering_Spoils", "t": "Flickering Spoils"}
@@ -90,7 +90,7 @@
 {"id": "world-of-warcraft|266573", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flynn%27s_Blades", "t": "Flynn's Blades"}
 {"id": "world-of-warcraft|266580", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flying_in_Style", "t": "Flying in Style"}
 {"id": "world-of-warcraft|266584", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flying_Reindeer", "t": "Flying Reindeer"}
-{"id": "world-of-warcraft|266588", "b": 1, "n": "Undermine\n__NOTOC__\nFlyboy Snooty", "p": [], "x": ["drone control"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Flyboy_Snooty", "s": "__NOTOC__ Flyboy Snooty is a goblin located on the Demolition Dome in the Undermine.", "t": "Flyboy Snooty"}
+{"id": "world-of-warcraft|266588", "u": "https://warcraft.wiki.gg/wiki/Flyboy_Snooty", "t": "Flyboy Snooty", "b": 1, "n": "Flyboy Snooty", "p": [], "x": ["drone summoning", "drone overload", "thrown scrap"], "f": [], "z": "", "st": "game", "s": "Undermine __NOTOC__ Flyboy Snooty is a goblin located on the Demolition Dome in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|266593", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flyer_Essence", "t": "Flyer Essence"}
 {"id": "world-of-warcraft|266594", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flock_X", "t": "Flock X"}
 {"id": "world-of-warcraft|266596", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Flyspawn_Beetle", "t": "Flyspawn Beetle"}
@@ -147,7 +147,7 @@
 {"id": "world-of-warcraft|267417", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Four_of_Blood", "t": "Four of Blood"}
 {"id": "world-of-warcraft|267418", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Four_of_Rot", "t": "Four of Rot"}
 {"id": "world-of-warcraft|267419", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Four_of_Hunt", "t": "Four of Hunt"}
-{"id": "world-of-warcraft|267462", "b": 1, "n": "Four-Legs", "p": [], "x": [], "f": [], "z": "none stated: Abilities section only lists pet battle ability names", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Four-Legs", "s": "Four-Legs is a threadling located next to Ziriak in the Burrows in the City of Threads.", "t": "Four-Legs"}
+{"id": "world-of-warcraft|267462", "u": "https://warcraft.wiki.gg/wiki/Four-Legs", "t": "Four-Legs", "b": 1, "n": "Four-Legs", "p": [], "x": ["sticky web", "consume", "spiderling swarm"], "f": [], "z": "", "st": "game", "s": "Four-Legs is a threadling located next to Ziriak in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|267469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fortified_Defenses", "t": "Fortified Defenses"}
 {"id": "world-of-warcraft|267487", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fragments_of_Memories", "t": "Fragments of Memories"}
 {"id": "world-of-warcraft|267488", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fractured_Mind_Pauldrons", "t": "Fractured Mind Pauldrons"}
@@ -161,12 +161,12 @@
 {"id": "world-of-warcraft|267561", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Foxton%27s_Song_of_Strength", "t": "Foxton's Song of Strength"}
 {"id": "world-of-warcraft|267579", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frenzied_Enrage", "t": "Frenzied Enrage"}
 {"id": "world-of-warcraft|267614", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frequent_Flyer", "t": "Frequent Flyer"}
-{"id": "world-of-warcraft|267616", "b": 1, "n": "Freddi Powergrind", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Freddi_Powergrind", "s": "Freddi Powergrind is a goblin located in Slam Central Station in Undermine.", "t": "Freddi Powergrind"}
+{"id": "world-of-warcraft|267616", "u": "https://warcraft.wiki.gg/wiki/Freddi_Powergrind", "t": "Freddi Powergrind", "b": 1, "n": "Freddi Powergrind", "p": [], "x": [], "f": [], "z": "none stated: goblin quest giver, no ability stated", "st": "game", "s": "Freddi Powergrind is a goblin located in Slam Central Station in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|267618", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frenzied_Fox", "t": "Frenzied Fox"}
 {"id": "world-of-warcraft|267629", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Freezing_Spray", "t": "Freezing Spray"}
 {"id": "world-of-warcraft|267652", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Freezing_Rain_Totem", "t": "Freezing Rain Totem"}
 {"id": "world-of-warcraft|267682", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Freywold_Village", "t": "Freywold Village"}
-{"id": "world-of-warcraft|267687", "b": 1, "n": "Fringe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Fringe", "s": "Fringe is a spider companion sold in limited quantity by Clutchmother Marn'tiq, \"Calmest\" Gobbu, and Tyro Uwe in the City of Threads for 250 .", "t": "Fringe"}
+{"id": "world-of-warcraft|267687", "u": "https://warcraft.wiki.gg/wiki/Fringe", "t": "Fringe", "b": 1, "n": "Fringe", "p": [], "x": ["strike", "sticky web", "leech life", "poison spit", "brittle webbing", "wish"], "f": [], "z": "", "st": "game", "s": "Fringe is a spider companion sold in limited quantity by Clutchmother Marn'tiq, \"Calmest\" Gobbu, and Tyro Uwe in the City of Threads for 250 Polished Pet Charm s.", "fq": ""}
 {"id": "world-of-warcraft|267719", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frigid_Frailty", "t": "Frigid Frailty"}
 {"id": "world-of-warcraft|267722", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frill_Blast", "t": "Frill Blast"}
 {"id": "world-of-warcraft|267743", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Freshly_Webbed_Kebab", "t": "Freshly Webbed Kebab"}
@@ -183,7 +183,7 @@
 {"id": "world-of-warcraft|267881", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text has no name and no page text"}
 {"id": "world-of-warcraft|267919", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fungal_Footpads", "t": "Fungal Footpads"}
 {"id": "world-of-warcraft|267934", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frozen_Destroyer", "t": "Frozen Destroyer"}
-{"id": "world-of-warcraft|267951", "b": 1, "n": "Ardenweald\nFulyar the Destroyer", "p": [], "x": ["shadow bolts"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Fulyar_the_Destroyer", "s": "Fulyar the Destroyer is a Drust brute that attacks Hibernal Hollow in Ardenweald during Battle for Hibernal Hollow.", "t": "Fulyar the Destroyer"}
+{"id": "world-of-warcraft|267951", "u": "https://warcraft.wiki.gg/wiki/Fulyar_the_Destroyer", "t": "Fulyar the Destroyer", "b": 1, "n": "Fulyar the Destroyer", "p": [], "x": ["shadow magic", "ground smash", "fear trap"], "f": [], "z": "", "st": "game", "s": "Ardenweald Fulyar the Destroyer is a Drust brute that attacks Hibernal Hollow in Ardenweald during Battle for Hibernal Hollow.", "fq": ""}
 {"id": "world-of-warcraft|267964", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frozen_Frenzy", "t": "Frozen Frenzy"}
 {"id": "world-of-warcraft|267982", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fury_Ward", "t": "Fury Ward"}
 {"id": "world-of-warcraft|267983", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Furious_Flapping", "t": "Furious Flapping"}
@@ -202,9 +202,9 @@
 {"id": "world-of-warcraft|268059", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Legend%3A_Midnight_Season_1", "t": "Galactic Legend: Midnight Season 1"}
 {"id": "world-of-warcraft|268060", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Marshal%3A_Midnight_Season_1", "t": "Galactic Marshal: Midnight Season 1"}
 {"id": "world-of-warcraft|268061", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Weapons_of_Conquest", "t": "Galactic Weapons of Conquest"}
-{"id": "world-of-warcraft|268066", "b": 1, "n": "Gabbi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Gabbi", "s": "Gabbi is a goblin located in the Valley of Strength in Orgrimmar.", "t": "Gabbi"}
+{"id": "world-of-warcraft|268066", "u": "https://warcraft.wiki.gg/wiki/Gabbi", "t": "Gabbi", "b": 1, "n": "Gabbi", "p": [], "x": [], "f": [], "z": "none stated: housing decor vendor, no ability stated", "st": "game", "s": "Gabbi is a goblin located in the Valley of Strength in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|268075", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Warlord%3A_Midnight_Season_1", "t": "Galactic Warlord: Midnight Season 1"}
-{"id": "world-of-warcraft|268085", "b": 1, "n": "Fuup", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Fuup", "s": "Fuup is a skitterling located in the Umbral Bazaar in the City of Threads.", "t": "Fuup"}
+{"id": "world-of-warcraft|268085", "u": "https://warcraft.wiki.gg/wiki/Fuup", "t": "Fuup", "b": 1, "n": "Fuup", "p": [], "x": [], "f": [], "z": "none stated: named skitterling, no ability stated", "st": "game", "s": "Fuup is a skitterling located in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|268089", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Gladiator", "t": "Galactic Gladiator"}
 {"id": "world-of-warcraft|268090", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Marshal", "t": "Galactic Marshal"}
 {"id": "world-of-warcraft|268091", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Warlord", "t": "Galactic Warlord"}
@@ -224,21 +224,21 @@
 {"id": "world-of-warcraft|268142", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gallagio_Loyalty_Rewards_Card%3A_Legendary", "t": "Gallagio Loyalty Rewards Card: Legendary"}
 {"id": "world-of-warcraft|268266", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gardener%27s_Seed_Satchel", "t": "Gardener's Seed Satchel"}
 {"id": "world-of-warcraft|268283", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Garnetback_Striker", "t": "Garnetback Striker"}
-{"id": "world-of-warcraft|268289", "b": 1, "n": "Garek Bandarion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Garek_Bandarion", "s": "Garek Bandarion was a Forsaken paladin and the first Captain of the Deathguard.", "t": "Garek Bandarion"}
-{"id": "world-of-warcraft|268291", "b": 1, "n": "NPC\nGaren Largo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Garen_Largo", "s": "Garen Largo is a Forsaken paladin trainer located in the War Quarter in the Undercity.", "t": "Garen Largo"}
+{"id": "world-of-warcraft|268289", "u": "https://warcraft.wiki.gg/wiki/Garek_Bandarion", "t": "Garek Bandarion", "b": 1, "n": "Garek Bandarion", "p": [], "x": ["paladin", "warrior", "undead"], "f": [], "z": "", "st": "game", "s": "Garek Bandarion was a Forsaken paladin and the first Captain of the Deathguard.", "fq": ""}
+{"id": "world-of-warcraft|268291", "u": "https://warcraft.wiki.gg/wiki/Garen_Largo", "t": "Garen Largo", "b": 1, "n": "Garen Largo", "p": [], "x": [], "f": [], "z": "none stated: paladin trainer NPC, no ability stated", "st": "game", "s": "NPC Garen Largo is a Forsaken paladin trainer located in the War Quarter in the Undercity.", "fq": ""}
 {"id": "world-of-warcraft|268297", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gathering_Clouds", "t": "Gathering Clouds"}
 {"id": "world-of-warcraft|268331", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Garrosh%27s_Replica_Gorehowl", "t": "Garrosh's Replica Gorehowl"}
-{"id": "world-of-warcraft|268332", "b": 1, "n": "Gas Grimeshank", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Gas_Grimeshank", "s": "Gas Grimeshank is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Gas Grimeshank"}
+{"id": "world-of-warcraft|268332", "u": "https://warcraft.wiki.gg/wiki/Gas_Grimeshank", "t": "Gas Grimeshank", "b": 1, "n": "Gas Grimeshank", "p": [], "x": [], "f": [], "z": "none stated: goblin NPC in Undermine, no ability stated", "st": "game", "s": "Gas Grimeshank is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|268342", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gas-Powered_Chainblade", "t": "Gas-Powered Chainblade"}
 {"id": "world-of-warcraft|268343", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gastalt", "t": "Gastalt"}
 {"id": "world-of-warcraft|268403", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gauzewoven_Legguards", "t": "Gauzewoven Legguards"}
-{"id": "world-of-warcraft|268426", "b": 1, "n": "Gee G. G'mazund", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Gee_G._G%27mazund", "s": "Gee G.", "t": "Gee G. G'mazund"}
-{"id": "world-of-warcraft|268500", "b": 1, "n": "Gerry Clogcraw", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Gerry_Clogcraw", "s": "Gerry Clogcraw is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Gerry Clogcraw"}
+{"id": "world-of-warcraft|268426", "u": "https://warcraft.wiki.gg/wiki/Gee_G._G%27mazund", "t": "Gee G. G'mazund", "b": 1, "n": "Gee G. G'mazund", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "Gee G. G'mazund is a nerubian vendor located in the Umbral Bazaar in the City of Threads.", "fq": ""}
+{"id": "world-of-warcraft|268500", "u": "https://warcraft.wiki.gg/wiki/Gerry_Clogcraw", "t": "Gerry Clogcraw", "b": 1, "n": "Gerry Clogcraw", "p": [], "x": [], "f": [], "z": "none stated: goblin employee, no ability stated", "st": "game", "s": "Gerry Clogcraw is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|268506", "b": 0, "u": "https://warcraft.wiki.gg/wiki/General%27s_Insight", "t": "General's Insight"}
 {"id": "world-of-warcraft|268513", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Geoactive_Azershard", "t": "Geoactive Azershard"}
 {"id": "world-of-warcraft|268516", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Geomental", "t": "Geomental"}
-{"id": "world-of-warcraft|268545", "b": 1, "n": "Ghesh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ghesh", "s": "Ghesh is a nerubian leatherworking trainer located in the Umbral Bazaar in the City of Threads in Azj-Kahet.", "t": "Ghesh"}
-{"id": "world-of-warcraft|268589", "b": 1, "n": "Ardenweald\nGerwyn", "p": [], "x": ["shadow bolts"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Gerwyn", "s": "Gerwyn is a Drust found fighting Lady Moonberry at the Heart of the Forest in Ardenweald during Drust and Ashes.", "t": "Gerwyn"}
+{"id": "world-of-warcraft|268545", "u": "https://warcraft.wiki.gg/wiki/Ghesh", "t": "Ghesh", "b": 1, "n": "Ghesh", "p": [], "x": [], "f": [], "z": "none stated: leatherworking trainer, no ability stated", "st": "game", "s": "Ghesh is a nerubian leatherworking trainer located in the Umbral Bazaar in the City of Threads in Azj-Kahet.", "fq": ""}
+{"id": "world-of-warcraft|268589", "u": "https://warcraft.wiki.gg/wiki/Gerwyn", "t": "Gerwyn", "b": 1, "n": "Gerwyn", "p": [], "x": ["fear magic", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Ardenweald Gerwyn is a Drust found fighting Lady Moonberry at the Heart of the Forest in Ardenweald during Drust and Ashes.", "fq": ""}
 {"id": "world-of-warcraft|268602", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gigantic_Dreamseed", "t": "Gigantic Dreamseed"}
 {"id": "world-of-warcraft|268634", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gift_of_Winter_Veil", "t": "Gift of Winter Veil"}
 {"id": "world-of-warcraft|268640", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gift_of_the_Blue_Dragonflight", "t": "Gift of the Blue Dragonflight"}

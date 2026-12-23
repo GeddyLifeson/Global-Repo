@@ -2,7 +2,7 @@
 {"id": "world-of-warcraft|306958", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winter_Forager%27s_Helm", "t": "Winter Forager's Helm"}
 {"id": "world-of-warcraft|306959", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winter_Forager%27s_Handguards", "t": "Winter Forager's Handguards"}
 {"id": "world-of-warcraft|306960", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winter_Forager%27s_Chestguard", "t": "Winter Forager's Chestguard"}
-{"id": "world-of-warcraft|306961", "b": 1, "n": "Winston, the Intellectual", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Winston%2C_the_Intellectual", "s": "Winston, the Intellectual is a runebear found with Studious Sabertooth Cubs in the Eye of Ysera in the Emerald Dream.", "t": "Winston, the Intellectual"}
+{"id": "world-of-warcraft|306961", "u": "https://warcraft.wiki.gg/wiki/Winston%2C_the_Intellectual", "t": "Winston, the Intellectual", "b": 1, "n": "Winston, the Intellectual", "p": [], "x": [], "f": [], "z": "none stated: runebear, no ability stated", "st": "game", "s": "Winston, the Intellectual is a runebear found with Studious Sabertooth Cubs in the Eye of Ysera in the Emerald Dream.", "fq": ""}
 {"id": "world-of-warcraft|306962", "b": 2, "k": "weapon", "n": "Winter's Stand", "m": 1, "q": "The two weapons can be freely transformed back and forth without restriction.", "c": "m", "p": [], "u": "https://warcraft.wiki.gg/wiki/Winter%27s_Stand", "s": "Winter's Stand drops from Envoy of Winter in the Shiversnap Grove in the Emerald Dream.", "t": "Winter's Stand"}
 {"id": "world-of-warcraft|306963", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windyfin_Squallstalker", "t": "Windyfin Squallstalker"}
 {"id": "world-of-warcraft|306964", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windyfin_Windbringer", "t": "Windyfin Windbringer"}
@@ -12,7 +12,7 @@
 {"id": "world-of-warcraft|306968", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wings_of_the_Amethyst_Monarch", "t": "Wings of the Amethyst Monarch"}
 {"id": "world-of-warcraft|306969", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wings_of_the_Tourmaline_Monarch", "t": "Wings of the Tourmaline Monarch"}
 {"id": "world-of-warcraft|306971", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winglord%27s_Perch%3A_Finds_From_the_Cliffside", "t": "Winglord's Perch: Finds From the Cliffside"}
-{"id": "world-of-warcraft|306973", "b": 1, "n": "Winglord Dezran", "p": [], "x": ["fire breath"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Winglord_Dezran", "s": "Winglord Dezran is a dracthyr, second in command of the Ebon Scales.", "t": "Winglord Dezran"}
+{"id": "world-of-warcraft|306973", "u": "https://warcraft.wiki.gg/wiki/Winglord_Dezran", "t": "Winglord Dezran", "b": 1, "n": "Winglord Dezran", "p": [], "x": ["disintegrate", "fire breath", "orb of protection"], "f": [], "z": "", "st": "game", "s": "Winglord Dezran is a dracthyr, second in command of the Ebon Scales.", "fq": ""}
 {"id": "world-of-warcraft|306974", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winning_Racecard", "t": "Winning Racecard"}
 {"id": "world-of-warcraft|306975", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windweaver", "t": "Windweaver"}
 {"id": "world-of-warcraft|306976", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wings_of_Temptation%27s_Call", "t": "Wings of Temptation's Call"}
@@ -73,11 +73,11 @@
 {"id": "world-of-warcraft|307052", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wirdal%27s_Hardened_Core", "t": "Wirdal's Hardened Core"}
 {"id": "world-of-warcraft|307056", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Witherbark_Brute", "t": "Witherbark Brute"}
 {"id": "world-of-warcraft|307057", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Witherbark_Raptor", "t": "Witherbark Raptor"}
-{"id": "world-of-warcraft|307059", "b": 1, "n": "Wireweaver Grelka", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wireweaver_Grelka", "s": "Wireweaver Grelka is an earthen located in the Lapidarium in the Fissure in Dornogal.", "t": "Wireweaver Grelka"}
+{"id": "world-of-warcraft|307059", "u": "https://warcraft.wiki.gg/wiki/Wireweaver_Grelka", "t": "Wireweaver Grelka", "b": 1, "n": "Wireweaver Grelka", "p": [], "x": [], "f": [], "z": "none stated: earthen hair stylist, no ability stated", "st": "game", "s": "Wireweaver Grelka is an earthen located in the Lapidarium in the Fissure in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|307060", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Witch_Doctor%27s_Hex_Stick", "t": "Witch Doctor's Hex Stick"}
 {"id": "world-of-warcraft|307061", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Witch_Doctor%27s_Stick_of_Mojo", "t": "Witch Doctor's Stick of Mojo"}
-{"id": "world-of-warcraft|307063", "b": 1, "n": "Witch Doctor Tzadah", "p": [], "x": ["death loa avatar"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Witch_Doctor_Tzadah", "s": "Witch Doctor Tzadah is a jungle troll located in Darkspear Hold on the Echo Isles.", "t": "Witch Doctor Tzadah"}
-{"id": "world-of-warcraft|307064", "b": 1, "n": "Witch Doctor Daara", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Witch_Doctor_Daara", "s": "Witch Doctor Daara is a jungle troll located in Bambala in Northern Stranglethorn.", "t": "Witch Doctor Daara"}
+{"id": "world-of-warcraft|307063", "u": "https://warcraft.wiki.gg/wiki/Witch_Doctor_Tzadah", "t": "Witch Doctor Tzadah", "b": 1, "n": "Witch Doctor Tzadah", "p": [{"id": "invulnerability", "m": 1, "q": "granting her immunity and power", "c": "l"}], "x": ["death magic", "avatar", "protective wards", "visages"], "f": [], "z": "", "st": "game", "s": "Witch Doctor Tzadah is a jungle troll located in Darkspear Hold on the Echo Isles.", "fq": ""}
+{"id": "world-of-warcraft|307064", "u": "https://warcraft.wiki.gg/wiki/Witch_Doctor_Daara", "t": "Witch Doctor Daara", "b": 1, "n": "Witch Doctor Daara", "p": [], "x": [], "f": [], "z": "none stated: jungle troll, no ability stated", "st": "game", "s": "Witch Doctor Daara is a jungle troll located in Bambala in Northern Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|307065", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winterpelt_Defender", "t": "Winterpelt Defender"}
 {"id": "world-of-warcraft|307068", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wiseguy%27s_Refused_Offer", "t": "Wiseguy's Refused Offer"}
 {"id": "world-of-warcraft|307069", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wispy_Skimmerling", "t": "Wispy Skimmerling"}
@@ -107,7 +107,7 @@
 {"id": "world-of-warcraft|307101", "b": 0, "u": "https://warcraft.wiki.gg/wiki/WoW_Synthwave_Beats", "t": "WoW Synthwave Beats"}
 {"id": "world-of-warcraft|307102", "b": 0, "u": "https://warcraft.wiki.gg/wiki/WoW_Lofi_Mixes", "t": "WoW Lofi Mixes"}
 {"id": "world-of-warcraft|307104", "b": 0, "u": "https://warcraft.wiki.gg/wiki/WoW.tools", "t": "WoW.tools"}
-{"id": "world-of-warcraft|307105", "b": 1, "n": "Wobbley Sugarfizz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wobbley_Sugarfizz", "s": "Wobbley Sugarfizz is a gnome vendor located at the Gala of Gifts by the Stormwind Gate in Elwynn Forest during Love is in the Air.", "t": "Wobbley Sugarfizz"}
+{"id": "world-of-warcraft|307105", "u": "https://warcraft.wiki.gg/wiki/Wobbley_Sugarfizz", "t": "Wobbley Sugarfizz", "b": 1, "n": "Wobbley Sugarfizz", "p": [], "x": [], "f": [], "z": "none stated: gnome vendor, no ability stated", "st": "game", "s": "Wobbley Sugarfizz is a gnome vendor located at the Gala of Gifts by the Stormwind Gate in Elwynn Forest during Love is in the Air.", "fq": ""}
 {"id": "world-of-warcraft|307114", "b": 0, "u": "https://warcraft.wiki.gg/wiki/WoW_Secret_Finding_Discord", "t": "WoW Secret Finding Discord"}
 {"id": "world-of-warcraft|307116", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Withering_Iris", "t": "Withering Iris"}
 {"id": "world-of-warcraft|307118", "b": 0, "u": "https://warcraft.wiki.gg/wiki/WoW_Remix%3A_Legion", "t": "WoW Remix: Legion"}
@@ -137,7 +137,7 @@
 {"id": "world-of-warcraft|307150", "b": 0, "u": "", "t": "", "z": "no source page: absent from wiki"}
 {"id": "world-of-warcraft|307153", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wolf_Packleader%27s_Hood", "t": "Wolf Packleader's Hood"}
 {"id": "world-of-warcraft|307154", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Woldclaimed_Freysworn", "t": "Woldclaimed Freysworn"}
-{"id": "world-of-warcraft|307155", "b": 1, "n": "Woldtender Igris", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Woldtender_Igris", "s": "Woldtender Igris is an earthen woldtender located in Boskroot Basin on the Isle of Dorn.", "t": "Woldtender Igris"}
+{"id": "world-of-warcraft|307155", "u": "https://warcraft.wiki.gg/wiki/Woldtender_Igris", "t": "Woldtender Igris", "b": 1, "n": "Woldtender Igris", "p": [], "x": [], "f": [], "z": "none stated: earthen woldtender, no ability stated", "st": "game", "s": "Woldtender Igris is an earthen woldtender located in Boskroot Basin on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|307157", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wood-Worm_Tonic", "t": "Wood-Worm Tonic"}
 {"id": "world-of-warcraft|307158", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wolf_Packleader%27s_Cowl", "t": "Wolf Packleader's Cowl"}
 {"id": "world-of-warcraft|307159", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wolf_Packleader%27s_Helm", "t": "Wolf Packleader's Helm"}
@@ -145,7 +145,7 @@
 {"id": "world-of-warcraft|307161", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Woodpecker", "t": "Woodpecker"}
 {"id": "world-of-warcraft|307162", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wolf-Eyed_Sharpshooter", "t": "Wolf-Eyed Sharpshooter"}
 {"id": "world-of-warcraft|307163", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wolf_Pup_Remains", "t": "Wolf Pup Remains"}
-{"id": "world-of-warcraft|307165", "b": 1, "n": "Thaldraszus\nWoolfang", "p": [], "x": ["leaping pounce"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Woolfang", "s": "Woolfang is a rockfang that appears after petting a Wooly Lamb in Steelcliff Passage in Thaldraszus.", "t": "Woolfang"}
+{"id": "world-of-warcraft|307165", "u": "https://warcraft.wiki.gg/wiki/Woolfang", "t": "Woolfang", "b": 1, "n": "Woolfang", "p": [], "x": ["leaping retreat", "pounce", "rending swipe"], "f": [], "z": "", "st": "game", "s": "Thaldraszus Woolfang is a rockfang that appears after petting a Wooly Lamb in Steelcliff Passage in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|307166", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wooden_Stormwind_Shield", "t": "Wooden Stormwind Shield"}
 {"id": "world-of-warcraft|307167", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wooden_Orgrimmar_Shield", "t": "Wooden Orgrimmar Shield"}
 {"id": "world-of-warcraft|307168", "b": 0, "u": "", "t": "", "z": "no source page: absent from wiki"}
@@ -172,7 +172,7 @@
 {"id": "world-of-warcraft|307197", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Woodblock_Stool", "t": "Woodblock Stool"}
 {"id": "world-of-warcraft|307198", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wooden_Mug", "t": "Wooden Mug"}
 {"id": "world-of-warcraft|307199", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wood_Debris", "t": "Wood Debris"}
-{"id": "world-of-warcraft|307200", "b": 1, "n": "Zul'Aman\nWoodcrafter Azai", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Woodcrafter_Azai", "s": "Woodcrafter Azai is a forest troll located at the Zeb'Alar Lumberyard in Zul'Aman.", "t": "Woodcrafter Azai"}
+{"id": "world-of-warcraft|307200", "u": "https://warcraft.wiki.gg/wiki/Woodcrafter_Azai", "t": "Woodcrafter Azai", "b": 1, "n": "Woodcrafter Azai", "p": [], "x": [], "f": [], "z": "none stated: forest troll, no ability stated", "st": "game", "s": "Zul'Aman Woodcrafter Azai is a forest troll located at the Zeb'Alar Lumberyard in Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|307201", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Comic_Volume_3", "t": "The Comic Volume 3"}
 {"id": "world-of-warcraft|307203", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Comic_Volume_4", "t": "The Comic Volume 4"}
 {"id": "world-of-warcraft|307204", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Worgli_the_Apprehensive", "t": "Worgli the Apprehensive"}

@@ -13,9 +13,9 @@
 {"id": "xenoblade|8827", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hazy_Figure", "t": "Hazy Figure"}
 {"id": "xenoblade|8828", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hero_Quest", "t": "Hero Quest"}
 {"id": "xenoblade|8829", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heat_Gauge", "t": "Heat Gauge"}
-{"id": "xenoblade|8830", "b": 1, "n": "Harala", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Harala", "s": "Harala is a Nopon NPC in who can be found in Colony 9.", "t": "Harala"}
-{"id": "xenoblade|8831", "b": 1, "n": "Hazardous Jarrahed", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hazardous_Jarrahed", "s": "Hazardous Jarrahed (Japanese: , Kinan no Jaraheddo) is a Unique Monster in .", "t": "Hazardous Jarrahed"}
-{"id": "xenoblade|8832", "b": 1, "n": "Hedonist Tirkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hedonist_Tirkin", "s": "Hedonist Tirkin (Japanese: , Yuraku no Tākin) is a Unique Monster in .", "t": "Hedonist Tirkin"}
+{"id": "xenoblade|8830", "u": "https://xenoblade.fandom.com/wiki/Harala", "t": "Harala", "b": 1, "n": "Harala", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC in Colony 9, no ability stated", "st": "game", "s": "Harala is a Nopon NPC in who can be found in Colony 9.", "fq": ""}
+{"id": "xenoblade|8831", "u": "https://xenoblade.fandom.com/wiki/Hazardous_Jarrahed", "t": "Hazardous Jarrahed", "b": 1, "n": "Hazardous Jarrahed", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Hazardous Jarrahed (Japanese: , Kinan no Jaraheddo) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|8832", "u": "https://xenoblade.fandom.com/wiki/Hedonist_Tirkin", "t": "Hedonist Tirkin", "b": 1, "n": "Hedonist Tirkin", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Hedonist Tirkin (Japanese: , Yuraku no Tākin) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|8833", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hangar%2C_Lower%3A_East_Gate", "t": "Hangar, Lower: East Gate"}
 {"id": "xenoblade|8834", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hangar%2C_Lower%3A_West_Gate", "t": "Hangar, Lower: West Gate"}
 {"id": "xenoblade|8835", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hangar%2C_Lower_Level_%28Keves_Castle%29", "t": "Hangar, Lower Level (Keves Castle)"}
@@ -33,11 +33,11 @@
 {"id": "xenoblade|8847", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hargan_Point", "t": "Hargan Point"}
 {"id": "xenoblade|8848", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heavy_Pomegranate", "t": "Heavy Pomegranate"}
 {"id": "xenoblade|8849", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hall_of_the_Serene", "t": "Hall of the Serene"}
-{"id": "xenoblade|8851", "b": 1, "n": "Heretical Saurow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Heretical_Saurow", "s": "Heretical Saurow (Japanese: , Itan no Sauro) is a Unique Monster in .", "t": "Heretical Saurow"}
-{"id": "xenoblade|8852", "b": 1, "n": "Hardscale Gouran", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hardscale_Gouran", "s": "Hardscale Gouran (Japanese: , Gōrin no Kōraru) is a Unique Monster in .", "t": "Hardscale Gouran"}
-{"id": "xenoblade|8853", "b": 1, "n": "Hardshelled Admory", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hardshelled_Admory", "s": "Hardshelled Admory (Japanese: , Gankaku no Adomarī) is a Unique Monster in .", "t": "Hardshelled Admory"}
-{"id": "xenoblade|8854", "b": 1, "n": "Heavenrazor Egreet", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Heavenrazor_Egreet", "s": "Heavenrazor Egreet (Japanese: , Shōten no Iguretto) is a Unique Monster in .", "t": "Heavenrazor Egreet"}
-{"id": "xenoblade|8855", "b": 1, "n": "The Heroic Gulkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Heroic_Gulkin", "s": "The Heroic Gulkin (Japanese: , Giyū no Hākin) is a Unique Monster in .", "t": "Heroic Gulkin"}
+{"id": "xenoblade|8851", "u": "https://xenoblade.fandom.com/wiki/Heretical_Saurow", "t": "Heretical Saurow", "b": 1, "n": "Heretical Saurow", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Heretical Saurow (Japanese: , Itan no Sauro) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|8852", "u": "https://xenoblade.fandom.com/wiki/Hardscale_Gouran", "t": "Hardscale Gouran", "b": 1, "n": "Hardscale Gouran", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Hardscale Gouran (Japanese: , Gōrin no Kōraru) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|8853", "u": "https://xenoblade.fandom.com/wiki/Hardshelled_Admory", "t": "Hardshelled Admory", "b": 1, "n": "Hardshelled Admory", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Hardshelled Admory (Japanese: , Gankaku no Adomarī) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|8854", "u": "https://xenoblade.fandom.com/wiki/Heavenrazor_Egreet", "t": "Heavenrazor Egreet", "b": 1, "n": "Heavenrazor Egreet", "p": [], "x": ["auto-attack", "feather vane of pain", "hawk thunder", "gatling peck"], "f": [], "z": "", "st": "game", "s": "Heavenrazor Egreet (Japanese: , Shōten no Iguretto) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|8855", "u": "https://xenoblade.fandom.com/wiki/Heroic_Gulkin", "t": "Heroic Gulkin", "b": 1, "n": "Heroic Gulkin", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "The Heroic Gulkin (Japanese: , Giyū no Hākin) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|8856", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Helheim_Sky_Bridge", "t": "Helheim Sky Bridge"}
 {"id": "xenoblade|8857", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Harmonic_Wave", "t": "Harmonic Wave"}
 {"id": "xenoblade|8858", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hangar%2C_Lower%3A_Main_Gate", "t": "Hangar, Lower: Main Gate"}
@@ -60,8 +60,8 @@
 {"id": "xenoblade|8876", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Harvest_Day_Tiara", "t": "Harvest Day Tiara"}
 {"id": "xenoblade|8878", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hedred_Scorpox", "t": "Hedred Scorpox"}
 {"id": "xenoblade|8879", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heavy_Armu", "t": "Heavy Armu"}
-{"id": "xenoblade|8881", "b": 1, "n": "Heewa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Heewa", "s": "Heewa is an NPC in .", "t": "Heewa"}
-{"id": "xenoblade|8882", "b": 1, "n": "The Hantis Ansel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hantis_Ansel", "s": "The Hantis Ansel is a Quest Exclusive Boss in .", "t": "Hantis Ansel"}
+{"id": "xenoblade|8881", "u": "https://xenoblade.fandom.com/wiki/Heewa", "t": "Heewa", "b": 1, "n": "Heewa", "p": [], "x": [], "f": [], "z": "none stated: Lost Numbers member, NPC, no ability stated", "st": "game", "s": "Heewa is an NPC in . She was a member of the Lost Numbers under Guernica Vandham's squad alongside Yew and Zuo.", "fq": ""}
+{"id": "xenoblade|8882", "u": "https://xenoblade.fandom.com/wiki/Hantis_Ansel", "t": "Hantis Ansel", "b": 1, "n": "Hantis Ansel", "p": [], "x": [], "f": [], "z": "none stated: Quest exclusive boss, no ability stated", "st": "game", "s": "The Hantis Ansel is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|8883", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Havoc_Slayer", "t": "Havoc Slayer"}
 {"id": "xenoblade|8885", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heroes_Frontline", "t": "Heroes Frontline"}
 {"id": "xenoblade|8886", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heavenly_Spear", "t": "Heavenly Spear"}
@@ -69,25 +69,25 @@
 {"id": "xenoblade|8888", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hawk_Shot", "t": "Hawk Shot"}
 {"id": "xenoblade|8889", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Healing_Rest", "t": "Healing Rest"}
 {"id": "xenoblade|8890", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heal_Bind", "t": "Heal Bind"}
-{"id": "xenoblade|8894", "b": 1, "n": "Hamill", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hamill", "s": "Hamill is an NPC in .", "t": "Hamill"}
-{"id": "xenoblade|8895", "b": 1, "n": "Harby", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Harby", "s": "Harby is an NPC in .", "t": "Harby"}
+{"id": "xenoblade|8894", "u": "https://xenoblade.fandom.com/wiki/Hamill", "t": "Hamill", "b": 1, "n": "Hamill", "p": [], "x": [], "f": [], "z": "none stated: Liberators NPC, no ability stated", "st": "game", "s": "Hamill is an NPC in .", "fq": ""}
+{"id": "xenoblade|8895", "u": "https://xenoblade.fandom.com/wiki/Harby", "t": "Harby", "b": 1, "n": "Harby", "p": [], "x": [], "f": [], "z": "none stated: Former Agnus soldier NPC, no ability stated", "st": "game", "s": "Harby is an NPC in . He is a former Agnus soldier who now works for the Liberators in Colony 9.", "fq": ""}
 {"id": "xenoblade|8897", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hard_Eggshell", "t": "Hard Eggshell"}
 {"id": "xenoblade|8899", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heart_in_the_Fog", "t": "Heart in the Fog"}
 {"id": "xenoblade|8900", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heavenly_Disrupt", "t": "Heavenly Disrupt"}
 {"id": "xenoblade|8901", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hammer_Bash", "t": "Hammer Bash"}
 {"id": "xenoblade|8902", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hekasa%27s_Stake", "t": "Hekasa's Stake"}
 {"id": "xenoblade|8903", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heroic_Tale", "t": "Heroic Tale"}
-{"id": "xenoblade|8904", "b": 1, "n": "Hammurabi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hammurabi%2C_the_Transgressor", "s": "Hammurabi, the Transgressor (Japanese: , Gōma no Hamurabi) is a Tyrant in .", "t": "Hammurabi, the Transgressor"}
+{"id": "xenoblade|8904", "u": "https://xenoblade.fandom.com/wiki/Hammurabi%2C_the_Transgressor", "t": "Hammurabi, the Transgressor", "b": 1, "n": "Hammurabi, the Transgressor", "p": [], "x": [], "f": [], "z": "none stated: Tyrant enemy in Milsaadi family, no ability stated", "st": "game", "s": "Hammurabi, the Transgressor (Japanese: , Gōma no Hamurabi) is a Tyrant in .", "fq": ""}
 {"id": "xenoblade|8906", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hercules_Blow", "t": "Hercules Blow"}
 {"id": "xenoblade|8907", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heart_of_the_Warrior", "t": "Heart of the Warrior"}
 {"id": "xenoblade|8908", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heal_Familiv", "t": "Heal Familiv"}
 {"id": "xenoblade|8909", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heart_Stone", "t": "Heart Stone"}
-{"id": "xenoblade|8910", "b": 1, "n": "Volette", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Volette", "s": "Harula is an NPC in .", "t": "Volette"}
+{"id": "xenoblade|8910", "u": "https://xenoblade.fandom.com/wiki/Volette", "t": "Volette", "b": 1, "n": "Volette", "p": [], "x": [], "f": [], "z": "none stated: NPC Urayan at Fonsa Myma, no ability stated", "st": "game", "s": "Volette is an NPC in .", "fq": ""}
 {"id": "xenoblade|8911", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Hamoosh"}
 {"id": "xenoblade|8913", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Haze_Milsaadi", "t": "Haze Milsaadi"}
 {"id": "xenoblade|8914", "b": 2, "k": "weapon", "n": "Heathorns", "m": 1, "q": "are shoulder weapons for Skells in Xenoblade Chronicles X", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Heathorn", "s": "Heathorns are shoulder weapons for Skells in Xenoblade Chronicles X.", "t": "Heathorn"}
-{"id": "xenoblade|8915", "b": 1, "n": "Helehele", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Helehele", "s": "Helehele is an NPC in .", "t": "Helehele"}
-{"id": "xenoblade|8916", "b": 1, "n": "Havard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Havard", "s": "Havard is an NPC in .", "t": "Havard"}
+{"id": "xenoblade|8915", "u": "https://xenoblade.fandom.com/wiki/Helehele", "t": "Helehele", "b": 1, "n": "Helehele", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon gossip, offers Merc mission, no ability stated", "st": "game", "s": "Helehele is an NPC in .", "fq": ""}
+{"id": "xenoblade|8916", "u": "https://xenoblade.fandom.com/wiki/Havard", "t": "Havard", "b": 1, "n": "Havard", "p": [], "x": [], "f": [], "z": "none stated: NPC Urayan shopkeeper, no ability stated", "st": "game", "s": "Havard is an NPC in .", "fq": ""}
 {"id": "xenoblade|8917", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Homs", "t": "Homs"}
 {"id": "xenoblade|8918", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hover_Astas", "t": "Hover Astas"}
 {"id": "xenoblade|8919", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Humming_Nettle", "t": "Humming Nettle"}
@@ -96,7 +96,7 @@
 {"id": "xenoblade|8922", "b": 0, "u": "https://xenoblade.fandom.com/wiki/High_Entia_Tomb_Collection", "t": "High Entia Tomb Collection"}
 {"id": "xenoblade|8924", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hox_Daylight_Spur", "t": "Hox Daylight Spur"}
 {"id": "xenoblade|8925", "b": 0, "u": "https://xenoblade.fandom.com/wiki/High_Entia", "t": "High Entia"}
-{"id": "xenoblade|8927", "b": 1, "n": "Hoko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hoko", "s": "Hoko (Japanese: ) is a Nopon in .", "t": "Hoko"}
+{"id": "xenoblade|8927", "u": "https://xenoblade.fandom.com/wiki/Hoko", "t": "Hoko", "b": 1, "n": "Hoko", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon and challenge enemy, no ability stated", "st": "game", "s": "Hoko (Japanese: ) is a Nopon in .", "fq": ""}
 {"id": "xenoblade|8928", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hunger_Crash", "t": "Hunger Crash"}
 {"id": "xenoblade|8929", "b": 0, "u": "https://xenoblade.fandom.com/wiki/High_Entia_Tomb", "t": "High Entia Tomb"}
 {"id": "xenoblade|8930", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Humming_Cabbage", "t": "Humming Cabbage"}
@@ -154,7 +154,7 @@
 {"id": "xenoblade|8989", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hyle_Hode", "t": "Hyle Hode"}
 {"id": "xenoblade|8991", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hiln", "t": "Hiln"}
 {"id": "xenoblade|8992", "b": 0, "u": "https://xenoblade.fandom.com/wiki/I_Will_Never_Forget_You", "t": "I Will Never Forget You"}
-{"id": "xenoblade|8995", "b": 1, "n": "The Hungry Volff", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hungry_Volff", "s": "The Hungry Volff (Japanese: , Garō no Vorufu) is a one-of-a-kind quest exclusive enemy in .", "t": "Hungry Volff"}
+{"id": "xenoblade|8995", "u": "https://xenoblade.fandom.com/wiki/Hungry_Volff", "t": "Hungry Volff", "b": 1, "n": "The Hungry Volff", "p": [], "x": ["ardent howl", "beast rampage", "terrible howl", "savage", "taunt", "shudder intimidate", "freeze intimidate"], "f": [], "z": "", "st": "game", "s": "The Hungry Volff (Japanese: , Garō no Vorufu) is a one-of-a-kind quest exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|8998", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef_1_%28XC1%29", "t": "Hovering Reef 1 (XC1)"}
 {"id": "xenoblade|8999", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef_4_%28XC1%29", "t": "Hovering Reef 4 (XC1)"}
 {"id": "xenoblade|9002", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef_2_%28XC1%29", "t": "Hovering Reef 2 (XC1)"}
@@ -171,7 +171,7 @@
 {"id": "xenoblade|9020", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hidden_Village_Shop_2", "t": "Hidden Village Shop 2"}
 {"id": "xenoblade|9021", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef_3_%28XC1%29", "t": "Hovering Reef 3 (XC1)"}
 {"id": "xenoblade|9022", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Highland_Lepyx", "t": "Highland Lepyx"}
-{"id": "xenoblade|9023", "b": 1, "n": "Howard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Howard", "s": "Howard is an NPC in Xenoblade Chronicles X.", "t": "Howard"}
+{"id": "xenoblade|9023", "u": "https://xenoblade.fandom.com/wiki/Howard", "t": "Howard", "b": 1, "n": "Howard", "p": [], "x": [], "f": [], "z": "none stated: NPC Curators Division pilot, no ability stated", "st": "game", "s": "Howard is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9025", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Higher_Ground", "t": "Higher Ground"}
 {"id": "xenoblade|9026", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hydro_Forfex", "t": "Hydro Forfex"}
 {"id": "xenoblade|9027", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Huge_Potamus", "t": "Huge Potamus"}
@@ -181,7 +181,7 @@
 {"id": "xenoblade|9031", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hummingstone", "t": "Hummingstone"}
 {"id": "xenoblade|9032", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hilal_Stronghold", "t": "Hilal Stronghold"}
 {"id": "xenoblade|9033", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Humdrum_Peaks", "t": "Humdrum Peaks"}
-{"id": "xenoblade|9034", "b": 1, "n": "Ian Parker", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ian", "s": "Ian Parker (Japanese: , Ian) is a NPC in Xenoblade Chronicles X.", "t": "Ian"}
+{"id": "xenoblade|9034", "u": "https://xenoblade.fandom.com/wiki/Ian", "t": "Ian", "b": 1, "n": "Ian Parker", "p": [], "x": [], "f": [], "z": "none stated: NPC water plant staff, no ability stated", "st": "game", "s": "Ian Parker (Japanese: , Ian) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9035", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hunter_Dilus", "t": "Hunter Dilus"}
 {"id": "xenoblade|9036", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Horned_Helmet", "t": "Horned Helmet"}
 {"id": "xenoblade|9037", "b": 0, "u": "https://xenoblade.fandom.com/wiki/High_Accelerator", "t": "High Accelerator"}
@@ -189,12 +189,12 @@
 {"id": "xenoblade|9039", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hexagauge", "t": "Hexagauge"}
 {"id": "xenoblade|9040", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Honey_Papil", "t": "Honey Papil"}
 {"id": "xenoblade|9041", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Icarus_Wings", "t": "Icarus Wings"}
-{"id": "xenoblade|9042", "b": 1, "n": "Hugo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hugo_%28XCX%29", "s": "Hugo (Japanese: , Fūgo) is a NPC in .", "t": "Hugo (XCX)"}
+{"id": "xenoblade|9042", "u": "https://xenoblade.fandom.com/wiki/Hugo_%28XCX%29", "t": "Hugo (XCX)", "b": 1, "n": "Hugo", "p": [], "x": [], "f": [], "z": "none stated: NPC offering Battle Probe missions, no ability stated", "st": "game", "s": "Hugo (Japanese: , Fūgo) is a NPC in .", "fq": ""}
 {"id": "xenoblade|9043", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Holmium_Petramand", "t": "Holmium Petramand"}
 {"id": "xenoblade|9044", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Holofigure", "t": "Holofigure"}
 {"id": "xenoblade|9045", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hilal_Meadow", "t": "Hilal Meadow"}
-{"id": "xenoblade|9046", "b": 1, "n": "Hiro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hiro%2C_the_Priceless", "s": "Hiro, the Priceless (Japanese: , Ōsui no Hiiro) is a Tyrant in Xenoblade Chronicles X.", "t": "Hiro, the Priceless"}
-{"id": "xenoblade|9047", "b": 1, "n": "The High-Output Pugilith", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/High-Output_Pugilith", "s": "The High-Output Pugilith (Japanese: , Shutsuryoku Kyōka-gata Berudero) is a Tyrant in Xenoblade Chronicles X.", "t": "High-Output Pugilith"}
+{"id": "xenoblade|9046", "u": "https://xenoblade.fandom.com/wiki/Hiro%2C_the_Priceless", "t": "Hiro, the Priceless", "b": 1, "n": "Hiro, the Priceless", "p": [], "x": [], "f": [], "z": "none stated: Tyrant enemy in Blatta family, no ability stated", "st": "game", "s": "Hiro, the Priceless (Japanese: , Ōsui no Hiiro) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|9047", "u": "https://xenoblade.fandom.com/wiki/High-Output_Pugilith", "t": "High-Output Pugilith", "b": 1, "n": "High-Output Pugilith", "p": [{"id": "energy_beam", "m": 1, "q": "Beam Gun Beam Ranged 4 Single - Puge Hyper Beam Beam Ranged 3 Single", "c": "l"}], "x": ["tyrant kick", "cannon mortar"], "f": [], "z": "", "st": "game", "s": "The High-Output Pugilith (Japanese: , Shutsuryoku Kyōka-gata Berudero) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9049", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hot_Dog", "t": "Hot Dog"}
 {"id": "xenoblade|9050", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hrym_Blatta", "t": "Hrym Blatta"}
 {"id": "xenoblade|9051", "b": 0, "u": "https://xenoblade.fandom.com/wiki/High_Tension", "t": "High Tension"}
@@ -202,7 +202,7 @@
 {"id": "xenoblade|9053", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Human-Made_Skell", "t": "Human-Made Skell"}
 {"id": "xenoblade|9054", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hulking_Incisor", "t": "Hulking Incisor"}
 {"id": "xenoblade|9055", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hi-Spec_Sensor_Module", "t": "Hi-Spec Sensor Module"}
-{"id": "xenoblade|9056", "b": 1, "n": "Horonalderon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Horonalderon", "s": "Horonalderon (Japanese: , Horon'arudehiron) is an NPC in and .", "t": "Horonalderon"}
+{"id": "xenoblade|9056", "u": "https://xenoblade.fandom.com/wiki/Horonalderon", "t": "Horonalderon", "b": 1, "n": "Horonalderon", "p": [], "x": [], "f": [], "z": "none stated: NPC Zaruboggan, no ability stated", "st": "game", "s": "Horonalderon (Japanese: , Horon'arudehiron) is an NPC in and .", "fq": ""}
 {"id": "xenoblade|9057", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Honey_Oil", "t": "Honey Oil"}
 {"id": "xenoblade|9058", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Howitzer_Barrager_Zig", "t": "Howitzer Barrager Zig"}
 {"id": "xenoblade|9059", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Howitzer_Gunner_Zig", "t": "Howitzer Gunner Zig"}
@@ -210,12 +210,12 @@
 {"id": "xenoblade|9061", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ice_Cream_Cake", "t": "Ice Cream Cake"}
 {"id": "xenoblade|9062", "b": 0, "u": "https://xenoblade.fandom.com/wiki/House_Call", "t": "House Call"}
 {"id": "xenoblade|9063", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hyper_Railgun%21", "t": "Hyper Railgun!"}
-{"id": "xenoblade|9064", "b": 1, "n": "Homer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Homer", "s": "Homer is an Human NPC in Xenoblade Chronicles X.", "t": "Homer"}
+{"id": "xenoblade|9064", "u": "https://xenoblade.fandom.com/wiki/Homer", "t": "Homer", "b": 1, "n": "Homer", "p": [], "x": [], "f": [], "z": "none stated: NPC arrested after mission, no ability stated", "st": "game", "s": "Homer is an Human NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9065", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ian%27s_ID_Card", "t": "Ian's ID Card"}
 {"id": "xenoblade|9066", "b": 2, "k": "weapon", "n": "Hexad-Partican", "m": 2, "q": "is a superweapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Hexad-Partican", "s": "The Hexad-Partican is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Hexad-Partican"}
 {"id": "xenoblade|9067", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hidden_Cantor_Hoard", "t": "Hidden Cantor Hoard"}
 {"id": "xenoblade|9068", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hungry_Auravis", "t": "Hungry Auravis"}
-{"id": "xenoblade|9069", "b": 1, "n": "Hexuna Nebra", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hexuna_Nebra", "s": "Hexuna Nebra is a NPC in Xenoblade Chronicles X.", "t": "Hexuna Nebra"}
+{"id": "xenoblade|9069", "u": "https://xenoblade.fandom.com/wiki/Hexuna_Nebra", "t": "Hexuna Nebra", "b": 1, "n": "Hexuna Nebra", "p": [], "x": [], "f": [], "z": "none stated: NPC, Bazis Wolfen's wife, no ability stated", "st": "game", "s": "Hexuna Nebra is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|9070", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hot_Potamus_Juice", "t": "Hot Potamus Juice"}
 {"id": "xenoblade|9071", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hidden_Enemy", "t": "Hidden Enemy"}
 {"id": "xenoblade|9072", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hot_Dogs_%3D_Happy", "t": "Hot Dogs = Happy"}
@@ -236,7 +236,7 @@
 {"id": "xenoblade|9087", "b": 2, "k": "armor", "n": "Hoodies", "m": 1, "q": "are Casual Wear upper-body armor in", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Hoodie", "s": "Hoodies are Casual Wear upper-body armor in Xenoblade Chronicles X.", "t": "Hoodie"}
 {"id": "xenoblade|9088", "b": 2, "k": "armor", "n": "High-Spec Scouters", "m": 1, "q": "are Casual Wear Head armor in", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/High-Spec_Scouter", "s": "High-Spec Scouters are Casual Wear Head armor in Xenoblade Chronicles X.", "t": "High-Spec Scouter"}
 {"id": "xenoblade|9089", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hit_Points_%28XC1%29", "t": "Hit Points (XC1)"}
-{"id": "xenoblade|9091", "b": 1, "n": "Hirkham", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Hirkham", "s": "Hirkham is an Ardainian in .", "t": "Hirkham"}
+{"id": "xenoblade|9091", "u": "https://xenoblade.fandom.com/wiki/Hirkham", "t": "Hirkham", "b": 1, "n": "Hirkham", "p": [], "x": [], "f": [], "z": "none stated: NPC from Mor Ardain, no ability stated", "st": "game", "s": "Hirkham is an Ardainian in .", "fq": ""}
 {"id": "xenoblade|9092", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hide_and_Seek", "t": "Hide and Seek"}
 {"id": "xenoblade|9093", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hold_1", "t": "Hold 1"}
 {"id": "xenoblade|9094", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hold_2", "t": "Hold 2"}

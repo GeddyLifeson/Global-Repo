@@ -52,7 +52,7 @@
 {"id": "world-of-warcraft|295950", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonefang_Legwraps", "t": "Stonefang Legwraps"}
 {"id": "world-of-warcraft|295951", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonefang_Mantle", "t": "Stonefang Mantle"}
 {"id": "world-of-warcraft|295952", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonefang_Wristguards", "t": "Stonefang Wristguards"}
-{"id": "world-of-warcraft|295953", "b": 1, "n": "Waking Shores\nStonefist Rejara", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stonefist_Rejara", "s": "Stonefist Rejara is a djaradin located in the Waking Shores.", "t": "Stonefist Rejara"}
+{"id": "world-of-warcraft|295953", "u": "https://warcraft.wiki.gg/wiki/Stonefist_Rejara", "t": "Stonefist Rejara", "b": 1, "n": "Stonefist Rejara", "p": [], "x": ["stone barrier", "stone throwing"], "f": [], "z": "", "st": "game", "s": "Waking Shores Stonefist Rejara is a djaradin located in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|295956", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonefray_Falls", "t": "Stonefray Falls"}
 {"id": "world-of-warcraft|295957", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonebreath_Summoner", "t": "Stonebreath Summoner"}
 {"id": "world-of-warcraft|295958", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonebreath_Landslider", "t": "Stonebreath Landslider"}
@@ -107,7 +107,7 @@
 {"id": "world-of-warcraft|296008", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stoneborn_Colossus", "t": "Stoneborn Colossus"}
 {"id": "world-of-warcraft|296009", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stone_Trogg_Earthrager", "t": "Stone Trogg Earthrager"}
 {"id": "world-of-warcraft|296010", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stone_Trogg_Rockmagus", "t": "Stone Trogg Rockmagus"}
-{"id": "world-of-warcraft|296011", "b": 1, "n": "The Stone Warden", "p": [], "x": ["lava attacks"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stone_Warden", "s": "The Stone Warden is a molten giant found guarding Neltharion's Treasure if it is located at Broken Teeth in Neltharion's Lair when Neltharion's Lair: Neltharion's Treasure is up.", "t": "Stone Warden"}
+{"id": "world-of-warcraft|296011", "u": "https://warcraft.wiki.gg/wiki/Stone_Warden", "t": "Stone Warden", "b": 1, "n": "Stone Warden", "p": [], "x": ["lava eruption", "fire breath"], "f": [], "z": "", "st": "game", "s": "The Stone Warden is a molten giant found guarding Neltharion's Treasure if it is located at Broken Teeth in Neltharion's Lair when Neltharion's Lair: Neltharion's Treasure is up.", "fq": ""}
 {"id": "world-of-warcraft|296016", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonebough_Greatsword", "t": "Stonebough Greatsword"}
 {"id": "world-of-warcraft|296020", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonecarved_Smashers", "t": "Stonecarved Smashers"}
 {"id": "world-of-warcraft|296021", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonejaw_Youngling", "t": "Stonejaw Youngling"}
@@ -183,7 +183,7 @@
 {"id": "world-of-warcraft|296117", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stoppered_Gilnean_Barrel", "t": "Stoppered Gilnean Barrel"}
 {"id": "world-of-warcraft|296118", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stoneveil_Ridge_Large_Garden_Cluster", "t": "Stoneveil Ridge Large Garden Cluster"}
 {"id": "world-of-warcraft|296119", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stonescale_Ambusher", "t": "Stonescale Ambusher"}
-{"id": "world-of-warcraft|296123", "b": 1, "n": "Stormbrand Ko'mal", "p": [], "x": ["lightning shock"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stormbrand_Ko%27mal", "s": "Stormbrand Ko'mal is a tauren located at the Fields of Reverie in the Emerald Dream.", "t": "Stormbrand Ko'mal"}
+{"id": "world-of-warcraft|296123", "u": "https://warcraft.wiki.gg/wiki/Stormbrand_Ko%27mal", "t": "Stormbrand Ko'mal", "b": 1, "n": "Stormbrand Ko'mal", "p": [], "x": ["immobilizing touch", "nature magic"], "f": [], "z": "", "st": "game", "s": "Stormbrand Ko'mal is a tauren located at the Fields of Reverie in the Emerald Dream.", "fq": ""}
 {"id": "world-of-warcraft|296124", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormbound_Choker", "t": "Stormbound Choker"}
 {"id": "world-of-warcraft|296125", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormbound_Ring", "t": "Stormbound Ring"}
 {"id": "world-of-warcraft|296126", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormbound_Cloak", "t": "Stormbound Cloak"}
@@ -197,7 +197,7 @@
 {"id": "world-of-warcraft|296134", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormbrew_Vest", "t": "Stormbrew Vest"}
 {"id": "world-of-warcraft|296161", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormbound_Colossus", "t": "Stormbound Colossus"}
 {"id": "world-of-warcraft|296162", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormfang_Bakar", "t": "Stormfang Bakar"}
-{"id": "world-of-warcraft|296163", "b": 1, "n": "Ohn'ahran Plains\nStormcaller Narkena", "p": [], "x": ["lightning and wind attacks"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stormcaller_Narkena", "s": "Stormcaller Narkena is a centaur located in the Ohn'ahran Plains.", "t": "Stormcaller Narkena"}
+{"id": "world-of-warcraft|296163", "u": "https://warcraft.wiki.gg/wiki/Stormcaller_Narkena", "t": "Stormcaller Narkena", "b": 1, "n": "Stormcaller Narkena", "p": [{"id": "whirlwind", "m": 1, "q": "Launch concentrated winds at an enemy dealing 13 Nature damage.", "c": "m"}], "x": ["lightning magic", "barrier magic"], "f": [], "z": "", "st": "game", "s": "Ohn'ahran Plains Stormcaller Narkena is a centaur located in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|296165", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormchaser%27s_Bindings", "t": "Stormchaser's Bindings"}
 {"id": "world-of-warcraft|296166", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Storm_Overload", "t": "Storm Overload"}
 {"id": "world-of-warcraft|296167", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormcrow_Egg", "t": "Stormcrow Egg"}
@@ -208,7 +208,7 @@
 {"id": "world-of-warcraft|296172", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormbrew_Hauberk", "t": "Stormbrew Hauberk"}
 {"id": "world-of-warcraft|296173", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormcaller_Initiate", "t": "Stormcaller Initiate"}
 {"id": "world-of-warcraft|296175", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormbound_Revenant", "t": "Stormbound Revenant"}
-{"id": "world-of-warcraft|296176", "b": 1, "n": "Stormguard Gorren", "p": [], "x": ["void magic"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stormguard_Gorren", "s": "Stormguard Gorren is a boss in the Rookery.", "t": "Stormguard Gorren"}
+{"id": "world-of-warcraft|296176", "u": "https://warcraft.wiki.gg/wiki/Stormguard_Gorren", "t": "Stormguard Gorren", "b": 1, "n": "Stormguard Gorren", "p": [{"id": "gravity_repulse", "m": 1, "q": "Upon completion Gorren's hammer explodes with energy at players within 8 yards, inflicting Y Shadow damage and knocking players away.", "c": "m"}], "x": ["void magic", "shadow magic", "vulnerability curse", "reality rending", "skardyn"], "f": [], "z": "", "st": "game", "s": "Stormguard Gorren is a boss in the Rookery.", "fq": ""}
 {"id": "world-of-warcraft|296178", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormforged_Short_Blade", "t": "Stormforged Short Blade"}
 {"id": "world-of-warcraft|296179", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormcaller%27s_Resolve", "t": "Stormcaller's Resolve"}
 {"id": "world-of-warcraft|296180", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stormcaller%27s_Impact", "t": "Stormcaller's Impact"}

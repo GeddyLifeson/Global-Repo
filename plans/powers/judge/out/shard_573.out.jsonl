@@ -21,16 +21,16 @@
 {"id": "world-of-warcraft|199485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stone_Tusk", "t": "Stone Tusk"}
 {"id": "world-of-warcraft|199486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebinder_Shield", "t": "Stonebinder Shield"}
 {"id": "world-of-warcraft|199487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stolen_Gift", "t": "Stolen Gift"}
-{"id": "world-of-warcraft|199488", "b": 1, "n": "__NOTOC__\nStonebinder Ssra'vess", "p": [], "x": ["chain_lightning"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonebinder_Ssra%27vess", "s": "__NOTOC__ Stonebinder Ssra'vess is a naga located in Ameth'Aran in Darkshore.", "t": "Stonebinder Ssra'vess"}
+{"id": "world-of-warcraft|199488", "u": "https://wowpedia.fandom.com/wiki/Stonebinder_Ssra%27vess", "t": "Stonebinder Ssra'vess", "b": 1, "n": "Stonebinder Ssra'vess", "p": [], "x": ["chain lightning"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Stonebinder Ssra'vess is a naga located in Ameth'Aran in Darkshore.", "fq": ""}
 {"id": "world-of-warcraft|199489", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stoneblood_Temptress", "t": "Stoneblood Temptress"}
 {"id": "world-of-warcraft|199490", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stoneblood_Elderwitch", "t": "Stoneblood Elderwitch"}
 {"id": "world-of-warcraft|199491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stoneblood_Ravager", "t": "Stoneblood Ravager"}
 {"id": "world-of-warcraft|199493", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebound_Annihilator", "t": "Stonebound Annihilator"}
-{"id": "world-of-warcraft|199496", "b": 1, "n": "Stone Guard Mollivox", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stone_Guard_Mollivox", "s": "Stone Guard Mollivox is a goblin located in Brawl'gar Arena.", "t": "Stone Guard Mollivox"}
+{"id": "world-of-warcraft|199496", "u": "https://wowpedia.fandom.com/wiki/Stone_Guard_Mollivox", "t": "Stone Guard Mollivox", "b": 1, "n": "Stone Guard Mollivox", "p": [], "x": [], "f": [], "z": "none stated: goblin quest giver, no ability stated", "st": "game", "s": "Stone Guard Mollivox is a goblin located in Brawl'gar Arena.", "fq": ""}
 {"id": "world-of-warcraft|199497", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stolen_Horse", "t": "Stolen Horse"}
 {"id": "world-of-warcraft|199502", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stone_Trogg_Fungalmancer", "t": "Stone Trogg Fungalmancer"}
 {"id": "world-of-warcraft|199504", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stone_of_Elements", "t": "Stone of Elements"}
-{"id": "world-of-warcraft|199508", "b": 1, "n": "Zuldazar\nStompoco the Grey", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stompoco_the_Grey", "s": "Stompoco the Grey is a kodo located in Zuldazar during Faction Assaults.", "t": "Stompoco the Grey"}
+{"id": "world-of-warcraft|199508", "u": "https://wowpedia.fandom.com/wiki/Stompoco_the_Grey", "t": "Stompoco the Grey", "b": 1, "n": "Stompoco the Grey", "p": [], "x": [], "f": [], "z": "none stated: kodo quest target, no ability stated", "st": "game", "s": "Zuldazar Stompoco the Grey is a kodo located in Zuldazar during Faction Assaults.", "fq": ""}
 {"id": "world-of-warcraft|199509", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stolen_Ramkahen_Banner", "t": "Stolen Ramkahen Banner"}
 {"id": "world-of-warcraft|199510", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stoneblood_Basilisk", "t": "Stoneblood Basilisk"}
 {"id": "world-of-warcraft|199513", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stolen_Scrapbot", "t": "Stolen Scrapbot"}
@@ -119,7 +119,7 @@
 {"id": "world-of-warcraft|199658", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_clan", "t": "Stonemaul clan"}
 {"id": "world-of-warcraft|199659", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebull_Lake", "t": "Stonebull Lake"}
 {"id": "world-of-warcraft|199661", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonescale_Oil", "t": "Stonescale Oil"}
-{"id": "world-of-warcraft|199662", "b": 1, "n": "Update page with Classic data\nStonespine", "p": [], "x": ["bleed_attack"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonespine", "s": "Stonespine is an elite rare mob gargoyle that occasionally spawns as a replacement to the Rockwing Gargoyles or Rockwing Screechers in Stratholme.", "t": "Stonespine"}
+{"id": "world-of-warcraft|199662", "u": "https://wowpedia.fandom.com/wiki/Stonespine", "t": "Stonespine", "b": 1, "n": "Stonespine", "p": [], "x": ["vicious rend", "bleed"], "f": [], "z": "", "st": "game", "s": "Update page with Classic data Stonespine is an elite rare mob gargoyle that occasionally spawns as a replacement to the Rockwing Gargoyles or Rockwing Screechers in Stratholme.", "fq": ""}
 {"id": "world-of-warcraft|199663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonescale_Eel", "t": "Stonescale Eel"}
 {"id": "world-of-warcraft|199668", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonefield_Farm", "t": "Stonefield Farm"}
 {"id": "world-of-warcraft|199669", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonetusk_Boar", "t": "Stonetusk Boar"}
@@ -154,7 +154,7 @@
 {"id": "world-of-warcraft|199741", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonesplinter_Blade", "t": "Stonesplinter Blade"}
 {"id": "world-of-warcraft|199742", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebrow%27s_Clothier", "t": "Stonebrow's Clothier"}
 {"id": "world-of-warcraft|199744", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Spirit", "t": "Stonemaul Spirit"}
-{"id": "world-of-warcraft|199748", "b": 1, "n": "__NOTOC__\nStonegazer", "p": [], "x": ["incapacitating_glare"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonegazer", "s": "__NOTOC__ Stonegazer is a basilisk found along the edge of Terokkar Forest, northwest of Firewing Point.", "t": "Stonegazer"}
+{"id": "world-of-warcraft|199748", "u": "https://wowpedia.fandom.com/wiki/Stonegazer", "t": "Stonegazer", "b": 1, "n": "Stonegazer", "p": [], "x": ["glare"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Stonegazer is a basilisk found along the edge of Terokkar Forest, northwest of Firewing Point.", "fq": ""}
 {"id": "world-of-warcraft|199749", "b": 0, "u": "", "t": "", "z": "no source page: no source page found (NO-SOURCE row, item Stonebreaker Brew)"}
 {"id": "world-of-warcraft|199750", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonepath_Pauldrons", "t": "Stonepath Pauldrons"}
 {"id": "world-of-warcraft|199752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonesplinter_Rags", "t": "Stonesplinter Rags"}
@@ -166,7 +166,7 @@
 {"id": "world-of-warcraft|199769", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonegouge_Headgear", "t": "Stonegouge Headgear"}
 {"id": "world-of-warcraft|199770", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Hold", "t": "Stonemaul Hold"}
 {"id": "world-of-warcraft|199772", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonehearth", "t": "Stonehearth"}
-{"id": "world-of-warcraft|199773", "b": 1, "n": "Stonefather Oremantle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonefather_Oremantle", "s": "Stonefather Oremantle is an elite earthen located throughout Deepholm.", "t": "Stonefather Oremantle"}
+{"id": "world-of-warcraft|199773", "u": "https://wowpedia.fandom.com/wiki/Stonefather_Oremantle", "t": "Stonefather Oremantle", "b": 1, "n": "Stonefather Oremantle", "p": [], "x": [], "f": [], "z": "none stated: earthen leader, no ability stated", "st": "game", "s": "Stonefather Oremantle is an elite earthen located throughout Deepholm.", "fq": ""}
 {"id": "world-of-warcraft|199775", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonescale_Drake", "t": "Stonescale Drake"}
 {"id": "world-of-warcraft|199776", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonetalon_Prisoner", "t": "Stonetalon Prisoner"}
 {"id": "world-of-warcraft|199783", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonehoof_Geology", "t": "Stonehoof Geology"}
@@ -177,7 +177,7 @@
 {"id": "world-of-warcraft|199790", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebreaker%27s_Gauntlets", "t": "Stonebreaker's Gauntlets"}
 {"id": "world-of-warcraft|199791", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonescale_Robes", "t": "Stonescale Robes"}
 {"id": "world-of-warcraft|199792", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonespeaker%27s_Belt", "t": "Stonespeaker's Belt"}
-{"id": "world-of-warcraft|199793", "b": 1, "n": "Stonefist", "p": [], "x": ["knockback_strikes", "ground_stomp"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonefist", "s": "__NOTOC__ Stonefist is a biggun located at Dominance Keep in Revendreth.", "t": "Stonefist"}
+{"id": "world-of-warcraft|199793", "u": "https://wowpedia.fandom.com/wiki/Stonefist", "t": "Stonefist", "b": 1, "n": "Stonefist", "p": [], "x": ["rocky backhand", "rupturing stone", "shattering stomp"], "f": [], "z": "", "st": "game", "s": "Revendreth Stonefist tribe Stonefist clan __NOTOC__ Stonefist is a biggun located at Dominance Keep in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|199794", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonespire_tribe", "t": "Stonespire tribe"}
 {"id": "world-of-warcraft|199796", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Slinger", "t": "Stonemaul Slinger"}
 {"id": "world-of-warcraft|199799", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonehallow%27s_Arm_Bands", "t": "Stonehallow's Arm Bands"}
@@ -190,7 +190,7 @@
 {"id": "world-of-warcraft|199817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stoneplow_Goatherd", "t": "Stoneplow Goatherd"}
 {"id": "world-of-warcraft|199822", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebound_Quilen", "t": "Stonebound Quilen"}
 {"id": "world-of-warcraft|199831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebull_Crayfish_%28mob%29", "t": "Stonebull Crayfish (mob)"}
-{"id": "world-of-warcraft|199833", "b": 1, "n": "Stonebreaker Ruian", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonebreaker_Ruian", "s": "Stonebreaker Ruian is a pandaren mining trainer located on the hilltop level of Honeydew Village in Jade Forest.", "t": "Stonebreaker Ruian"}
+{"id": "world-of-warcraft|199833", "u": "https://wowpedia.fandom.com/wiki/Stonebreaker_Ruian", "t": "Stonebreaker Ruian", "b": 1, "n": "Stonebreaker Ruian", "p": [], "x": [], "f": [], "z": "none stated: mining trainer, no ability stated", "st": "game", "s": "Stonebreaker Ruian is a pandaren mining trainer located on the hilltop level of Honeydew Village in Jade Forest.", "fq": ""}
 {"id": "world-of-warcraft|199836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Gloves", "t": "Stonemaul Gloves"}
 {"id": "world-of-warcraft|199837", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonevault_Ambusher", "t": "Stonevault Ambusher"}
 {"id": "world-of-warcraft|199838", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonevault_Pillager", "t": "Stonevault Pillager"}
@@ -198,17 +198,17 @@
 {"id": "world-of-warcraft|199840", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonevault_Geomancer", "t": "Stonevault Geomancer"}
 {"id": "world-of-warcraft|199842", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonevault_Mauler", "t": "Stonevault Mauler"}
 {"id": "world-of-warcraft|199844", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonefield_family", "t": "Stonefield family"}
-{"id": "world-of-warcraft|199845", "b": 1, "n": "Stonecarver Mac", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonecarver_Mac", "s": "Stonecarver Mac is a pandaren resident of Halfhill in the Valley of the Four Winds.", "t": "Stonecarver Mac"}
-{"id": "world-of-warcraft|199847", "b": 1, "n": "Stonecutter Lon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonecutter_Lon", "s": "Stonecutter Lon is a pandaren found at Greenstone Village of Jade Forest, but only during the scenario.", "t": "Stonecutter Lon"}
-{"id": "world-of-warcraft|199848", "b": 1, "n": "wod\nStoneripper Magnaron", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stoneripper_Magnaron", "s": "Stoneripper Magnaron is a magnaron located at the Forge Gates in Frostfire Ridge.", "t": "Stoneripper Magnaron"}
+{"id": "world-of-warcraft|199845", "u": "https://wowpedia.fandom.com/wiki/Stonecarver_Mac", "t": "Stonecarver Mac", "b": 1, "n": "Stonecarver Mac", "p": [], "x": [], "f": [], "z": "none stated: pandaren resident, no ability stated", "st": "game", "s": "Stonecarver Mac is a pandaren resident of Halfhill in the Valley of the Four Winds.", "fq": ""}
+{"id": "world-of-warcraft|199847", "u": "https://wowpedia.fandom.com/wiki/Stonecutter_Lon", "t": "Stonecutter Lon", "b": 1, "n": "Stonecutter Lon", "p": [], "x": [], "f": [], "z": "none stated: pandaren scenario figure, no ability stated", "st": "game", "s": "Stonecutter Lon is a pandaren found at Greenstone Village of Jade Forest, but only during the scenario.", "fq": ""}
+{"id": "world-of-warcraft|199848", "u": "https://wowpedia.fandom.com/wiki/Stoneripper_Magnaron", "t": "Stoneripper Magnaron", "b": 1, "n": "Stoneripper Magnaron", "p": [], "x": [], "f": [], "z": "none stated: magnaron, no ability stated", "st": "game", "s": "wod Stoneripper Magnaron is a magnaron located at the Forge Gates in Frostfire Ridge.", "fq": ""}
 {"id": "world-of-warcraft|199849", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonefang_Outpost", "t": "Stonefang Outpost"}
-{"id": "world-of-warcraft|199850", "b": 1, "n": "Stonetooth", "p": [], "x": ["corrosive_bite", "crystal_shards", "fire_shards"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonetooth", "s": "Stonetooth is a goren located in Frostwall and Lunarfall mines.", "t": "Stonetooth"}
+{"id": "world-of-warcraft|199850", "u": "https://wowpedia.fandom.com/wiki/Stonetooth", "t": "Stonetooth", "b": 1, "n": "Stonetooth", "p": [], "x": ["corrosive bite", "crystal shards", "fire shards"], "f": [], "z": "", "st": "game", "s": "Stonetooth is a goren located in Frostwall and Lunarfall mines.", "fq": ""}
 {"id": "world-of-warcraft|199851", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonehide_Riverbeast", "t": "Stonehide Riverbeast"}
-{"id": "world-of-warcraft|199852", "b": 1, "n": "Stonespite", "p": [], "x": ["petrifying_breath"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonespite", "s": "Stonespite is a basilisk located in Apexis Excavation in the Spires of Arak.", "t": "Stonespite"}
-{"id": "world-of-warcraft|199853", "b": 1, "n": "Stonescale", "p": [], "x": ["petrifying_breath"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonescale", "s": "__NOTOC__ Stonescale is a raptor found in Spires of Arak.", "t": "Stonescale"}
+{"id": "world-of-warcraft|199852", "u": "https://wowpedia.fandom.com/wiki/Stonespite", "t": "Stonespite", "b": 1, "n": "Stonespite", "p": [], "x": ["corrosive saliva", "resonating crystals", "stone breath"], "f": [], "z": "", "st": "game", "s": "Stonespite is a basilisk located in Apexis Excavation in the Spires of Arak.", "fq": ""}
+{"id": "world-of-warcraft|199853", "u": "https://wowpedia.fandom.com/wiki/Stonescale", "t": "Stonescale", "b": 1, "n": "Stonescale", "p": [], "x": ["petrifying breath"], "f": [], "z": "", "st": "game", "s": "Stonescale (basilisk) __NOTOC__ Stonescale is a raptor found in Spires of Arak.", "fq": ""}
 {"id": "world-of-warcraft|199854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Guard", "t": "Stonemaul Guard"}
 {"id": "world-of-warcraft|199855", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Slaver", "t": "Stonemaul Slaver"}
-{"id": "world-of-warcraft|199858", "b": 1, "n": "Stonegrinder", "p": [], "x": ["pet_battle_abilities"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonegrinder", "s": "Stonegrinder is found at in Ketya's Stash, found in the back of a well-guarded Ketya's Hideaway on the Orunai Coast of northeastern Talador.", "t": "Stonegrinder"}
+{"id": "world-of-warcraft|199858", "u": "https://wowpedia.fandom.com/wiki/Stonegrinder", "t": "Stonegrinder", "b": 1, "n": "Stonegrinder", "p": [], "x": ["screeching gears", "thunderbolt", "clean-up", "woodchipper", "supercharge", "rebuild"], "f": [], "z": "", "st": "game", "s": "Stonegrinder is found at 54.0 27.7 Talador in Ketya's Stash, found in the back of a well-guarded Ketya's Hideaway on the Orunai Coast of northeastern Talador.", "fq": ""}
 {"id": "world-of-warcraft|199859", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stones_of_Prophecy", "t": "Stones of Prophecy"}
 {"id": "world-of-warcraft|199860", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonefang_Ridge", "t": "Stonefang Ridge"}
 {"id": "world-of-warcraft|199863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stoneraker_brothers", "t": "Stoneraker brothers"}
@@ -233,12 +233,12 @@
 {"id": "world-of-warcraft|199897", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonehide_Boot_Base", "t": "Stonehide Boot Base"}
 {"id": "world-of-warcraft|199899", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonefin_Rainbringer", "t": "Stonefin Rainbringer"}
 {"id": "world-of-warcraft|199900", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonefin_Mudthrasher", "t": "Stonefin Mudthrasher"}
-{"id": "world-of-warcraft|199903", "b": 1, "n": "Stormheim\n__NOTOC__\nStonefang", "p": [], "x": ["petrifying_glare", "acidic_bite"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonefang", "s": "__NOTOC__ Stonefang is a basilisk located in Stonescar Gorge in Stormheim.", "t": "Stonefang"}
+{"id": "world-of-warcraft|199903", "u": "https://wowpedia.fandom.com/wiki/Stonefang", "t": "Stonefang", "b": 1, "n": "Stonefang", "p": [], "x": ["acidic bite", "lethargic glare", "petrification"], "f": [], "z": "", "st": "game", "s": "Stormheim __NOTOC__ Stonefang is a basilisk located in Stonescar Gorge in Stormheim.", "fq": ""}
 {"id": "world-of-warcraft|199904", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Intimidator", "t": "Stonemaul Intimidator"}
-{"id": "world-of-warcraft|199905", "b": 1, "n": "__NOTOC__\nStonegar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonegar", "s": "__NOTOC__ Stonegar, or Earth Fury, was an earth fury located in .", "t": "Stonegar"}
+{"id": "world-of-warcraft|199905", "u": "https://wowpedia.fandom.com/wiki/Stonegar", "t": "Stonegar", "b": 1, "n": "Stonegar", "p": [], "x": [], "f": [], "z": "none stated: Earth fury elemental, no ability stated", "st": "game", "s": "__NOTOC__ Stonegar, or Earth Fury, was an earth fury located in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|199907", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonemaul_Swine", "t": "Stonemaul Swine"}
 {"id": "world-of-warcraft|199909", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonebound_Guardian", "t": "Stonebound Guardian"}
-{"id": "world-of-warcraft|199910", "b": 1, "n": "Frostwall\nStonechewer", "p": [], "x": ["shell_armor", "body_slam"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stonechewer", "s": "Stonechewer is a goren located in the Menagerie of the Frostwall and Lunarfall garrisons.", "t": "Stonechewer"}
+{"id": "world-of-warcraft|199910", "u": "https://wowpedia.fandom.com/wiki/Stonechewer", "t": "Stonechewer", "b": 1, "n": "Stonechewer", "p": [], "x": ["shell armor", "body slam", "punch"], "f": [], "z": "", "st": "game", "s": "Frostwall Stonechewer is a goren located in the Menagerie of the Frostwall and Lunarfall garrisons.", "fq": ""}
 {"id": "world-of-warcraft|199913", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonehearth_Defender", "t": "Stonehearth Defender"}
 {"id": "world-of-warcraft|199915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stonescar_River-Thresher", "t": "Stonescar River-Thresher"}
 {"id": "world-of-warcraft|199920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stoneclaw_tribe", "t": "Stoneclaw tribe"}

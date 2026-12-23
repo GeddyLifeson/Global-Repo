@@ -21,7 +21,7 @@
 {"id": "xenoblade|4063", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Communal_Cell_Block", "t": "Communal Cell Block"}
 {"id": "xenoblade|4064", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_Omega_Camp", "t": "Colony Omega Camp"}
 {"id": "xenoblade|4066", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_Theta", "t": "Colony Theta"}
-{"id": "xenoblade|4070", "b": 1, "n": "Conqueror Deepwan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Conqueror_Deepwan", "s": "Conqueror Deepwan (Japanese: , Banhaō Dīpuwan) is a Unique Monster in .", "t": "Conqueror Deepwan"}
+{"id": "xenoblade|4070", "u": "https://xenoblade.fandom.com/wiki/Conqueror_Deepwan", "t": "Conqueror Deepwan", "b": 1, "n": "Conqueror Deepwan", "p": [], "x": ["enrage", "auto-attack", "king's bash", "king's gas"], "f": [], "z": "", "st": "game", "s": "Conqueror Deepwan (Japanese: , Banhaō Dīpuwan) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4071", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_29", "t": "Colony 29"}
 {"id": "xenoblade|4072", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_4_Council_Room", "t": "Colony 4 Council Room"}
 {"id": "xenoblade|4073", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_5_Ferronis", "t": "Colony 5 Ferronis"}
@@ -59,7 +59,7 @@
 {"id": "xenoblade|4111", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_23", "t": "Colony 23"}
 {"id": "xenoblade|4112", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Command_Center", "t": "Command Center"}
 {"id": "xenoblade|4113", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_9%2C_Main_Entrance", "t": "Colony 9, Main Entrance"}
-{"id": "xenoblade|4114", "b": 1, "n": "Colony Eta Ferronis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Colony_Eta_Ferronis", "s": "The Colony Eta Ferronis (Japanese: ) is a Boss in .", "t": "Colony Eta Ferronis"}
+{"id": "xenoblade|4114", "u": "https://xenoblade.fandom.com/wiki/Colony_Eta_Ferronis", "t": "Colony Eta Ferronis", "b": 1, "n": "Colony Eta Ferronis", "p": [], "x": ["enrage", "laser", "banish from sight", "dual crash", "breakdown shot"], "f": [], "z": "", "st": "game", "s": "The Colony Eta Ferronis (Japanese: ) is a Boss in .", "fq": ""}
 {"id": "xenoblade|4117", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_22%2C_7th_Platoon_Camp", "t": "Colony 22, 7th Platoon Camp"}
 {"id": "xenoblade|4119", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_Pazza_Recipe", "t": "Colony Pazza Recipe"}
 {"id": "xenoblade|4123", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Colony_9_Supply_Office", "t": "Colony 9 Supply Office"}
@@ -90,7 +90,7 @@
 {"id": "xenoblade|4150", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Coppice_Quadwing", "t": "Coppice Quadwing"}
 {"id": "xenoblade|4151", "b": 2, "k": "armor", "n": "Crest Gloves", "m": 1, "q": "light arm armour in Xenoblade Chronicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Crest_Gloves", "s": "Crest Gloves are light arm armour in Xenoblade Chronicles.", "t": "Crest Gloves"}
 {"id": "xenoblade|4152", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crimson_Citrus", "t": "Crimson Citrus"}
-{"id": "xenoblade|4153", "b": 1, "n": "Dabidabi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dabidabi", "s": "Dabidabi (Japanese: ) is a Nopon in Xenoblade Chronicles.", "t": "Dabidabi"}
+{"id": "xenoblade|4153", "u": "https://xenoblade.fandom.com/wiki/Dabidabi", "t": "Dabidabi", "b": 1, "n": "Dabidabi", "p": [], "x": [], "f": [], "z": "none stated: Nopon trader, no ability stated", "st": "game", "s": "Dabidabi (Japanese: ) is a Nopon in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|4155", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cute_Brog", "t": "Cute Brog"}
 {"id": "xenoblade|4156", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Craft_Bunnit", "t": "Craft Bunnit"}
 {"id": "xenoblade|4157", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cute_Parsnip", "t": "Cute Parsnip"}
@@ -135,7 +135,7 @@
 {"id": "xenoblade|4208", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cracked_Part_S", "t": "Cracked Part S"}
 {"id": "xenoblade|4209", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cracked_Part_M", "t": "Cracked Part M"}
 {"id": "xenoblade|4210", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cracked_Part_L", "t": "Cracked Part L"}
-{"id": "xenoblade|4211", "b": 1, "n": "Cross", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cross", "s": "Cross (, Kurosu) is the default name used on this wiki to designate the Avatar, the customizable playable character of .", "t": "Cross"}
+{"id": "xenoblade|4211", "u": "https://xenoblade.fandom.com/wiki/Cross", "t": "Cross", "b": 1, "n": "Cross", "p": [], "x": ["slit edge", "chrome armor", "flame grenade", "recuperate", "infuriate", "assault breaker", "multigun"], "f": [], "z": "", "st": "game", "s": "Cross (, Kurosu) is the default name used on this wiki to designate the Avatar, the customizable playable character of .", "fq": ""}
 {"id": "xenoblade|4212", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Curators", "t": "Curators"}
 {"id": "xenoblade|4213", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crisis", "t": "Crisis"}
 {"id": "xenoblade|4214", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Coral_Forfex", "t": "Coral Forfex"}
@@ -153,7 +153,7 @@
 {"id": "xenoblade|4226", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cranjelly", "t": "Cranjelly"}
 {"id": "xenoblade|4227", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Creek_Unafulge", "t": "Creek Unafulge"}
 {"id": "xenoblade|4228", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Creeping_Blatta", "t": "Creeping Blatta"}
-{"id": "xenoblade|4229", "b": 1, "n": "Corwin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Corwin", "s": "Corwin (Japanese: , Korondasu) is an NPC in Xenoblade Chronicles X.", "t": "Corwin"}
+{"id": "xenoblade|4229", "u": "https://xenoblade.fandom.com/wiki/Corwin", "t": "Corwin", "b": 1, "n": "Corwin", "p": [], "x": [], "f": [], "z": "none stated: NPC Pathfinders member, no ability stated", "st": "game", "s": "Corwin (Japanese: , Korondasu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4230", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Credit", "t": "Credit"}
 {"id": "xenoblade|4231", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crush_Ring", "t": "Crush Ring"}
 {"id": "xenoblade|4232", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cowardly_Caecus", "t": "Cowardly Caecus"}
@@ -179,13 +179,13 @@
 {"id": "xenoblade|4257", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dadaan_Squad_Member", "t": "Dadaan Squad Member"}
 {"id": "xenoblade|4259", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crisis_Catalyst", "t": "Crisis Catalyst"}
 {"id": "xenoblade|4260", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Core_Crusher", "t": "Core Crusher"}
-{"id": "xenoblade|4261", "b": 1, "n": "Aaaah ha ha ha! Look! My hand! My right hand", "p": [], "x": [], "f": [], "z": "none stated: only game arts Gatling and Energy Bomb", "st": "game", "u": "https://xenoblade.fandom.com/wiki/DV482%3A_Duvel", "s": "DV482: Duvel (Japanese: , DV 482: Dyūvu) is a Definian NPC and Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "DV482: Duvel"}
+{"id": "xenoblade|4261", "u": "https://xenoblade.fandom.com/wiki/DV482%3A_Duvel", "t": "DV482: Duvel", "b": 1, "n": "DV482: Duvel", "p": [{"id": "fireball", "m": 1, "q": "Her arts include Gatling (physical) and Energy Bomb (fire).", "c": "l"}], "x": ["gatling"], "f": [], "z": "", "st": "game", "s": "Aaaah ha ha ha! Look!", "fq": ""}
 {"id": "xenoblade|4262", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dadapon%27s_Sunglasses", "t": "Dadapon's Sunglasses"}
-{"id": "xenoblade|4263", "b": 1, "n": "Da Girhi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Da_Girhi", "s": "Da Girhi is an NPC in Xenoblade Chronicles X.", "t": "Da Girhi"}
-{"id": "xenoblade|4264", "b": 1, "n": "Da Naguth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Da_Naguth", "s": "Da Naguth is an NPC in Xenoblade Chronicles X.", "t": "Da Naguth"}
-{"id": "xenoblade|4265", "b": 1, "n": "Da Zeulbe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Da_Zeulbe", "s": "Da Zeulbe is a NPC in Xenoblade Chronicles X.", "t": "Da Zeulbe"}
+{"id": "xenoblade|4263", "u": "https://xenoblade.fandom.com/wiki/Da_Girhi", "t": "Da Girhi", "b": 1, "n": "Da Girhi", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC, no ability stated", "st": "game", "s": "Da Girhi is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|4264", "u": "https://xenoblade.fandom.com/wiki/Da_Naguth", "t": "Da Naguth", "b": 1, "n": "Da Naguth", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC, no ability stated", "st": "game", "s": "Da Naguth is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|4265", "u": "https://xenoblade.fandom.com/wiki/Da_Zeulbe", "t": "Da Zeulbe", "b": 1, "n": "Da Zeulbe", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC, no ability stated", "st": "game", "s": "Da Zeulbe is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4266", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Culling_Caecuses_%28Villainous%29", "t": "Culling Caecuses (Villainous)"}
-{"id": "xenoblade|4267", "b": 1, "n": "Cunning Sylooth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cunning_Sylooth", "s": "The Cunning Sylooth (Japanese: , Kaningu Shirūsu) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Cunning Sylooth"}
+{"id": "xenoblade|4267", "u": "https://xenoblade.fandom.com/wiki/Cunning_Sylooth", "t": "Cunning Sylooth", "b": 1, "n": "Cunning Sylooth", "p": [], "x": [], "f": [], "z": "none stated: Named mission enemy, no ability stated", "st": "game", "s": "The Cunning Sylooth (Japanese: , Kaningu Shirūsu) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4268", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Coolest_of_the_Cool", "t": "Coolest of the Cool"}
 {"id": "xenoblade|4269", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Covert_Operations", "t": "Covert Operations"}
 {"id": "xenoblade|4270", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crimson_Tear", "t": "Crimson Tear"}

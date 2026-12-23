@@ -2,7 +2,7 @@
 {"id": "world-of-warcraft|295507", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stardust_Imp", "t": "Stardust Imp", "z": ""}
 {"id": "world-of-warcraft|295508", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stampeding_Caribou", "t": "Stampeding Caribou"}
 {"id": "world-of-warcraft|295509", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stagnant_Mire", "t": "Stagnant Mire"}
-{"id": "world-of-warcraft|295511", "b": 1, "n": "Stancie Bronplough", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stancie_Bronplough", "s": "Stancie Bronplough is an Arathi located in Mereldar in Hallowfall.", "t": "Stancie Bronplough"}
+{"id": "world-of-warcraft|295511", "u": "https://warcraft.wiki.gg/wiki/Stancie_Bronplough", "t": "Stancie Bronplough", "b": 1, "n": "Stancie Bronplough", "p": [], "x": [], "f": [], "z": "none stated: Arathi merchant, no ability stated", "st": "game", "s": "Stancie Bronplough is an Arathi located in Mereldar in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|295512", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stalwart_of_the_Flame", "t": "Stalwart of the Flame"}
 {"id": "world-of-warcraft|295517", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stagshell_Swarmer", "t": "Stagshell Swarmer"}
 {"id": "world-of-warcraft|295518", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stand_Against_Evil", "t": "Stand Against Evil"}
@@ -79,7 +79,7 @@
 {"id": "world-of-warcraft|295614", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Starless_Armplates", "t": "Starless Armplates"}
 {"id": "world-of-warcraft|295615", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Statue_of_the_Sky_Mistress", "t": "Statue of the Sky Mistress"}
 {"id": "world-of-warcraft|295616", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Startled_Whelp", "t": "Startled Whelp"}
-{"id": "world-of-warcraft|295617", "b": 1, "n": "Steal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Steal", "s": "Steal is a rat of Keg Leg's Crew located in Brew Bay in the Arathi Highlands during Plunderstorm.", "t": "Steal"}
+{"id": "world-of-warcraft|295617", "u": "https://warcraft.wiki.gg/wiki/Steal", "t": "Steal", "b": 1, "n": "Steal", "p": [], "x": [], "f": [], "z": "none stated: named rat, no ability stated", "st": "game", "s": "Steal is a rat of Keg Leg's Crew located in Brew Bay in the Arathi Highlands during Plunderstorm.", "fq": ""}
 {"id": "world-of-warcraft|295620", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Starting_the_Flames", "t": "Starting the Flames"}
 {"id": "world-of-warcraft|295621", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Starkiller_Hound", "t": "Starkiller Hound", "z": ""}
 {"id": "world-of-warcraft|295622", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Status_Report", "t": "Status Report"}
@@ -128,8 +128,8 @@
 {"id": "world-of-warcraft|295702", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steelgrill_Shield", "t": "Steelgrill Shield"}
 {"id": "world-of-warcraft|295705", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stepping_Stones", "t": "Stepping Stones"}
 {"id": "world-of-warcraft|295707", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Artifact_Extractor", "t": "Steamwheedle Artifact Extractor"}
-{"id": "world-of-warcraft|295709", "b": 1, "n": "Steamwarden Hurlt", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Steamwarden_Hurlt", "s": "Steamwarden Hurlt is an earthen located in Gundargaz in the Ringing Deeps.", "t": "Steamwarden Hurlt"}
-{"id": "world-of-warcraft|295711", "b": 1, "n": "Steelspinner Vess", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Steelspinner_Vess", "s": "Steelspinner Vess is a skitterling located in the Weaver's Lair in Azj-Kahet.", "t": "Steelspinner Vess"}
+{"id": "world-of-warcraft|295709", "u": "https://warcraft.wiki.gg/wiki/Steamwarden_Hurlt", "t": "Steamwarden Hurlt", "b": 1, "n": "Steamwarden Hurlt", "p": [], "x": [], "f": [], "z": "none stated: earthen quest figure, no ability stated", "st": "game", "s": "Steamwarden Hurlt is an earthen located in Gundargaz in the Ringing Deeps.", "fq": ""}
+{"id": "world-of-warcraft|295711", "u": "https://warcraft.wiki.gg/wiki/Steelspinner_Vess", "t": "Steelspinner Vess", "b": 1, "n": "Steelspinner Vess", "p": [], "x": [], "f": [], "z": "none stated: skitterling vendor, no ability stated", "st": "game", "s": "Steelspinner Vess is a skitterling located in the Weaver's Lair in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|295712", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steelvein_Trader", "t": "Steelvein Trader"}
 {"id": "world-of-warcraft|295713", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steel_Sentinel%27s_Waistguard", "t": "Steel Sentinel's Waistguard"}
 {"id": "world-of-warcraft|295714", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steel_Sentinel%27s_Warhelm", "t": "Steel Sentinel's Warhelm"}
@@ -141,14 +141,14 @@
 {"id": "world-of-warcraft|295720", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steel_Sentinel%27s_Armguards", "t": "Steel Sentinel's Armguards"}
 {"id": "world-of-warcraft|295721", "b": 0, "u": "https://warcraft.wiki.gg/wiki/SteelSeries_x_World_of_Warcraft_20th_Anniversary_Celebration", "t": "SteelSeries x World of Warcraft 20th Anniversary Celebration"}
 {"id": "world-of-warcraft|295723", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steed_of_Liberty", "t": "Steed of Liberty"}
-{"id": "world-of-warcraft|295727", "b": 1, "n": "Hallowfall\nStellin Verasa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stellin_Verasa", "s": "Stellin Verasa is an Arathi located in Mereldar in Hallowfall.", "t": "Stellin Verasa"}
+{"id": "world-of-warcraft|295727", "u": "https://warcraft.wiki.gg/wiki/Stellin_Verasa", "t": "Stellin Verasa", "b": 1, "n": "Stellin Verasa", "p": [], "x": [], "f": [], "z": "none stated: Arathi quest giver, no ability stated", "st": "game", "s": "Hallowfall Stellin Verasa is an Arathi located in Mereldar in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|295728", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Victim", "t": "Steamwheedle Victim"}
 {"id": "world-of-warcraft|295729", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Survivor", "t": "Steamwheedle Survivor"}
 {"id": "world-of-warcraft|295731", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Sleuther", "t": "Steamwheedle Sleuther"}
-{"id": "world-of-warcraft|295732", "b": 1, "n": "Ringing Deeps\nStelliya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stelliya", "s": "Stelliya is a goblin located in the Gutterside Rocket Station in the Ringing Deeps.", "t": "Stelliya"}
+{"id": "world-of-warcraft|295732", "u": "https://warcraft.wiki.gg/wiki/Stelliya", "t": "Stelliya", "b": 1, "n": "Stelliya", "p": [], "x": [], "f": [], "z": "none stated: goblin transport operator, no ability stated", "st": "game", "s": "Ringing Deeps Stelliya is a goblin located in the Gutterside Rocket Station in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|295733", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Laboratories", "t": "Steamwheedle Laboratories", "z": ""}
 {"id": "world-of-warcraft|295735", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Supplier", "t": "Steamwheedle Supplier"}
-{"id": "world-of-warcraft|295736", "b": 1, "n": "Ohn'ahran Plains\nSteamgill", "p": [], "x": [], "f": [], "z": "none stated: only game damage numbers", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Steamgill", "s": "Steamgill is a salamanther located in Ohn'ir Geysers in the Ohn'ahran Plains.", "t": "Steamgill"}
+{"id": "world-of-warcraft|295736", "u": "https://warcraft.wiki.gg/wiki/Steamgill", "t": "Steamgill", "b": 1, "n": "Steamgill", "p": [], "x": ["venomous bite"], "f": [], "z": "", "st": "game", "s": "Ohn'ahran Plains Steamgill is a salamanther located in Ohn'ir Geysers in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|295737", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Mechanic", "t": "Steamwheedle Mechanic"}
 {"id": "world-of-warcraft|295738", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Flunkie", "t": "Steamwheedle Flunkie"}
 {"id": "world-of-warcraft|295739", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamboil", "t": "Steamboil"}
@@ -158,7 +158,7 @@
 {"id": "world-of-warcraft|295745", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Bruiser%27s_Tabard", "t": "Steamwheedle Bruiser's Tabard"}
 {"id": "world-of-warcraft|295746", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Bruiser%27s_Spaulders", "t": "Steamwheedle Bruiser's Spaulders"}
 {"id": "world-of-warcraft|295747", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Bruiser%27s_Helm", "t": "Steamwheedle Bruiser's Helm"}
-{"id": "world-of-warcraft|295749", "b": 1, "n": "Season of Discovery\ndiscovery\nSteele", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Steele", "s": "Steele is a wolf found in the Tomb of the Unrepentant in the Karazhan Crypts during the Trizivast story in the Opera of Malediction event.", "t": "Steele"}
+{"id": "world-of-warcraft|295749", "u": "https://warcraft.wiki.gg/wiki/Steele", "t": "Steele", "b": 1, "n": "Steele", "p": [], "x": [], "f": [], "z": "none stated: named wolf, no ability stated", "st": "game", "s": "Season of Discovery discovery Steele is a wolf found in the Tomb of the Unrepentant in the Karazhan Crypts during the Trizivast story in the Opera of Malediction event.", "fq": ""}
 {"id": "world-of-warcraft|295751", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steelsmith%27s_Apron", "t": "Steelsmith's Apron"}
 {"id": "world-of-warcraft|295752", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stellar_Navigation_Slacks", "t": "Stellar Navigation Slacks"}
 {"id": "world-of-warcraft|295753", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Trove", "t": "Steamwheedle Trove"}
@@ -184,7 +184,7 @@
 {"id": "world-of-warcraft|295793", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stitched_Patroller", "t": "Stitched Patroller"}
 {"id": "world-of-warcraft|295794", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stern-faced_Bar_Patron", "t": "Stern-faced Bar Patron", "z": ""}
 {"id": "world-of-warcraft|295797", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stinging_Longbow", "t": "Stinging Longbow"}
-{"id": "world-of-warcraft|295799", "b": 1, "n": "Stevold Milani", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stevold_Milani", "s": "Stevold Milani is an Arathi located in Mereldar in Hallowfall.", "t": "Stevold Milani"}
+{"id": "world-of-warcraft|295799", "u": "https://warcraft.wiki.gg/wiki/Stevold_Milani", "t": "Stevold Milani", "b": 1, "n": "Stevold Milani", "p": [], "x": [], "f": [], "z": "none stated: Arathi NPC, no ability stated", "st": "game", "s": "Stevold Milani is an Arathi located in Mereldar in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|295800", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stillstone_Pond", "t": "Stillstone Pond"}
 {"id": "world-of-warcraft|295801", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steward_Artificer", "t": "Steward Artificer"}
 {"id": "world-of-warcraft|295802", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stillstone_Catch", "t": "Stillstone Catch"}
@@ -195,7 +195,7 @@
 {"id": "world-of-warcraft|295809", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stillpine_Raider", "t": "Stillpine Raider"}
 {"id": "world-of-warcraft|295810", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stillpine_Defender_Corpse", "t": "Stillpine Defender Corpse"}
 {"id": "world-of-warcraft|295811", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stix%27s_Metal_Detector", "t": "Stix's Metal Detector"}
-{"id": "world-of-warcraft|295812", "b": 1, "n": "Stix Bunkjunker", "p": [], "x": [], "f": [], "z": "none stated: only game damage numbers", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stix_Bunkjunker", "s": "Stix Bunkjunker is a boss in the Heaps of the Liberation of Undermine.", "t": "Stix Bunkjunker"}
+{"id": "world-of-warcraft|295812", "u": "https://warcraft.wiki.gg/wiki/Stix_Bunkjunker", "t": "Stix Bunkjunker", "b": 1, "n": "Stix Bunkjunker", "p": [{"id": "flight", "m": 1, "q": "he soars sky-high and rains down countless Overcharged Bolts", "c": "m"}, {"id": "invulnerability", "m": 1, "q": "temporarily reducing all damage taken by 99%", "c": "l"}], "x": ["electromagnetism", "electricity", "charged attack", "mech overdrive", "rocketry", "shockwave", "enrage"], "f": [], "z": "", "st": "game", "s": "Stix Bunkjunker is a boss in the Heaps of the Liberation of Undermine.", "fq": ""}
 {"id": "world-of-warcraft|295813", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sticky_Stirring_Stick", "t": "Sticky Stirring Stick"}
 {"id": "world-of-warcraft|295814", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stock_Fish", "t": "Stock Fish"}
 {"id": "world-of-warcraft|295815", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stinging_Residue", "t": "Stinging Residue"}
@@ -210,7 +210,7 @@
 {"id": "world-of-warcraft|295830", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steward%27s_Bauble", "t": "Steward's Bauble"}
 {"id": "world-of-warcraft|295831", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sticky_Sweet_Treat", "t": "Sticky Sweet Treat"}
 {"id": "world-of-warcraft|295833", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stinger_Wasp", "t": "Stinger Wasp"}
-{"id": "world-of-warcraft|295834", "b": 1, "n": "Stezi'ce", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stezi%27ce", "s": "Stezi'ce is an ethereal located in any neighborhood where Consortium Consternation is the active endeavor.", "t": "Stezi'ce"}
+{"id": "world-of-warcraft|295834", "u": "https://warcraft.wiki.gg/wiki/Stezi%27ce", "t": "Stezi'ce", "b": 1, "n": "Stezi'ce", "p": [], "x": ["ethereal", "planar travel"], "f": [], "z": "", "st": "game", "s": "Stezi'ce is an ethereal located in any neighborhood where Consortium Consternation is the active endeavor.", "fq": ""}
 {"id": "world-of-warcraft|295835", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stick_Pile", "t": "Stick Pile"}
 {"id": "world-of-warcraft|295836", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stir-Fried_Saptor_Sirloin", "t": "Stir-Fried Saptor Sirloin"}
 {"id": "world-of-warcraft|295839", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sticky_Propaganda_Scroll", "t": "Sticky Propaganda Scroll"}
@@ -220,7 +220,7 @@
 {"id": "world-of-warcraft|295843", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stitched_Leather_Rug", "t": "Stitched Leather Rug"}
 {"id": "world-of-warcraft|295844", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stitched_Pillow_Roll", "t": "Stitched Pillow Roll"}
 {"id": "world-of-warcraft|295845", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sticky_Lever", "t": "Sticky Lever"}
-{"id": "world-of-warcraft|295847", "b": 1, "n": "Valdrakken\nStibbins", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stibbins", "s": "Stibbins was a marmoni found near Ailith Stonebreeze in Gladiator's Refuge in Valdrakken.", "t": "Stibbins"}
+{"id": "world-of-warcraft|295847", "u": "https://warcraft.wiki.gg/wiki/Stibbins", "t": "Stibbins", "b": 1, "n": "Stibbins", "p": [], "x": [], "f": [], "z": "none stated: Marmoni NPC, no ability stated", "st": "game", "s": "Valdrakken Stibbins was a marmoni found near Ailith Stonebreeze in Gladiator's Refuge in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|295848", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stitchyard_Horror", "t": "Stitchyard Horror"}
 {"id": "world-of-warcraft|295849", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stitchyard_Specialist", "t": "Stitchyard Specialist"}
 {"id": "world-of-warcraft|295850", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stitched_Haranir_Rug", "t": "Stitched Haranir Rug"}

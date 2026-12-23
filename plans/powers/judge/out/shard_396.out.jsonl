@@ -1,7 +1,7 @@
 {"id": "world-of-warcraft|106398", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Expedition", "t": "Horde Expedition"}
 {"id": "world-of-warcraft|106400", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horizon_Scout_Engineer", "t": "Horizon Scout Engineer"}
 {"id": "world-of-warcraft|106402", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horizon_Scout_Crewman", "t": "Horizon Scout Crewman"}
-{"id": "world-of-warcraft|106403", "b": 1, "n": "Horgoru the Collector", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horgoru_the_Collector", "s": "Horgoru the Collector is a Stone giant general goods vendor at Bouldercrag's Refuge in the Storm Peaks.", "t": "Horgoru the Collector"}
+{"id": "world-of-warcraft|106403", "u": "https://wowpedia.fandom.com/wiki/Horgoru_the_Collector", "t": "Horgoru the Collector", "b": 1, "n": "Horgoru the Collector", "p": [], "x": [], "f": [], "z": "none stated: vendor, stone giant; no ability stated", "st": "game", "s": "Horgoru the Collector is a Stone giant general goods vendor at Bouldercrag's Refuge in the Storm Peaks.", "fq": ""}
 {"id": "world-of-warcraft|106405", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Silithyst_Sentinel", "t": "Horde Silithyst Sentinel"}
 {"id": "world-of-warcraft|106408", "b": 2, "k": "armor", "n": "Horned Helm of Varos", "m": 1, "q": "The Horned Helm of Varos drops from Varos Cloudstrider in the Oculus on normal mode.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Horned_Helm_of_Varos", "s": "The Horned Helm of Varos drops from Varos Cloudstrider in the Oculus on normal mode.", "t": "Horned Helm of Varos"}
 {"id": "world-of-warcraft|106410", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Halaani_Guard", "t": "Horde Halaani Guard"}
@@ -37,13 +37,13 @@
 {"id": "world-of-warcraft|106464", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horrid_Abomination", "t": "Horrid Abomination"}
 {"id": "world-of-warcraft|106467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Landing", "t": "Horde Landing"}
 {"id": "world-of-warcraft|106469", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hornet_Hunting", "t": "Hornet Hunting"}
-{"id": "world-of-warcraft|106470", "b": 1, "n": "__NOTOC__\nHorghast Flarecrazed", "p": [{"id": "blink", "m": 1, "q": "Shadowstep — Attempts to step through the shadows and reappear behind your enemy.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horghast_Flarecrazed", "s": "__NOTOC__ Horghast Flarecrazed is Dark Iron dwarf and leader of the invasion force that seized control over Menethil Keep.", "t": "Horghast Flarecrazed"}
+{"id": "world-of-warcraft|106470", "u": "https://wowpedia.fandom.com/wiki/Horghast_Flarecrazed", "t": "Horghast Flarecrazed", "b": 1, "n": "Horghast Flarecrazed", "p": [{"id": "blink", "m": 1, "q": "Attempts to step through the shadows and reappear behind your enemy.", "c": "m"}], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Horghast Flarecrazed is Dark Iron dwarf and leader of the invasion force that seized control over Menethil Keep.", "fq": ""}
 {"id": "world-of-warcraft|106474", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Druid", "t": "Horde Druid"}
 {"id": "world-of-warcraft|106476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hornbill_Strider", "t": "Hornbill Strider"}
 {"id": "world-of-warcraft|106477", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hopeless_Monk", "t": "Hopeless Monk"}
 {"id": "world-of-warcraft|106478", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hopeless_Acolyte", "t": "Hopeless Acolyte"}
 {"id": "world-of-warcraft|106480", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Seadog", "t": "Horde Seadog"}
-{"id": "world-of-warcraft|106482", "b": 1, "n": "Horoo the Flamekeeper", "p": [], "x": ["moonfire"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horoo_the_Flamekeeper", "s": "Horoo the Flamekeeper is a wildkin ghost found in Darkshore.", "t": "Horoo the Flamekeeper"}
+{"id": "world-of-warcraft|106482", "u": "https://wowpedia.fandom.com/wiki/Horoo_the_Flamekeeper", "t": "Horoo the Flamekeeper", "b": 1, "n": "Horoo the Flamekeeper", "p": [], "x": ["ghost", "moonfire"], "f": [], "z": "", "st": "game", "s": "Horoo the Flamekeeper is a wildkin ghost found in Darkshore.", "fq": ""}
 {"id": "world-of-warcraft|106483", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horrid_March", "t": "Horrid March"}
 {"id": "world-of-warcraft|106484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Invader", "t": "Horde Invader"}
 {"id": "world-of-warcraft|106485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horns_of_the_Left_Hand_Path", "t": "Horns of the Left Hand Path"}
@@ -57,11 +57,11 @@
 {"id": "world-of-warcraft|106497", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Hunter", "t": "Horde Hunter"}
 {"id": "world-of-warcraft|106498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Priest", "t": "Horde Priest"}
 {"id": "world-of-warcraft|106502", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horned_Battlebeast", "t": "Horned Battlebeast"}
-{"id": "world-of-warcraft|106503", "b": 1, "n": "Horgak the Enslaver", "p": [], "x": ["thermal expansion/collapse"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horgak_the_Enslaver", "s": "Horgak the Enslaver is a mogu leader found in the central tower in the Diremoor on the Isle of Thunder that plans to mount attacks against the Kirin Tor Offensive and the Sunreaver Onslaught.", "t": "Horgak the Enslaver"}
-{"id": "world-of-warcraft|106507", "b": 1, "n": "Hopsmaster Chang", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hopsmaster_Chang", "s": "Hopsmaster Chang is a pandaren found on the outskirts of Halfhill in the Valley of the Four Winds.", "t": "Hopsmaster Chang"}
+{"id": "world-of-warcraft|106503", "u": "https://wowpedia.fandom.com/wiki/Horgak_the_Enslaver", "t": "Horgak the Enslaver", "b": 1, "n": "Horgak the Enslaver", "p": [], "x": ["vortex magic", "fire magic", "vacuum magic", "chain attack"], "f": [], "z": "", "st": "game", "s": "Horgak the Enslaver is a mogu leader found in the central tower in the Diremoor on the Isle of Thunder that plans to mount attacks against the Kirin Tor Offensive and the Sunreaver Onslaught.", "fq": ""}
+{"id": "world-of-warcraft|106507", "u": "https://wowpedia.fandom.com/wiki/Hopsmaster_Chang", "t": "Hopsmaster Chang", "b": 1, "n": "Hopsmaster Chang", "p": [], "x": [], "f": [], "z": "none stated: pandaren quest NPC, no ability stated", "st": "game", "s": "Hopsmaster Chang is a pandaren found on the outskirts of Halfhill in the Valley of the Four Winds.", "fq": ""}
 {"id": "world-of-warcraft|106508", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hordebreaker", "t": "Hordebreaker"}
 {"id": "world-of-warcraft|106509", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Cage_Key", "t": "Horde Cage Key"}
-{"id": "world-of-warcraft|106510", "b": 1, "n": "Hopswift", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hopswift", "s": "Hopswift is a grummle located at the Celestial Court on the Timeless Isle.", "t": "Hopswift"}
+{"id": "world-of-warcraft|106510", "u": "https://wowpedia.fandom.com/wiki/Hopswift", "t": "Hopswift", "b": 1, "n": "Hopswift", "p": [], "x": [], "f": [], "z": "none stated: grummle mail service NPC, no ability stated", "st": "game", "s": "Hopswift is a grummle located at the Celestial Court on the Timeless Isle.", "fq": ""}
 {"id": "world-of-warcraft|106511", "b": 2, "k": "weapon", "n": "Horned Mace of the Old Ones", "m": 1, "q": "The Horned Mace of the Old Ones drops from Garrosh Hellscream in the Siege of Orgrimmar.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Horned_Mace_of_the_Old_Ones", "s": "__NOTOC__ The Horned Mace of the Old Ones drops from Garrosh Hellscream in the Siege of Orgrimmar.", "t": "Horned Mace of the Old Ones"}
 {"id": "world-of-warcraft|106512", "b": 2, "k": "armor", "n": "Hopeglow Spaulders", "m": 1, "q": "Hopeglow Spaulders drop from Garrosh Hellscream in the Siege of Orgrimmar.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Hopeglow_Spaulders", "s": "__NOTOC__ Hopeglow Spaulders drop from Garrosh Hellscream in the Siege of Orgrimmar.", "t": "Hopeglow Spaulders"}
 {"id": "world-of-warcraft|106513", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hopocalypse_Now%21", "t": "Hopocalypse Now!"}
@@ -75,7 +75,7 @@
 {"id": "world-of-warcraft|106524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Supply_Chest_Key", "t": "Horde Supply Chest Key"}
 {"id": "world-of-warcraft|106525", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Supply_Chest", "t": "Horde Supply Chest"}
 {"id": "world-of-warcraft|106528", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Encampment", "t": "Horde Encampment"}
-{"id": "world-of-warcraft|106532", "b": 1, "n": "Horgg", "p": [], "x": ["ground smash"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horgg", "s": "Horgg is a gronnling located at The Pit in Gorgrond.", "t": "Horgg"}
+{"id": "world-of-warcraft|106532", "u": "https://wowpedia.fandom.com/wiki/Horgg", "t": "Horgg", "b": 1, "n": "Horgg", "p": [], "x": ["ground smash", "headcrack"], "f": [], "z": "", "st": "game", "s": "Horgg is a gronnling located at The Pit in Gorgrond.", "fq": ""}
 {"id": "world-of-warcraft|106534", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Sailor", "t": "Horde Sailor"}
 {"id": "world-of-warcraft|106537", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Strongbox", "t": "Horde Strongbox"}
 {"id": "world-of-warcraft|106540", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Recruit", "t": "Horde Recruit"}
@@ -94,8 +94,8 @@
 {"id": "world-of-warcraft|106556", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horizon%27s_Edge", "t": "Horizon's Edge"}
 {"id": "world-of-warcraft|106559", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_Fecundity", "t": "Horn of Fecundity"}
 {"id": "world-of-warcraft|106560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Fanatic", "t": "Horde Fanatic"}
-{"id": "world-of-warcraft|106561", "b": 1, "n": "Tirisfal Glades\nHorrific Aberration", "p": [], "x": ["void bolt"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horrific_Aberration", "s": "Horrific Aberration is a voidwalker located in Tirisfal Glades during The Silver Hand (quest).", "t": "Horrific Aberration"}
-{"id": "world-of-warcraft|106562", "b": 1, "n": "Horrible Haunter", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horrible_Haunter", "s": "Horrible Haunter was an ogre ghost located in Haunted Precipice in Talador.", "t": "Horrible Haunter"}
+{"id": "world-of-warcraft|106561", "u": "https://wowpedia.fandom.com/wiki/Horrific_Aberration", "t": "Horrific Aberration", "b": 1, "n": "Horrific Aberration", "p": [], "x": ["void magic", "fire breath"], "f": [], "z": "", "st": "game", "s": "Tirisfal Glades Horrific Aberration is a voidwalker located in Tirisfal Glades during The Silver Hand (quest).", "fq": ""}
+{"id": "world-of-warcraft|106562", "u": "https://wowpedia.fandom.com/wiki/Horrible_Haunter", "t": "Horrible Haunter", "b": 1, "n": "Horrible Haunter", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Horrible Haunter was an ogre ghost located in Haunted Precipice in Talador.", "fq": ""}
 {"id": "world-of-warcraft|106563", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Slave", "t": "Horde Slave"}
 {"id": "world-of-warcraft|106566", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Vanguard", "t": "Horde Vanguard"}
 {"id": "world-of-warcraft|106569", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Mage_Infantry", "t": "Horde Mage Infantry"}
@@ -149,7 +149,7 @@
 {"id": "world-of-warcraft|106643", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Tabard", "t": "Horde Tabard"}
 {"id": "world-of-warcraft|106644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Spiritcaller", "t": "Horde Spiritcaller"}
 {"id": "world-of-warcraft|106645", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Wyvernrider", "t": "Horde Wyvernrider"}
-{"id": "world-of-warcraft|106648", "b": 1, "n": "Horker", "p": [], "x": ["sonic bark"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horker", "s": "Horker is a lion seal located in Venture Bay in the Grizzly Hills.", "t": "Horker"}
+{"id": "world-of-warcraft|106648", "u": "https://wowpedia.fandom.com/wiki/Horker", "t": "Horker", "b": 1, "n": "Horker", "p": [], "x": ["sonic bark"], "f": [], "z": "", "st": "game", "s": "Horker is a lion seal located in Venture Bay in the Grizzly Hills.", "fq": ""}
 {"id": "world-of-warcraft|106651", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_the_Skeletal_Mount", "t": "Horn of the Skeletal Mount"}
 {"id": "world-of-warcraft|106652", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hopeless_Vessel", "t": "Hopeless Vessel"}
 {"id": "world-of-warcraft|106654", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Camp", "t": "Horde Camp"}
@@ -160,14 +160,14 @@
 {"id": "world-of-warcraft|106663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Yak", "t": "Horde Yak"}
 {"id": "world-of-warcraft|106664", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_Hatuun", "t": "Horn of Hatuun"}
 {"id": "world-of-warcraft|106665", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horde_Field_Defender", "t": "Horde Field Defender"}
-{"id": "world-of-warcraft|106667", "b": 1, "n": "Hornswoggle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hornswoggle", "s": "Hornswoggle is a baby parrot pet located near Trainer Iris Greedsway in the Eye of Azshara.", "t": "Hornswoggle"}
+{"id": "world-of-warcraft|106667", "u": "https://wowpedia.fandom.com/wiki/Hornswoggle", "t": "Hornswoggle", "b": 1, "n": "Hornswoggle", "p": [], "x": [], "f": [], "z": "none stated: baby parrot pet, no ability stated", "st": "game", "s": "Hornswoggle is a baby parrot pet located near Trainer Iris Greedsway in the Eye of Azshara.", "fq": ""}
 {"id": "world-of-warcraft|106669", "b": 2, "k": "armor", "n": "Horned Hood of Retaliation", "m": 1, "q": "The Horned Hood of Retaliation drops from Inquisitor Meto in Naigtal and Sotanathor in Sangua.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Horned_Hood_of_Retaliation", "s": "The Horned Hood of Retaliation drops from Inquisitor Meto in Naigtal and Sotanathor in Sangua.", "t": "Horned Hood of Retaliation"}
 {"id": "world-of-warcraft|106671", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hornswog_Hide_Scraps", "t": "Hornswog Hide Scraps"}
 {"id": "world-of-warcraft|106672", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hornswog", "t": "Hornswog"}
 {"id": "world-of-warcraft|106674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hopefully_Healthy", "t": "Hopefully Healthy"}
 {"id": "world-of-warcraft|106675", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_the_Wild_Hunt", "t": "Horn of the Wild Hunt"}
 {"id": "world-of-warcraft|106676", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_o%27_Mead", "t": "Horn o' Mead"}
-{"id": "world-of-warcraft|106679", "b": 1, "n": "Horace \"Scalding\" Stern", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horace_%22Scalding%22_Stern", "s": "Horace \"Scalding\" Stern is a human located at the Obsidian Bulwark in the Waking Shores.", "t": "Horace \"Scalding\" Stern"}
+{"id": "world-of-warcraft|106679", "u": "https://wowpedia.fandom.com/wiki/Horace_%22Scalding%22_Stern", "t": "Horace \"Scalding\" Stern", "b": 1, "n": "Horace \"Scalding\" Stern", "p": [], "x": [], "f": [], "z": "none stated: human NPC, no ability stated", "st": "game", "s": "Horace \"Scalding\" Stern is a human located at the Obsidian Bulwark in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|106680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_Drusahl", "t": "Horn of Drusahl"}
 {"id": "world-of-warcraft|106681", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_Signet", "t": "Horn Signet"}
 {"id": "world-of-warcraft|106682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_Signet_of_Katrinasa", "t": "Horn Signet of Katrinasa"}
@@ -187,7 +187,7 @@
 {"id": "world-of-warcraft|106702", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horned_Filcher", "t": "Horned Filcher"}
 {"id": "world-of-warcraft|106703", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_Scorxia", "t": "Horn of Scorxia"}
 {"id": "world-of-warcraft|106704", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horadric_Haversack", "t": "Horadric Haversack"}
-{"id": "world-of-warcraft|106705", "b": 1, "n": "The Horrible Error", "p": [], "x": ["gushing ooze"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horrible_Error", "s": "The Horrible Error is a slime giant located in the central room of Zskera Vault: Ur in the Forbidden Reach.", "t": "Horrible Error"}
+{"id": "world-of-warcraft|106705", "u": "https://wowpedia.fandom.com/wiki/Horrible_Error", "t": "Horrible Error", "b": 1, "n": "Horrible Error", "p": [], "x": ["gushing ooze"], "f": [], "z": "", "st": "game", "s": "The Horrible Error is a slime giant located in the central room of Zskera Vault: Ur in the Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|106708", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horns_of_Discipline", "t": "Horns of Discipline"}
 {"id": "world-of-warcraft|106709", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_the_White_War_Wolf", "t": "Horn of the White War Wolf"}
 {"id": "world-of-warcraft|106711", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horn_of_Raging_Tempests", "t": "Horn of Raging Tempests"}
@@ -205,7 +205,7 @@
 {"id": "world-of-warcraft|106750", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hourglass_of_the_Unraveller", "t": "Hourglass of the Unraveller"}
 {"id": "world-of-warcraft|106753", "b": 0, "u": "https://wowpedia.fandom.com/wiki/How_to_Break_Into_the_Arcatraz", "t": "How to Break Into the Arcatraz"}
 {"id": "world-of-warcraft|106755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hotfix", "t": "Hotfix"}
-{"id": "world-of-warcraft|106756", "b": 1, "n": "__NOTOC__\nHorvon the Armorer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horvon_the_Armorer", "s": "__NOTOC__ Horvon the Armorer is a draenei ghost blacksmithing vendor located at the entrance to the Auchenai Crypts in Terokkar Forest.", "t": "Horvon the Armorer"}
+{"id": "world-of-warcraft|106756", "u": "https://wowpedia.fandom.com/wiki/Horvon_the_Armorer", "t": "Horvon the Armorer", "b": 1, "n": "Horvon the Armorer", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Horvon the Armorer is a draenei ghost blacksmithing vendor located at the entrance to the Auchenai Crypts in Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|106760", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hot_Buttered_Trout", "t": "Hot Buttered Trout"}
 {"id": "world-of-warcraft|106762", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hot_Lion_Chops", "t": "Hot Lion Chops"}
 {"id": "world-of-warcraft|106767", "b": 0, "u": "https://wowpedia.fandom.com/wiki/House_of_the_Arcane_Contraption", "t": "House of the Arcane Contraption"}
@@ -234,8 +234,8 @@
 {"id": "world-of-warcraft|106820", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hot_air_balloon", "t": "Hot air balloon"}
 {"id": "world-of-warcraft|106821", "b": 2, "k": "vehicle", "n": "Hot Rod", "m": 1, "q": "The Hot Rod is a goblin vehicle driven by the successful goblin players around Kezan.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Hot_Rod", "s": "The Hot Rod is a goblin vehicle driven by the successful goblin players around Kezan.", "t": "Hot Rod"}
 {"id": "world-of-warcraft|106822", "b": 2, "k": "weapon", "n": "Houndmaster's Crossbow", "m": 1, "q": "Houndmaster's Crossbow is a quest reward from From the Shadows (quest).", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Houndmaster%27s_Crossbow", "s": "Houndmaster's Crossbow is a quest reward from From the Shadows (quest).", "t": "Houndmaster's Crossbow"}
-{"id": "world-of-warcraft|106824", "b": 1, "n": "Horzak Zignibble", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horzak_Zignibble", "s": "Horzak Zignibble is a level 16 quest giver located at the Orgrimmar Rocketway Exchange in Azshara.", "t": "Horzak Zignibble"}
-{"id": "world-of-warcraft|106826", "b": 1, "n": "Hortak Kenzo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hortak_Kenzo", "s": "Hortak Kenzo is a goblin tailoring supply vendor found at Dragonmaw Port in the Twilight Highlands.", "t": "Hortak Kenzo"}
+{"id": "world-of-warcraft|106824", "u": "https://wowpedia.fandom.com/wiki/Horzak_Zignibble", "t": "Horzak Zignibble", "b": 1, "n": "Horzak Zignibble", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Horzak Zignibble is a level 16 quest giver located at the Orgrimmar Rocketway Exchange in Azshara.", "fq": ""}
+{"id": "world-of-warcraft|106826", "u": "https://wowpedia.fandom.com/wiki/Hortak_Kenzo", "t": "Hortak Kenzo", "b": 1, "n": "Hortak Kenzo", "p": [], "x": [], "f": [], "z": "none stated: tailoring supply vendor, no ability stated", "st": "game", "s": "Hortak Kenzo is a goblin tailoring supply vendor found at Dragonmaw Port in the Twilight Highlands.", "fq": ""}
 {"id": "world-of-warcraft|106828", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Horrorguard", "t": "Horrorguard"}
 {"id": "world-of-warcraft|106832", "b": 2, "k": "armor", "n": "Hot Spring Sandals", "m": 1, "q": "Hot Spring Sandals is a quest reward from Threat of the Winterfall.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Hot_Spring_Sandals", "s": "Hot Spring Sandals is a quest reward from Threat of the Winterfall.", "t": "Hot Spring Sandals"}
 {"id": "world-of-warcraft|106833", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Hour of Twilight page text absent/unresolved"}
@@ -243,8 +243,8 @@
 {"id": "world-of-warcraft|106837", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hounds_of_Shannox", "t": "Hounds of Shannox"}
 {"id": "world-of-warcraft|106839", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Howling_Banshee", "t": "Howling Banshee"}
 {"id": "world-of-warcraft|106840", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hour_of_Twilight_loot", "t": "Hour of Twilight loot"}
-{"id": "world-of-warcraft|106843", "b": 1, "n": "Horton Gimbleheart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horton_Gimbleheart", "s": "Horton Gimbleheart is a gnome quest giver found in Northwatch Hold in the Southern Barrens.", "t": "Horton Gimbleheart"}
-{"id": "world-of-warcraft|106845", "b": 1, "n": "Horton Hornblower", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Horton_Hornblower", "s": "Horton Hornblower is a goblin located on a dock at the mouth of the Southfury River.", "t": "Horton Hornblower"}
+{"id": "world-of-warcraft|106843", "u": "https://wowpedia.fandom.com/wiki/Horton_Gimbleheart", "t": "Horton Gimbleheart", "b": 1, "n": "Horton Gimbleheart", "p": [], "x": [], "f": [], "z": "none stated: gnome quest giver, no ability stated", "st": "game", "s": "Horton Gimbleheart is a gnome quest giver found in Northwatch Hold in the Southern Barrens.", "fq": ""}
+{"id": "world-of-warcraft|106845", "u": "https://wowpedia.fandom.com/wiki/Horton_Hornblower", "t": "Horton Hornblower", "b": 1, "n": "Horton Hornblower", "p": [], "x": [], "f": [], "z": "none stated: riverboat owner, no ability stated", "st": "game", "s": "Horton Hornblower is a goblin located on a dock at the mouth of the Southfury River.", "fq": ""}
 {"id": "world-of-warcraft|106848", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hozen_Brawler", "t": "Hozen Brawler"}
 {"id": "world-of-warcraft|106852", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Howlingwind_Trail", "t": "Howlingwind Trail"}
 {"id": "world-of-warcraft|106853", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Howlingwind_Cavern", "t": "Howlingwind Cavern"}

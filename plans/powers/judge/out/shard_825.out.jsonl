@@ -9,28 +9,28 @@
 {"id": "world-of-warcraft|306601", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Whorlwing_Basin", "t": "Whorlwing Basin"}
 {"id": "world-of-warcraft|306606", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Who_am_I%3F", "t": "Who am I?"}
 {"id": "world-of-warcraft|306608", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wick%27s_Lead", "t": "Wick's Lead"}
-{"id": "world-of-warcraft|306609", "b": 1, "n": "The Weaver the Classic quest The Weaver", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Widow_Arak%27nai", "s": "Widow Arak'nai, codenamed the Weaver, is one of the three leaders of the Severed Threads conspiracy, the other two being Anub'azal (the General) and Executor Nizrek (the Vizier).", "t": "Widow Arak'nai"}
+{"id": "world-of-warcraft|306609", "u": "https://warcraft.wiki.gg/wiki/Widow_Arak%27nai", "t": "Widow Arak'nai", "b": 1, "n": "Widow Arak'nai", "p": [], "x": [], "f": [], "z": "none stated: Severed Threads leader; no ability stated", "st": "game", "s": "The Weaver the Classic quest The Weaver (quest) Widow the Dalaran NPC The Widow Widow Arak'nai, codenamed the Weaver, is one of the three leaders of the Severed Threads conspiracy, the other two being", "fq": ""}
 {"id": "world-of-warcraft|306610", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Widow%27s_Undercrawler", "t": "Widow's Undercrawler"}
 {"id": "world-of-warcraft|306611", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wide-Eyed_Wonder", "t": "Wide-Eyed Wonder"}
-{"id": "world-of-warcraft|306614", "b": 1, "n": "Wicktor", "p": [], "x": ["clawing pounce bleed"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wicktor", "s": "Wicktor is a mole located in Mourning Rise on the Isle of Dorn.", "t": "Wicktor"}
+{"id": "world-of-warcraft|306614", "u": "https://warcraft.wiki.gg/wiki/Wicktor", "t": "Wicktor", "b": 1, "n": "Wicktor", "p": [], "x": ["clawing pounce"], "f": [], "z": "", "st": "game", "s": "Wicktor is a mole located in Mourning Rise on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|306615", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Whoopy", "t": "Whoopy"}
 {"id": "world-of-warcraft|306616", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Coast", "t": "Wild Coast"}
 {"id": "world-of-warcraft|306618", "b": 2, "k": "armor", "n": "Wicked Felheart", "m": 1, "q": "Wicked Felheart is the sod Tier 1 tanking armor set for Warlocks.", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Wicked_Felheart", "s": "Wicked Felheart is the Tier 1 tanking armor set for Warlocks.", "t": "Wicked Felheart"}
 {"id": "world-of-warcraft|306619", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Corrupted_Boots%2C_Legs%2C_and_Shoulders_Set", "t": "Corrupted Boots, Legs, and Shoulders Set"}
 {"id": "world-of-warcraft|306620", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wicked_Gloves_and_Belt_Set", "t": "Wicked Gloves and Belt Set"}
 {"id": "world-of-warcraft|306621", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wicked_Helm_and_Chestpiece_Set", "t": "Wicked Helm and Chestpiece Set"}
-{"id": "world-of-warcraft|306622", "b": 1, "n": "Wickbreaker", "p": [], "x": ["fireburst"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wickbreaker", "s": "Wickbreaker is a fire elemental located at the Lost Mines in the Ringing Deeps during the quest Retaking the Mines.", "t": "Wickbreaker"}
+{"id": "world-of-warcraft|306622", "u": "https://warcraft.wiki.gg/wiki/Wickbreaker", "t": "Wickbreaker", "b": 1, "n": "Wickbreaker", "p": [{"id": "fireball", "m": 1, "q": "Inflicts Fire damage to enemies within 3 yards of the impact.", "c": "l"}], "x": ["fire elemental"], "f": [], "z": "", "st": "game", "s": "Wickbreaker is a fire elemental located at the Lost Mines in the Ringing Deeps during the quest Retaking the Mines.", "fq": ""}
 {"id": "world-of-warcraft|306624", "b": 2, "k": "armor", "n": "Wicked Nemesis", "m": 1, "q": "Wicked Nemesis is the sod Tier 2 tanking armor set for Warlocks.", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Wicked_Nemesis", "s": "Wicked Nemesis is the Tier 2 tanking armor set for Warlocks.", "t": "Wicked Nemesis"}
-{"id": "world-of-warcraft|306625", "b": 1, "n": "Wikky", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wikky", "s": "Wikky was a goblin located in the Writhing Fields in the Ringing Deeps who was killed by Gozzic Cogcrane.", "t": "Wikky"}
+{"id": "world-of-warcraft|306625", "u": "https://warcraft.wiki.gg/wiki/Wikky", "t": "Wikky", "b": 1, "n": "Wikky", "p": [], "x": [], "f": [], "z": "none stated: goblin killed by Gozzic Cogcrane; no ability stated", "st": "game", "s": "Wikky was a goblin located in the Writhing Fields in the Ringing Deeps who was killed by Gozzic Cogcrane.", "fq": ""}
 {"id": "world-of-warcraft|306626", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wick%27s_Golden_Loop", "t": "Wick's Golden Loop"}
 {"id": "world-of-warcraft|306627", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wickerbelt_of_Reclaiming_Blight", "t": "Wickerbelt of Reclaiming Blight"}
 {"id": "world-of-warcraft|306630", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Who_are_the_Dastardly_Duos%3F", "t": "Who are the Dastardly Duos?"}
 {"id": "world-of-warcraft|306633", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wicker_Wisps", "t": "Wicker Wisps"}
 {"id": "world-of-warcraft|306634", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Carp", "t": "Wild Carp"}
 {"id": "world-of-warcraft|306635", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wickerman_Ashes", "t": "Wickerman Ashes"}
-{"id": "world-of-warcraft|306636", "b": 1, "n": "Azj-Kahet\nWidowcore", "p": [], "x": ["lava blast"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Widowcore", "s": "Widowcore is a fire spider located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.", "t": "Widowcore"}
+{"id": "world-of-warcraft|306636", "u": "https://warcraft.wiki.gg/wiki/Widowcore", "t": "Widowcore", "b": 1, "n": "Widowcore", "p": [{"id": "barrage", "m": 1, "q": "Searing Barrage", "c": "l"}], "x": ["lava blast", "lava pool"], "f": [], "z": "", "st": "game", "s": "Azj-Kahet Widowcore is a fire spider located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.", "fq": ""}
 {"id": "world-of-warcraft|306638", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Boar", "t": "Wild Boar"}
-{"id": "world-of-warcraft|306639", "b": 1, "n": "Wila'ma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wila%27ma", "s": "Wila'ma, a mammoth loa and the Loa of Travelers, is one that lives in the heart of many forest tribes.", "t": "Wila'ma"}
+{"id": "world-of-warcraft|306639", "u": "https://warcraft.wiki.gg/wiki/Wila%27ma", "t": "Wila'ma", "b": 1, "n": "Wila'ma", "p": [], "x": [], "f": [], "z": "none stated: loa deity of travelers; no ability stated", "st": "game", "s": "Wila'ma, a mammoth loa and the Loa of Travelers, is one that lives in the heart of many forest tribes.", "fq": ""}
 {"id": "world-of-warcraft|306641", "b": 2, "k": "weapon", "n": "gnarled oak staff", "m": 2, "q": "The staff allows its wielder to cast a plethora of druid spells", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Whitheroak", "s": "This gnarled oak staff has a long grip wrapped tightly with thin strips of leather.", "t": "Whitheroak"}
 {"id": "world-of-warcraft|306642", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wide_Hide-Covered_Bench", "t": "Wide Hide-Covered Bench"}
 {"id": "world-of-warcraft|306643", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wicker_Basket", "t": "Wicker Basket"}
@@ -84,7 +84,7 @@
 {"id": "world-of-warcraft|306698", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Gladiator%27s_Dreadplate_Armor", "t": "Wild Gladiator's Dreadplate Armor"}
 {"id": "world-of-warcraft|306699", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Experimentation", "t": "Wild Experimentation"}
 {"id": "world-of-warcraft|306700", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Goresnout", "t": "Wild Goresnout"}
-{"id": "world-of-warcraft|306701", "b": 1, "n": "Wild Flaskataur", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wild_Flaskataur%2C_Esq.", "s": "Wild Flaskataur, Esq.", "t": "Wild Flaskataur, Esq."}
+{"id": "world-of-warcraft|306701", "u": "https://warcraft.wiki.gg/wiki/Wild_Flaskataur%2C_Esq.", "t": "Wild Flaskataur, Esq.", "b": 1, "n": "Wild Flaskataur, Esq.", "p": [], "x": [], "f": [], "z": "none stated: PTR tauren; no ability stated", "st": "game", "s": "Wild Flaskataur, Esq.", "fq": ""}
 {"id": "world-of-warcraft|306703", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Dragonstone_Shoulderguards", "t": "Wild Dragonstone Shoulderguards"}
 {"id": "world-of-warcraft|306705", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Flower", "t": "Wild Flower"}
 {"id": "world-of-warcraft|306706", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Gladiator%27s_Insignia_of_Dominance", "t": "Wild Gladiator's Insignia of Dominance"}
@@ -181,13 +181,13 @@
 {"id": "world-of-warcraft|306860", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wildwhisper_Draught", "t": "Wildwhisper Draught"}
 {"id": "world-of-warcraft|306862", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Will_of_the_Atal%27ai_Warrior", "t": "Will of the Atal'ai Warrior"}
 {"id": "world-of-warcraft|306863", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wind_Serpent_Skull", "t": "Wind Serpent Skull"}
-{"id": "world-of-warcraft|306867", "b": 1, "n": "Wilton Hillhelm", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wilton_Hillhelm", "s": "Wilton Hillhelm is an Arathi located at Hillhelm Stead in Hallowfall.", "t": "Wilton Hillhelm"}
+{"id": "world-of-warcraft|306867", "u": "https://warcraft.wiki.gg/wiki/Wilton_Hillhelm", "t": "Wilton Hillhelm", "b": 1, "n": "Wilton Hillhelm", "p": [], "x": [], "f": [], "z": "none stated: Arathi vendor; no ability stated", "st": "game", "s": "Wilton Hillhelm is an Arathi located at Hillhelm Stead in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|306868", "b": 2, "k": "armor", "n": "Wilfull Judgement", "m": 1, "q": "Wilfull Judgement is the sod Tier 2 armor set for Protection Paladins.", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Wilfull_Judgement", "s": "Wilfull Judgement is the Tier 2 armor set for Protection Paladins.", "t": "Wilfull Judgement"}
 {"id": "world-of-warcraft|306869", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wind-Up_Woofer", "t": "Wind-Up Woofer"}
 {"id": "world-of-warcraft|306870", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wind-Up_Wuffi", "t": "Wind-Up Wuffi"}
-{"id": "world-of-warcraft|306871", "b": 1, "n": "Azure Span\n__NOTOC__\nWilrive", "p": [], "x": ["water fists", "damage boost"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wilrive", "s": "__NOTOC__ Wilrive is a water elemental located in Timbertooth Trail in the Azure Span.", "t": "Wilrive"}
+{"id": "world-of-warcraft|306871", "u": "https://warcraft.wiki.gg/wiki/Wilrive", "t": "Wilrive", "b": 1, "n": "Wilrive", "p": [], "x": ["damcrusher", "river's rage", "water elemental"], "f": [], "z": "", "st": "game", "s": "Azure Span __NOTOC__ Wilrive is a water elemental located in Timbertooth Trail in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|306875", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Win-Win_Situation", "t": "Win-Win Situation"}
-{"id": "world-of-warcraft|306876", "b": 1, "n": "__NOTOC__\nWin'sa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Win%27sa", "s": "__NOTOC__ Win'sa is a Zandalari troll located in Hammerfall in the Arathi Highlands.", "t": "Win'sa"}
+{"id": "world-of-warcraft|306876", "u": "https://warcraft.wiki.gg/wiki/Win%27sa", "t": "Win'sa", "b": 1, "n": "Win'sa", "p": [], "x": [], "f": [], "z": "none stated: Zandalari vendor; no ability stated", "st": "game", "s": "__NOTOC__ Win'sa is a Zandalari troll located in Hammerfall in the Arathi Highlands.", "fq": ""}
 {"id": "world-of-warcraft|306877", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wildstalker%27s_Hunting_Quiver", "t": "Wildstalker's Hunting Quiver"}
 {"id": "world-of-warcraft|306878", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Willbreaker_Champion", "t": "Willbreaker Champion"}
 {"id": "world-of-warcraft|306879", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windblown_Wisps_of_Hay", "t": "Windblown Wisps of Hay"}
@@ -195,7 +195,7 @@
 {"id": "world-of-warcraft|306882", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wildwater_Beaver", "t": "Wildwater Beaver"}
 {"id": "world-of-warcraft|306883", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wildwater_Kit", "t": "Wildwater Kit"}
 {"id": "world-of-warcraft|306884", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wildwater_Matriarch", "t": "Wildwater Matriarch"}
-{"id": "world-of-warcraft|306886", "b": 1, "n": "NPC\nWilliam Pickman", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/William_Pickman", "s": "William Pickman is a Forsaken cooking trainer located in Gallows' End Tavern of Brill in .", "t": "William Pickman"}
+{"id": "world-of-warcraft|306886", "u": "https://warcraft.wiki.gg/wiki/William_Pickman", "t": "William Pickman", "b": 1, "n": "William Pickman", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "NPC William Pickman is a Forsaken cooking trainer located in Gallows' End Tavern of Brill in Tirisfal Glades.", "fq": ""}
 {"id": "world-of-warcraft|306888", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wind_Sprite", "t": "Wind Sprite"}
 {"id": "world-of-warcraft|306889", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wildweaver_Masa%27zun", "t": "Wildweaver Masa'zun"}
 {"id": "world-of-warcraft|306890", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wind_Hollow", "t": "Wind Hollow"}
@@ -206,7 +206,7 @@
 {"id": "world-of-warcraft|306900", "b": 2, "k": "weapon", "n": "Windfang Sabre", "m": 1, "q": "Windfang Sabre drops from the Windfang Matriarch", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Windfang_Sabre", "s": "Windfang Sabre drops from the Windfang Matriarch at Embaari Village in", "t": "Windfang Sabre"}
 {"id": "world-of-warcraft|306901", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windswept_Albatross", "t": "Windswept Albatross"}
 {"id": "world-of-warcraft|306902", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windfury_Cone", "t": "Windfury Cone", "z": ""}
-{"id": "world-of-warcraft|306903", "b": 1, "n": "Ohn'ahran Plains\nWindseeker Avash", "p": [], "x": ["lightning bolt", "storm barricade"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Windseeker_Avash", "s": "Windseeker Avash is a centaur located in the Ohn'ahran Plains.", "t": "Windseeker Avash"}
+{"id": "world-of-warcraft|306903", "u": "https://warcraft.wiki.gg/wiki/Windseeker_Avash", "t": "Windseeker Avash", "b": 1, "n": "Windseeker Avash", "p": [], "x": ["fury of the nokhud", "lightning bolt", "storm barricade"], "f": [], "z": "", "st": "game", "s": "Ohn'ahran Plains Windseeker Avash is a centaur located in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|306905", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windreaver%27s_Belt", "t": "Windreaver's Belt"}
 {"id": "world-of-warcraft|306906", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windreaver%27s_Helm", "t": "Windreaver's Helm"}
 {"id": "world-of-warcraft|306907", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windreaver%27s_Boots", "t": "Windreaver's Boots"}
@@ -230,9 +230,9 @@
 {"id": "world-of-warcraft|306931", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windrunner_Memorabilia", "t": "Windrunner Memorabilia"}
 {"id": "world-of-warcraft|306932", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windmark_Tribal_Charm", "t": "Windmark Tribal Charm"}
 {"id": "world-of-warcraft|306935", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windshaper%27s_Chimes", "t": "Windshaper's Chimes"}
-{"id": "world-of-warcraft|306936", "b": 1, "n": "npc\nWindshaper Boro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Windshaper_Boro", "s": "Windshaper Boro is a Skyborne shaman trainer located in Thendal Village on Zephras Isle.", "t": "Windshaper Boro"}
+{"id": "world-of-warcraft|306936", "u": "https://warcraft.wiki.gg/wiki/Windshaper_Boro", "t": "Windshaper Boro", "b": 1, "n": "Windshaper Boro", "p": [], "x": [], "f": [], "z": "none stated: Shaman trainer NPC; no ability stated for him", "st": "game", "s": "npc Windshaper Boro is a Skyborne shaman trainer located in Thendal Village on Zephras Isle.", "fq": ""}
 {"id": "world-of-warcraft|306937", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windbound_Boots", "t": "Windbound Boots"}
-{"id": "world-of-warcraft|306938", "b": 1, "n": "Forever\nmob\nWindmistress Gaedress", "p": [], "x": ["gust of wind stun"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Windmistress_Gaedress", "s": "Windmistress Gaedress is a harpy found southwest of the Oracle Glade in .", "t": "Windmistress Gaedress"}
+{"id": "world-of-warcraft|306938", "u": "https://warcraft.wiki.gg/wiki/Windmistress_Gaedress", "t": "Windmistress Gaedress", "b": 1, "n": "Windmistress Gaedress", "p": [], "x": ["gust of wind"], "f": [], "z": "", "st": "game", "s": "Forever mob Windmistress Gaedress is a harpy found southwest of the Oracle Glade in Teldrassil.", "fq": ""}
 {"id": "world-of-warcraft|306939", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windsong_Crawler", "t": "Windsong Crawler"}
 {"id": "world-of-warcraft|306941", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windspeaker_Nuvu", "t": "Windspeaker Nuvu"}
 {"id": "world-of-warcraft|306942", "b": 2, "k": "weapon", "n": "Windforged Shortblade", "m": 1, "q": "The Windforged Shortblade is dropped by Den'dralass", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Windforged_Shortblade", "s": "The Windforged Shortblade is dropped by Den'dralass on Zephras Isle.", "t": "Windforged Shortblade"}

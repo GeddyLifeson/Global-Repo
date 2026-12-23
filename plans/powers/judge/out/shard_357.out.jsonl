@@ -8,7 +8,7 @@
 {"id": "world-of-warcraft|85888", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fulminant", "t": "Fulminant"}
 {"id": "world-of-warcraft|85889", "b": 2, "k": "vehicle", "n": "Full Judgment", "m": 2, "q": "Full Judgment is a battleship", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Full_Judgment", "s": "Full Judgment is a battleship located at the Lunarfall Shipyard in or at the Frostwall Shipyard in Frostfire Ridge.", "t": "Full Judgment"}
 {"id": "world-of-warcraft|85890", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Minion", "t": "Frozen Minion"}
-{"id": "world-of-warcraft|85891", "b": 1, "n": "Fungalmancer Flurgl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fungalmancer_Flurgl", "s": "Fungalmancer Flurgl is a murloc shaman featured in the Kobolds & Catacombs expansion for Hearthstone.", "t": "Fungalmancer Flurgl"}
+{"id": "world-of-warcraft|85891", "u": "https://wowpedia.fandom.com/wiki/Fungalmancer_Flurgl", "t": "Fungalmancer Flurgl", "b": 1, "n": "Fungalmancer Flurgl", "p": [], "x": ["fungus magic", "shamanism"], "f": [], "z": "", "st": "game", "s": "The fungalmancer empowers his friends.", "fq": ""}
 {"id": "world-of-warcraft|85892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frothing_Crab", "t": "Frothing Crab"}
 {"id": "world-of-warcraft|85894", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungarian", "t": "Fungarian"}
 {"id": "world-of-warcraft|85895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fruitful_Bauble", "t": "Fruitful Bauble"}
@@ -48,7 +48,7 @@
 {"id": "world-of-warcraft|85963", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_Monstrosity", "t": "Fungal Monstrosity"}
 {"id": "world-of-warcraft|85964", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Tempest", "t": "Frozen Tempest"}
 {"id": "world-of-warcraft|85968", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Full_Gores_Meal", "t": "Full Gores Meal"}
-{"id": "world-of-warcraft|85969", "b": 1, "n": "Fulminous Squall", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fulminous_Squall", "s": "Fulminous Squall is a water elemental located in Layson & Sons Rigging in Stormsong Valley.", "t": "Fulminous Squall"}
+{"id": "world-of-warcraft|85969", "u": "https://wowpedia.fandom.com/wiki/Fulminous_Squall", "t": "Fulminous Squall", "b": 1, "n": "Fulminous Squall", "p": [], "x": [], "f": [], "z": "none stated: named water elemental, no ability stated", "st": "game", "s": "Fulminous Squall is a water elemental located in Layson & Sons Rigging in Stormsong Valley.", "fq": ""}
 {"id": "world-of-warcraft|85970", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungal_Beacon", "t": "Fungal Beacon"}
 {"id": "world-of-warcraft|85974", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Sphere", "t": "Frozen Sphere"}
 {"id": "world-of-warcraft|85976", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Full_Crab_Pot", "t": "Full Crab Pot"}
@@ -88,8 +88,8 @@
 {"id": "world-of-warcraft|86038", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frosty_Spiderling", "t": "Frosty Spiderling"}
 {"id": "world-of-warcraft|86040", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Revenant", "t": "Frozen Revenant"}
 {"id": "world-of-warcraft|86042", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungishine", "t": "Fungishine"}
-{"id": "world-of-warcraft|86043", "b": 1, "n": "__NOTOC__\nFulgurb", "p": [], "x": ["armor-reducing bite", "charge"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fulgurb", "s": "__NOTOC__ Fulgurb is an argali located at the Watering Hole in the Ohn'ahran Plains.", "t": "Fulgurb"}
-{"id": "world-of-warcraft|86044", "b": 1, "n": "Waking Shores\n__NOTOC__\nFrozion", "p": [], "x": ["water magic"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Frozion", "s": "__NOTOC__ Frozion is a water elemental located on the Dragon Isles during Primal Storms.", "t": "Frozion"}
+{"id": "world-of-warcraft|86043", "u": "https://wowpedia.fandom.com/wiki/Fulgurb", "t": "Fulgurb", "b": 1, "n": "Fulgurb", "p": [], "x": ["armor reduction", "charge", "sonic interrupt"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Fulgurb is an argali located at the Watering Hole in the Ohn'ahran Plains.", "fq": ""}
+{"id": "world-of-warcraft|86044", "u": "https://wowpedia.fandom.com/wiki/Frozion", "t": "Frozion", "b": 1, "n": "Frozion", "p": [{"id": "whirlwind", "m": 1, "q": "Summons 8 Raging Twisters for 30 sec, inflicting Frost damage and knock back enemies.", "c": "l"}], "x": ["frost magic", "water magic", "summoning"], "f": [], "z": "", "st": "game", "s": "Waking Shores __NOTOC__ Frozion is a water elemental located on the Dragon Isles during Primal Storms.", "fq": ""}
 {"id": "world-of-warcraft|86045", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frosty_Flowerpine", "t": "Frosty Flowerpine"}
 {"id": "world-of-warcraft|86046", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frozen_Coffer", "t": "Frozen Coffer"}
 {"id": "world-of-warcraft|86047", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostwyrm%27s_Frigid_Stare", "t": "Frostwyrm's Frigid Stare"}
@@ -105,7 +105,7 @@
 {"id": "world-of-warcraft|86061", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Funeral_Pyre", "t": "Funeral Pyre"}
 {"id": "world-of-warcraft|86064", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furlbrow%27s_Pumpkin_Farm", "t": "Furlbrow's Pumpkin Farm"}
 {"id": "world-of-warcraft|86066", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furen%27s_Notes", "t": "Furen's Notes"}
-{"id": "world-of-warcraft|86067", "b": 1, "n": "Furl Scornbrow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furl_Scornbrow", "s": "Furl Scornbrow is an orc quest giver located in the watch tower on the hill just northwest of Razor Hill in Durotar.", "t": "Furl Scornbrow"}
+{"id": "world-of-warcraft|86067", "u": "https://wowpedia.fandom.com/wiki/Furl_Scornbrow", "t": "Furl Scornbrow", "b": 1, "n": "Furl Scornbrow", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Furl Scornbrow is an orc quest giver located in the watch tower on the hill just northwest of Razor Hill in Durotar.", "fq": ""}
 {"id": "world-of-warcraft|86068", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furen%27s_Instructions", "t": "Furen's Instructions"}
 {"id": "world-of-warcraft|86069", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furen%27s_Favor", "t": "Furen's Favor"}
 {"id": "world-of-warcraft|86078", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Medicine_Pouch", "t": "Furbolg Medicine Pouch"}
@@ -113,7 +113,7 @@
 {"id": "world-of-warcraft|86089", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furlbrow%27s_Deed_%28quest%29", "t": "Furlbrow's Deed (quest)"}
 {"id": "world-of-warcraft|86090", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungus_vendors", "t": "Fungus vendors"}
 {"id": "world-of-warcraft|86091", "b": 0, "u": "", "t": "", "z": "no source page: no source page: item row, page not found"}
-{"id": "world-of-warcraft|86093", "b": 1, "n": "Furious Mr. Pinchy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furious_Mr._Pinchy", "s": "Furious Mr.", "t": "Furious Mr. Pinchy"}
+{"id": "world-of-warcraft|86093", "u": "https://wowpedia.fandom.com/wiki/Furious_Mr._Pinchy", "t": "Furious Mr. Pinchy", "b": 1, "n": "Furious Mr. Pinchy", "p": [], "x": [], "f": [], "z": "none stated: summoned level 70 creature, no ability stated", "st": "game", "s": "Furious Mr. Pinchy is one of the possible outcomes of using rare Mr.", "fq": ""}
 {"id": "world-of-warcraft|86094", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furlbrow%27s_Pocket_Watch", "t": "Furlbrow's Pocket Watch"}
 {"id": "world-of-warcraft|86096", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furnace_%28Blackrock_Spire%29", "t": "Furnace (Blackrock Spire)"}
 {"id": "world-of-warcraft|86099", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furlbrow%27s_Wardrobe", "t": "Furlbrow's Wardrobe"}
@@ -140,7 +140,7 @@
 {"id": "world-of-warcraft|86341", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Elder_Shaman", "t": "Furbolg Elder Shaman"}
 {"id": "world-of-warcraft|86342", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Tracker", "t": "Furbolg Tracker"}
 {"id": "world-of-warcraft|86343", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fur_Lining", "t": "Fur Lining"}
-{"id": "world-of-warcraft|86346", "b": 1, "n": "Furion\n__NOTOC__\nFurien", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furien", "s": "__NOTOC__ Furien is a blood elf quest giver found at Tethris Aran in Desolace.", "t": "Furien"}
+{"id": "world-of-warcraft|86346", "u": "https://wowpedia.fandom.com/wiki/Furien", "t": "Furien", "b": 1, "n": "Furien", "p": [], "x": [], "f": [], "z": "none stated: blood elf quest giver, no ability stated", "st": "game", "s": "Furion __NOTOC__ Furien is a blood elf quest giver found at Tethris Aran in Desolace.", "fq": ""}
 {"id": "world-of-warcraft|86347", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furien%27s_Journal", "t": "Furien's Journal"}
 {"id": "world-of-warcraft|86349", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Spectral_Essence", "t": "Furious Spectral Essence"}
 {"id": "world-of-warcraft|86352", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furnace_Flasks", "t": "Furnace Flasks"}
@@ -157,12 +157,12 @@
 {"id": "world-of-warcraft|86374", "b": 0, "u": "", "t": "", "z": "no source page: no source page: item row, page not found"}
 {"id": "world-of-warcraft|86375", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Chaos", "t": "Furious Chaos"}
 {"id": "world-of-warcraft|86377", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fur_Lining_-_Agility", "t": "Fur Lining - Agility"}
-{"id": "world-of-warcraft|86380", "b": 1, "n": "__NOTOC__\nFura", "p": [], "x": ["frost magic", "summons water elemental"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fura", "s": "__NOTOC__ Fura is a blood elf located in Warspear Outpost on Ashran.", "t": "Fura"}
+{"id": "world-of-warcraft|86380", "u": "https://wowpedia.fandom.com/wiki/Fura", "t": "Fura", "b": 1, "n": "Fura", "p": [], "x": ["frost magic", "summoning", "portal magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Fura is a blood elf located in Warspear Outpost on Ashran.", "fq": ""}
 {"id": "world-of-warcraft|86381", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fungus_Covered_Shambler", "t": "Fungus Covered Shambler"}
 {"id": "world-of-warcraft|86385", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Shaman_%28Warcraft_III%29", "t": "Furbolg Shaman (Warcraft III)"}
 {"id": "world-of-warcraft|86386", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furnace_Tender%27s_Treads", "t": "Furnace Tender's Treads"}
 {"id": "world-of-warcraft|86388", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Ursa_Warrior", "t": "Furbolg Ursa Warrior"}
-{"id": "world-of-warcraft|86389", "b": 1, "n": "Furbolg Warlord", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furbolg_Warlord", "s": "The Furbolg Warlord appears in The Druids Arise.", "t": "Furbolg Warlord"}
+{"id": "world-of-warcraft|86389", "u": "https://wowpedia.fandom.com/wiki/Furbolg_Warlord", "t": "Furbolg Warlord", "b": 1, "n": "Furbolg Warlord", "p": [], "x": ["lightning magic"], "f": [], "z": "", "st": "game", "s": "The Furbolg Warlord appears in The Druids Arise.", "fq": ""}
 {"id": "world-of-warcraft|86390", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Champion", "t": "Furbolg Champion"}
 {"id": "world-of-warcraft|86391", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Trailblazer", "t": "Furbolg Trailblazer"}
 {"id": "world-of-warcraft|86392", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Hermit", "t": "Furbolg Hermit"}
@@ -185,7 +185,7 @@
 {"id": "world-of-warcraft|86436", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Wrath", "t": "Furious Wrath"}
 {"id": "world-of-warcraft|86439", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furrowed_Glen", "t": "Furrowed Glen"}
 {"id": "world-of-warcraft|86440", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furrowed_Colossus", "t": "Furrowed Colossus"}
-{"id": "world-of-warcraft|86441", "b": 1, "n": "Furous", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furous", "s": "Furous is a Mawsworn construct that spawns where Soulforger Rhovus normally would at Zovaal's Cauldron in the Maw.", "t": "Furous"}
+{"id": "world-of-warcraft|86441", "u": "https://wowpedia.fandom.com/wiki/Furous", "t": "Furous", "b": 1, "n": "Furous", "p": [], "x": [], "f": [], "z": "none stated: Mawsworn construct, no ability stated", "st": "game", "s": "Furous is a Mawsworn construct that spawns where Soulforger Rhovus normally would at Zovaal's Cauldron in the Maw.", "fq": ""}
 {"id": "world-of-warcraft|86443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Glowgullet", "t": "Furious Glowgullet"}
 {"id": "world-of-warcraft|86444", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fur_Lined_Chain_Bracers", "t": "Fur Lined Chain Bracers"}
 {"id": "world-of-warcraft|86446", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Gladiator%27s_Cuffs_of_Ascendancy", "t": "Furious Gladiator's Cuffs of Ascendancy"}
@@ -201,30 +201,30 @@
 {"id": "world-of-warcraft|86465", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Gladiator%27s_Ripper", "t": "Furious Gladiator's Ripper"}
 {"id": "world-of-warcraft|86466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Gladiator%27s_Slasher", "t": "Furious Gladiator's Slasher"}
 {"id": "world-of-warcraft|86472", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Further_Research%3A_Trebalim", "t": "Further Research: Trebalim"}
-{"id": "world-of-warcraft|86473", "b": 1, "n": "Zereth Mortis\n__NOTOC__\nFuridian", "p": [], "x": ["bleed strikes"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Furidian", "s": "__NOTOC__ Furidian is an annelid found locked in the Suspiciously Angry Vault at the Droning Precipice in Zereth Mortis.", "t": "Furidian"}
+{"id": "world-of-warcraft|86473", "u": "https://wowpedia.fandom.com/wiki/Furidian", "t": "Furidian", "b": 1, "n": "Furidian", "p": [], "x": ["melee speed buff", "bleed", "puncture damage over time", "raging flurry"], "f": [], "z": "", "st": "game", "s": "Zereth Mortis __NOTOC__ Furidian is an annelid found locked in the Suspiciously Angry Vault at the Droning Precipice in Zereth Mortis.", "fq": ""}
 {"id": "world-of-warcraft|86474", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furtive_Assassin", "t": "Furtive Assassin"}
 {"id": "world-of-warcraft|86475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furidian%27s_Inscribed_Barb", "t": "Furidian's Inscribed Barb"}
 {"id": "world-of-warcraft|86478", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Paw%27don_Defender", "t": "Furious Paw'don Defender"}
 {"id": "world-of-warcraft|86481", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furry_Gloop", "t": "Furry Gloop"}
-{"id": "world-of-warcraft|86483", "b": 1, "n": "Fureng", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fureng", "s": "Fureng is a centaur of Clan Shikaar located in the center of Maruukai in the Ohn'ahran Plains as a member of Storykeeper Jaru's audience.", "t": "Fureng"}
+{"id": "world-of-warcraft|86483", "u": "https://wowpedia.fandom.com/wiki/Fureng", "t": "Fureng", "b": 1, "n": "Fureng", "p": [], "x": [], "f": [], "z": "none stated: centaur named in Jaru's audience, no ability stated", "st": "game", "s": "Fureng is a centaur of Clan Shikaar located in the center of Maruukai in the Ohn'ahran Plains as a member of Storykeeper Jaru's audience.", "fq": ""}
 {"id": "world-of-warcraft|86484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Ragefeather", "t": "Furious Ragefeather"}
 {"id": "world-of-warcraft|86485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furious_Merchant", "t": "Furious Merchant"}
 {"id": "world-of-warcraft|86493", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Monastery", "t": "Furbolg Monastery"}
 {"id": "world-of-warcraft|86494", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Furbolg_Enlightened", "t": "Furbolg Enlightened"}
 {"id": "world-of-warcraft|86495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/G_%28looting%29", "t": "G (looting)"}
 {"id": "world-of-warcraft|86498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gadgetzan_Bruiser", "t": "Gadgetzan Bruiser"}
-{"id": "world-of-warcraft|86501", "b": 1, "n": "4.0.3a\nGahz'ranka", "p": [], "x": ["frost breath", "geyser"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gahz%27ranka", "s": "Gahz'ranka is one of the optional boss encounters found in Zul'Gurub.", "t": "Gahz'ranka"}
-{"id": "world-of-warcraft|86505", "b": 1, "n": "Fyrenna", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fyrenna", "s": "Fyrenna is a night elf food and drink vendor located in the Warrior's Terrace in Darnassus.", "t": "Fyrenna"}
-{"id": "world-of-warcraft|86507", "b": 1, "n": "__NOTOC__\nGaerolas Talvethren", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gaerolas_Talvethren", "s": "__NOTOC__ Gaerolas Talvethren is a night elf quest giver located in Starbreeze Village in Teldrassil.", "t": "Gaerolas Talvethren"}
+{"id": "world-of-warcraft|86501", "u": "https://wowpedia.fandom.com/wiki/Gahz%27ranka", "t": "Gahz'ranka", "b": 1, "n": "Gahz'ranka", "p": [], "x": ["frost breath", "slam", "geyser", "water", "thrash"], "f": [], "z": "", "st": "game", "s": "4.0.3a Gahz'ranka is one of the optional boss encounters found in Zul'Gurub.", "fq": ""}
+{"id": "world-of-warcraft|86505", "u": "https://wowpedia.fandom.com/wiki/Fyrenna", "t": "Fyrenna", "b": 1, "n": "Fyrenna", "p": [], "x": [], "f": [], "z": "none stated: food and drink vendor, no ability stated", "st": "game", "s": "Fyrenna is a night elf food and drink vendor located in the Warrior's Terrace in Darnassus.", "fq": ""}
+{"id": "world-of-warcraft|86507", "u": "https://wowpedia.fandom.com/wiki/Gaerolas_Talvethren", "t": "Gaerolas Talvethren", "b": 1, "n": "Gaerolas Talvethren", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Gaerolas Talvethren is a night elf quest giver located in Starbreeze Village in Teldrassil.", "fq": ""}
 {"id": "world-of-warcraft|86508", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gahrron%27s_Withering", "t": "Gahrron's Withering"}
-{"id": "world-of-warcraft|86509", "b": 1, "n": "Gaelden Hammersmith", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gaelden_Hammersmith", "s": "Gaelden Hammersmith can be found in the Dun Baldar South Bunker of Alterac Valley.", "t": "Gaelden Hammersmith"}
-{"id": "world-of-warcraft|86511", "b": 1, "n": "Gagsprocket", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gagsprocket", "s": "Gagsprocket is a goblin engineering vendor located in Ratchet in the Northern Barrens.", "t": "Gagsprocket"}
+{"id": "world-of-warcraft|86509", "u": "https://wowpedia.fandom.com/wiki/Gaelden_Hammersmith", "t": "Gaelden Hammersmith", "b": 1, "n": "Gaelden Hammersmith", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "Gaelden Hammersmith can be found in the Dun Baldar South Bunker of Alterac Valley.", "fq": ""}
+{"id": "world-of-warcraft|86511", "u": "https://wowpedia.fandom.com/wiki/Gagsprocket", "t": "Gagsprocket", "b": 1, "n": "Gagsprocket", "p": [], "x": ["explosives"], "f": [], "z": "", "st": "game", "s": "Gagsprocket is a goblin engineering vendor located in Ratchet in the Northern Barrens.", "fq": ""}
 {"id": "world-of-warcraft|86512", "b": 0, "u": "https://wowpedia.fandom.com/wiki/GTG", "t": "GTG"}
-{"id": "world-of-warcraft|86513", "b": 1, "n": "__NOTOC__\nFury Shelda", "p": [], "x": ["silencing screech"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fury_Shelda", "s": "__NOTOC__ Fury Shelda is a rare mob harpy located near the harpy camps west of the road southwest of the Oracle Glade in Teldrassil.", "t": "Fury Shelda"}
-{"id": "world-of-warcraft|86514", "b": 1, "n": "Fuzruckle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fuzruckle", "s": "Fuzruckle is a goblin banker located in Ratchet of Northern Barrens.", "t": "Fuzruckle"}
-{"id": "world-of-warcraft|86515", "b": 1, "n": "Gahroot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gahroot", "s": "Gahroot is a tauren meat vendor located at Camp Una'fe in the Northern Barrens.", "t": "Gahroot"}
-{"id": "world-of-warcraft|86516", "b": 1, "n": "Gahruj", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gahruj", "s": "Gahruj is an ethereal quest giver located at Midrealm Post in the Netherstorm.", "t": "Gahruj"}
-{"id": "world-of-warcraft|86519", "b": 1, "n": "__NOTOC__\nGaeriyan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gaeriyan", "s": "__NOTOC__ Gaeriyan is a human ghost roaming the cliffs northeast of Gadgetzan in Tanaris.", "t": "Gaeriyan"}
+{"id": "world-of-warcraft|86513", "u": "https://wowpedia.fandom.com/wiki/Fury_Shelda", "t": "Fury Shelda", "b": 1, "n": "Fury Shelda", "p": [], "x": ["silence"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Fury Shelda is a rare mob harpy located near the harpy camps west of the road southwest of the Oracle Glade in Teldrassil.", "fq": ""}
+{"id": "world-of-warcraft|86514", "u": "https://wowpedia.fandom.com/wiki/Fuzruckle", "t": "Fuzruckle", "b": 1, "n": "Fuzruckle", "p": [], "x": [], "f": [], "z": "none stated: banker, no ability stated", "st": "game", "s": "Fuzruckle is a goblin banker located in Ratchet of Northern Barrens.", "fq": ""}
+{"id": "world-of-warcraft|86515", "u": "https://wowpedia.fandom.com/wiki/Gahroot", "t": "Gahroot", "b": 1, "n": "Gahroot", "p": [], "x": [], "f": [], "z": "none stated: meat vendor, no ability stated", "st": "game", "s": "Gahroot is a tauren meat vendor located at Camp Una'fe in the Northern Barrens.", "fq": ""}
+{"id": "world-of-warcraft|86516", "u": "https://wowpedia.fandom.com/wiki/Gahruj", "t": "Gahruj", "b": 1, "n": "Gahruj", "p": [], "x": [], "f": [], "z": "none stated: ethereal quest giver, no ability stated", "st": "game", "s": "Gahruj is an ethereal quest giver located at Midrealm Post in the Netherstorm.", "fq": ""}
+{"id": "world-of-warcraft|86519", "u": "https://wowpedia.fandom.com/wiki/Gaeriyan", "t": "Gaeriyan", "b": 1, "n": "Gaeriyan", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gaeriyan is a human ghost roaming the cliffs northeast of Gadgetzan in Tanaris.", "fq": ""}
 {"id": "world-of-warcraft|86522", "b": 0, "u": "https://wowpedia.fandom.com/wiki/GKP", "t": "GKP"}
 {"id": "world-of-warcraft|86524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fury_of_the_Nether", "t": "Fury of the Nether"}
 {"id": "world-of-warcraft|86526", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fury_Visor", "t": "Fury Visor"}
@@ -237,7 +237,7 @@
 {"id": "world-of-warcraft|86558", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ga%27han", "t": "Ga'han"}
 {"id": "world-of-warcraft|86566", "b": 0, "u": "https://wowpedia.fandom.com/wiki/G.N.E.R.D._Rage", "t": "G.N.E.R.D. Rage"}
 {"id": "world-of-warcraft|86567", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gag_Order", "t": "Gag Order"}
-{"id": "world-of-warcraft|86570", "b": 1, "n": "__NOTOC__\nGahju", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gahju", "s": "__NOTOC__ Gahju is a jungle troll quest giver located at the Sunreaver Pavilion in the Argent Tournament Grounds in Icecrown.", "t": "Gahju"}
+{"id": "world-of-warcraft|86570", "u": "https://wowpedia.fandom.com/wiki/Gahju", "t": "Gahju", "b": 1, "n": "Gahju", "p": [], "x": [], "f": [], "z": "none stated: jungle troll quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Gahju is a jungle troll quest giver located at the Sunreaver Pavilion in the Argent Tournament Grounds in Icecrown.", "fq": ""}
 {"id": "world-of-warcraft|86572", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Futuresight_Rune", "t": "Futuresight Rune"}
 {"id": "world-of-warcraft|86575", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gadgetzan_Sniper", "t": "Gadgetzan Sniper"}
 {"id": "world-of-warcraft|86576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gadgetzan_Water_Company", "t": "Gadgetzan Water Company"}

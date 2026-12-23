@@ -35,21 +35,21 @@
 {"id": "xenoblade|17463", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skarn_Volff", "t": "Skarn Volff"}
 {"id": "xenoblade|17465", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skewers_Recipe", "t": "Skewers Recipe"}
 {"id": "xenoblade|17466", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Jewel", "t": "Silver Jewel"}
-{"id": "xenoblade|17467", "b": 1, "n": "Smackdown Brannigan", "p": [], "x": [], "f": [], "z": "none stated: skills only boost art recharge and debuff rate", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Smackdown_Brannigan", "s": "Smackdown Brannigan (Japanese: , Kyōshū no Baranasu) is a Unique Monster in .", "t": "Smackdown Brannigan"}
+{"id": "xenoblade|17467", "u": "https://xenoblade.fandom.com/wiki/Smackdown_Brannigan", "t": "Smackdown Brannigan", "b": 1, "n": "Smackdown Brannigan", "p": [], "x": ["sleep"], "f": [], "z": "", "st": "game", "s": "Smackdown Brannigan (Japanese: , Kyōshū no Baranasu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|17468", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sniper_Igna", "t": "Sniper Igna"}
-{"id": "xenoblade|17469", "b": 1, "n": "Smothering Andante", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Smothering_Andante", "s": "Smothering Andante (Japanese: , Yokusei no Andante) is a Unique Monster in .", "t": "Smothering Andante"}
+{"id": "xenoblade|17469", "u": "https://xenoblade.fandom.com/wiki/Smothering_Andante", "t": "Smothering Andante", "b": 1, "n": "Smothering Andante", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Smothering Andante (Japanese: , Yokusei no Andante) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|17470", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skyward_Slash", "t": "Skyward Slash"}
 {"id": "xenoblade|17472", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sky_Sunder", "t": "Sky Sunder"}
 {"id": "xenoblade|17474", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skell_Armor", "t": "Skell Armor"}
 {"id": "xenoblade|17475", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sniper", "t": "Sniper"}
 {"id": "xenoblade|17476", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skell_Fuel_Recovery", "t": "Skell Fuel Recovery"}
-{"id": "xenoblade|17477", "b": 1, "n": "Shynini", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Shynini", "s": "Shynini is an NPC in .", "t": "Shynini"}
-{"id": "xenoblade|17478", "b": 1, "n": "Snikisniki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Snikisniki", "s": "Snikisniki (Japanese: , Kagege) is an NPC in .", "t": "Snikisniki"}
+{"id": "xenoblade|17477", "u": "https://xenoblade.fandom.com/wiki/Shynini", "t": "Shynini", "b": 1, "n": "Shynini", "p": [], "x": [], "f": [], "z": "none stated: Shopkeeper NPC, no ability stated", "st": "game", "s": "Shynini is an NPC in .", "fq": ""}
+{"id": "xenoblade|17478", "u": "https://xenoblade.fandom.com/wiki/Snikisniki", "t": "Snikisniki", "b": 1, "n": "Snikisniki", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Snikisniki (Japanese: , Kagege) is an NPC in .", "fq": ""}
 {"id": "xenoblade|17479", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sly_Krabble", "t": "Sly Krabble"}
 {"id": "xenoblade|17481", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soldier_Arachno_%28XC1%29", "t": "Soldier Arachno (XC1)"}
 {"id": "xenoblade|17482", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soft_Sea_Cucumber_%28XC1%29", "t": "Soft Sea Cucumber (XC1)"}
-{"id": "xenoblade|17483", "b": 1, "n": "Sonia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sonia", "s": "Sonia (Japanese: ) is a Homs in .", "t": "Sonia"}
-{"id": "xenoblade|17484", "b": 1, "n": "The Solidum Telethia", "p": [{"id": "levitation", "m": 1, "q": "The Solidum Telethia is able to buoy itself on its psychic powers and Aura.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Solidum_Telethia", "s": "The Solidum Telethia (Japanese: , Soridumu Tereshia) is a boss in .", "t": "Solidum Telethia"}
+{"id": "xenoblade|17483", "u": "https://xenoblade.fandom.com/wiki/Sonia", "t": "Sonia", "b": 1, "n": "Sonia", "p": [], "x": [], "f": [], "z": "none stated: Homs NPC trader, no ability stated", "st": "game", "s": "Sonia (Japanese: ) is a Homs in .", "fq": ""}
+{"id": "xenoblade|17484", "u": "https://xenoblade.fandom.com/wiki/Solidum_Telethia", "t": "Solidum Telethia", "b": 1, "n": "Solidum Telethia", "p": [{"id": "levitation", "m": 1, "q": "The Solidum Telethia is able to buoy itself on its psychic powers and Aura.", "c": "m"}], "x": ["psychic powers"], "f": [], "z": "", "st": "game", "s": "The Solidum Telethia (Japanese: , Soridumu Tereshia) is a boss in .", "fq": ""}
 {"id": "xenoblade|17485", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sour_Turnip", "t": "Sour Turnip"}
 {"id": "xenoblade|17486", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spicy_Cabbage", "t": "Spicy Cabbage"}
 {"id": "xenoblade|17487", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sparkling_Pool", "t": "Sparkling Pool"}
@@ -69,7 +69,7 @@
 {"id": "xenoblade|17506", "b": 2, "k": "armor", "n": "Soil Armour", "m": 1, "q": "is medium torso armour in", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Soil_Armour", "s": "Soil Armour is medium torso armour in .", "t": "Soil Armour"}
 {"id": "xenoblade|17507", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soter_Ruins", "t": "Soter Ruins"}
 {"id": "xenoblade|17508", "b": 2, "k": "armor", "n": "Soil Leggings", "m": 1, "q": "are medium legs armour in Xenoblade Chronicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Soil_Leggings", "s": "Soil Leggings are medium legs armour in Xenoblade Chronicles.", "t": "Soil Leggings"}
-{"id": "xenoblade|17509", "b": 1, "n": "Speedy Ramshyde", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Speedy_Ramshyde", "s": "Speedy Ramshyde (Japanese: , Hayawaza no Ramushaido) is a Unique Monster in .", "t": "Speedy Ramshyde"}
+{"id": "xenoblade|17509", "u": "https://xenoblade.fandom.com/wiki/Speedy_Ramshyde", "t": "Speedy Ramshyde", "b": 1, "n": "Speedy Ramshyde", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Speedy Ramshyde (Japanese: , Hayawaza no Ramushaido) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|17511", "b": 2, "k": "armor", "n": "Soil Boots", "m": 1, "q": "are medium feet armour in", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Soil_Boots", "s": "Soil Boots are medium feet armour in .", "t": "Soil Boots"}
 {"id": "xenoblade|17512", "b": 2, "k": "armor", "n": "Speed Boosters", "m": 1, "q": "are Mechonis boosters in Xenoblade Chronicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Speed_Boosters", "s": "Speed Boosters are Mechonis boosters in Xenoblade Chronicles.", "t": "Speed Boosters"}
 {"id": "xenoblade|17513", "b": 2, "k": "armor", "n": "Speed Arms", "m": 1, "q": "are Mechonis arms armour in Xenoblade Chronicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Speed_Arms", "s": "Speed Arms are Mechonis arms armour in Xenoblade Chronicles.", "t": "Speed Arms"}
@@ -86,8 +86,8 @@
 {"id": "xenoblade|17525", "b": 2, "k": "weapon", "n": "Soltnar Staff", "m": 1, "q": "is a weapon in Xenoblade Chronicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Soltnar_Staff", "s": "The Soltnar Staff (Japanese: , Shimai Tsue Sorutana) is a weapon in Xenoblade Chronicles.", "t": "Soltnar Staff"}
 {"id": "xenoblade|17528", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spinal_Nerve_Tower", "t": "Spinal Nerve Tower"}
 {"id": "xenoblade|17531", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soul_Read", "t": "Soul Read"}
-{"id": "xenoblade|17533", "b": 1, "n": "Soothed Aglovale", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Soothed_Aglovale", "s": "Soothed Aglovale (Japanese: , Ando no Agurovare) is a Unique Monster in .", "t": "Soothed Aglovale"}
-{"id": "xenoblade|17534", "b": 1, "n": "Solid Konev", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Solid_Konev", "s": "Solid Konev (Japanese: , Kenrōna Kōnefu) is a Unique Monster in Xenoblade Chronicles.", "t": "Solid Konev"}
+{"id": "xenoblade|17533", "u": "https://xenoblade.fandom.com/wiki/Soothed_Aglovale", "t": "Soothed Aglovale", "b": 1, "n": "Soothed Aglovale", "p": [{"id": "regeneration", "m": 1, "q": "It has not yet been confirmed whether this enemy uses Auto Repair, Hard Armour", "c": "l"}], "x": ["hard armour"], "f": [], "z": "", "st": "game", "s": "Soothed Aglovale (Japanese: , Ando no Agurovare) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|17534", "u": "https://xenoblade.fandom.com/wiki/Solid_Konev", "t": "Solid Konev", "b": 1, "n": "Solid Konev", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Solid Konev (Japanese: , Kenrōna Kōnefu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|17535", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spike_Defence", "t": "Spike Defence"}
 {"id": "xenoblade|17537", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soft_Hox", "t": "Soft Hox"}
 {"id": "xenoblade|17539", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spear_Break", "t": "Spear Break"}
@@ -132,7 +132,7 @@
 {"id": "xenoblade|17580", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spiral_Horn", "t": "Spiral Horn"}
 {"id": "xenoblade|17582", "b": 0, "u": "https://xenoblade.fandom.com/wiki/South_Ciel_Sandsea", "t": "South Ciel Sandsea"}
 {"id": "xenoblade|17583", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Southern_Searoad", "t": "Southern Searoad"}
-{"id": "xenoblade|17584", "b": 1, "n": "Solan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Solan", "s": "Solan (English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Solan"}
+{"id": "xenoblade|17584", "u": "https://xenoblade.fandom.com/wiki/Solan", "t": "Solan", "b": 1, "n": "Solan", "p": [], "x": [], "f": [], "z": "none stated: NPC engineer, no ability stated", "st": "game", "s": "Solan (English dub: /ˈsoʊ.lən/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|17585", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sona_Herb", "t": "Sona Herb"}
 {"id": "xenoblade|17586", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soldier_Chimera", "t": "Soldier Chimera"}
 {"id": "xenoblade|17587", "b": 0, "u": "https://xenoblade.fandom.com/wiki/South_Ant%27s_Nest", "t": "South Ant's Nest"}
@@ -147,16 +147,16 @@
 {"id": "xenoblade|17597", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sonic_Blatta", "t": "Sonic Blatta"}
 {"id": "xenoblade|17598", "b": 0, "u": "https://xenoblade.fandom.com/wiki/South_Cinderdunes", "t": "South Cinderdunes"}
 {"id": "xenoblade|17599", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sphinx", "t": "Sphinx"}
-{"id": "xenoblade|17600", "b": 1, "n": "Spaniel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Spaniel%2C_the_Obedient", "s": "Spaniel, the Obedient (Japanese: , Jūjun naru Supanieru) is a Tyrant in Xenoblade Chronicles X.", "t": "Spaniel, the Obedient"}
+{"id": "xenoblade|17600", "u": "https://xenoblade.fandom.com/wiki/Spaniel%2C_the_Obedient", "t": "Spaniel, the Obedient", "b": 1, "n": "Spaniel, the Obedient", "p": [], "x": [], "f": [], "z": "none stated: Tyrant boss, no ability stated", "st": "game", "s": "Spaniel, the Obedient (Japanese: , Jūjun naru Supanieru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|17601", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sorrowful_Saltat", "t": "Sorrowful Saltat"}
 {"id": "xenoblade|17602", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Solid_Puge", "t": "Solid Puge"}
 {"id": "xenoblade|17603", "b": 2, "k": "armor", "n": "Soft Cat Ears", "m": 1, "q": "are casual head armor in Xenoblade Chronicles X", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Soft_Cat_Ears", "s": "Soft Cat Ears are casual head armor in Xenoblade Chronicles X.", "t": "Soft Cat Ears"}
 {"id": "xenoblade|17604", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spicy_Sacrifole_Pollen", "t": "Spicy Sacrifole Pollen"}
-{"id": "xenoblade|17605", "b": 1, "n": "Sostenasa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sostenasa", "s": "Sostenasa (Japanese: , Sosutenasa) is an NPC in Xenoblade Chronicles X.", "t": "Sostenasa"}
+{"id": "xenoblade|17605", "u": "https://xenoblade.fandom.com/wiki/Sostenasa", "t": "Sostenasa", "b": 1, "n": "Sostenasa", "p": [], "x": [], "f": [], "z": "none stated: Hangar NPC, no ability stated", "st": "game", "s": "Sostenasa (Japanese: , Sosutenasa) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|17606", "b": 2, "k": "armor", "n": "Soothing Angel Wings", "m": 1, "q": "are a casual head armor in Xenoblade Chronicles X", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Soothing_Angel_Wings", "s": "Soothing Angel Wings are a casual head armor in Xenoblade Chronicles X.", "t": "Soothing Angel Wings"}
 {"id": "xenoblade|17607", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soldier_of_the_Harriers", "t": "Soldier of the Harriers"}
 {"id": "xenoblade|17608", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sparking_a_Smile", "t": "Sparking a Smile"}
-{"id": "xenoblade|17609", "b": 1, "n": "The Soghu Caladar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Soghu_Caladar", "s": "The Soghu Caladar (Japanese: , De Sogu) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Soghu Caladar"}
+{"id": "xenoblade|17609", "u": "https://xenoblade.fandom.com/wiki/Soghu_Caladar", "t": "Soghu Caladar", "b": 1, "n": "Soghu Caladar", "p": [], "x": [], "f": [], "z": "none stated: mission boss piloting a Skell mech, no ability stated", "st": "game", "s": "The Soghu Caladar (Japanese: , De Sogu) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|17610", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spending_Time", "t": "Spending Time"}
 {"id": "xenoblade|17611", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soldier_Insidia", "t": "Soldier Insidia"}
 {"id": "xenoblade|17612", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Special_Delivery", "t": "Special Delivery"}
@@ -244,7 +244,7 @@
 {"id": "xenoblade|17698", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soniarus_Music", "t": "Soniarus Music"}
 {"id": "xenoblade|17699", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sovereign", "t": "Sovereign"}
 {"id": "xenoblade|17700", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spinning_Elbow", "t": "Spinning Elbow"}
-{"id": "xenoblade|17701", "b": 1, "n": "Soul-Eater Stanley", "p": [], "x": ["element absorb"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Soul-Eater_Stanley", "s": "Soul-Eater Stanley (Japanese: , Tamagurai no Furan) is a Unique Monster in .", "t": "Soul-Eater Stanley"}
+{"id": "xenoblade|17701", "u": "https://xenoblade.fandom.com/wiki/Soul-Eater_Stanley", "t": "Soul-Eater Stanley", "b": 1, "n": "Soul-Eater Stanley", "p": [], "x": ["element absorb"], "f": [], "z": "", "st": "game", "s": "Soul-Eater Stanley (Japanese: , Tamagurai no Furan) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|17702", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Speedy_Sword", "t": "Speedy Sword"}
-{"id": "xenoblade|17703", "b": 1, "n": "Spellbinder Billy", "p": [], "x": ["summon"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Spellbinder_Billy", "s": "Spellbinder Billy (Japanese: , Mahōtsukai no Birī) is a Unique Monster in .", "t": "Spellbinder Billy"}
-{"id": "xenoblade|17704", "b": 1, "n": "Soothsayer Gerald", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Soothsayer_Gerald", "s": "Soothsayer Gerald (Japanese: , Shinshi no Akutaiōn) is a Unique Monster in .", "t": "Soothsayer Gerald"}
+{"id": "xenoblade|17703", "u": "https://xenoblade.fandom.com/wiki/Spellbinder_Billy", "t": "Spellbinder Billy", "b": 1, "n": "Spellbinder Billy", "p": [], "x": ["summoning", "water magic"], "f": [], "z": "", "st": "game", "s": "Spellbinder Billy (Japanese: , Mahōtsukai no Birī) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|17704", "u": "https://xenoblade.fandom.com/wiki/Soothsayer_Gerald", "t": "Soothsayer Gerald", "b": 1, "n": "Soothsayer Gerald", "p": [], "x": ["healing magic"], "f": [], "z": "", "st": "game", "s": "Soothsayer Gerald (Japanese: , Shinshi no Akutaiōn) is a Unique Monster in .", "fq": ""}

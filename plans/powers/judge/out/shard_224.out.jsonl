@@ -5,7 +5,7 @@
 {"id": "world-of-warcraft|267755", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fried_Bloomtail", "t": "Fried Bloomtail"}
 {"id": "world-of-warcraft|267958", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fungal_Chest", "t": "Fungal Chest"}
 {"id": "world-of-warcraft|267962", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Frozen_Strength", "t": "Frozen Strength"}
-{"id": "world-of-warcraft|268003", "b": 1, "n": "Fyrakk the Blazing", "p": [], "x": ["shadowflame"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Fyrakk_the_Blazing", "s": "Fyrakk the Blazing is the final boss in Amirdrassil, the Dream's Hope and the last boss of World of Warcraft: Dragonflight.", "t": "Fyrakk the Blazing"}
+{"id": "world-of-warcraft|268003", "u": "https://warcraft.wiki.gg/wiki/Fyrakk_the_Blazing", "t": "Fyrakk the Blazing", "b": 1, "n": "Fyrakk the Blazing", "p": [{"id": "fireball", "m": 1, "q": "A fireball erupts from Fyr'alath, inflicting X Shadowflame damage to enemies in its path.", "c": "h"}, {"id": "dragon_form", "m": 1, "q": "Fyrakk leaps into the sky above Amirdrassil and descends in dragon form", "c": "h"}], "x": ["shadowflame magic", "meteor summoning", "wildfire", "fire manipulation", "shadowflame devastation", "apocalypse roar", "rift opening", "shade summoning", "named weapon combat", "leaping attack", "heat aura", "flame breath", "incarnate form", "orb manipulation", "shadowflame eruption", "colossus summoning", "flamefall", "ignition", "corruption", "fire trail", "darkflame cleave"], "f": [], "z": "", "st": "game", "s": "Fyrakk the Blazing is the final boss in Amirdrassil, the Dream's Hope and the last boss of World of Warcraft: Dragonflight.", "fq": ""}
 {"id": "world-of-warcraft|268017", "b": 0, "u": "https://warcraft.wiki.gg/wiki/GM_Kill", "t": "GM Kill"}
 {"id": "world-of-warcraft|268018", "b": 0, "u": "https://warcraft.wiki.gg/wiki/GM_Suicide", "t": "GM Suicide"}
 {"id": "world-of-warcraft|268070", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Galactic_Aspirant%27s_Insignia_of_Alacrity", "t": "Galactic Aspirant's Insignia of Alacrity"}
@@ -34,12 +34,12 @@
 {"id": "world-of-warcraft|269075", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gloomshade_Owl", "t": "Gloomshade Owl"}
 {"id": "world-of-warcraft|269098", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Glittering_Starfly", "t": "Glittering Starfly"}
 {"id": "world-of-warcraft|269099", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Glitter_Skewers", "t": "Glitter Skewers"}
-{"id": "world-of-warcraft|269112", "b": 1, "n": "npc\nGlix Xizzix", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Glix_Xizzix", "s": "Glix Xizzix is a goblin located in the Trade Quarter of the Undercity during .", "t": "Glix Xizzix"}
+{"id": "world-of-warcraft|269112", "u": "https://warcraft.wiki.gg/wiki/Glix_Xizzix", "t": "Glix Xizzix", "b": 1, "n": "Glix Xizzix", "p": [], "x": [], "f": [], "z": "none stated: goblin barber and merchant, no ability stated", "st": "game", "s": "npc Glix Xizzix is a goblin located in the Trade Quarter of the Undercity during forever.", "fq": ""}
 {"id": "world-of-warcraft|269230", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mark_of_the_Humble_Flyer", "t": "Mark of the Humble Flyer"}
 {"id": "world-of-warcraft|269246", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row name is NO-SOURCE, page not found"}
 {"id": "world-of-warcraft|269278", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gnomeregan_Army", "t": "Gnomeregan Army"}
 {"id": "world-of-warcraft|269365", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Goggle_Wobble", "t": "Goggle Wobble"}
-{"id": "world-of-warcraft|269448", "b": 1, "n": "Gobsmacker", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Gobsmacker", "s": "Gobsmacker is a goblin located in the Bazaar in Silvermoon City.", "t": "Gobsmacker"}
+{"id": "world-of-warcraft|269448", "u": "https://warcraft.wiki.gg/wiki/Gobsmacker", "t": "Gobsmacker", "b": 1, "n": "Gobsmacker", "p": [], "x": [], "f": [], "z": "none stated: goblin in Silvermoon Bazaar, no ability stated", "st": "game", "s": "Gobsmacker is a goblin located in the Bazaar in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|269452", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Golden_City_Shortsword", "t": "Golden City Shortsword"}
 {"id": "world-of-warcraft|269453", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Golden_City_Longbow", "t": "Golden City Longbow"}
 {"id": "world-of-warcraft|269454", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Golden_City_Hatchet", "t": "Golden City Hatchet"}
@@ -48,10 +48,10 @@
 {"id": "world-of-warcraft|269457", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Golden_City_Cleaver", "t": "Golden City Cleaver"}
 {"id": "world-of-warcraft|269458", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Golden_City_Claymore", "t": "Golden City Claymore"}
 {"id": "world-of-warcraft|269460", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Golden_City_Baton", "t": "Golden City Baton"}
-{"id": "world-of-warcraft|269536", "b": 1, "n": "Silvermoon City\nGoose", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Goose", "s": "Goose is an elfhound located in the Missing Lynx in Silvermoon City.", "t": "Goose"}
+{"id": "world-of-warcraft|269536", "u": "https://warcraft.wiki.gg/wiki/Goose", "t": "Goose", "b": 1, "n": "Goose", "p": [], "x": [], "f": [], "z": "none stated: named elfhound, no ability stated", "st": "game", "s": "Silvermoon City Goose is an elfhound located in the Missing Lynx in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|269543", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gordok_Commons", "t": "Gordok Commons"}
-{"id": "world-of-warcraft|269636", "b": 1, "n": "Gott Cowle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Gott_Cowle", "s": "Gott Cowle is a Forsaken located in the Royal Exchange in Silvermoon City.", "t": "Gott Cowle"}
-{"id": "world-of-warcraft|269747", "b": 1, "n": "Grannadormu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Grannadormu", "s": "Grannadormu is a bronze dragon found in the Valley of Strength in Orgrimmar and in the Stormwind Embassy in Stormwind City during the Classic Timewalking event.", "t": "Grannadormu"}
+{"id": "world-of-warcraft|269636", "u": "https://warcraft.wiki.gg/wiki/Gott_Cowle", "t": "Gott Cowle", "b": 1, "n": "Gott Cowle", "p": [], "x": ["undead", "warlock magic"], "f": [], "z": "", "st": "game", "s": "Gott Cowle is a Forsaken located in the Royal Exchange in Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|269747", "u": "https://warcraft.wiki.gg/wiki/Grannadormu", "t": "Grannadormu", "b": 1, "n": "Grannadormu", "p": [], "x": [], "f": [], "z": "none stated: bronze dragon NPC, no ability stated", "st": "game", "s": "Grannadormu is a bronze dragon found in the Valley of Strength in Orgrimmar and in the Stormwind Embassy in Stormwind City during the Classic Timewalking event.", "fq": ""}
 {"id": "world-of-warcraft|269865", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Greater_Moonstone", "t": "Greater Moonstone"}
 {"id": "world-of-warcraft|269918", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Greased_Cogwheel", "t": "Greased Cogwheel"}
 {"id": "world-of-warcraft|269935", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Greatwolf_Outcast%27s_Harness", "t": "Greatwolf Outcast's Harness"}
@@ -70,7 +70,7 @@
 {"id": "world-of-warcraft|270447", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Guardian_of_the_Primal_Core", "t": "Guardian of the Primal Core"}
 {"id": "world-of-warcraft|270453", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Guardian%27s_Empowerment", "t": "Guardian's Empowerment"}
 {"id": "world-of-warcraft|270557", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Gutter_tribe", "t": "Gutter tribe"}
-{"id": "world-of-warcraft|270592", "b": 1, "n": "Hahdor Moonseer", "p": [], "x": ["shapeshifting"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Hahdor_Moonseer", "s": "Hahdor Moonseer is a Highmountain tauren found in the Eye of Ysera in the Emerald Dream.", "t": "Hahdor Moonseer"}
+{"id": "world-of-warcraft|270592", "u": "https://warcraft.wiki.gg/wiki/Hahdor_Moonseer", "t": "Hahdor Moonseer", "b": 1, "n": "Hahdor Moonseer", "p": [], "x": ["shapeshifting"], "f": [], "z": "", "st": "game", "s": "Hahdor Moonseer is a Highmountain tauren found in the Eye of Ysera in the Emerald Dream.", "fq": ""}
 {"id": "world-of-warcraft|270598", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hall_of_Fame%3A_Queen_Ansurek", "t": "Hall of Fame: Queen Ansurek"}
 {"id": "world-of-warcraft|270614", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hall_of_Awakening", "t": "Hall of Awakening"}
 {"id": "world-of-warcraft|270619", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hall_of_Fame%3A_Chrome_King_Gallywix", "t": "Hall of Fame: Chrome King Gallywix"}
@@ -79,8 +79,8 @@
 {"id": "world-of-warcraft|270631", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hall_of_Fame%3A_Crown_of_the_Cosmos", "t": "Hall of Fame: Crown of the Cosmos"}
 {"id": "world-of-warcraft|270632", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hall_of_Fame%3A_Midnight_Falls", "t": "Hall of Fame: Midnight Falls"}
 {"id": "world-of-warcraft|270646", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hall_of_Fame%3A_Ula%27tek", "t": "Hall of Fame: Ula'tek"}
-{"id": "world-of-warcraft|270658", "b": 1, "n": "NPC\nHalaan Hawk-Eye", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Halaan_Hawk-Eye", "s": "Halaan Hawk-Eye is a Skyborne located atop the watchtower of Thendal Village on Zephras Isle.", "t": "Halaan Hawk-Eye"}
-{"id": "world-of-warcraft|270670", "b": 1, "n": "NPC\nHanchoon Yi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Hanchoon_Yi", "s": "Hanchoon Yi is a pandaren located in Honeydew Village and Paw'don Village in the Jade Forest and in the Shrine of Two Moons and the Shrine of Seven Stars in the Vale of Eternal Blossoms.", "t": "Hanchoon Yi"}
+{"id": "world-of-warcraft|270658", "u": "https://warcraft.wiki.gg/wiki/Halaan_Hawk-Eye", "t": "Halaan Hawk-Eye", "b": 1, "n": "Halaan Hawk-Eye", "p": [], "x": [], "f": [], "z": "none stated: Skyborne quest NPC, no ability stated", "st": "game", "s": "NPC Halaan Hawk-Eye is a Skyborne located atop the watchtower of Thendal Village on Zephras Isle.", "fq": ""}
+{"id": "world-of-warcraft|270670", "u": "https://warcraft.wiki.gg/wiki/Hanchoon_Yi", "t": "Hanchoon Yi", "b": 1, "n": "Hanchoon Yi", "p": [], "x": [], "f": [], "z": "none stated: pandaren vendor, no ability stated", "st": "game", "s": "NPC Hanchoon Yi is a pandaren located in Honeydew Village and Paw'don Village in the Jade Forest and in the Shrine of Two Moons and the Shrine of Seven Stars in the Vale of Eternal Blossoms.", "fq": ""}
 {"id": "world-of-warcraft|270700", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hallowed_Tome", "t": "Hallowed Tome"}
 {"id": "world-of-warcraft|270714", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hallowfall_Aeroknight", "t": "Hallowfall Aeroknight"}
 {"id": "world-of-warcraft|270759", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Handy_Courier_Haversack", "t": "Handy Courier Haversack"}
@@ -149,9 +149,9 @@
 {"id": "world-of-warcraft|272314", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hornhelm_of_the_Black_Talon", "t": "Hornhelm of the Black Talon"}
 {"id": "world-of-warcraft|272320", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Horde_air_force", "t": "Horde air force"}
 {"id": "world-of-warcraft|272399", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Household_Attendant", "t": "Household Attendant"}
-{"id": "world-of-warcraft|272495", "b": 1, "n": "Silvermoon City\nHowie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Howie", "s": "Howie is a crab located in the Missing Lynx in Silvermoon City.", "t": "Howie"}
+{"id": "world-of-warcraft|272495", "u": "https://warcraft.wiki.gg/wiki/Howie", "t": "Howie", "b": 1, "n": "Howie", "p": [], "x": [], "f": [], "z": "none stated: crab NPC, no ability stated", "st": "game", "s": "Silvermoon City Howie is a crab located in the Missing Lynx in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|272559", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hunt_Table", "t": "Hunt Table"}
-{"id": "world-of-warcraft|272594", "b": 1, "n": "Huntmaster Oluuk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Huntmaster_Oluuk", "s": "Huntmaster Oluuk is a centaur located in Mountainview Post in the Ohn'ahran Plains.", "t": "Huntmaster Oluuk"}
+{"id": "world-of-warcraft|272594", "u": "https://warcraft.wiki.gg/wiki/Huntmaster_Oluuk", "t": "Huntmaster Oluuk", "b": 1, "n": "Huntmaster Oluuk", "p": [], "x": [], "f": [], "z": "none stated: centaur NPC, no ability stated", "st": "game", "s": "Huntmaster Oluuk is a centaur located in Mountainview Post in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|272751", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Idol_of_Feline_Ferocity", "t": "Idol of Feline Ferocity"}
 {"id": "world-of-warcraft|272836", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Idol_of_Ursin_Power", "t": "Idol of Ursin Power"}
 {"id": "world-of-warcraft|272880", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Im-PECK-able_Screechflight_Disguise", "t": "Im-PECK-able Screechflight Disguise"}
@@ -184,8 +184,8 @@
 {"id": "world-of-warcraft|273964", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Island_Crab", "t": "Island Crab"}
 {"id": "world-of-warcraft|274050", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Island_Flicker", "t": "Island Flicker"}
 {"id": "world-of-warcraft|274238", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Jerkin_of_the_Shattered_Vale", "t": "Jerkin of the Shattered Vale"}
-{"id": "world-of-warcraft|274255", "b": 1, "n": "Jenni Cogshatter", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Jenni_Cogshatter", "s": "Jenni Cogshatter is a goblin flight master located at the Demolition Dome in the Undermine.", "t": "Jenni Cogshatter"}
-{"id": "world-of-warcraft|274294", "b": 1, "n": "Darkspear Dash\nJen'bagwa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Jen%27bagwa", "s": "Jen'bagwa is a jungle troll located in the Bazaar in Silvermoon City during the Darkspear Dash.", "t": "Jen'bagwa"}
+{"id": "world-of-warcraft|274255", "u": "https://warcraft.wiki.gg/wiki/Jenni_Cogshatter", "t": "Jenni Cogshatter", "b": 1, "n": "Jenni Cogshatter", "p": [], "x": [], "f": [], "z": "none stated: goblin flight master, no ability stated", "st": "game", "s": "Jenni Cogshatter is a goblin flight master located at the Demolition Dome in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|274294", "u": "https://warcraft.wiki.gg/wiki/Jen%27bagwa", "t": "Jen'bagwa", "b": 1, "n": "Jen'bagwa", "p": [], "x": [], "f": [], "z": "none stated: jungle troll NPC, no ability stated", "st": "game", "s": "Darkspear Dash Jen'bagwa is a jungle troll located in the Bazaar in Silvermoon City during the Darkspear Dash.", "fq": ""}
 {"id": "world-of-warcraft|274296", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Jaws_of_the_Skulking_Viper", "t": "Jaws of the Skulking Viper"}
 {"id": "world-of-warcraft|274309", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Jewelcrafter", "t": "Jewelcrafter"}
 {"id": "world-of-warcraft|274336", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Jeweled_Gauntlets_of_Violet_Rebirth", "t": "Jeweled Gauntlets of Violet Rebirth"}
@@ -198,16 +198,16 @@
 {"id": "world-of-warcraft|274506", "b": 0, "u": "https://warcraft.wiki.gg/wiki/K%27areshi_Phantom%27s_Emptiness", "t": "K'areshi Phantom's Emptiness"}
 {"id": "world-of-warcraft|274507", "b": 0, "u": "https://warcraft.wiki.gg/wiki/K%27areshi_Phantom%27s_Leggings", "t": "K'areshi Phantom's Leggings"}
 {"id": "world-of-warcraft|274508", "b": 0, "u": "https://warcraft.wiki.gg/wiki/K%27areshi_Phantom%27s_Shoulderpads", "t": "K'areshi Phantom's Shoulderpads"}
-{"id": "world-of-warcraft|274600", "b": 1, "n": "Kaatrin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Kaatrin", "s": "Kaatrin is a draenei located in the Shining Span between Silvermoon City and the Isle of Quel'Danas.", "t": "Kaatrin"}
+{"id": "world-of-warcraft|274600", "u": "https://warcraft.wiki.gg/wiki/Kaatrin", "t": "Kaatrin", "b": 1, "n": "Kaatrin", "p": [], "x": [], "f": [], "z": "none stated: draenei NPC, no ability stated", "st": "game", "s": "Kaatrin is a draenei located in the Shining Span between Silvermoon City and the Isle of Quel'Danas.", "fq": ""}
 {"id": "world-of-warcraft|274604", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Junker%27s_Junk_Visor", "t": "Junker's Junk Visor"}
 {"id": "world-of-warcraft|274605", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Junker%27s_Multitool", "t": "Junker's Multitool"}
 {"id": "world-of-warcraft|274659", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Kah%2C_Legend_of_the_Deep", "t": "Kah, Legend of the Deep"}
 {"id": "world-of-warcraft|274670", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Kaja%27Coast", "t": "Kaja'Coast"}
 {"id": "world-of-warcraft|274734", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Kaleidoscopic_Prism", "t": "Kaleidoscopic Prism"}
-{"id": "world-of-warcraft|274758", "b": 1, "n": "Kaqiata", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Kaqiata", "s": "Kaqiata is a dead tuskarr located in Brackenhide Brambles in the Azure Span.", "t": "Kaqiata"}
+{"id": "world-of-warcraft|274758", "u": "https://warcraft.wiki.gg/wiki/Kaqiata", "t": "Kaqiata", "b": 1, "n": "Kaqiata", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Kaqiata is a dead tuskarr located in Brackenhide Brambles in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|274831", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Keepers_Terrace", "t": "Keepers Terrace"}
-{"id": "world-of-warcraft|274875", "b": 1, "n": "Keeta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Keeta", "s": "Keeta is a jungle troll located by the crowd at the Gardens of Remembrance in Silvermoon City during In Victory, Grief.", "t": "Keeta"}
-{"id": "world-of-warcraft|274938", "b": 1, "n": "Silvermoon City\nKellani", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Kellani", "s": "Kellani is an elfhound located in the Missing Lynx in Silvermoon City.", "t": "Kellani"}
+{"id": "world-of-warcraft|274875", "u": "https://warcraft.wiki.gg/wiki/Keeta", "t": "Keeta", "b": 1, "n": "Keeta", "p": [], "x": [], "f": [], "z": "none stated: jungle troll NPC, no ability stated", "st": "game", "s": "Keeta is a jungle troll located by the crowd at the Gardens of Remembrance in Silvermoon City during In Victory, Grief.", "fq": ""}
+{"id": "world-of-warcraft|274938", "u": "https://warcraft.wiki.gg/wiki/Kellani", "t": "Kellani", "b": 1, "n": "Kellani", "p": [], "x": [], "f": [], "z": "none stated: elfhound NPC, no ability stated", "st": "game", "s": "Silvermoon City Kellani is an elfhound located in the Missing Lynx in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|274957", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Khadgar%27s_Summons", "t": "Khadgar's Summons"}
 {"id": "world-of-warcraft|274982", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Keystone_Hero%3A_Operation%3A_Floodgate", "t": "Keystone Hero: Operation: Floodgate"}
 {"id": "world-of-warcraft|274986", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Keystone_Hero%3A_Grim_Batol", "t": "Keystone Hero: Grim Batol"}
@@ -236,10 +236,10 @@
 {"id": "world-of-warcraft|275044", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Keystone_Hero%3A_Altar_of_Fangs", "t": "Keystone Hero: Altar of Fangs"}
 {"id": "world-of-warcraft|275045", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Keystone_Hero%3A_Temple_of_Sethraliss", "t": "Keystone Hero: Temple of Sethraliss"}
 {"id": "world-of-warcraft|275046", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Keystone_Hero%3A_Kings%27_Rest", "t": "Keystone Hero: Kings' Rest"}
-{"id": "world-of-warcraft|275098", "b": 1, "n": "Kindo'jan", "p": [], "x": ["loa blessings"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Kindo%27jan", "s": "Kindo'jan was a forest troll who once led the Amani tribe and their empire.", "t": "Kindo'jan"}
+{"id": "world-of-warcraft|275098", "u": "https://warcraft.wiki.gg/wiki/Kindo%27jan", "t": "Kindo'jan", "b": 1, "n": "Kindo'jan", "p": [], "x": ["undead", "loa blessing"], "f": [], "z": "", "st": "game", "s": "Kindo'jan was a forest troll who once led the Amani tribe and their empire.", "fq": ""}
 {"id": "world-of-warcraft|275397", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Kotmogu_Orb_of_Power", "t": "Kotmogu Orb of Power"}
 {"id": "world-of-warcraft|275438", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Kreepah%27zoyd", "t": "Kreepah'zoyd"}
-{"id": "world-of-warcraft|275488", "b": 1, "n": "Zul'Aman\nKul'amara the Fierce", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Kul%27amara_the_Fierce", "s": "Kul'amara the Fierce is a forest troll located in Zul'Aman, Silvermoon City, Thresh Cove, Atal'Aman, and the Coiled Isle.", "t": "Kul'amara the Fierce"}
+{"id": "world-of-warcraft|275488", "u": "https://warcraft.wiki.gg/wiki/Kul%27amara_the_Fierce", "t": "Kul'amara the Fierce", "b": 1, "n": "Kul'amara the Fierce", "p": [], "x": [], "f": [], "z": "none stated: Forest troll with dialogue and quests, no ability stated", "st": "game", "s": "Zul'Aman Kul'amara the Fierce is a forest troll located in Zul'Aman, Silvermoon City, Thresh Cove, Atal'Aman, and the Coiled Isle.", "fq": ""}
 {"id": "world-of-warcraft|275514", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Lacewing", "t": "Lacewing"}
 {"id": "world-of-warcraft|275649", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Large_Decorative_Dornogal_Opal", "t": "Large Decorative Dornogal Opal"}
 {"id": "world-of-warcraft|275727", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Large_Highmountain_Drum", "t": "Large Highmountain Drum"}

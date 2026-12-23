@@ -12,13 +12,13 @@
 {"id": "xenoblade|5892", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Entrance", "t": "Entrance"}
 {"id": "xenoblade|5894", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elephant_Press", "t": "Elephant Press"}
 {"id": "xenoblade|5895", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Estral_Steak", "t": "Estral Steak"}
-{"id": "xenoblade|5896", "b": 1, "n": "Epicurean Ligia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Epicurean_Ligia", "s": "Epicurean Ligia (Japanese: , Bishoku no Rōchi) is a Unique Monster in .", "t": "Epicurean Ligia"}
+{"id": "xenoblade|5896", "u": "https://xenoblade.fandom.com/wiki/Epicurean_Ligia", "t": "Epicurean Ligia", "b": 1, "n": "Epicurean Ligia", "p": [], "x": ["shell bash", "taste of blood"], "f": [], "z": "", "st": "game", "s": "Epicurean Ligia (Japanese: , Bishoku no Rōchi) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|5897", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Engine_Room_%28Titan_Battleship%29", "t": "Engine Room (Titan Battleship)"}
 {"id": "xenoblade|5898", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Control_Tower", "t": "Ether Control Tower"}
 {"id": "xenoblade|5899", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Entertainment_District", "t": "Entertainment District"}
 {"id": "xenoblade|5900", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elmos_Square", "t": "Elmos Square"}
 {"id": "xenoblade|5901", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elpys_Great_Hall", "t": "Elpys Great Hall"}
-{"id": "xenoblade|5902", "b": 1, "n": "Enlightened Morris", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Enlightened_Morris", "s": "Enlightened Morris (Japanese: , Kakusei no Morisu) is a Unique Monster in .", "t": "Enlightened Morris"}
+{"id": "xenoblade|5902", "u": "https://xenoblade.fandom.com/wiki/Enlightened_Morris", "t": "Enlightened Morris", "b": 1, "n": "Enlightened Morris", "p": [], "x": ["crystal throw", "pew pew", "escape route", "enraged"], "f": [], "z": "", "st": "game", "s": "Enlightened Morris (Japanese: , Kakusei no Morisu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|5903", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Estral_Quotelettas", "t": "Estral Quotelettas"}
 {"id": "xenoblade|5904", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Emperor_Ephem%27s_War", "t": "Emperor Ephem's War"}
 {"id": "xenoblade|5905", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elgeschel_Deeds", "t": "Elgeschel Deeds"}
@@ -35,11 +35,11 @@
 {"id": "xenoblade|5918", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Eryagh_Pod", "t": "Eryagh Pod"}
 {"id": "xenoblade|5919", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Empress_Arachno", "t": "Empress Arachno"}
 {"id": "xenoblade|5920", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Engine_Chip", "t": "Engine Chip"}
-{"id": "xenoblade|5922", "b": 1, "n": "Enraged Gogol", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Enraged_Gogol", "s": "The Enraged Gogol (Japanese: , Gekkō no Gogōru) is a quest-exclusive Boss in .", "t": "Enraged Gogol"}
-{"id": "xenoblade|5923", "b": 1, "n": "Epplid", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Epplid", "s": "Epplid is an NPC in .", "t": "Epplid"}
-{"id": "xenoblade|5924", "b": 1, "n": "Eluned", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eluned", "s": "Eluned is an NPC in .", "t": "Eluned"}
-{"id": "xenoblade|5925", "b": 1, "n": "Emillian", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Emillian", "s": "Emillian is an NPC in .", "t": "Emillian"}
-{"id": "xenoblade|5926", "b": 1, "n": "Ememeh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ememeh", "s": "Ememeh is an NPC in .", "t": "Ememeh"}
+{"id": "xenoblade|5922", "u": "https://xenoblade.fandom.com/wiki/Enraged_Gogol", "t": "Enraged Gogol", "b": 1, "n": "Enraged Gogol", "p": [], "x": ["auto-attack", "round slam", "venom cloud", "feral beat", "reset punch", "wild wave", "venom cloud burst", "enraged"], "f": [], "z": "", "st": "game", "s": "The Enraged Gogol (Japanese: , Gekkō no Gogōru) is a quest-exclusive Boss in .", "fq": ""}
+{"id": "xenoblade|5923", "u": "https://xenoblade.fandom.com/wiki/Epplid", "t": "Epplid", "b": 1, "n": "Epplid", "p": [], "x": [], "f": [], "z": "none stated: NPC shopkeeper, no ability stated", "st": "game", "s": "Epplid is an NPC in .", "fq": ""}
+{"id": "xenoblade|5924", "u": "https://xenoblade.fandom.com/wiki/Eluned", "t": "Eluned", "b": 1, "n": "Eluned", "p": [], "x": [], "f": [], "z": "none stated: NPC child, quest giver, no ability stated", "st": "game", "s": "Eluned is an NPC in .", "fq": ""}
+{"id": "xenoblade|5925", "u": "https://xenoblade.fandom.com/wiki/Emillian", "t": "Emillian", "b": 1, "n": "Emillian", "p": [], "x": [], "f": [], "z": "none stated: NPC Tantalese, no ability stated", "st": "game", "s": "Emillian is an NPC in .", "fq": ""}
+{"id": "xenoblade|5926", "u": "https://xenoblade.fandom.com/wiki/Ememeh", "t": "Ememeh", "b": 1, "n": "Ememeh", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon, no ability stated", "st": "game", "s": "Ememeh is an NPC in .", "fq": ""}
 {"id": "xenoblade|5927", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Enada_Lysaat", "t": "Enada Lysaat"}
 {"id": "xenoblade|5928", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Eternal_Spirit", "t": "Eternal Spirit"}
 {"id": "xenoblade|5929", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Bottle", "t": "Ether Bottle"}
@@ -47,15 +47,15 @@
 {"id": "xenoblade|5931", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Emergency_Guard", "t": "Emergency Guard"}
 {"id": "xenoblade|5932", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Endurance", "t": "Endurance"}
 {"id": "xenoblade|5933", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Defense_Up", "t": "Ether Defense Up"}
-{"id": "xenoblade|5934", "b": 1, "n": "Enzozo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Enzozo", "s": "Enzozo is an NPC in .", "t": "Enzozo"}
+{"id": "xenoblade|5934", "u": "https://xenoblade.fandom.com/wiki/Enzozo", "t": "Enzozo", "b": 1, "n": "Enzozo", "p": [], "x": [], "f": [], "z": "none stated: NPC on rooftops, no ability stated", "st": "game", "s": "Enzozo is an NPC in .", "fq": ""}
 {"id": "xenoblade|5935", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elnatauro_Inn", "t": "Elnatauro Inn"}
-{"id": "xenoblade|5936", "b": 1, "n": "Errol", "p": [], "x": [], "f": [], "z": "none stated: only game arts and stats, no superhuman power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Errol", "s": "Errol (Japanese: , Iruro) is an NPC in .", "t": "Errol"}
-{"id": "xenoblade|5938", "b": 1, "n": "Elgo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Elgo", "s": "Elgo is an NPC in .", "t": "Elgo"}
+{"id": "xenoblade|5936", "u": "https://xenoblade.fandom.com/wiki/Errol", "t": "Errol", "b": 1, "n": "Errol", "p": [], "x": ["auto-attack", "charge count", "spinning boy", "fly bash", "enraged"], "f": [], "z": "", "st": "game", "s": "Errol (Japanese: , Iruro) is an NPC in .", "fq": ""}
+{"id": "xenoblade|5938", "u": "https://xenoblade.fandom.com/wiki/Elgo", "t": "Elgo", "b": 1, "n": "Elgo", "p": [], "x": [], "f": [], "z": "none stated: NPC lumber worker, no ability stated", "st": "game", "s": "Elgo is an NPC in . He is a Gormotti worker at the Saets Lumber Co.", "fq": ""}
 {"id": "xenoblade|5941", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Empire_of_Mor_Ardain_Merc_Missions", "t": "Empire of Mor Ardain Merc Missions"}
 {"id": "xenoblade|5942", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Eternal_Rest", "t": "Eternal Rest"}
-{"id": "xenoblade|5943", "b": 1, "n": "Eslan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eslan", "s": "Eslan is an NPC in .", "t": "Eslan"}
+{"id": "xenoblade|5943", "u": "https://xenoblade.fandom.com/wiki/Eslan", "t": "Eslan", "b": 1, "n": "Eslan", "p": [], "x": [], "f": [], "z": "none stated: NPC mercenary, no ability stated", "st": "game", "s": "Eslan is an NPC in . She is an Ardainian who stands by Smaghi on the pathway to Garfont's Training Ground in the Kingdom of Uraya.", "fq": ""}
 {"id": "xenoblade|5944", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Electroshade_Twist", "t": "Electroshade Twist"}
-{"id": "xenoblade|5945", "b": 1, "n": "Eliviel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eliviel", "s": "Eliviel is an NPC in .", "t": "Eliviel"}
+{"id": "xenoblade|5945", "u": "https://xenoblade.fandom.com/wiki/Eliviel", "t": "Eliviel", "b": 1, "n": "Eliviel", "p": [], "x": [], "f": [], "z": "none stated: NPC Indoline, quest giver, no ability stated", "st": "game", "s": "Eliviel is an NPC in .", "fq": ""}
 {"id": "xenoblade|5947", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elemental_Core%3A_Dark", "t": "Elemental Core: Dark"}
 {"id": "xenoblade|5948", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elemental_Core%3A_Earth", "t": "Elemental Core: Earth"}
 {"id": "xenoblade|5949", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elemental_Core%3A_Electric", "t": "Elemental Core: Electric"}
@@ -65,18 +65,18 @@
 {"id": "xenoblade|5953", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elemental_Core%3A_Water", "t": "Elemental Core: Water"}
 {"id": "xenoblade|5954", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elemental_Core%3A_Wind", "t": "Elemental Core: Wind"}
 {"id": "xenoblade|5955", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Encourage", "t": "Encourage"}
-{"id": "xenoblade|5956", "b": 1, "n": "Ellenora", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ellenora", "s": "Ellenora is an NPC in .", "t": "Ellenora"}
-{"id": "xenoblade|5958", "b": 1, "n": "Eltonos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eltonos", "s": "Eltonos is an NPC in .", "t": "Eltonos"}
-{"id": "xenoblade|5959", "b": 1, "n": "Eltetra", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eltetra", "s": "Eltetra is an NPC in .", "t": "Eltetra"}
+{"id": "xenoblade|5956", "u": "https://xenoblade.fandom.com/wiki/Ellenora", "t": "Ellenora", "b": 1, "n": "Ellenora", "p": [], "x": [], "f": [], "z": "none stated: NPC victim of a loan scheme, no ability stated", "st": "game", "s": "Ellenora is an NPC in .", "fq": ""}
+{"id": "xenoblade|5958", "u": "https://xenoblade.fandom.com/wiki/Eltonos", "t": "Eltonos", "b": 1, "n": "Eltonos", "p": [], "x": [], "f": [], "z": "none stated: NPC from Leftherian Archipelago, no ability stated", "st": "game", "s": "Eltonos is an NPC in .", "fq": ""}
+{"id": "xenoblade|5959", "u": "https://xenoblade.fandom.com/wiki/Eltetra", "t": "Eltetra", "b": 1, "n": "Eltetra", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper, no ability stated", "st": "game", "s": "Eltetra is an NPC in .", "fq": ""}
 {"id": "xenoblade|5960", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Element_Orbs", "t": "Element Orbs"}
 {"id": "xenoblade|5961", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Enemy_Reinforcements", "t": "Enemy Reinforcements"}
 {"id": "xenoblade|5962", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Enemy_Detection", "t": "Enemy Detection"}
-{"id": "xenoblade|5963", "b": 1, "n": "Engineer Tirkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Engineer_Tirkin", "s": "The Engineer Tirkin (Japanese: , Enjinia Tākin) is a Story Exclusive Enemy in .", "t": "Engineer Tirkin"}
+{"id": "xenoblade|5963", "u": "https://xenoblade.fandom.com/wiki/Engineer_Tirkin", "t": "Engineer Tirkin", "b": 1, "n": "Engineer Tirkin", "p": [], "x": [], "f": [], "z": "none stated: story enemy from Tirkin family, no ability stated", "st": "game", "s": "The Engineer Tirkin (Japanese: , Enjinia Tākin) is a Story Exclusive Enemy in .", "fq": ""}
 {"id": "xenoblade|5964", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Embercake_Zeke", "t": "Embercake Zeke"}
 {"id": "xenoblade|5965", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Cube", "t": "Ether Cube"}
 {"id": "xenoblade|5966", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Enlightened_Loincloth", "t": "Enlightened Loincloth"}
 {"id": "xenoblade|5967", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Envoy%27s_Footgear", "t": "Envoy's Footgear"}
-{"id": "xenoblade|5968", "b": 1, "n": "Elis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Elis", "s": "Elis is a young Gormotti in .", "t": "Elis"}
+{"id": "xenoblade|5968", "u": "https://xenoblade.fandom.com/wiki/Elis", "t": "Elis", "b": 1, "n": "Elis", "p": [], "x": [], "f": [], "z": "none stated: young botanist aspirant, no ability stated", "st": "game", "s": "Elis is a young Gormotti in .", "fq": ""}
 {"id": "xenoblade|5970", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ellook_Horn", "t": "Ellook Horn"}
 {"id": "xenoblade|5971", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elma%3A_Redux", "t": "Elma: Redux"}
 {"id": "xenoblade|5972", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Energy_Stir-Fry", "t": "Energy Stir-Fry"}
@@ -86,7 +86,7 @@
 {"id": "xenoblade|5977", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ers_Skeeter", "t": "Ers Skeeter"}
 {"id": "xenoblade|5978", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Espina_Feris", "t": "Espina Feris"}
 {"id": "xenoblade|5979", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elegiac_Mercenary", "t": "Elegiac Mercenary"}
-{"id": "xenoblade|5980", "b": 1, "n": "Esasa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Esasa", "s": "Esasa is an NPC in .", "t": "Esasa"}
+{"id": "xenoblade|5980", "u": "https://xenoblade.fandom.com/wiki/Esasa", "t": "Esasa", "b": 1, "n": "Esasa", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon, no ability stated", "st": "game", "s": "Esasa is an NPC in . She is a Nopon who can be found at Rigitte Harbor in the Leftherian Archipelago.", "fq": ""}
 {"id": "xenoblade|5981", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Eternity_Loam", "t": "Eternity Loam"}
 {"id": "xenoblade|5982", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Exploitation", "t": "Ether Exploitation"}
 {"id": "xenoblade|5983", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Font", "t": "Ether Font"}
@@ -109,7 +109,7 @@
 {"id": "xenoblade|6001", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Engrave", "t": "Engrave"}
 {"id": "xenoblade|6002", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Electricite", "t": "Electricite"}
 {"id": "xenoblade|6003", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Equites", "t": "Equites"}
-{"id": "xenoblade|6004", "b": 1, "n": "Silvercoat Ethel...! She pushed her Colony", "p": [], "x": [], "f": [], "z": "none stated: game arts and stats only; no superhuman power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ethel", "s": "Ethel (Japanese: , Eseru), is a character in .", "t": "Ethel"}
+{"id": "xenoblade|6004", "u": "https://xenoblade.fandom.com/wiki/Ethel", "t": "Ethel", "b": 1, "n": "Ethel", "p": [], "x": ["dual rapier fencing", "swordsmanship", "flash fencer", "saber strike", "cross impact", "swallowtail", "silver cyclone", "million flash", "acceleration", "wintry end", "niten-ichi-ryu"], "f": [], "z": "", "st": "game", "s": "Silvercoat Ethel...! She pushed her Colony, all the way to rank Silver, and in her third term at that.", "fq": ""}
 {"id": "xenoblade|6005", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Collider", "t": "Ether Collider"}
 {"id": "xenoblade|6006", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elite_Monster", "t": "Elite Monster"}
 {"id": "xenoblade|6008", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elsie%27s_Spout", "t": "Elsie's Spout"}
@@ -162,37 +162,37 @@
 {"id": "xenoblade|6071", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elevator_Landing_Caravan", "t": "Elevator Landing Caravan"}
 {"id": "xenoblade|6072", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elevator%2C_Upper_Landing", "t": "Elevator, Upper Landing"}
 {"id": "xenoblade|6073", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elevator_Repairs", "t": "Elevator Repairs"}
-{"id": "xenoblade|6075", "b": 1, "n": "Enn Shoox", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Enn_Shoox", "s": "The Enn Shoox is a Quest Exclusive Boss in .", "t": "Enn Shoox"}
+{"id": "xenoblade|6075", "u": "https://xenoblade.fandom.com/wiki/Enn_Shoox", "t": "Enn Shoox", "b": 1, "n": "Enn Shoox", "p": [], "x": [], "f": [], "z": "none stated: quest boss, no ability stated", "st": "game", "s": "The Enn Shoox is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|6076", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Calamity", "t": "Ether Calamity"}
-{"id": "xenoblade|6077", "b": 1, "n": "Eow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eow", "s": "Eow is an NPC in .", "t": "Eow"}
+{"id": "xenoblade|6077", "u": "https://xenoblade.fandom.com/wiki/Eow", "t": "Eow", "b": 1, "n": "Eow", "p": [], "x": [], "f": [], "z": "none stated: NPC, former Agnus soldier, no ability stated", "st": "game", "s": "Eow is an NPC in . She is a former Agnus soldier who now works alongside Peridot as part of the Liberators.", "fq": ""}
 {"id": "xenoblade|6078", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Emberlight_Ring", "t": "Emberlight Ring"}
 {"id": "xenoblade|6079", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Emblem_Adornment", "t": "Emblem Adornment"}
 {"id": "xenoblade|6080", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Encounter_Volff", "t": "Encounter Volff"}
-{"id": "xenoblade|6081", "b": 1, "n": "Emboscada Tirkin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Emboscada_Tirkin", "s": "The Emboscada Tirkin is a Quest Exclusive Boss in .", "t": "Emboscada Tirkin"}
+{"id": "xenoblade|6081", "u": "https://xenoblade.fandom.com/wiki/Emboscada_Tirkin", "t": "Emboscada Tirkin", "b": 1, "n": "Emboscada Tirkin", "p": [], "x": [], "f": [], "z": "none stated: quest boss, no ability stated", "st": "game", "s": "The Emboscada Tirkin is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|6082", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Elysium_in_the_Dream", "t": "Elysium in the Dream"}
 {"id": "xenoblade|6084", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Encroaching_Malice", "t": "Encroaching Malice"}
 {"id": "xenoblade|6086", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Empty_Moment", "t": "Empty Moment"}
-{"id": "xenoblade|6087", "b": 1, "n": "Elvira", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Elvira", "s": "Elvira is a Tantalese child in .", "t": "Elvira"}
+{"id": "xenoblade|6087", "u": "https://xenoblade.fandom.com/wiki/Elvira", "t": "Elvira", "b": 1, "n": "Elvira", "p": [], "x": [], "f": [], "z": "none stated: Tantalese child, no ability stated", "st": "game", "s": "Elvira is a Tantalese child in .", "fq": ""}
 {"id": "xenoblade|6088", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Energy_Pickles", "t": "Energy Pickles"}
 {"id": "xenoblade|6089", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Energy_Clip", "t": "Energy Clip"}
-{"id": "xenoblade|6090", "b": 1, "n": "Eric", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eric", "s": "Eric is a NPC in .", "t": "Eric"}
+{"id": "xenoblade|6090", "u": "https://xenoblade.fandom.com/wiki/Eric", "t": "Eric", "b": 1, "n": "Eric", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Eric is a NPC in . He can be found at BLADE Concourse in the Administrative District of New Los Angeles, between the BLADE Barracks and the Mimeosome Maintenance Center alongside Ted.", "fq": ""}
 {"id": "xenoblade|6091", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Emerian_Relic", "t": "Emerian Relic"}
 {"id": "xenoblade|6092", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Engage_the_Enemy", "t": "Engage the Enemy"}
 {"id": "xenoblade|6093", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ending_Theme_-_Beyond_the_Sky", "t": "Ending Theme - Beyond the Sky"}
 {"id": "xenoblade|6094", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Emerian_Battlegrounds_BC", "t": "Emerian Battlegrounds BC"}
-{"id": "xenoblade|6095", "b": 1, "n": "Enrai", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Enrai", "s": "Enrai (Japanese: , Enrai) is an NPC in Xenoblade Chronicles X.", "t": "Enrai"}
-{"id": "xenoblade|6096", "b": 1, "n": "Enforcer Glennar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Enforcer_Glennar", "s": "Enforcer Glennar (Japanese: , Aresuto Gurennā) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Enforcer Glennar"}
+{"id": "xenoblade|6095", "u": "https://xenoblade.fandom.com/wiki/Enrai", "t": "Enrai", "b": 1, "n": "Enrai", "p": [], "x": [], "f": [], "z": "none stated: NPC at West Gate, no ability stated", "st": "game", "s": "Enrai (Japanese: , Enrai) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|6096", "u": "https://xenoblade.fandom.com/wiki/Enforcer_Glennar", "t": "Enforcer Glennar", "b": 1, "n": "Enforcer Glennar", "p": [], "x": [], "f": [], "z": "none stated: mission enemy in Prone family, no ability stated", "st": "game", "s": "Enforcer Glennar (Japanese: , Aresuto Gurennā) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6097", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Electric_Resistance", "t": "Electric Resistance"}
 {"id": "xenoblade|6098", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Attack_Up", "t": "Ether Attack Up"}
 {"id": "xenoblade|6099", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Mine_%28XC1%29", "t": "Ether Mine (XC1)"}
 {"id": "xenoblade|6100", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Mine_Collection", "t": "Ether Mine Collection"}
-{"id": "xenoblade|6101", "b": 1, "n": "Ewan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ewan", "s": "Ewan (Japanese: , Iwan) is a Homs in Xenoblade Chronicles.", "t": "Ewan"}
+{"id": "xenoblade|6101", "u": "https://xenoblade.fandom.com/wiki/Ewan", "t": "Ewan", "b": 1, "n": "Ewan", "p": [], "x": [], "f": [], "z": "none stated: author and trader, no ability stated", "st": "game", "s": "Ewan (Japanese: , Iwan) is a Homs in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|6102", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exile_Fortress", "t": "Exile Fortress"}
 {"id": "xenoblade|6104", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Pebble", "t": "Ether Pebble"}
 {"id": "xenoblade|6105", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evidence_Collection", "t": "Evidence Collection"}
 {"id": "xenoblade|6106", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Rose", "t": "Ether Rose"}
 {"id": "xenoblade|6107", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Penguin", "t": "Ether Penguin"}
-{"id": "xenoblade|6108", "b": 1, "n": "Evil Rhangrot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Evil_Rhangrot", "s": "Evil Rhangrot (Japanese: , Ōdō no Rangurotto) is a Unique Monster in .", "t": "Evil Rhangrot"}
+{"id": "xenoblade|6108", "u": "https://xenoblade.fandom.com/wiki/Evil_Rhangrot", "t": "Evil Rhangrot", "b": 1, "n": "Evil Rhangrot", "p": [], "x": ["hit swing", "bunnit combo", "huge swing"], "f": [], "z": "", "st": "game", "s": "Evil Rhangrot (Japanese: , Ōdō no Rangurotto) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|6110", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Up", "t": "Ether Up"}
 {"id": "xenoblade|6111", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Light_%28Fallen_Arm%29", "t": "Ether Light (Fallen Arm)"}
 {"id": "xenoblade|6112", "b": 0, "u": "https://xenoblade.fandom.com/wiki/F_Speed_Boosters", "t": "F Speed Boosters"}
@@ -207,13 +207,13 @@
 {"id": "xenoblade|6125", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_IV_Goggles", "t": "Ether IV Goggles"}
 {"id": "xenoblade|6126", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_V_Goggles", "t": "Ether V Goggles"}
 {"id": "xenoblade|6128", "b": 2, "k": "weapon", "n": "Etoile Snipers", "m": 1, "q": "They are rifles that can be wielded by Sharla.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Etoile_Sniper", "s": "Etoile Snipers (Japanese: , Etowārusunaipu) are weapons in Xenoblade Chronicles.", "t": "Etoile Sniper"}
-{"id": "xenoblade|6129", "b": 1, "n": "Evil Bathin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Evil_Bathin", "s": "Evil Bathin (Japanese: , Akuma no Batin) is a Unique Monster in Xenoblade Chronicles.", "t": "Evil Bathin"}
-{"id": "xenoblade|6130", "b": 1, "n": "Experimental M86", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Experimental_M86", "s": "The Experimental M86 (Japanese: , Shingata Dōryoku no Hachijūrokushiki) is a quest-exclusive enemy in Xenoblade Chronicles.", "t": "Experimental M86"}
+{"id": "xenoblade|6129", "u": "https://xenoblade.fandom.com/wiki/Evil_Bathin", "t": "Evil Bathin", "b": 1, "n": "Evil Bathin", "p": [], "x": ["atomic glow", "drill screw", "hard bash", "side swing"], "f": [], "z": "", "st": "game", "s": "Evil Bathin (Japanese: , Akuma no Batin) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|6130", "u": "https://xenoblade.fandom.com/wiki/Experimental_M86", "t": "Experimental M86", "b": 1, "n": "Experimental M86", "p": [], "x": ["breaker hand", "auto chainsaw", "lower chainsaw", "spike damage"], "f": [], "z": "", "st": "game", "s": "The Experimental M86 (Japanese: , Shingata Dōryoku no Hachijūrokushiki) is a quest-exclusive enemy in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|6131", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exhaust_Pump", "t": "Exhaust Pump"}
 {"id": "xenoblade|6132", "b": 2, "k": "armor", "n": "F Attack Arms", "m": 1, "q": "F Attack Arms are Mechonis arms armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/F_Attack_Arms", "s": "F Attack Arms are Mechonis arms armour in Xenoblade Chronicles.", "t": "F Attack Arms"}
 {"id": "xenoblade|6133", "b": 2, "k": "armor", "n": "F Speed Arms", "m": 1, "q": "F Speed Arms are Mechonis arms armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/F_Speed_Arms", "s": "F Speed Arms are Mechonis arms armour in Xenoblade Chronicles.", "t": "F Speed Arms"}
 {"id": "xenoblade|6134", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Even_In_the_Chief%27s_Absence", "t": "Even In the Chief's Absence"}
-{"id": "xenoblade|6135", "b": 1, "n": "Experienced Tristan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Experienced_Tristan", "s": "Experienced Tristan (Japanese: , Rōkyū no Torisutan, Decrepit Tristan) is a Unique Monster in Xenoblade Chronicles.", "t": "Experienced Tristan"}
+{"id": "xenoblade|6135", "u": "https://xenoblade.fandom.com/wiki/Experienced_Tristan", "t": "Experienced Tristan", "b": 1, "n": "Experienced Tristan", "p": [], "x": ["olden shield", "cross claw", "cut attack", "dead slash", "thunder flash"], "f": [], "z": "", "st": "game", "s": "Experienced Tristan (Japanese: , Rōkyū no Torisutan, Decrepit Tristan) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|6137", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Protect", "t": "Ether Protect"}
 {"id": "xenoblade|6138", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_IV_Boosters", "t": "Ether IV Boosters"}
 {"id": "xenoblade|6139", "b": 0, "u": "https://xenoblade.fandom.com/wiki/F_Attack_Boosters", "t": "F Attack Boosters"}

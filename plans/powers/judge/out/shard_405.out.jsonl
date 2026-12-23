@@ -8,14 +8,14 @@
 {"id": "world-of-warcraft|111055", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Necroray", "t": "Infested Necroray"}
 {"id": "world-of-warcraft|111056", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Drust_Helm", "t": "Inert Drust Helm"}
 {"id": "world-of-warcraft|111059", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Arachnid_Casing", "t": "Infested Arachnid Casing"}
-{"id": "world-of-warcraft|111062", "b": 1, "n": "Infiltrator Rexnas", "p": [], "x": ["skeleton summoning"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Rexnas", "s": "Infiltrator Rexnas is an aranakk located at the Hall of Blades in Maldraxxus.", "t": "Infiltrator Rexnas"}
-{"id": "world-of-warcraft|111063", "b": 1, "n": "Infiltrator Xirnek", "p": [], "x": ["frost enhancement"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Xirnek", "s": "Infiltrator Xirnek is an aranakk located in Hall of Blades in Maldraxxus.", "t": "Infiltrator Xirnek"}
-{"id": "world-of-warcraft|111064", "b": 1, "n": "Infiltrator Krenaea", "p": [], "x": ["maldracite anima"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Krenaea", "s": "Infiltrator Krenaea is an aranakk located in Hall of Blades in Maldraxxus.", "t": "Infiltrator Krenaea"}
+{"id": "world-of-warcraft|111062", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Rexnas", "t": "Infiltrator Rexnas", "b": 1, "n": "Infiltrator Rexnas", "p": [], "x": ["summoning"], "f": [], "z": "", "st": "game", "s": "Infiltrator Rexnas is an aranakk located at the Hall of Blades in Maldraxxus.", "fq": ""}
+{"id": "world-of-warcraft|111063", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Xirnek", "t": "Infiltrator Xirnek", "b": 1, "n": "Infiltrator Xirnek", "p": [], "x": ["frost magic"], "f": [], "z": "", "st": "game", "s": "Infiltrator Xirnek is an aranakk located in Hall of Blades in Maldraxxus.", "fq": ""}
+{"id": "world-of-warcraft|111064", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Krenaea", "t": "Infiltrator Krenaea", "b": 1, "n": "Infiltrator Krenaea", "p": [], "x": ["anima magic"], "f": [], "z": "", "st": "game", "s": "Infiltrator Krenaea is an aranakk located in Hall of Blades in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|111065", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Vestige", "t": "Infested Vestige"}
 {"id": "world-of-warcraft|111066", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Cryptogram", "t": "Infernal Cryptogram"}
 {"id": "world-of-warcraft|111067", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infiltrators", "t": "Infiltrators"}
 {"id": "world-of-warcraft|111068", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Spell_Scroll", "t": "Inert Spell Scroll"}
-{"id": "world-of-warcraft|111069", "b": 1, "n": "Infernus The Infinite", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infernus_The_Infinite", "s": "Infernus The Infinite is a bound fire elemental located in Zovaal's Cauldron in the Maw.", "t": "Infernus The Infinite"}
+{"id": "world-of-warcraft|111069", "u": "https://wowpedia.fandom.com/wiki/Infernus_The_Infinite", "t": "Infernus The Infinite", "b": 1, "n": "Infernus The Infinite", "p": [], "x": ["fire elemental"], "f": [], "z": "", "st": "game", "s": "Infernus The Infinite is a bound fire elemental located in Zovaal's Cauldron in the Maw.", "fq": ""}
 {"id": "world-of-warcraft|111071", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Blast_Shield", "t": "Inferno Blast Shield"}
 {"id": "world-of-warcraft|111074", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infectious_Monstrosity", "t": "Infectious Monstrosity"}
 {"id": "world-of-warcraft|111096", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Genesis_Crawler", "t": "Genesis Crawler"}
@@ -29,7 +29,7 @@
 {"id": "world-of-warcraft|111112", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Phoenix_Ash", "t": "Inert Phoenix Ash"}
 {"id": "world-of-warcraft|111114", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infiltrator%27s_Bandolier", "t": "Infiltrator's Bandolier"}
 {"id": "world-of-warcraft|111120", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Pod", "t": "Inferno Pod"}
-{"id": "world-of-warcraft|111124", "b": 1, "n": "Primalist Future\n__NOTOC__\nInfernum", "p": [], "x": ["bite"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infernum", "s": "__NOTOC__ Infernum is a proto-dragon located in the Primalist Future and other zones of the Dragon Isles during Primal Storms.", "t": "Infernum"}
+{"id": "world-of-warcraft|111124", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernum", "t": "Infernum"}
 {"id": "world-of-warcraft|111125", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Goo", "t": "Inert Goo"}
 {"id": "world-of-warcraft|111128", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferna_Rod", "t": "Inferna Rod"}
 {"id": "world-of-warcraft|111129", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Chronoweaver", "t": "Infinite Chronoweaver"}
@@ -41,7 +41,7 @@
 {"id": "world-of-warcraft|111173", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Corruptor%27s_Scourgestone", "t": "Inert Corruptor's Scourgestone"}
 {"id": "world-of-warcraft|111174", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Invader%27s_Scourgestone", "t": "Inert Invader's Scourgestone"}
 {"id": "world-of-warcraft|111177", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Whelp", "t": "Infinite Whelp"}
-{"id": "world-of-warcraft|111180", "b": 1, "n": "__NOTOC__\nIngo Woolybush", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ingo_Woolybush", "s": "__NOTOC__ Ingo Woolybush is a dwarf Jewelcrafting trainer and vendor located upstairs in the Theramore inn in Dustwallow Marsh.", "t": "Ingo Woolybush"}
+{"id": "world-of-warcraft|111180", "u": "https://wowpedia.fandom.com/wiki/Ingo_Woolybush", "t": "Ingo Woolybush", "b": 1, "n": "Ingo Woolybush", "p": [], "x": [], "f": [], "z": "none stated: Jewelcrafting trainer and vendor, no combat ability stated", "st": "game", "s": "__NOTOC__ Ingo Woolybush is a dwarf Jewelcrafting trainer and vendor located upstairs in the Theramore inn in Dustwallow Marsh.", "fq": ""}
 {"id": "world-of-warcraft|111181", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ink_Supplies", "t": "Ink Supplies"}
 {"id": "world-of-warcraft|111183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Fire_Opal", "t": "Infused Fire Opal"}
 {"id": "world-of-warcraft|111184", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinity_Blade", "t": "Infinity Blade"}
@@ -71,7 +71,7 @@
 {"id": "world-of-warcraft|111235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Saronite_Bar", "t": "Infused Saronite Bar"}
 {"id": "world-of-warcraft|111236", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Icemaw_Matriarch", "t": "Injured Icemaw Matriarch"}
 {"id": "world-of-warcraft|111237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Soldier", "t": "Injured Soldier"}
-{"id": "world-of-warcraft|111239", "b": 1, "n": "Initiate Claget", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Initiate_Claget", "s": "Initiate Claget is a Forsaken located at Death's Rise in Icecrown.", "t": "Initiate Claget"}
+{"id": "world-of-warcraft|111239", "u": "https://wowpedia.fandom.com/wiki/Initiate_Claget", "t": "Initiate Claget", "b": 1, "n": "Initiate Claget", "p": [], "x": [], "f": [], "z": "none stated: Forsaken vendor, no ability stated", "st": "game", "s": "Initiate Claget is a Forsaken located at Death's Rise in Icecrown.", "fq": ""}
 {"id": "world-of-warcraft|111242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infrared_Heat_Focals", "t": "Infrared Heat Focals"}
 {"id": "world-of-warcraft|111246", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Gnome", "t": "Injured Gnome"}
 {"id": "world-of-warcraft|111247", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inflatable_Soldier", "t": "Inflatable Soldier"}
@@ -102,14 +102,14 @@
 {"id": "world-of-warcraft|111276", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Longying_Defender", "t": "Injured Longying Defender"}
 {"id": "world-of-warcraft|111277", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Gao-Ran_Defender", "t": "Injured Gao-Ran Defender"}
 {"id": "world-of-warcraft|111278", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Gao-Ran_Blackguard", "t": "Injured Gao-Ran Blackguard"}
-{"id": "world-of-warcraft|111279", "b": 1, "n": "Initiate Feng", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Initiate_Feng", "s": "Initiate Feng is a pandaren at Ambermarsh in Townlong Steppes.", "t": "Initiate Feng"}
-{"id": "world-of-warcraft|111280", "b": 1, "n": "Initiate Chao", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Initiate_Chao", "s": "Initiate Chao is a pandaren at Ambermarsh in Townlong Steppes.", "t": "Initiate Chao"}
-{"id": "world-of-warcraft|111281", "b": 1, "n": "Initiate Pao-Me", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Initiate_Pao-Me", "s": "Initiate Pao-Me is a pandaren at Dusklight Hollow in Townlong Steppes.", "t": "Initiate Pao-Me"}
+{"id": "world-of-warcraft|111279", "u": "https://wowpedia.fandom.com/wiki/Initiate_Feng", "t": "Initiate Feng", "b": 1, "n": "Initiate Feng", "p": [], "x": [], "f": [], "z": "none stated: Pandaren quest giver, no ability stated", "st": "game", "s": "Initiate Feng is a pandaren at Ambermarsh in Townlong Steppes.", "fq": ""}
+{"id": "world-of-warcraft|111280", "u": "https://wowpedia.fandom.com/wiki/Initiate_Chao", "t": "Initiate Chao", "b": 1, "n": "Initiate Chao", "p": [], "x": [], "f": [], "z": "none stated: Pandaren quest giver, no ability stated", "st": "game", "s": "Initiate Chao is a pandaren at Ambermarsh in Townlong Steppes.", "fq": ""}
+{"id": "world-of-warcraft|111281", "u": "https://wowpedia.fandom.com/wiki/Initiate_Pao-Me", "t": "Initiate Pao-Me", "b": 1, "n": "Initiate Pao-Me", "p": [], "x": [], "f": [], "z": "none stated: Pandaren quest giver, no ability stated", "st": "game", "s": "Initiate Pao-Me is a pandaren at Dusklight Hollow in Townlong Steppes.", "fq": ""}
 {"id": "world-of-warcraft|111283", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ink-Tipped_Crane", "t": "Ink-Tipped Crane"}
 {"id": "world-of-warcraft|111285", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Sentinel", "t": "Injured Sentinel"}
 {"id": "world-of-warcraft|111286", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ink_of_Dreams", "t": "Ink of Dreams"}
 {"id": "world-of-warcraft|111287", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Influence_Tentacle", "t": "Influence Tentacle"}
-{"id": "world-of-warcraft|111288", "b": 1, "n": "__NOTOC__\nInkmaster Aelon", "p": [], "x": ["blind", "arcane barrage", "haste"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Inkmaster_Aelon", "s": "__NOTOC__ Inkmaster Aelon is a blood elf scribe found in Scribe's Sacellum of Dalaran.", "t": "Inkmaster Aelon"}
+{"id": "world-of-warcraft|111288", "u": "https://wowpedia.fandom.com/wiki/Inkmaster_Aelon", "t": "Inkmaster Aelon", "b": 1, "n": "Inkmaster Aelon", "p": [{"id": "barrage", "m": 1, "q": "Arcane Barrage — Launches several missiles at the enemy target, inflicting Arcane damage.", "c": "m"}], "x": ["blind", "haste"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Inkmaster Aelon is a blood elf scribe found in Scribe's Sacellum of Dalaran.", "fq": ""}
 {"id": "world-of-warcraft|111289", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inflamed_Hozen_Brawler", "t": "Inflamed Hozen Brawler"}
 {"id": "world-of-warcraft|111290", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinitely_Conducting_Bracers", "t": "Infinitely Conducting Bracers"}
 {"id": "world-of-warcraft|111292", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Initiate%27s_Serpent_Brew", "t": "Initiate's Serpent Brew"}
@@ -158,7 +158,7 @@
 {"id": "world-of-warcraft|111378", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Bloodgazer_Matriarch", "t": "Injured Bloodgazer Matriarch"}
 {"id": "world-of-warcraft|111379", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Direbeak_Matriarch", "t": "Injured Direbeak Matriarch"}
 {"id": "world-of-warcraft|111380", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Sharptalon_Matriarch", "t": "Injured Sharptalon Matriarch"}
-{"id": "world-of-warcraft|111385", "b": 1, "n": "Nazmir\nIngrid Bellix", "p": [], "x": ["shadow step", "chaos bolt", "immolate"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ingrid_Bellix", "s": "Ingrid Bellix is a Forsaken located in Nazmir.", "t": "Ingrid Bellix"}
+{"id": "world-of-warcraft|111385", "u": "https://wowpedia.fandom.com/wiki/Ingrid_Bellix", "t": "Ingrid Bellix", "b": 1, "n": "Ingrid Bellix", "p": [], "x": ["shadow step", "shadow magic", "dark intent", "fire magic"], "f": [], "z": "", "st": "game", "s": "Nazmir Ingrid Bellix is a Forsaken located in Nazmir.", "fq": ""}
 {"id": "world-of-warcraft|111387", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Earthen", "t": "Injured Earthen"}
 {"id": "world-of-warcraft|111389", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Warsong_Mage", "t": "Injured Warsong Mage"}
 {"id": "world-of-warcraft|111390", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Crag", "t": "Infused Crag"}
@@ -189,7 +189,7 @@
 {"id": "world-of-warcraft|111434", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Gnarled_Hulk", "t": "Infused Gnarled Hulk"}
 {"id": "world-of-warcraft|111436", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Blood_Elf_Priestess", "t": "Injured Blood Elf Priestess"}
 {"id": "world-of-warcraft|111437", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Silver_Hand_Knight", "t": "Injured Silver Hand Knight"}
-{"id": "world-of-warcraft|111439", "b": 1, "n": "Halls of Origination\nInimot", "p": [], "x": ["burning blade", "radiant blade"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Inimot%2C_the_Radiant_Blade", "s": "Inimot, the Radiant Blade is a tol'vir located in the Halls of Origination.", "t": "Inimot, the Radiant Blade"}
+{"id": "world-of-warcraft|111439", "u": "https://wowpedia.fandom.com/wiki/Inimot%2C_the_Radiant_Blade", "t": "Inimot, the Radiant Blade", "b": 1, "n": "Inimot, the Radiant Blade", "p": [], "x": ["fire magic", "solar fire aura", "holy magic"], "f": [], "z": "", "st": "game", "s": "Halls of Origination Inimot, the Radiant Blade is a tol'vir located in the Halls of Origination.", "fq": ""}
 {"id": "world-of-warcraft|111441", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Sha%27tari_Citizen", "t": "Injured Sha'tari Citizen"}
 {"id": "world-of-warcraft|111442", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Auchenai_Defender", "t": "Injured Auchenai Defender"}
 {"id": "world-of-warcraft|111443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Stormpike_Trainee", "t": "Injured Stormpike Trainee"}
@@ -197,13 +197,13 @@
 {"id": "world-of-warcraft|111448", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Hunter", "t": "Injured Hunter"}
 {"id": "world-of-warcraft|111449", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Militia", "t": "Injured Militia"}
 {"id": "world-of-warcraft|111450", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ingenious_Mana_Battery", "t": "Ingenious Mana Battery"}
-{"id": "world-of-warcraft|111451", "b": 1, "n": "__NOTOC__\nInkiep", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Inkiep", "s": "__NOTOC__ Inkiep is a kyrian innkeeper located at Hero's Rest in Bastion.", "t": "Inkiep"}
+{"id": "world-of-warcraft|111451", "u": "https://wowpedia.fandom.com/wiki/Inkiep", "t": "Inkiep", "b": 1, "n": "Inkiep", "p": [], "x": [], "f": [], "z": "none stated: innkeeper, no ability stated", "st": "game", "s": "__NOTOC__ Inkiep is a kyrian innkeeper located at Hero's Rest in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|111452", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_and_Abused", "t": "Infused and Abused"}
 {"id": "world-of-warcraft|111454", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Amber_Ooze", "t": "Infused Amber Ooze"}
 {"id": "world-of-warcraft|111455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infra-green_Reflex_Sight", "t": "Infra-green Reflex Sight"}
 {"id": "world-of-warcraft|111456", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Warrior", "t": "Injured Warrior"}
 {"id": "world-of-warcraft|111457", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Ruby", "t": "Infused Ruby"}
-{"id": "world-of-warcraft|111458", "b": 1, "n": "Mists of Tirna Scithe\nIngra Maloch", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ingra_Maloch", "s": "Ingra Maloch is a Drust and the first boss of the Mists of Tirna Scithe.", "t": "Ingra Maloch"}
+{"id": "world-of-warcraft|111458", "u": "https://wowpedia.fandom.com/wiki/Ingra_Maloch", "t": "Ingra Maloch", "b": 1, "n": "Ingra Maloch", "p": [], "x": ["foul magic", "mind control", "shadow magic", "repulsive visage", "soul binding", "cursed undying"], "f": [], "z": "", "st": "game", "s": "Mists of Tirna Scithe Ingra Maloch is a Drust and the first boss of the Mists of Tirna Scithe.", "fq": ""}
 {"id": "world-of-warcraft|111459", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Muck_Water", "t": "Infused Muck Water"}
 {"id": "world-of-warcraft|111464", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Citizen", "t": "Injured Citizen"}
 {"id": "world-of-warcraft|111467", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Endmire_Fruit_%28quest_item%29", "t": "Infused Endmire Fruit (quest item)"}
@@ -220,7 +220,7 @@
 {"id": "world-of-warcraft|111484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Initiate%27s_Handwraps", "t": "Initiate's Handwraps"}
 {"id": "world-of-warcraft|111485", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Initiate%27s_Staff", "t": "Initiate's Staff"}
 {"id": "world-of-warcraft|111486", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Tian_Pupil", "t": "Injured Tian Pupil"}
-{"id": "world-of-warcraft|111487", "b": 1, "n": "Ardenweald\n__NOTOC__\nIngra Krazic", "p": [], "x": ["shadow bolt", "fear"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ingra_Krazic", "s": "__NOTOC__ Ingra Krazic is a Drust located in the Grove of Awakening in Ardenweald.", "t": "Ingra Krazic"}
+{"id": "world-of-warcraft|111487", "u": "https://wowpedia.fandom.com/wiki/Ingra_Krazic", "t": "Ingra Krazic", "b": 1, "n": "Ingra Krazic", "p": [], "x": ["shadow magic", "fear magic", "death magic"], "f": [], "z": "", "st": "game", "s": "Ardenweald __NOTOC__ Ingra Krazic is a Drust located in the Grove of Awakening in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|111490", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infused_Etherwyrm", "t": "Infused Etherwyrm"}
 {"id": "world-of-warcraft|111491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Injured_Draenei_Anchorite", "t": "Injured Draenei Anchorite"}
 {"id": "world-of-warcraft|111492", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinity%27s_Last_Bulwark", "t": "Infinity's Last Bulwark"}

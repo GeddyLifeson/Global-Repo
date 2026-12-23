@@ -1,7 +1,7 @@
 {"id": "world-of-warcraft|112684", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invading_Warrior", "t": "Invading Warrior"}
 {"id": "world-of-warcraft|112685", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invading_Spirit-mender", "t": "Invading Spirit-mender"}
-{"id": "world-of-warcraft|112686", "b": 1, "n": "Iona Skyblade", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iona_Skyblade", "s": "Iona Skyblade is an Ascended kyrian located in Elysian Hold.", "t": "Iona Skyblade"}
-{"id": "world-of-warcraft|112687", "b": 1, "n": "Ioanna", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ioanna", "s": "Ioanna is a steward located at Steward's Rest in Bastion.", "t": "Ioanna"}
+{"id": "world-of-warcraft|112686", "u": "https://wowpedia.fandom.com/wiki/Iona_Skyblade", "t": "Iona Skyblade", "b": 1, "n": "Iona Skyblade", "p": [], "x": [], "f": [], "z": "none stated: Ascended kyrian, no ability stated", "st": "game", "s": "Iona Skyblade is an Ascended kyrian located in Elysian Hold.", "fq": ""}
+{"id": "world-of-warcraft|112687", "u": "https://wowpedia.fandom.com/wiki/Ioanna", "t": "Ioanna", "b": 1, "n": "Ioanna", "p": [], "x": [], "f": [], "z": "none stated: steward, no ability stated", "st": "game", "s": "Ioanna is a steward located at Steward's Rest in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|112688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Introduction_to_Lua", "t": "Introduction to Lua"}
 {"id": "world-of-warcraft|112692", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Into_the_Meat_Grinder", "t": "Into the Meat Grinder"}
 {"id": "world-of-warcraft|112693", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invasive_Creeper", "t": "Invasive Creeper"}
@@ -27,11 +27,11 @@
 {"id": "world-of-warcraft|112737", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Into_the_Azure", "t": "Into the Azure"}
 {"id": "world-of-warcraft|112739", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invasive_Clearwater_Snapper", "t": "Invasive Clearwater Snapper"}
 {"id": "world-of-warcraft|112742", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invading_Primalist", "t": "Invading Primalist"}
-{"id": "world-of-warcraft|112743", "b": 1, "n": "Investigator Erima", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Investigator_Erima", "s": "Investigator Erima is a bronze drakonid located in Thaldraszus.", "t": "Investigator Erima"}
+{"id": "world-of-warcraft|112743", "u": "https://wowpedia.fandom.com/wiki/Investigator_Erima", "t": "Investigator Erima", "b": 1, "n": "Investigator Erima", "p": [], "x": [], "f": [], "z": "none stated: drakonid investigator, no ability stated", "st": "game", "s": "Investigator Erima is a bronze drakonid located in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|112745", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Invasion_Plans%3A_Dragon_Nests", "t": "Invasion Plans: Dragon Nests"}
 {"id": "world-of-warcraft|112749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Intricate_Zaqali_Runes", "t": "Intricate Zaqali Runes"}
-{"id": "world-of-warcraft|112752", "b": 1, "n": "Invoq", "p": [], "x": ["shadowflame"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Invoq", "s": "Invoq is a rare elite djaradin that spawns at the Battlefield Ruins in Zaralek Cavern.", "t": "Invoq"}
-{"id": "world-of-warcraft|112753", "b": 1, "n": "Investigator Kandray", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Investigator_Kandray", "s": "Investigator Kandray is a nightborne located at Eon's Fringe in Thaldraszus.", "t": "Investigator Kandray"}
+{"id": "world-of-warcraft|112752", "u": "https://wowpedia.fandom.com/wiki/Invoq", "t": "Invoq", "b": 1, "n": "Invoq", "p": [], "x": ["shadowflame", "burning shadows", "destructive wave"], "f": [], "z": "", "st": "game", "s": "Invoq is a rare elite djaradin that spawns at the Battlefield Ruins in Zaralek Cavern.", "fq": ""}
+{"id": "world-of-warcraft|112753", "u": "https://wowpedia.fandom.com/wiki/Investigator_Kandray", "t": "Investigator Kandray", "b": 1, "n": "Investigator Kandray", "p": [], "x": [], "f": [], "z": "none stated: nightborne investigator, no ability stated", "st": "game", "s": "Investigator Kandray is a nightborne located at Eon's Fringe in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|112754", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inundate", "t": "Inundate"}
 {"id": "world-of-warcraft|112755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Intrepid_Shortblade", "t": "Intrepid Shortblade"}
 {"id": "world-of-warcraft|112756", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Into_the_Sands", "t": "Into the Sands"}
@@ -49,7 +49,7 @@
 {"id": "world-of-warcraft|112783", "b": 2, "k": "armor", "n": "Iron Gauntlets of the Maiden", "m": 1, "q": "epic plate gloves for tanks", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Gauntlets_of_the_Maiden", "s": "Iron Gauntlets of the Maiden epic plate gloves for tanks that drop from the Maiden of Virtue in Karazhan.", "t": "Iron Gauntlets of the Maiden"}
 {"id": "world-of-warcraft|112785", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Sprite_Darter_Wing", "t": "Iridescent Sprite Darter Wing"}
 {"id": "world-of-warcraft|112791", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Dwarf", "t": "Iron Dwarf"}
-{"id": "world-of-warcraft|112795", "b": 1, "n": "Irk Gaffestone", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Irk_Gaffestone", "s": "Irk Gaffestone lives in the Badlands of Khaz Modan and aids the dwarven excavators in their unearthing of artifacts.", "t": "Irk Gaffestone"}
+{"id": "world-of-warcraft|112795", "u": "https://wowpedia.fandom.com/wiki/Irk_Gaffestone", "t": "Irk Gaffestone", "b": 1, "n": "Irk Gaffestone", "p": [], "x": [], "f": [], "z": "none stated: dwarven excavation helper, no ability stated", "st": "game", "s": "Irk Gaffestone lives in the Badlands of Khaz Modan and aids the dwarven excavators in their unearthing of artifacts.", "fq": ""}
 {"id": "world-of-warcraft|112797", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Hall", "t": "Iron Hall"}
 {"id": "world-of-warcraft|112798", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Shards", "t": "Iridescent Shards"}
 {"id": "world-of-warcraft|112799", "b": 0, "u": "", "t": "", "z": "no source page: no source page: page absent from wiki (resolver absent list)"}
@@ -62,25 +62,25 @@
 {"id": "world-of-warcraft|112807", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Rune_Runemaster", "t": "Iron Rune Runemaster"}
 {"id": "world-of-warcraft|112808", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Rune_Stonecaller", "t": "Iron Rune Stonecaller"}
 {"id": "world-of-warcraft|112813", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Dwarf_Brooch", "t": "Iron Dwarf Brooch"}
-{"id": "world-of-warcraft|112814", "b": 1, "n": "Iron Eyes", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iron_Eyes", "s": "Iron Eyes is a taunka located in Taunka'le Village in the Borean Tundra.", "t": "Iron Eyes"}
-{"id": "world-of-warcraft|112815", "b": 1, "n": "Iron Thane Furyhammer", "p": [{"id": "invulnerability", "m": 1, "q": "Protected from all magical and physical harm.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iron_Thane_Furyhammer", "s": "Iron Thane Furyhammer is the current thane of the iron dwarves located in Dun Argol.", "t": "Iron Thane Furyhammer"}
-{"id": "world-of-warcraft|112816", "b": 1, "n": "Aonar Eonar\nIonar", "p": [], "x": ["lightning"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ionar", "s": "Ionar is a lightning revenant, and the third boss found in the Halls of Lightning, located in the Thundering Overlook.", "t": "Ionar"}
+{"id": "world-of-warcraft|112814", "u": "https://wowpedia.fandom.com/wiki/Iron_Eyes", "t": "Iron Eyes", "b": 1, "n": "Iron Eyes", "p": [], "x": [], "f": [], "z": "none stated: taunka quest giver, no ability stated", "st": "game", "s": "Iron Eyes is a taunka located in Taunka'le Village in the Borean Tundra.", "fq": ""}
+{"id": "world-of-warcraft|112815", "u": "https://wowpedia.fandom.com/wiki/Iron_Thane_Furyhammer", "t": "Iron Thane Furyhammer", "b": 1, "n": "Iron Thane Furyhammer", "p": [{"id": "whirlwind", "m": 1, "q": "Attacks nearby enemies in a whirlwind of steel that inflicts 787 to 913 Fire damage.", "c": "h"}, {"id": "invulnerability", "m": 1, "q": "Protected from all magical and physical harm.", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Iron Thane Furyhammer is the current thane of the iron dwarves located in Dun Argol.", "fq": ""}
+{"id": "world-of-warcraft|112816", "u": "https://wowpedia.fandom.com/wiki/Ionar", "t": "Ionar", "b": 1, "n": "Ionar", "p": [], "x": ["revenant", "lightning", "static overload", "ball lightning", "dispersal", "arcing burn"], "f": [], "z": "", "st": "game", "s": "Aonar Eonar Ionar is a lightning revenant, and the third boss found in the Halls of Lightning, located in the Thundering Overlook.", "fq": ""}
 {"id": "world-of-warcraft|112817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron-Bound_Tome", "t": "Iron-Bound Tome"}
 {"id": "world-of-warcraft|112825", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Crucible", "t": "Iron Crucible"}
-{"id": "world-of-warcraft|112828", "b": 1, "n": "__NOTOC__\nIrisee", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Irisee", "s": "__NOTOC__ Irisee is a draenei located in the Silver Covenant Pavilion in the Argent Tournament Grounds in Icecrown as part of the Argent Tournament.", "t": "Irisee"}
+{"id": "world-of-warcraft|112828", "u": "https://wowpedia.fandom.com/wiki/Irisee", "t": "Irisee", "b": 1, "n": "Irisee", "p": [], "x": [], "f": [], "z": "none stated: Argent Tournament vendor, no ability stated", "st": "game", "s": "__NOTOC__ Irisee is a draenei located in the Silver Covenant Pavilion in the Argent Tournament Grounds in Icecrown as part of the Argent Tournament.", "fq": ""}
 {"id": "world-of-warcraft|112831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Concourse", "t": "Iron Concourse"}
 {"id": "world-of-warcraft|112833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Grips_of_Flawed_Temper", "t": "Grips of Flawed Temper"}
 {"id": "world-of-warcraft|112834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sigrid%27s_Mittens", "t": "Sigrid's Mittens"}
 {"id": "world-of-warcraft|112835", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Colossus", "t": "Iron Colossus"}
 {"id": "world-of-warcraft|112836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Dwarf%2C_Medium_Rare", "t": "Iron Dwarf, Medium Rare"}
-{"id": "world-of-warcraft|112838", "b": 1, "n": "Maz'dinah", "p": [{"id": "blink", "m": 1, "q": "Attempts to step through the shadows and reappear behind your enemy.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Maz%27dinah", "s": "Maz'dinah is a Alliance subtlety rogue and is one of the possible opponents for Horde in the Faction Champions battle in the Trial of the Crusader raid instance.", "t": "Maz'dinah"}
+{"id": "world-of-warcraft|112838", "u": "https://wowpedia.fandom.com/wiki/Maz%27dinah", "t": "Maz'dinah", "b": 1, "n": "Maz'dinah", "p": [{"id": "blink", "m": 1, "q": "Attempts to step through the shadows and reappear behind your enemy.", "c": "h"}], "x": ["rogue", "blind", "blade flurry", "fan of knives", "cloak of shadows", "hemorrhage", "eviscerate"], "f": [], "z": "", "st": "game", "s": "Maz'dinah is a Horde subtlety rogue and is one of the possible opponents for Alliance in the Faction Champions battle in the Trial of the Crusader raid instance.", "fq": ""}
 {"id": "world-of-warcraft|112845", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Rune_Overseer", "t": "Iron Rune Overseer"}
 {"id": "world-of-warcraft|112846", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Sludge", "t": "Iron Sludge"}
 {"id": "world-of-warcraft|112848", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Chef", "t": "Iron Chef"}
 {"id": "world-of-warcraft|112849", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Hammer_Bomb", "t": "Iron Hammer Bomb"}
 {"id": "world-of-warcraft|112854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Sentinel", "t": "Iron Sentinel"}
 {"id": "world-of-warcraft|112855", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Amulet", "t": "Iron Amulet"}
-{"id": "world-of-warcraft|112860", "b": 1, "n": "Iron Qon", "p": [], "x": ["elemental quilen mounts"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iron_Qon", "s": "Iron Qon is the tenth boss encounter in the Throne of Thunder.", "t": "Iron Qon"}
+{"id": "world-of-warcraft|112860", "u": "https://wowpedia.fandom.com/wiki/Iron_Qon", "t": "Iron Qon", "b": 1, "n": "Iron Qon", "p": [], "x": ["mounted combat", "spear fighting", "throw spear", "impale", "fist smash", "rising anger", "ignite cyclone", "freeze cyclone"], "f": [], "z": "", "st": "game", "s": "Iron Qon is the tenth boss encounter in the Throne of Thunder.", "fq": ""}
 {"id": "world-of-warcraft|112861", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron-Bound_Zandalari_Journal", "t": "Iron-Bound Zandalari Journal"}
 {"id": "world-of-warcraft|112865", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Golem_Custodian", "t": "Iron Golem Custodian"}
 {"id": "world-of-warcraft|112870", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Honor_Guard", "t": "Iron Honor Guard"}
@@ -90,7 +90,7 @@
 {"id": "world-of-warcraft|112875", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Iron_Horde_Grunt", "t": "Iron Horde Grunt", "z": ""}
 {"id": "world-of-warcraft|112876", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Boltblaster", "t": "Iron Boltblaster"}
 {"id": "world-of-warcraft|112877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Shadowskulker", "t": "Iron Shadowskulker"}
-{"id": "world-of-warcraft|112878", "b": 1, "n": "Ionis", "p": [], "x": ["lightning"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ionis", "s": "Ionis is a rare wind serpent that can be found near the hills on the northern side of the Shifting Mire in the Swamp of Sorrows.", "t": "Ionis"}
+{"id": "world-of-warcraft|112878", "u": "https://wowpedia.fandom.com/wiki/Ionis", "t": "Ionis", "b": 1, "n": "Ionis", "p": [], "x": ["lightning bolt"], "f": [], "z": "", "st": "game", "s": "Ionis is a rare wind serpent that can be found near the hills on the northern side of the Shifting Mire in the Swamp of Sorrows.", "fq": ""}
 {"id": "world-of-warcraft|112881", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridium_Dust", "t": "Iridium Dust"}
 {"id": "world-of-warcraft|112884", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Starlette", "t": "Iron Starlette"}
 {"id": "world-of-warcraft|112885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Weapon_Cache", "t": "Iron Horde Weapon Cache"}
@@ -102,7 +102,7 @@
 {"id": "world-of-warcraft|112896", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Invasion%21_%28Alliance%29", "t": "Iron Horde Invasion! (Alliance)"}
 {"id": "world-of-warcraft|112898", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Shredder", "t": "Iron Shredder"}
 {"id": "world-of-warcraft|112899", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Engineer", "t": "Iron Engineer"}
-{"id": "world-of-warcraft|112900", "b": 1, "n": "Iron-Body Ponshu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iron-Body_Ponshu", "s": "Iron-Body Ponshu is a pandaren located at the Peak of Serenity in the Kun-Lai Summit.", "t": "Iron-Body Ponshu"}
+{"id": "world-of-warcraft|112900", "u": "https://wowpedia.fandom.com/wiki/Iron-Body_Ponshu", "t": "Iron-Body Ponshu", "b": 1, "n": "Iron-Body Ponshu", "p": [], "x": [], "f": [], "z": "none stated: order hall champion, no ability stated", "st": "game", "s": "Iron-Body Ponshu is a pandaren located at the Peak of Serenity in the Kun-Lai Summit.", "fq": ""}
 {"id": "world-of-warcraft|112901", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Belly_Spirits", "t": "Iron Belly Spirits"}
 {"id": "world-of-warcraft|112902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Supply_Chest", "t": "Iron Supply Chest", "z": ""}
 {"id": "world-of-warcraft|112905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Box", "t": "Iron Box"}
@@ -121,7 +121,7 @@
 {"id": "world-of-warcraft|112922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Flametwister", "t": "Iron Flametwister"}
 {"id": "world-of-warcraft|112924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Assembly_Warden", "t": "Iron Assembly Warden"}
 {"id": "world-of-warcraft|112929", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Dragoon%27s_Pantaloons", "t": "Iron Dragoon's Pantaloons"}
-{"id": "world-of-warcraft|112932", "b": 1, "n": "Irius", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Irius", "s": "Irius is a draenei located in the Mess Hall in Stormshield.", "t": "Irius"}
+{"id": "world-of-warcraft|112932", "u": "https://wowpedia.fandom.com/wiki/Irius", "t": "Irius", "b": 1, "n": "Irius", "p": [], "x": [], "f": [], "z": "none stated: harpist NPC, no ability stated", "st": "game", "s": "Irius is a draenei located in the Mess Hall in Stormshield.", "fq": ""}
 {"id": "world-of-warcraft|112934", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Shredder_Prototype", "t": "Iron Shredder Prototype"}
 {"id": "world-of-warcraft|112943", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Rations", "t": "Iron Horde Rations"}
 {"id": "world-of-warcraft|112945", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Armada", "t": "Iron Armada"}
@@ -160,7 +160,7 @@
 {"id": "world-of-warcraft|113018", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Cannon", "t": "Iron Horde Cannon"}
 {"id": "world-of-warcraft|113024", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Shieldbearer", "t": "Iron Shieldbearer"}
 {"id": "world-of-warcraft|113026", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Rider", "t": "Iron Rider", "z": ""}
-{"id": "world-of-warcraft|113030", "b": 1, "n": "Island Expedition\nIron Orkas", "p": [], "x": ["harden"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iron_Orkas", "s": "Iron Orkas is a quilboar brute located on the expedition isles.", "t": "Iron Orkas"}
+{"id": "world-of-warcraft|113030", "u": "https://wowpedia.fandom.com/wiki/Iron_Orkas", "t": "Iron Orkas", "b": 1, "n": "Iron Orkas", "p": [], "x": ["melee attack", "damage reduction", "thrown quills"], "f": [], "z": "", "st": "game", "s": "Island Expedition Iron Orkas is a quilboar brute located on the expedition isles.", "fq": ""}
 {"id": "world-of-warcraft|113032", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Transport", "t": "Iron Horde Transport"}
 {"id": "world-of-warcraft|113033", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Siege_Ram", "t": "Iron Siege Ram"}
 {"id": "world-of-warcraft|113035", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Air_Reaver", "t": "Iron Air Reaver"}
@@ -168,7 +168,7 @@
 {"id": "world-of-warcraft|113041", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Irate_Pa%27kura_Priest", "t": "Irate Pa'kura Priest"}
 {"id": "world-of-warcraft|113044", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Horde_Supply_Crate", "t": "Iron Horde Supply Crate"}
 {"id": "world-of-warcraft|113045", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_March", "t": "Iron March"}
-{"id": "world-of-warcraft|113048", "b": 1, "n": "Vol'dun\nIron Shaman Grimbeard", "p": [], "x": ["fire shield", "healing"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iron_Shaman_Grimbeard", "s": "Iron Shaman Grimbeard is a Dark Iron dwarf located in Vol'dun during Faction Assaults.", "t": "Iron Shaman Grimbeard"}
+{"id": "world-of-warcraft|113048", "u": "https://wowpedia.fandom.com/wiki/Iron_Shaman_Grimbeard", "t": "Iron Shaman Grimbeard", "b": 1, "n": "Iron Shaman Grimbeard", "p": [{"id": "fireball", "m": 1, "q": "Blasts an enemy with a burst of flame, inflicting 2 Fire damage and jumping to up to 4 nearby enemies.", "c": "m"}], "x": ["fire shield", "healing magic", "nature magic", "lightning magic", "shamanism"], "f": [], "z": "", "st": "game", "s": "Vol'dun Iron Shaman Grimbeard is a Dark Iron dwarf located in Vol'dun during Faction Assaults.", "fq": ""}
 {"id": "world-of-warcraft|113049", "b": 2, "k": "vehicle", "n": "Iron Hauler", "m": 2, "q": "Iron Hauler is a siege engine", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Iron_Hauler", "s": "Iron Hauler is a siege engine located in Savagelands in Zuldazar during Faction Assaults.", "t": "Iron Hauler"}
 {"id": "world-of-warcraft|113050", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Cache", "t": "Iron Cache"}
 {"id": "world-of-warcraft|113051", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Glimmershell", "t": "Iridescent Glimmershell"}
@@ -206,7 +206,7 @@
 {"id": "world-of-warcraft|113119", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iredeemable_Trash", "t": "Iredeemable Trash"}
 {"id": "world-of-warcraft|113120", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Maiden%27s_Toolkit", "t": "Iron Maiden's Toolkit"}
 {"id": "world-of-warcraft|113121", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Spiked_Handgrips", "t": "Iron Spiked Handgrips"}
-{"id": "world-of-warcraft|113122", "b": 1, "n": "Bastion\n__NOTOC__\nIristia the Unburdened", "p": [], "x": ["anima"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iristia_the_Unburdened", "s": "__NOTOC__ Iristia the Unburdened is a kyrian located in Bastion.", "t": "Iristia the Unburdened"}
+{"id": "world-of-warcraft|113122", "u": "https://wowpedia.fandom.com/wiki/Iristia_the_Unburdened", "t": "Iristia the Unburdened", "b": 1, "n": "Iristia the Unburdened", "p": [], "x": ["healing magic", "arcane magic"], "f": [], "z": "", "st": "game", "s": "Bastion __NOTOC__ Iristia the Unburdened is a kyrian located in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|113130", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Shredder_Operation_Manual_Vol._X_%28Abridged%29", "t": "Iron Shredder Operation Manual Vol. X (Abridged)"}
 {"id": "world-of-warcraft|113139", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Phillip%27s_Problem_Solver", "t": "Iron Phillip's Problem Solver"}
 {"id": "world-of-warcraft|113144", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Peafowl", "t": "Iridescent Peafowl"}
@@ -215,8 +215,8 @@
 {"id": "world-of-warcraft|113147", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Plume", "t": "Iridescent Plume"}
 {"id": "world-of-warcraft|113148", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Water", "t": "Iridescent Water"}
 {"id": "world-of-warcraft|113150", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridescent_Warcloak", "t": "Iridescent Warcloak"}
-{"id": "world-of-warcraft|113151", "b": 1, "n": "Iristella", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iristella", "s": "Iristella is a dracthyr located in Iskaara in the Azure Span.", "t": "Iristella"}
-{"id": "world-of-warcraft|113152", "b": 1, "n": "Iristimat", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Iristimat", "s": "Iristimat is a dracthyr located in Iskaara in the Azure Span.", "t": "Iristimat"}
+{"id": "world-of-warcraft|113151", "u": "https://wowpedia.fandom.com/wiki/Iristella", "t": "Iristella", "b": 1, "n": "Iristella", "p": [], "x": [], "f": [], "z": "none stated: dracthyr NPC, no ability stated", "st": "game", "s": "Iristella is a dracthyr located in Iskaara in the Azure Span.", "fq": ""}
+{"id": "world-of-warcraft|113152", "u": "https://wowpedia.fandom.com/wiki/Iristimat", "t": "Iristimat", "b": 1, "n": "Iristimat", "p": [], "x": [], "f": [], "z": "none stated: dracthyr NPC, no ability stated", "st": "game", "s": "Iristimat is a dracthyr located in Iskaara in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|113154", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iridikron%27s_Gambit", "t": "Iridikron's Gambit"}
 {"id": "world-of-warcraft|113156", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Grimshot", "t": "Iron Grimshot"}
 {"id": "world-of-warcraft|113157", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Battle_Engine", "t": "Iron Battle Engine"}
@@ -232,11 +232,11 @@
 {"id": "world-of-warcraft|113181", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Rune_Constructs_and_You", "t": "Iron Rune Constructs and You"}
 {"id": "world-of-warcraft|113182", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Rune-Smith", "t": "Iron Rune-Smith"}
 {"id": "world-of-warcraft|113185", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfeather_Armor", "t": "Ironfeather Armor"}
-{"id": "world-of-warcraft|113187", "b": 1, "n": "Ironaya", "p": [], "x": ["titan watcher giantess"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ironaya", "s": "Ironaya is an elite mini-boss found in the Map Chamber in Uldaman.", "t": "Ironaya"}
-{"id": "world-of-warcraft|113189", "b": 1, "n": "__NOTOC__\nIronspine", "p": [], "x": ["curse", "poison"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ironspine", "s": "__NOTOC__ Ironspine is a rare mob skeleton who resides in the Scarlet Monastery Graveyard.", "t": "Ironspine"}
+{"id": "world-of-warcraft|113187", "u": "https://wowpedia.fandom.com/wiki/Ironaya", "t": "Ironaya", "b": 1, "n": "Ironaya", "p": [{"id": "giant_size", "m": 1, "q": "Ironaya, a giantess, as well as mechagnomes", "c": "l"}], "x": ["stasis", "stun", "melee arc", "knockback"], "f": [], "z": "", "st": "game", "s": "Ironaya is an elite mini-boss found in the Map Chamber in Uldaman.", "fq": ""}
+{"id": "world-of-warcraft|113189", "u": "https://wowpedia.fandom.com/wiki/Ironspine", "t": "Ironspine", "b": 1, "n": "Ironspine", "p": [], "x": ["undead", "curse", "poison"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ironspine is a rare mob skeleton who resides in the Scarlet Monastery Graveyard.", "fq": ""}
 {"id": "world-of-warcraft|113190", "b": 2, "k": "weapon", "n": "Ironfel", "m": 2, "q": "one of the two legendary hammers made by Franclorn Forgewright", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ironfel", "s": "Ironfel is one of the two legendary hammers made by Franclorn Forgewright.", "t": "Ironfel"}
 {"id": "world-of-warcraft|113192", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Iron_Will", "t": "Iron Will"}
-{"id": "world-of-warcraft|113193", "b": 1, "n": "__NOTOC__\nIroneye the Invincible", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ironeye_the_Invincible", "s": "__NOTOC__ Ironeye the Invincible is a rare mob basilisk that lived in the eastern part of Shimmering Flats in the Thousand Needles.", "t": "Ironeye the Invincible"}
+{"id": "world-of-warcraft|113193", "u": "https://wowpedia.fandom.com/wiki/Ironeye_the_Invincible", "t": "Ironeye the Invincible", "b": 1, "n": "Ironeye the Invincible", "p": [], "x": [], "f": [], "z": "none stated: rare basilisk mob, no ability stated", "st": "game", "s": "__NOTOC__ Ironeye the Invincible is a rare mob basilisk that lived in the eastern part of Shimmering Flats in the Thousand Needles.", "fq": ""}
 {"id": "world-of-warcraft|113196", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfeather", "t": "Ironfeather"}
 {"id": "world-of-warcraft|113197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironfeather_Breastplate", "t": "Ironfeather Breastplate"}
 {"id": "world-of-warcraft|113200", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ironforge_Commendation_Officer", "t": "Ironforge Commendation Officer"}

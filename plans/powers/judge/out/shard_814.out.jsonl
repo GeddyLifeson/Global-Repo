@@ -1,6 +1,6 @@
 {"id": "world-of-warcraft|302553", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ula%27tek_Snakehead_Lure", "t": "Ula'tek Snakehead Lure"}
 {"id": "world-of-warcraft|302554", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ula%27tek_Snakehead", "t": "Ula'tek Snakehead"}
-{"id": "world-of-warcraft|302555", "b": 1, "n": "Zul'Aman\nUlak'ratan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ulak%27ratan", "s": "Ulak'ratan is a forest troll located at the Witherbark Bluffs in Zul'Aman.", "t": "Ulak'ratan"}
+{"id": "world-of-warcraft|302555", "u": "https://warcraft.wiki.gg/wiki/Ulak%27ratan", "t": "Ulak'ratan", "b": 1, "n": "Ulak'ratan", "p": [], "x": [], "f": [], "z": "none stated: forest troll, no ability stated", "st": "game", "s": "Zul'Aman Ulak'ratan is a forest troll located at the Witherbark Bluffs in Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|302560", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbrelskul%27s_Fractured_Heart", "t": "Umbrelskul's Fractured Heart"}
 {"id": "world-of-warcraft|302561", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbraclaw_Silvercrest", "t": "Umbraclaw Silvercrest"}
 {"id": "world-of-warcraft|302563", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbraclaw_Forager", "t": "Umbraclaw Forager"}
@@ -22,7 +22,7 @@
 {"id": "world-of-warcraft|302589", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbound_Earthen", "t": "Unbound Earthen"}
 {"id": "world-of-warcraft|302590", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbound_Battle", "t": "Unbound Battle"}
 {"id": "world-of-warcraft|302591", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbreakable_Iron_Idol", "t": "Unbreakable Iron Idol"}
-{"id": "world-of-warcraft|302592", "b": 1, "n": "Umbraclaw Matra", "p": [], "x": [], "f": [], "z": "none stated: game ability list only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Umbraclaw_Matra", "s": "Umbraclaw Matra is a stagshell located at Arathi's End in Azj-Kahet.", "t": "Umbraclaw Matra"}
+{"id": "world-of-warcraft|302592", "u": "https://warcraft.wiki.gg/wiki/Umbraclaw_Matra", "t": "Umbraclaw Matra", "b": 1, "n": "Umbraclaw Matra", "p": [], "x": ["claw crush", "claw fury"], "f": [], "z": "", "st": "game", "s": "Umbraclaw Matra is a stagshell located at Arathi's End in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|302593", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbound_Worker", "t": "Unbound Worker"}
 {"id": "world-of-warcraft|302594", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umber_Quotidian_Wear", "t": "Umber Quotidian Wear"}
 {"id": "world-of-warcraft|302595", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umber_Quotidian_Handcovers", "t": "Umber Quotidian Handcovers"}
@@ -53,7 +53,7 @@
 {"id": "world-of-warcraft|302633", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbral_Tin", "t": "Umbral Tin"}
 {"id": "world-of-warcraft|302634", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbral_Tin_Ore", "t": "Umbral Tin Ore"}
 {"id": "world-of-warcraft|302635", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unalloyed_Abundance", "t": "Unalloyed Abundance"}
-{"id": "world-of-warcraft|302637", "b": 1, "n": "Azsuna\nThe Unbreathing Soul", "p": [], "x": [], "f": [], "z": "none stated: game ability list only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Unbreathing_Soul", "s": "The Unbreathing Soul is a banshee that spawns at the Ruins of Nar'thalas in Azsuna during The Walk of Shame.", "t": "Unbreathing Soul"}
+{"id": "world-of-warcraft|302637", "u": "https://warcraft.wiki.gg/wiki/Unbreathing_Soul", "t": "Unbreathing Soul", "b": 1, "n": "The Unbreathing Soul", "p": [], "x": ["arcane touch", "stolen breath", "undead", "ghost"], "f": [], "z": "", "st": "game", "s": "Azsuna The Unbreathing Soul is a banshee that spawns at the Ruins of Nar'thalas in Azsuna during The Walk of Shame.", "fq": ""}
 {"id": "world-of-warcraft|302639", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Un%27Goro_Green_Dye", "t": "Un'Goro Green Dye"}
 {"id": "world-of-warcraft|302640", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbral_Tentacle", "t": "Umbral Tentacle"}
 {"id": "world-of-warcraft|302641", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Umbral_Skullcrusher", "t": "Umbral Skullcrusher"}
@@ -81,7 +81,7 @@
 {"id": "world-of-warcraft|302671", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undead_Battler_of_Khaz_Algar", "t": "Undead Battler of Khaz Algar"}
 {"id": "world-of-warcraft|302673", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uncle%27s_Eye", "t": "Uncle's Eye"}
 {"id": "world-of-warcraft|302674", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underbelly_Bruiser", "t": "Underbelly Bruiser"}
-{"id": "world-of-warcraft|302675", "b": 1, "n": "Under-Lord Vik'tis", "p": [], "x": [], "f": [], "z": "none stated: game ability list only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Under-Lord_Vik%27tis", "s": "Under-Lord Vik'tis is a nerubian spiderlord.", "t": "Under-Lord Vik'tis"}
+{"id": "world-of-warcraft|302675", "u": "https://warcraft.wiki.gg/wiki/Under-Lord_Vik%27tis", "t": "Under-Lord Vik'tis", "b": 1, "n": "Under-Lord Vik'tis", "p": [], "x": ["burrowing tremors", "impale", "stinging swarm"], "f": [], "z": "", "st": "game", "s": "Under-Lord Vik'tis is a nerubian spiderlord.", "fq": ""}
 {"id": "world-of-warcraft|302679", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unclean_Spirit", "t": "Unclean Spirit"}
 {"id": "world-of-warcraft|302680", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uncovered_Mysteries", "t": "Uncovered Mysteries"}
 {"id": "world-of-warcraft|302681", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undead_Female_Winter_Reveler", "t": "Undead Female Winter Reveler"}
@@ -91,7 +91,7 @@
 {"id": "world-of-warcraft|302687", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undead_Purifier%27s_Armor", "t": "Undead Purifier's Armor"}
 {"id": "world-of-warcraft|302689", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undead_Warder%27s_Armor", "t": "Undead Warder's Armor"}
 {"id": "world-of-warcraft|302690", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undead_Cleanser%27s_Armor", "t": "Undead Cleanser's Armor"}
-{"id": "world-of-warcraft|302691", "b": 1, "n": "Uncle Greenlint\nUncle Greedbit", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Uncle_Greedbit", "s": "Uncle Greedbit is a goblin located in the Hovel Hill in the Undermine.", "t": "Uncle Greedbit"}
+{"id": "world-of-warcraft|302691", "u": "https://warcraft.wiki.gg/wiki/Uncle_Greedbit", "t": "Uncle Greedbit", "b": 1, "n": "Uncle Greedbit", "p": [], "x": [], "f": [], "z": "none stated: goblin, no ability stated", "st": "game", "s": "Uncle Greenlint Uncle Greedbit is a goblin located in the Hovel Hill in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|302692", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uncharged_Focus", "t": "Uncharged Focus"}
 {"id": "world-of-warcraft|302693", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undead_Battler_of_Undermine", "t": "Undead Battler of Undermine"}
 {"id": "world-of-warcraft|302694", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undefeatable", "t": "Undefeatable"}
@@ -109,8 +109,8 @@
 {"id": "world-of-warcraft|302710", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unctuous_Draught", "t": "Unctuous Draught"}
 {"id": "world-of-warcraft|302712", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uncontrolled_Distortion", "t": "Uncontrolled Distortion"}
 {"id": "world-of-warcraft|302713", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unbroken_Self-Found_Champion", "t": "Unbroken Self-Found Champion"}
-{"id": "world-of-warcraft|302714", "b": 1, "n": "Uncle Tallywhistle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Uncle_Tallywhistle", "s": "Uncle Tallywhistle is a grummle located in any neighborhood where Friend of the Grummles is the active endeavor.", "t": "Uncle Tallywhistle"}
-{"id": "world-of-warcraft|302715", "b": 1, "n": "Uncle Roastboast", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Uncle_Roastboast", "s": "Uncle Roastboast is a grummle located in any neighborhood where Friend of the Grummles is the active endeavor.", "t": "Uncle Roastboast"}
+{"id": "world-of-warcraft|302714", "u": "https://warcraft.wiki.gg/wiki/Uncle_Tallywhistle", "t": "Uncle Tallywhistle", "b": 1, "n": "Uncle Tallywhistle", "p": [], "x": [], "f": [], "z": "none stated: grummle quest NPC, no ability stated", "st": "game", "s": "Uncle Tallywhistle is a grummle located in any neighborhood where Friend of the Grummles is the active endeavor.", "fq": ""}
+{"id": "world-of-warcraft|302715", "u": "https://warcraft.wiki.gg/wiki/Uncle_Roastboast", "t": "Uncle Roastboast", "b": 1, "n": "Uncle Roastboast", "p": [], "x": [], "f": [], "z": "none stated: grummle NPC, no ability stated", "st": "game", "s": "Uncle Roastboast is a grummle located in any neighborhood where Friend of the Grummles is the active endeavor.", "fq": ""}
 {"id": "world-of-warcraft|302716", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uncanny_Valley", "t": "Uncanny Valley"}
 {"id": "world-of-warcraft|302717", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uncontrolled_Animate", "t": "Uncontrolled Animate"}
 {"id": "world-of-warcraft|302718", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Uncontaminated_Void_Sample", "t": "Uncontaminated Void Sample"}
@@ -123,7 +123,7 @@
 {"id": "world-of-warcraft|302730", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undamaged_Serpent_Scale", "t": "Undamaged Serpent Scale"}
 {"id": "world-of-warcraft|302734", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undulating_Sporecloak", "t": "Undulating Sporecloak"}
 {"id": "world-of-warcraft|302736", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underlight_Flutterer", "t": "Underlight Flutterer"}
-{"id": "world-of-warcraft|302737", "b": 1, "u": "https://warcraft.wiki.gg/wiki/Undying_Laborer", "t": "Undying Laborer", "z": "none stated: only ordinary game combat abilities, no pool power", "n": "Undying Laborer", "p": [], "x": [], "f": [], "st": "", "s": "The Undying Laborer is a skeleton found in the Gold Coast Quarry and Jangolode Mine in . Once reduced to 0 hit points, it will return to life unless a Holy spel"}
+{"id": "world-of-warcraft|302737", "u": "https://warcraft.wiki.gg/wiki/Undying_Laborer", "t": "Undying Laborer", "b": 1, "n": "Undying Laborer", "p": [], "x": ["undead", "resurrection", "armor piercing"], "f": [], "z": "", "st": "game", "s": "The Undying Laborer is a skeleton found in the Gold Coast Quarry and Jangolode Mine in Westfall.", "fq": ""}
 {"id": "world-of-warcraft|302739", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unearthed_Stone_Arrowhead", "t": "Unearthed Stone Arrowhead"}
 {"id": "world-of-warcraft|302745", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underground_Economics", "t": "Underground Economics"}
 {"id": "world-of-warcraft|302746", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underlight_Shorestalker", "t": "Underlight Shorestalker"}
@@ -147,7 +147,7 @@
 {"id": "world-of-warcraft|302774", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underboss%27s_Tailored_Mantle", "t": "Underboss's Tailored Mantle"}
 {"id": "world-of-warcraft|302775", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unearthed_Relic", "t": "Unearthed Relic"}
 {"id": "world-of-warcraft|302776", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undermine_Watcher", "t": "Undermine Watcher"}
-{"id": "world-of-warcraft|302778", "b": 1, "n": "Underboss Paulie", "p": [], "x": [], "f": [], "z": "none stated: game ability list only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Underboss_Paulie", "s": "Underboss Paulie is a goblin located at the Venturewood in the Undermine.", "t": "Underboss Paulie"}
+{"id": "world-of-warcraft|302778", "u": "https://warcraft.wiki.gg/wiki/Underboss_Paulie", "t": "Underboss Paulie", "b": 1, "n": "Underboss Paulie", "p": [{"id": "dash", "m": 1, "q": "Leaps backward 25 yards.", "c": "l"}], "x": ["freezing trap", "shadow shot", "big shot"], "f": [], "z": "", "st": "game", "s": "Underboss Paulie is a goblin located at the Venturewood in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|302779", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undermine_Crest", "t": "Undermine Crest"}
 {"id": "world-of-warcraft|302780", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underground_Entrance", "t": "Underground Entrance", "z": ""}
 {"id": "world-of-warcraft|302781", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underrider_Pillager", "t": "Underrider Pillager"}
@@ -182,7 +182,7 @@
 {"id": "world-of-warcraft|302815", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undercrawler_Venom", "t": "Undercrawler Venom"}
 {"id": "world-of-warcraft|302816", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undermine_Undershirt", "t": "Undermine Undershirt"}
 {"id": "world-of-warcraft|302817", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underlight_Duster", "t": "Underlight Duster"}
-{"id": "world-of-warcraft|302818", "b": 1, "n": "Underpin's Well-Connected Friend", "p": [], "x": [], "f": [], "z": "none stated: game ability list only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Underpin%27s_Well-Connected_Friend", "s": "Underpin's Well-Connected Friend is a goblin that can replace the regular encounters in any delve that has the Nemesis Strongbox affix during The War Within Season 2.", "t": "Underpin's Well-Connected Friend"}
+{"id": "world-of-warcraft|302818", "u": "https://warcraft.wiki.gg/wiki/Underpin%27s_Well-Connected_Friend", "t": "Underpin's Well-Connected Friend", "b": 1, "n": "Underpin's Well-Connected Friend", "p": [], "x": ["toxic spray", "backstab", "summoning allies"], "f": [], "z": "", "st": "game", "s": "The War Within delve tww 2 Delves Underpin's Well-Connected Friend is a goblin that can replace the regular encounters in any delve that has the Nemesis Strongbox affix during The War Within Season 2.", "fq": ""}
 {"id": "world-of-warcraft|302819", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underpin%27s_Adoring_Fan", "t": "Underpin's Adoring Fan"}
 {"id": "world-of-warcraft|302820", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underpin%27s_Bodyguard%27s_Intern", "t": "Underpin's Bodyguard's Intern"}
 {"id": "world-of-warcraft|302821", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underpin%27s_Explosive_Ally", "t": "Underpin's Explosive Ally"}
@@ -224,8 +224,8 @@
 {"id": "world-of-warcraft|302878", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unearthed_Amani_Sarcophagus_Base", "t": "Unearthed Amani Sarcophagus Base"}
 {"id": "world-of-warcraft|302881", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UnitId", "t": "UnitId"}
 {"id": "world-of-warcraft|302882", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unhatched_Battery", "t": "Unhatched Battery", "z": ""}
-{"id": "world-of-warcraft|302884", "b": 1, "n": "Azure Span\nUnjiup", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Unjiup", "s": "Unjiup is a tuskarr located at the Drifter's Dive in the Azure Span.", "t": "Unjiup"}
-{"id": "world-of-warcraft|302885", "b": 1, "u": "https://warcraft.wiki.gg/wiki/Unleashed_Nature_Spirit", "t": "Unleashed Nature Spirit", "z": "none stated: only ordinary game combat abilities, no pool power", "n": "Unleashed Nature Spirit", "p": [], "x": [], "f": [], "st": "", "s": "Unleashed Nature Spirit is a treant located in Starbreeze Village in and near the Bael'dun Digsite in western . It appears when the Glade Crown or Prairie Crown"}
+{"id": "world-of-warcraft|302884", "u": "https://warcraft.wiki.gg/wiki/Unjiup", "t": "Unjiup", "b": 1, "n": "Unjiup", "p": [], "x": [], "f": [], "z": "none stated: tuskarr, no ability stated", "st": "game", "s": "Azure Span Unjiup is a tuskarr located at the Drifter's Dive in the Azure Span.", "fq": ""}
+{"id": "world-of-warcraft|302885", "u": "https://warcraft.wiki.gg/wiki/Unleashed_Nature_Spirit", "t": "Unleashed Nature Spirit", "b": 1, "n": "Unleashed Nature Spirit", "p": [], "x": ["trample"], "f": [], "z": "", "st": "game", "s": "Unleashed Nature Spirit is a treant located in Starbreeze Village in Teldrassil and near the Bael'dun Digsite in western Mulgore.", "fq": ""}
 {"id": "world-of-warcraft|302891", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unidentifiable_Equine_Fossil", "t": "Unidentifiable Equine Fossil"}
 {"id": "world-of-warcraft|302895", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unfaceted_Purple_Gemstone", "t": "Unfaceted Purple Gemstone"}
 {"id": "world-of-warcraft|302897", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unhatched_Green_Dragon_Egg", "t": "Unhatched Green Dragon Egg", "z": ""}
@@ -235,7 +235,7 @@
 {"id": "world-of-warcraft|302906", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unleashed_Soul", "t": "Unleashed Soul"}
 {"id": "world-of-warcraft|302907", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unlabeled_Document", "t": "Unlabeled Document"}
 {"id": "world-of-warcraft|302909", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unfortunate_Goblin", "t": "Unfortunate Goblin"}
-{"id": "world-of-warcraft|302910", "b": 1, "n": "Season of Discovery\ndiscovery\nUnk'omon", "p": [], "x": [], "f": [], "z": "none stated: game ability list only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Unk%27omon", "s": "Unk'omon is a boss found in the jail area of the Karazhan Crypts.", "t": "Unk'omon"}
+{"id": "world-of-warcraft|302910", "u": "https://warcraft.wiki.gg/wiki/Unk%27omon", "t": "Unk'omon", "b": 1, "n": "Unk'omon", "p": [], "x": ["demonic frenzy", "doom", "mark of the master", "shadow bolt volley", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Season of Discovery discovery Unk'omon is a boss found in the jail area of the Karazhan Crypts.", "fq": ""}
 {"id": "world-of-warcraft|302911", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unfinished_Stone_Golem", "t": "Unfinished Stone Golem"}
 {"id": "world-of-warcraft|302912", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unleashed_Earth", "t": "Unleashed Earth"}
 {"id": "world-of-warcraft|302913", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unkindled_Waxweave_Belt", "t": "Unkindled Waxweave Belt"}

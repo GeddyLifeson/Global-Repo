@@ -24,7 +24,7 @@
 {"id": "xenoblade|1381", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Auresco%2C_Main_Gate", "t": "Auresco, Main Gate"}
 {"id": "xenoblade|1383", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Auresco%2C_Rear_Gate", "t": "Auresco, Rear Gate"}
 {"id": "xenoblade|1402", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Astelle_Harbor", "t": "Astelle Harbor"}
-{"id": "xenoblade|1409", "b": 1, "n": "Artificial Optho", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Artificial_Optho", "s": "Artificial Optho (Japanese: , Kyozō no Oputo) is a Unique Monster in .", "t": "Artificial Optho"}
+{"id": "xenoblade|1409", "u": "https://xenoblade.fandom.com/wiki/Artificial_Optho", "t": "Artificial Optho", "b": 1, "n": "Artificial Optho", "p": [], "x": [], "f": [], "z": "none stated: droid unique monster, no ability stated", "st": "game", "s": "Artificial Optho (Japanese: , Kyozō no Oputo) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|1424", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Armadillo", "t": "Armadillo"}
 {"id": "xenoblade|1476", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bad_Timing", "t": "Bad Timing"}
 {"id": "xenoblade|1488", "b": 2, "k": "weapon", "n": "Banquet Biter", "m": 1, "q": "They are biters wielded by Riki, and can be obtained from numerous high-level enemies.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Banquet_Biter", "s": "Banquet Biters (Japanese: , Kanshoku no Kamukamu) are Unique weapons in .", "t": "Banquet Biter"}
@@ -52,8 +52,8 @@
 {"id": "xenoblade|1725", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barney_Stone", "t": "Barney Stone"}
 {"id": "xenoblade|1738", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barouh_Plaza", "t": "Barouh Plaza"}
 {"id": "xenoblade|1759", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Balquors_Gate", "t": "Balquors Gate"}
-{"id": "xenoblade|1764", "b": 1, "n": "Barbed Merod", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Barbed_Merod", "s": "Barbed Merod (Japanese: , Kyōshin no Nirudo) is a Unique Monster in .", "t": "Barbed Merod"}
-{"id": "xenoblade|1832", "b": 1, "n": "Axel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Axel", "s": "Axel is an NPC in .", "t": "Axel"}
+{"id": "xenoblade|1764", "u": "https://xenoblade.fandom.com/wiki/Barbed_Merod", "t": "Barbed Merod", "b": 1, "n": "Barbed Merod", "p": [], "x": ["enrage"], "f": [], "z": "", "st": "game", "s": "Barbed Merod (Japanese: , Kyōshin no Nirudo) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|1832", "u": "https://xenoblade.fandom.com/wiki/Axel", "t": "Axel", "b": 1, "n": "Axel", "p": [], "x": [], "f": [], "z": "none stated: city survivor NPC, no ability stated", "st": "game", "s": "Axel is an NPC in . He is a City Survivor who is initally found on the Oracle Spire at The Ragmos Desolation.", "fq": ""}
 {"id": "xenoblade|1845", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basverg_Belfry", "t": "Basverg Belfry"}
 {"id": "xenoblade|1868", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Behemoth", "t": "Behemoth"}
 {"id": "xenoblade|1872", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Peony_%28XC1%29", "t": "Black Peony (XC1)"}
@@ -84,7 +84,7 @@
 {"id": "xenoblade|2086", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beneath_the_Cloud_Sea", "t": "Beneath the Cloud Sea"}
 {"id": "xenoblade|2095", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Wing_Dance", "t": "Black Wing Dance"}
 {"id": "xenoblade|3949", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cooking_Spices", "t": "Cooking Spices"}
-{"id": "xenoblade|3952", "b": 1, "n": "Coocana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Coocana", "s": "Coocana is an NPC in .", "t": "Coocana"}
+{"id": "xenoblade|3952", "u": "https://xenoblade.fandom.com/wiki/Coocana", "t": "Coocana", "b": 1, "n": "Coocana", "p": [], "x": [], "f": [], "z": "none stated: quest-giver NPC, no ability stated", "st": "game", "s": "Coocana is an NPC in .", "fq": ""}
 {"id": "xenoblade|3956", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cooking_Display", "t": "Cooking Display"}
 {"id": "xenoblade|3959", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cooking_Up_a_Feast", "t": "Cooking Up a Feast"}
 {"id": "xenoblade|3960", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Containing_the_Chaos", "t": "Containing the Chaos"}
@@ -98,7 +98,7 @@
 {"id": "xenoblade|4178", "b": 2, "k": "weapon", "n": "Crushing Guarder", "m": 1, "q": "They are gunlances wielded by Reyn.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Crushing_Guarder", "s": "Crushing Guarders (Japanese: , Desutoroigādā, Destroy Guarder) are weapons in .", "t": "Crushing Guarder"}
 {"id": "xenoblade|4189", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cratere_Nebula", "t": "Cratere Nebula"}
 {"id": "xenoblade|4190", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cunning_Chilkin", "t": "Cunning Chilkin"}
-{"id": "xenoblade|4196", "b": 1, "n": "Cumulus Danaemos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cumulus_Danaemos", "s": "Cumulus Danaemos (Japanese: , Sekiun no Daneimosu) is a Unique Monster in Xenoblade Chronicles.", "t": "Cumulus Danaemos"}
+{"id": "xenoblade|4196", "u": "https://xenoblade.fandom.com/wiki/Cumulus_Danaemos", "t": "Cumulus Danaemos", "b": 1, "n": "Cumulus Danaemos", "p": [], "x": ["paralysis blast", "gore", "tail gore", "fury horn", "poison breath"], "f": [], "z": "", "st": "game", "s": "Cumulus Danaemos (Japanese: , Sekiun no Daneimosu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|4199", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crista_Apis", "t": "Crista Apis"}
 {"id": "xenoblade|4200", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Corladio_Apis", "t": "Corladio Apis"}
 {"id": "xenoblade|4201", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Costa_Aries_%28XC1%29", "t": "Costa Aries (XC1)"}
@@ -106,12 +106,12 @@
 {"id": "xenoblade|4245", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Critical_Rate", "t": "Critical Rate"}
 {"id": "xenoblade|4250", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cursed_Blatta", "t": "Cursed Blatta"}
 {"id": "xenoblade|4251", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crazed_Germivore", "t": "Crazed Germivore"}
-{"id": "xenoblade|4258", "b": 1, "n": "DE913: Dieara", "p": [], "x": [], "f": [], "z": "none stated: battle section lists only level and stats", "st": "game", "u": "https://xenoblade.fandom.com/wiki/DE913%3A_Dieara", "s": "DE913: Dieara (Japanese: , DE913: Diera) is an NPC in Xenoblade Chronicles X.", "t": "DE913: Dieara"}
+{"id": "xenoblade|4258", "u": "https://xenoblade.fandom.com/wiki/DE913%3A_Dieara", "t": "DE913: Dieara", "b": 1, "n": "DE913: Dieara", "p": [], "x": [], "f": [], "z": "none stated: mission boss, no ability stated", "st": "game", "s": "DE913: Dieara (Japanese: , DE913: Diera) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4278", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crank_Series", "t": "Crank Series"}
 {"id": "xenoblade|4297", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Critical_Power", "t": "Critical Power"}
 {"id": "xenoblade|4311", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cool_Off_%28XC1%29", "t": "Cool Off (XC1)"}
 {"id": "xenoblade|4318", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Core_Crystal", "t": "Core Crystal"}
-{"id": "xenoblade|4331", "b": 1, "n": "Crimson Derrick", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Crimson_Derrick", "s": "Crimson Derrick (Japanese: , Hiiro no Rongikepusu) is a Unique Monster in .", "t": "Crimson Derrick"}
+{"id": "xenoblade|4331", "u": "https://xenoblade.fandom.com/wiki/Crimson_Derrick", "t": "Crimson Derrick", "b": 1, "n": "Crimson Derrick", "p": [{"id": "flight", "m": 1, "q": "flying around the area between the Cape O-uru and the Jubilee Gate", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Crimson Derrick (Japanese: , Hiiro no Rongikepusu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4336", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Corinne%27s_House", "t": "Corinne's House"}
 {"id": "xenoblade|4359", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crunchy_Passion_Fruit", "t": "Crunchy Passion Fruit"}
 {"id": "xenoblade|4361", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cubic_Diamond", "t": "Cubic Diamond"}
@@ -124,20 +124,20 @@
 {"id": "xenoblade|4403", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Counter", "t": "Counter"}
 {"id": "xenoblade|4472", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crimson_Moonbloom", "t": "Crimson Moonbloom"}
 {"id": "xenoblade|4488", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cross-Stamped_Box", "t": "Cross-Stamped Box"}
-{"id": "xenoblade|4494", "b": 1, "n": "Cyma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cyma", "s": "Cyma (Japanese: , Shima) is a character in who can be found in the City.", "t": "Cyma"}
-{"id": "xenoblade|4497", "b": 1, "n": "Coralie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Coralie", "s": "Coralie is a NPC in .", "t": "Coralie"}
+{"id": "xenoblade|4494", "u": "https://xenoblade.fandom.com/wiki/Cyma", "t": "Cyma", "b": 1, "n": "Cyma", "p": [], "x": [], "f": [], "z": "none stated: Ouroboros candidate soldier, no ability stated", "st": "game", "s": "Cyma (Japanese: , Shima) is a character in who can be found in the City.", "fq": ""}
+{"id": "xenoblade|4497", "u": "https://xenoblade.fandom.com/wiki/Coralie", "t": "Coralie", "b": 1, "n": "Coralie", "p": [], "x": [], "f": [], "z": "none stated: city NPC, no ability stated", "st": "game", "s": "Coralie is a NPC in .", "fq": ""}
 {"id": "xenoblade|4550", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daze_%28XC1%29", "t": "Daze (XC1)"}
 {"id": "xenoblade|4556", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Death_Lychee", "t": "Death Lychee"}
 {"id": "xenoblade|4557", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deadly_Kiwi_%28XC1%29", "t": "Deadly Kiwi (XC1)"}
 {"id": "xenoblade|4558", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dancing_Squirrel", "t": "Dancing Squirrel"}
-{"id": "xenoblade|4592", "b": 1, "n": "Deadly Medorlo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Deadly_Medorlo", "s": "Deadly Medorlo (Japanese: , Shūen no Medeouro) is a Unique Monster in .", "t": "Deadly Medorlo"}
+{"id": "xenoblade|4592", "u": "https://xenoblade.fandom.com/wiki/Deadly_Medorlo", "t": "Deadly Medorlo", "b": 1, "n": "Deadly Medorlo", "p": [], "x": ["soul read", "predation", "attention seek", "lock-on", "delta cannon", "ether storm"], "f": [], "z": "", "st": "game", "s": "Deadly Medorlo (Japanese: , Shūen no Medeouro) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4605", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deified_Queen", "t": "Deified Queen"}
 {"id": "xenoblade|4615", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dark_Claw", "t": "Dark Claw"}
 {"id": "xenoblade|4620", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deinos_Tongue", "t": "Deinos Tongue"}
 {"id": "xenoblade|4658", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Definian", "t": "Definian"}
-{"id": "xenoblade|4674", "b": 1, "n": "Dadato", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dadato", "s": "Dadato (English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Dadato"}
+{"id": "xenoblade|4674", "u": "https://xenoblade.fandom.com/wiki/Dadato", "t": "Dadato", "b": 1, "n": "Dadato", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Dadato (English dub: /ˈdæd.əˌtoʊ/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4738", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Damage_%28XCX%29", "t": "Damage (XCX)"}
-{"id": "xenoblade|4745", "b": 1, "n": "Decapitator Marvin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Decapitator_Marvin", "s": "Decapitator Marvin (Japanese: , Kubiori no Bōn) is a Unique Monster in .", "t": "Decapitator Marvin"}
+{"id": "xenoblade|4745", "u": "https://xenoblade.fandom.com/wiki/Decapitator_Marvin", "t": "Decapitator Marvin", "b": 1, "n": "Decapitator Marvin", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Decapitator Marvin (Japanese: , Kubiori no Bōn) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4747", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daram_Isle", "t": "Daram Isle"}
 {"id": "xenoblade|4795", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daily_Training", "t": "Daily Training"}
 {"id": "xenoblade|4796", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dandes_Salt_Cave", "t": "Dandes Salt Cave"}
@@ -150,10 +150,10 @@
 {"id": "xenoblade|4903", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Data_Unit_FN097", "t": "Data Unit FN097"}
 {"id": "xenoblade|4906", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deck", "t": "Deck"}
 {"id": "xenoblade|4911", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Defending", "t": "Defending"}
-{"id": "xenoblade|4922", "b": 1, "n": "Demon King Dragonia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demon_King_Dragonia", "s": "Demon King Dragonia (Japanese: , Akuma-ō Doragonia) is a quest exclusive enemy in .", "t": "Demon King Dragonia"}
+{"id": "xenoblade|4922", "u": "https://xenoblade.fandom.com/wiki/Demon_King_Dragonia", "t": "Demon King Dragonia", "b": 1, "n": "Demon King Dragonia", "p": [{"id": "flight", "m": 1, "q": "but it will be seen flying down to the ground as the party gets closer to its location", "c": "m"}], "x": ["fatal crunch", "tail strike", "burning justice", "air crush"], "f": [], "z": "", "st": "game", "s": "Demon King Dragonia (Japanese: , Akuma-ō Doragonia) is a quest exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|4940", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dorsiar_Lizard", "t": "Dorsiar Lizard"}
-{"id": "xenoblade|4951", "b": 1, "n": "Demon Pavlovsk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demon_Pavlovsk", "s": "The Demon Pavlovsk (Japanese: , Makai-jū Pavurofusuku) is a boss in .", "t": "Demon Pavlovsk"}
-{"id": "xenoblade|4963", "b": 1, "n": "Destroyer Salvacion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Destroyer_Salvacion", "s": "Destroyer Salvacion (Japanese: , Inmetsu no Sarubashion) is a Unique Monster in Xenoblade Chronicles.", "t": "Destroyer Salvacion"}
+{"id": "xenoblade|4951", "u": "https://xenoblade.fandom.com/wiki/Demon_Pavlovsk", "t": "Demon Pavlovsk", "b": 1, "n": "Demon Pavlovsk", "p": [], "x": ["antimatter blast", "confuse", "howling grudge", "weakening howl", "multi-stab", "sumo stomp", "vicious combo", "dark breath"], "f": [], "z": "", "st": "game", "s": "The Demon Pavlovsk (Japanese: , Makai-jū Pavurofusuku) is a boss in .", "fq": ""}
+{"id": "xenoblade|4963", "u": "https://xenoblade.fandom.com/wiki/Destroyer_Salvacion", "t": "Destroyer Salvacion", "b": 1, "n": "Destroyer Salvacion", "p": [{"id": "energy_beam", "m": 1, "q": "Ripple Laser III Talent (Ether) 1.8 – 2.0 Frontal Arc Paralysis", "c": "l"}], "x": ["over tentacle iv", "tentacles", "fire shot"], "f": [], "z": "", "st": "game", "s": "Destroyer Salvacion (Japanese: , Inmetsu no Sarubashion) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|4968", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Digit_1_Crevasse", "t": "Digit 1 Crevasse"}
 {"id": "xenoblade|4971", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dirty_Snow_Wing", "t": "Dirty Snow Wing"}
 {"id": "xenoblade|4975", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dickson%27s_Amulet", "t": "Dickson's Amulet"}
@@ -219,13 +219,13 @@
 {"id": "xenoblade|5114", "b": 2, "k": "weapon", "n": "Destroyer Ruina III", "m": 1, "q": "are ranged weapons in Xenoblade Chronicles X.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Destroyer_Ruina_III", "s": "Destroyer Ruina III are ranged weapons in Xenoblade Chronicles X.", "t": "Destroyer Ruina III"}
 {"id": "xenoblade|5115", "b": 2, "k": "weapon", "n": "Destroyer Saboteurs", "m": 1, "q": "are ranged weapons in Xenoblade Chronicles X.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Destroyer_Saboteurs", "s": "Destroyer Saboteurs are ranged weapons in Xenoblade Chronicles X.", "t": "Destroyer Saboteurs"}
 {"id": "xenoblade|5116", "b": 2, "k": "weapon", "n": "Destroyer Zorcyses", "m": 1, "q": "are ranged weapons in Xenoblade Chronicles X.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Destroyer_Zorcyses", "s": "Destroyer Zorcyses are ranged weapons in Xenoblade Chronicles X.", "t": "Destroyer Zorcyses"}
-{"id": "xenoblade|5145", "b": 1, "n": "Don Dondon", "p": [], "x": [], "f": [], "z": "none stated: battle section gives only piloting and level, no powers", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Don_Dondon", "s": "Don Dondon (Japanese: , Dōn) is a Nopon in .", "t": "Don Dondon"}
-{"id": "xenoblade|5171", "b": 1, "n": "Domko", "p": [], "x": [], "f": [], "z": "none stated: battle section gives only fight level and drops", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Domko", "s": "Domko (Japanese: , Domeniko) is an NPC in .", "t": "Domko"}
+{"id": "xenoblade|5145", "u": "https://xenoblade.fandom.com/wiki/Don_Dondon", "t": "Don Dondon", "b": 1, "n": "Don Dondon", "p": [], "x": [], "f": [], "z": "none stated: Nopon leader piloting a Titan; no ability stated", "st": "game", "s": "Don Dondon (Japanese: , Dōn) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|5171", "u": "https://xenoblade.fandom.com/wiki/Domko", "t": "Domko", "b": 1, "n": "Domko", "p": [], "x": ["blade fighting"], "f": [], "z": "", "st": "game", "s": "Domko (Japanese: , Domeniko) is an NPC in .", "fq": ""}
 {"id": "xenoblade|5182", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Devastating_Tremor", "t": "Devastating Tremor"}
 {"id": "xenoblade|5201", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desserts_Delivered_2", "t": "Desserts Delivered 2"}
 {"id": "xenoblade|5207", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Devoted_Marigold_Nia", "t": "Devoted Marigold Nia"}
-{"id": "xenoblade|5214", "b": 1, "n": "The Dispare Ropl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dispare_Ropl", "s": "The Dispare Ropl (Japanese: , Disupea Ryibura) is a Story and Quest Exclusive Enemy in .", "t": "Dispare Ropl"}
-{"id": "xenoblade|5221", "b": 1, "n": "Dolala", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dolala", "s": "Dolala is an young Nopon NPC in , and can first be found at Yanchik Harbor before moving to downstairs in Spefan Inn in Auresco of the Kingdom of Torna.", "t": "Dolala"}
+{"id": "xenoblade|5214", "u": "https://xenoblade.fandom.com/wiki/Dispare_Ropl", "t": "Dispare Ropl", "b": 1, "n": "Dispare Ropl", "p": [], "x": [], "f": [], "z": "none stated: Story quest enemy; no ability stated.", "st": "game", "s": "The Dispare Ropl (Japanese: , Disupea Ryibura) is a Story and Quest Exclusive Enemy in full.", "fq": ""}
+{"id": "xenoblade|5221", "u": "https://xenoblade.fandom.com/wiki/Dolala", "t": "Dolala", "b": 1, "n": "Dolala", "p": [], "x": [], "f": [], "z": "none stated: Young Nopon NPC; no ability stated.", "st": "game", "s": "Dolala is an young Nopon NPC in full, and can first be found at Yanchik Harbor before moving to downstairs in Spefan Inn in Auresco of the Kingdom of Torna.", "fq": ""}
 {"id": "xenoblade|5228", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doom_%28XC2%29", "t": "Doom (XC2)"}
 {"id": "xenoblade|5255", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doublecrag_Gate", "t": "Doublecrag Gate"}
 {"id": "xenoblade|5259", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demihuman_Gutter", "t": "Demihuman Gutter"}
@@ -234,17 +234,17 @@
 {"id": "xenoblade|5301", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Determination", "t": "Determination"}
 {"id": "xenoblade|5308", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diastone_Feris", "t": "Diastone Feris"}
 {"id": "xenoblade|5338", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dry_Lemon_%28XC1%29", "t": "Dry Lemon (XC1)"}
-{"id": "xenoblade|5352", "b": 1, "n": "Dragon King Alcar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dragon_King_Alcar", "s": "Dragon King Alcar (Japanese: , Ryūō Arukatorazu, lit.", "t": "Dragon King Alcar"}
+{"id": "xenoblade|5352", "u": "https://xenoblade.fandom.com/wiki/Dragon_King_Alcar", "t": "Dragon King Alcar", "b": 1, "n": "Dragon King Alcar", "p": [], "x": ["carapaia tail", "grave fang", "ignis breath", "bastille sky v"], "f": [], "z": "", "st": "game", "s": "Dragon King Alcar (Japanese: , Ryūō Arukatorazu, lit.", "fq": ""}
 {"id": "xenoblade|5369", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ekidno", "t": "Ekidno"}
 {"id": "xenoblade|5381", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dragon%27s_Eye", "t": "Dragon's Eye"}
 {"id": "xenoblade|5384", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Drakos_Telethia", "t": "Drakos Telethia"}
 {"id": "xenoblade|5387", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dragon_Summon", "t": "Dragon Summon"}
 {"id": "xenoblade|5398", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Earth", "t": "Earth"}
 {"id": "xenoblade|5405", "b": 0, "u": "https://xenoblade.fandom.com/wiki/East_Gate", "t": "East Gate"}
-{"id": "xenoblade|5411", "b": 1, "n": "Eckart, the Indestructible", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eckart%2C_the_Indestructible", "s": "Eckart, the Indestructible (, Kōtetsu no Ekkaruto) is a Tyrant in Xenoblade Chronicles X.", "t": "Eckart, the Indestructible"}
+{"id": "xenoblade|5411", "u": "https://xenoblade.fandom.com/wiki/Eckart%2C_the_Indestructible", "t": "Eckart, the Indestructible", "b": 1, "n": "Eckart, the Indestructible", "p": [{"id": "invulnerability", "m": 1, "q": "Eckart, the Indestructible (, Kōtetsu no Ekkaruto) is a Tyrant in Xenoblade Chronicles X.", "c": "l"}, {"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged 3 Frontal Line", "c": "l"}], "x": ["tyrant stomp", "ether shot", "needle bomb", "roar", "guard"], "f": [], "z": "", "st": "game", "s": "Eckart, the Indestructible (, Kōtetsu no Ekkaruto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|5415", "b": 0, "u": "https://xenoblade.fandom.com/wiki/East_Ibra_Ravine", "t": "East Ibra Ravine"}
 {"id": "xenoblade|5435", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dragonbone_Promontory", "t": "Dragonbone Promontory"}
 {"id": "xenoblade|5446", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Drop_Shaft", "t": "Drop Shaft"}
-{"id": "xenoblade|5447", "b": 1, "n": "Eisen, the Ebon Rock", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eisen%2C_the_Ebon_Rock", "s": "Eisen, the Ebon Rock (Japanese: , Kurokō no Aizen) is a Tyrant in Xenoblade Chronicles X.", "t": "Eisen, the Ebon Rock"}
+{"id": "xenoblade|5447", "u": "https://xenoblade.fandom.com/wiki/Eisen%2C_the_Ebon_Rock", "t": "Eisen, the Ebon Rock", "b": 1, "n": "Eisen, the Ebon Rock", "p": [], "x": ["tyrant slash", "air slash", "acid"], "f": [], "z": "", "st": "game", "s": "Eisen, the Ebon Rock (Japanese: , Kurokō no Aizen) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|5482", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dual_Guns_Series", "t": "Dual Guns Series"}
 {"id": "xenoblade|5483", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dual_Guns_II_Series", "t": "Dual Guns II Series"}

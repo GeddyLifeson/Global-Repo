@@ -5,8 +5,8 @@
 {"id": "xenoblade|4939", "b": 2, "k": "weapon", "n": "Disaster Cannon", "m": 1, "q": "They are rifles wielded by Sharla", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Disaster_Cannon", "s": "Disaster Cannons (Japanese: , Dezasutakyanon) are weapons in .", "t": "Disaster Cannon"}
 {"id": "xenoblade|4941", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Digit_2_Plain", "t": "Digit 2 Plain"}
 {"id": "xenoblade|4942", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Digit_5_Beach", "t": "Digit 5 Beach"}
-{"id": "xenoblade|4943", "b": 1, "n": "Donnis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Donnis", "s": "Donnis (Japanese: , Dona) is a pureblooded High Entia in .", "t": "Donnis"}
-{"id": "xenoblade|4944", "b": 1, "n": "Destructive Bors", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Destructive_Bors", "s": "Destructive Bors (Japanese: , Shura no Bōrusu) is a Unique Monster in Xenoblade Chronicles.", "t": "Destructive Bors"}
+{"id": "xenoblade|4943", "u": "https://xenoblade.fandom.com/wiki/Donnis", "t": "Donnis", "b": 1, "n": "Donnis", "p": [], "x": [], "f": [], "z": "none stated: Affinity-link NPC in Alcamoth, no ability stated", "st": "game", "s": "Donnis (Japanese: , Dona) is a pureblooded High Entia in .", "fq": ""}
+{"id": "xenoblade|4944", "u": "https://xenoblade.fandom.com/wiki/Destructive_Bors", "t": "Destructive Bors", "b": 1, "n": "Destructive Bors", "p": [{"id": "energy_beam", "m": 1, "q": "Laser Ether 1.8 - 2.0 Frontal Line", "c": "l"}], "x": ["naked glow", "side swing", "hard bash", "ether chaff", "ether defence", "haste"], "f": [], "z": "", "st": "game", "s": "Destructive Bors (Japanese: , Shura no Bōrusu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|4945", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Devoted_Arachno", "t": "Devoted Arachno"}
 {"id": "xenoblade|4946", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demon_Web_Fibre", "t": "Demon Web Fibre"}
 {"id": "xenoblade|4947", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dense_Ansel_Meat", "t": "Dense Ansel Meat"}
@@ -27,29 +27,29 @@
 {"id": "xenoblade|4964", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demonic_Everflame", "t": "Demonic Everflame"}
 {"id": "xenoblade|4965", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doom_Hox_%28XC1%29", "t": "Doom Hox (XC1)"}
 {"id": "xenoblade|4966", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Detox_Brog_%28XC1%29", "t": "Detox Brog (XC1)"}
-{"id": "xenoblade|4967", "b": 1, "n": "Dogmatic Gogol", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dogmatic_Gogol", "s": "The Dogmatic Gogol (Japanese: , Kairitsu no Gogōru) is a quest exclusive enemy in .", "t": "Dogmatic Gogol"}
+{"id": "xenoblade|4967", "u": "https://xenoblade.fandom.com/wiki/Dogmatic_Gogol", "t": "Dogmatic Gogol", "b": 1, "n": "Dogmatic Gogol", "p": [], "x": ["onslaught one viii", "beast rampage", "behemoth rampage", "taunt", "threatening roar", "gore", "head butt", "onslaught two"], "f": [], "z": "", "st": "game", "s": "The Dogmatic Gogol (Japanese: , Kairitsu no Gogōru) is a quest exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|4969", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Brog_Eye", "t": "Diamond Brog Eye"}
 {"id": "xenoblade|4970", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dios_Pillar", "t": "Dios Pillar"}
 {"id": "xenoblade|4974", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Division", "t": "Division"}
-{"id": "xenoblade|4976", "b": 1, "n": "Doug Barrett", "p": [], "x": [], "f": [], "z": "none stated: only game arts and skills, no superhuman power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Doug", "s": "Doug Barrett (Japanese: , Dagu; English dub: ) is one of the eight main playable characters of .", "t": "Doug"}
+{"id": "xenoblade|4976", "u": "https://xenoblade.fandom.com/wiki/Doug", "t": "Doug", "b": 1, "n": "Doug Barrett", "p": [{"id": "barrage", "m": 1, "q": "Starfall BladeBeam Barrage", "c": "l"}], "x": ["starlight duster", "starfall rondo", "geolibrium", "myopic screen", "astral purge", "ether blast", "novalibrium", "astral heal", "subterfuge", "gravity blast", "astral horizon", "phenomenon", "pathogen blast", "galactic cataclysm", "aura assault", "supreme sword", "stellar entry", "photon saber fighting", "blast fencer", "skell piloting"], "f": [], "z": "", "st": "game", "s": "Don't mind it?! ...Wait, why am I cleaning up your mess in the first place?!", "fq": ""}
 {"id": "xenoblade|4977", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Director_Arachno_%28story%29", "t": "Director Arachno (story)"}
 {"id": "xenoblade|4978", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Docile_Ovis", "t": "Docile Ovis"}
 {"id": "xenoblade|4979", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Disquiet", "t": "Disquiet"}
 {"id": "xenoblade|4981", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Domestic_Armored_Suid", "t": "Domestic Armored Suid"}
-{"id": "xenoblade|4982", "b": 1, "n": "Desdemona, the Subterranean", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Desdemona%2C_the_Subterranean", "s": "Desdemona, the Subterranean (Japanese: , Ankyo no Desudemona) is a Tyrant in Xenoblade Chronicles X.", "t": "Desdemona, the Subterranean"}
-{"id": "xenoblade|4983", "b": 1, "n": "The Devil Mephite", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Devil_Mephite", "s": "The Devil Mephite (Japanese: , Debiru Mepitesu) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Devil Mephite"}
+{"id": "xenoblade|4982", "u": "https://xenoblade.fandom.com/wiki/Desdemona%2C_the_Subterranean", "t": "Desdemona, the Subterranean", "b": 1, "n": "Desdemona, the Subterranean", "p": [], "x": ["tyrant slash", "razor thread", "acid sac", "slow arts"], "f": [], "z": "", "st": "game", "s": "Desdemona, the Subterranean (Japanese: , Ankyo no Desudemona) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|4983", "u": "https://xenoblade.fandom.com/wiki/Devil_Mephite", "t": "Devil Mephite", "b": 1, "n": "Devil Mephite", "p": [], "x": [], "f": [], "z": "none stated: Mission enemy, no ability stated", "st": "game", "s": "The Devil Mephite (Japanese: , Debiru Mepitesu) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4984", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Division_Drive", "t": "Division Drive"}
 {"id": "xenoblade|4988", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dilus", "t": "Dilus"}
-{"id": "xenoblade|4989", "b": 1, "n": "Dieter, the Epicure", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dieter%2C_the_Epicure", "s": "Dieter, the Epicure (Japanese: , Bishoku no Dītā) is a Tyrant in Xenoblade Chronicles X.", "t": "Dieter, the Epicure"}
+{"id": "xenoblade|4989", "u": "https://xenoblade.fandom.com/wiki/Dieter%2C_the_Epicure", "t": "Dieter, the Epicure", "b": 1, "n": "Dieter, the Epicure", "p": [{"id": "invisibility", "m": 1, "q": "Invisibility - Status - Self", "c": "h"}], "x": ["thunder spear", "sky charge"], "f": [], "z": "", "st": "game", "s": "Dieter, the Epicure (Japanese: , Bishoku no Dītā) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4990", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Delusians_South_Summit", "t": "Delusians South Summit"}
 {"id": "xenoblade|4992", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Delusians_North_Summit_BC", "t": "Delusians North Summit BC"}
 {"id": "xenoblade|4993", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Devil%27s_Colony", "t": "Devil's Colony"}
-{"id": "xenoblade|4994", "b": 1, "n": "Dirk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dirk", "s": "Dirk (Japanese: , Diruku) is an NPC in .", "t": "Dirk"}
-{"id": "xenoblade|4995", "b": 1, "n": "Diogenes, the Covetous", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Diogenes%2C_the_Covetous", "s": "Diogenes, the Covetous (Japanese: , Don'yokuna Diohenesu) is a Tyrant in Xenoblade Chronicles X.", "t": "Diogenes, the Covetous"}
+{"id": "xenoblade|4994", "u": "https://xenoblade.fandom.com/wiki/Dirk", "t": "Dirk", "b": 1, "n": "Dirk", "p": [], "x": [], "f": [], "z": "none stated: NPC with a mission, no ability stated", "st": "game", "s": "Dirk (Japanese: , Diruku) is an NPC in .", "fq": ""}
+{"id": "xenoblade|4995", "u": "https://xenoblade.fandom.com/wiki/Diogenes%2C_the_Covetous", "t": "Diogenes, the Covetous", "b": 1, "n": "Diogenes, the Covetous", "p": [], "x": [], "f": [], "z": "none stated: Tyrant Simius, no ability stated", "st": "game", "s": "Diogenes, the Covetous (Japanese: , Don'yokuna Diohenesu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4996", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doga_Dandelion", "t": "Doga Dandelion"}
-{"id": "xenoblade|4997", "b": 1, "n": "The Dimnet Xiphias", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dimnet_Xiphias", "s": "The Dimnet Xiphias (Japanese: , Rumederu Dimune) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Dimnet Xiphias"}
-{"id": "xenoblade|4999", "b": 1, "n": "The Disaster Vigent", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Disaster_Vigent", "s": "The Disaster Vigent (Japanese: , Dizasutā Pekkā) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Disaster Vigent"}
-{"id": "xenoblade|5000", "b": 1, "n": "Dobromila, the Alluring", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dobromila%2C_the_Alluring", "s": "Dobromila, the Alluring (Japanese: , Yōka Doburomira) is a Tyrant in Xenoblade Chronicles X.", "t": "Dobromila, the Alluring"}
+{"id": "xenoblade|4997", "u": "https://xenoblade.fandom.com/wiki/Dimnet_Xiphias", "t": "Dimnet Xiphias", "b": 1, "n": "Dimnet Xiphias", "p": [], "x": [], "f": [], "z": "none stated: Mission enemy Xiphias, no ability stated", "st": "game", "s": "The Dimnet Xiphias (Japanese: , Rumederu Dimune) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|4999", "u": "https://xenoblade.fandom.com/wiki/Disaster_Vigent", "t": "Disaster Vigent", "b": 1, "n": "Disaster Vigent", "p": [], "x": [], "f": [], "z": "none stated: Mission enemy Vigent, no ability stated", "st": "game", "s": "The Disaster Vigent (Japanese: , Dizasutā Pekkā) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|5000", "u": "https://xenoblade.fandom.com/wiki/Dobromila%2C_the_Alluring", "t": "Dobromila, the Alluring", "b": 1, "n": "Dobromila, the Alluring", "p": [], "x": ["acid shot", "seed shot", "jamming pollen"], "f": [], "z": "", "st": "game", "s": "Dobromila, the Alluring (Japanese: , Yōka Doburomira) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|5001", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dodonga_Caravan", "t": "Dodonga Caravan"}
 {"id": "xenoblade|5002", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doragaroo", "t": "Doragaroo"}
 {"id": "xenoblade|5003", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Denemozumi_Mouse", "t": "Denemozumi Mouse"}
@@ -64,7 +64,7 @@
 {"id": "xenoblade|5012", "b": 2, "k": "vehicle", "n": "Deva Caladar", "m": 3, "q": "a Wrothian Skell piloted by Ga Buidhe", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Deva_Caladar", "s": "The Deva Caladar (Japanese: , Deva Kakara) is a Story Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Deva Caladar"}
 {"id": "xenoblade|5013", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Den_of_the_Dead", "t": "Den of the Dead"}
 {"id": "xenoblade|5014", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dopang_Caravan", "t": "Dopang Caravan"}
-{"id": "xenoblade|5015", "b": 1, "n": "Demetrio, the Tempestuous", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demetrio%2C_the_Tempestuous", "s": "Demetrio, the Tempestuous (Japanese: , Reppū no Demetorio) is a Tyrant in Xenoblade Chronicles X.", "t": "Demetrio, the Tempestuous"}
+{"id": "xenoblade|5015", "u": "https://xenoblade.fandom.com/wiki/Demetrio%2C_the_Tempestuous", "t": "Demetrio, the Tempestuous", "b": 1, "n": "Demetrio, the Tempestuous", "p": [], "x": ["gatling punch", "megaton punch", "rock toss"], "f": [], "z": "", "st": "game", "s": "Demetrio, the Tempestuous (Japanese: , Reppū no Demetorio) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|5016", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Divine_Liceor", "t": "Divine Liceor"}
 {"id": "xenoblade|5017", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Blatta", "t": "Diamond Blatta"}
 {"id": "xenoblade|5018", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dismantler", "t": "Dismantler"}
@@ -73,7 +73,7 @@
 {"id": "xenoblade|5021", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Double_Reflect", "t": "Double Reflect"}
 {"id": "xenoblade|5022", "b": 2, "k": "vehicle", "n": "Dolba the Wrecker", "m": 3, "q": "Human-Made Skell piloted by a Harrier named Dolba", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Dolba_the_Wrecker", "s": "Dolba the Wrecker (Japanese: , Kowashiya Doruba) is Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Dolba the Wrecker"}
 {"id": "xenoblade|5023", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Seed", "t": "Diamond Seed"}
-{"id": "xenoblade|5025", "b": 1, "n": "The Demise Ictus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demise_Ictus", "s": "The Demise Ictus (Japanese: , Demaisu Manda) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Demise Ictus"}
+{"id": "xenoblade|5025", "u": "https://xenoblade.fandom.com/wiki/Demise_Ictus", "t": "Demise Ictus", "b": 1, "n": "The Demise Ictus", "p": [], "x": ["ether shot", "roar"], "f": [], "z": "", "st": "game", "s": "The Demise Ictus (Japanese: , Demaisu Manda) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|5026", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dinner_Discussion", "t": "Dinner Discussion"}
 {"id": "xenoblade|5027", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Discipline_and_Discovery", "t": "Discipline and Discovery"}
 {"id": "xenoblade|5028", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Departure%27s_Eve", "t": "Departure's Eve"}
@@ -115,15 +115,15 @@
 {"id": "xenoblade|5122", "b": 2, "k": "armor", "n": "Diving Band L", "m": 1, "q": "Casual Wear left arm armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Diving_Band_L", "s": "Diving Band Ls are Casual Wear left arm armor in Xenoblade Chronicles X.", "t": "Diving Band L"}
 {"id": "xenoblade|5123", "b": 2, "k": "armor", "n": "Diving Band R", "m": 1, "q": "Casual Wear right arm armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Diving_Band_R", "s": "Diving Band Rs are Casual Wear right arm armor in Xenoblade Chronicles X.", "t": "Diving Band R"}
 {"id": "xenoblade|5124", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dialek_Glyph_%28XC1%29", "t": "Dialek Glyph (XC1)"}
-{"id": "xenoblade|5125", "b": 1, "n": "Dorothy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dorothy_%28XC1%29", "s": "Dorothy (Japanese: , Dorotea) is a Homs in .", "t": "Dorothy (XC1)"}
+{"id": "xenoblade|5125", "u": "https://xenoblade.fandom.com/wiki/Dorothy_%28XC1%29", "t": "Dorothy (XC1)", "b": 1, "n": "Dorothy", "p": [], "x": [], "f": [], "z": "none stated: Homs NPC, no ability stated", "st": "game", "s": "Dorothy (Japanese: , Dorotea) is a Homs in .", "fq": ""}
 {"id": "xenoblade|5126", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Division_Points", "t": "Division Points"}
-{"id": "xenoblade|5127", "b": 1, "n": "Denden", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Denden", "s": "Denden is an NPC in .", "t": "Denden"}
+{"id": "xenoblade|5127", "u": "https://xenoblade.fandom.com/wiki/Denden", "t": "Denden", "b": 1, "n": "Denden", "p": [], "x": [], "f": [], "z": "none stated: Nopon shopkeeper, no ability stated", "st": "game", "s": "Denden is an NPC in .", "fq": ""}
 {"id": "xenoblade|5128", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dockle_Pagul", "t": "Dockle Pagul"}
 {"id": "xenoblade|5129", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Oak", "t": "Diamond Oak"}
 {"id": "xenoblade|5130", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Double_Spinning_Edge", "t": "Double Spinning Edge"}
 {"id": "xenoblade|5131", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diving_Swing", "t": "Diving Swing"}
 {"id": "xenoblade|5132", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dolphin_Spin", "t": "Dolphin Spin"}
-{"id": "xenoblade|5133", "b": 1, "n": "Demon-Shell Jacob", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demon-Shell_Jacob", "s": "Demon-Shell Jacob (Japanese: , Onikōra no Kabuto) is a Unique Monster in .", "t": "Demon-Shell Jacob"}
+{"id": "xenoblade|5133", "u": "https://xenoblade.fandom.com/wiki/Demon-Shell_Jacob", "t": "Demon-Shell Jacob", "b": 1, "n": "Demon-Shell Jacob", "p": [], "x": ["deadly needle", "bewitching"], "f": [], "z": "", "st": "game", "s": "Demon-Shell Jacob (Japanese: , Onikōra no Kabuto) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|5134", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dented_Shield", "t": "Dented Shield"}
 {"id": "xenoblade|5135", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dewmist_Crag", "t": "Dewmist Crag"}
 {"id": "xenoblade|5136", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desta_Plains", "t": "Desta Plains"}
@@ -132,9 +132,9 @@
 {"id": "xenoblade|5139", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Don%27t_Feed_the_Armu", "t": "Don't Feed the Armu"}
 {"id": "xenoblade|5140", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Denes_Driver", "t": "Denes Driver"}
 {"id": "xenoblade|5141", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dont_Rhogul", "t": "Dont Rhogul"}
-{"id": "xenoblade|5142", "b": 1, "n": "Demon King Gilbert", "p": [], "x": [], "f": [], "z": "none stated: only game arts like Dragon Rush", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demon_King_Gilbert", "s": "Demon King Gilbert (Japanese: , Shura-ō Sureido) is a Unique Monster in .", "t": "Demon King Gilbert"}
+{"id": "xenoblade|5142", "u": "https://xenoblade.fandom.com/wiki/Demon_King_Gilbert", "t": "Demon King Gilbert", "b": 1, "n": "Demon King Gilbert", "p": [], "x": ["dragon gas", "dragon rush"], "f": [], "z": "", "st": "game", "s": "Demon King Gilbert (Japanese: , Shura-ō Sureido) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|5143", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dicy_Stone", "t": "Dicy Stone"}
-{"id": "xenoblade|5144", "b": 1, "n": "The Demon Mamongath", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demon_Mamongath", "s": "The Demon Mamongath (Japanese: , Jūma-ō Momongasu) is a quest-exclusive Boss in .", "t": "Demon Mamongath"}
+{"id": "xenoblade|5144", "u": "https://xenoblade.fandom.com/wiki/Demon_Mamongath", "t": "Demon Mamongath", "b": 1, "n": "Demon Mamongath", "p": [], "x": ["counterattack"], "f": [], "z": "", "st": "game", "s": "The Demon Mamongath (Japanese: , Jūma-ō Momongasu) is a quest-exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|5146", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Delta_Vessel", "t": "Delta Vessel"}
 {"id": "xenoblade|5147", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doryu_Riik", "t": "Doryu Riik"}
 {"id": "xenoblade|5148", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demon_Antol", "t": "Demon Antol"}
@@ -145,7 +145,7 @@
 {"id": "xenoblade|5155", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demonic_Amber_Eye", "t": "Demonic Amber Eye"}
 {"id": "xenoblade|5156", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dokkdokk_Trading", "t": "Dokkdokk Trading"}
 {"id": "xenoblade|5157", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Discus_Glaive", "t": "Discus Glaive"}
-{"id": "xenoblade|5158", "b": 1, "n": "Dorcea", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dorcea", "s": "Dorcea is an NPC in .", "t": "Dorcea"}
+{"id": "xenoblade|5158", "u": "https://xenoblade.fandom.com/wiki/Dorcea", "t": "Dorcea", "b": 1, "n": "Dorcea", "p": [], "x": [], "f": [], "z": "none stated: NPC who gives soles, no ability stated", "st": "game", "s": "Dorcea is an NPC in .", "fq": ""}
 {"id": "xenoblade|5159", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Detonation_Blow", "t": "Detonation Blow"}
 {"id": "xenoblade|5160", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dorrl_Parisax", "t": "Dorrl Parisax"}
 {"id": "xenoblade|5161", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dirid_Ansel", "t": "Dirid Ansel"}
@@ -154,35 +154,35 @@
 {"id": "xenoblade|5164", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desert_Ponio", "t": "Desert Ponio"}
 {"id": "xenoblade|5165", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doltom_Parisax", "t": "Doltom Parisax"}
 {"id": "xenoblade|5166", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Docel_Sentry", "t": "Docel Sentry"}
-{"id": "xenoblade|5167", "b": 1, "n": "Donya Volff", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Donya_Volff", "s": "The Donya Volff (Japanese: , Donra Vorufu) is a quest-exclusive enemy in .", "t": "Donya Volff"}
+{"id": "xenoblade|5167", "u": "https://xenoblade.fandom.com/wiki/Donya_Volff", "t": "Donya Volff", "b": 1, "n": "Donya Volff", "p": [], "x": ["wind", "summoning"], "f": [], "z": "", "st": "game", "s": "The Donya Volff (Japanese: , Donra Vorufu) is a quest-exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|5168", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dolphin_Salvagers", "t": "Dolphin Salvagers"}
 {"id": "xenoblade|5169", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diplomatic_Tensions", "t": "Diplomatic Tensions"}
-{"id": "xenoblade|5170", "b": 1, "n": "Dobran", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dobran", "s": "Dobran is an NPC in .", "t": "Dobran"}
+{"id": "xenoblade|5170", "u": "https://xenoblade.fandom.com/wiki/Dobran", "t": "Dobran", "b": 1, "n": "Dobran", "p": [], "x": [], "f": [], "z": "none stated: NPC quest giver, no ability stated", "st": "game", "s": "Dobran is an NPC in .", "fq": ""}
 {"id": "xenoblade|5172", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dobri_Urchon", "t": "Dobri Urchon"}
-{"id": "xenoblade|5173", "b": 1, "n": "Dianna", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dianna", "s": "Dianna is an NPC in .", "t": "Dianna"}
+{"id": "xenoblade|5173", "u": "https://xenoblade.fandom.com/wiki/Dianna", "t": "Dianna", "b": 1, "n": "Dianna", "p": [], "x": [], "f": [], "z": "none stated: NPC mother of Maqqa, no ability stated", "st": "game", "s": "Dianna is an NPC in .", "fq": ""}
 {"id": "xenoblade|5175", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demois_Aux_Cores", "t": "Demois Aux Cores"}
-{"id": "xenoblade|5176", "b": 1, "n": "Doghant", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Doghant", "s": "Doghant is an NPC in .", "t": "Doghant"}
+{"id": "xenoblade|5176", "u": "https://xenoblade.fandom.com/wiki/Doghant", "t": "Doghant", "b": 1, "n": "Doghant", "p": [], "x": [], "f": [], "z": "none stated: NPC painter, no ability stated", "st": "game", "s": "Doghant is an NPC in .", "fq": ""}
 {"id": "xenoblade|5177", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Disused_Processing_Plant", "t": "Disused Processing Plant"}
 {"id": "xenoblade|5178", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Disas_Squood", "t": "Disas Squood"}
-{"id": "xenoblade|5180", "b": 1, "n": "Dibidi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dibidi", "s": "Dibidi is an NPC in .", "t": "Dibidi"}
+{"id": "xenoblade|5180", "u": "https://xenoblade.fandom.com/wiki/Dibidi", "t": "Dibidi", "b": 1, "n": "Dibidi", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon merchant, no ability stated", "st": "game", "s": "Dibidi is an NPC in .", "fq": ""}
 {"id": "xenoblade|5181", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Tablet_Piece", "t": "Diamond Tablet Piece"}
-{"id": "xenoblade|5183", "b": 1, "n": "Dororo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dororo", "s": "Dororo is an NPC in .", "t": "Dororo"}
+{"id": "xenoblade|5183", "u": "https://xenoblade.fandom.com/wiki/Dororo", "t": "Dororo", "b": 1, "n": "Dororo", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon, no ability stated", "st": "game", "s": "Dororo is an NPC in .", "fq": ""}
 {"id": "xenoblade|5184", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Document_of_Worth", "t": "Document of Worth"}
 {"id": "xenoblade|5185", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dexterity_Boost", "t": "Dexterity Boost"}
 {"id": "xenoblade|5186", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Difficult_Decisions", "t": "Difficult Decisions"}
 {"id": "xenoblade|5187", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desolate_Land", "t": "Desolate Land"}
-{"id": "xenoblade|5188", "b": 1, "n": "Doridd", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Doridd", "s": "Doridd is an NPC in .", "t": "Doridd"}
+{"id": "xenoblade|5188", "u": "https://xenoblade.fandom.com/wiki/Doridd", "t": "Doridd", "b": 1, "n": "Doridd", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti who offers a merc mission, no ability stated", "st": "game", "s": "Doridd is an NPC in .", "fq": ""}
 {"id": "xenoblade|5189", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Direct_Line_Escort", "t": "Direct Line Escort"}
 {"id": "xenoblade|5190", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dobus_Ansel", "t": "Dobus Ansel"}
 {"id": "xenoblade|5191", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dilettante_Artisan", "t": "Dilettante Artisan"}
 {"id": "xenoblade|5192", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Disguised_Pyra", "t": "Disguised Pyra"}
 {"id": "xenoblade|5193", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demon_Orb", "t": "Demon Orb"}
-{"id": "xenoblade|5194", "b": 1, "n": "Dett Aspar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dett_Aspar", "s": "The Dett Aspar (Japanese: , Deddo Angu) is a Challenge Battle Enemy in .", "t": "Dett Aspar"}
+{"id": "xenoblade|5194", "u": "https://xenoblade.fandom.com/wiki/Dett_Aspar", "t": "Dett Aspar", "b": 1, "n": "Dett Aspar", "p": [], "x": [], "f": [], "z": "none stated: named challenge enemy, no ability stated", "st": "game", "s": "The Dett Aspar (Japanese: , Deddo Angu) is a Challenge Battle Enemy in .", "fq": ""}
 {"id": "xenoblade|5195", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desco_Gogol", "t": "Desco Gogol"}
 {"id": "xenoblade|5196", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Difficulty_Levels", "t": "Difficulty Levels"}
 {"id": "xenoblade|5197", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dino_Drama", "t": "Dino Drama"}
 {"id": "xenoblade|5198", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Divine_Vambraces", "t": "Divine Vambraces"}
-{"id": "xenoblade|5199", "b": 1, "n": "Digidigi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Digidigi", "s": "Digidigi is an NPC in .", "t": "Digidigi"}
+{"id": "xenoblade|5199", "u": "https://xenoblade.fandom.com/wiki/Digidigi", "t": "Digidigi", "b": 1, "n": "Digidigi", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon prospector, no ability stated", "st": "game", "s": "Digidigi is an NPC in .", "fq": ""}
 {"id": "xenoblade|5200", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desserts_Delivered_1", "t": "Desserts Delivered 1"}
 {"id": "xenoblade|5202", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desserts_Delivered_3", "t": "Desserts Delivered 3"}
 {"id": "xenoblade|5203", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desserts_Delivered_4", "t": "Desserts Delivered 4"}
@@ -199,11 +199,11 @@
 {"id": "xenoblade|5216", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deviled_Onion", "t": "Deviled Onion"}
 {"id": "xenoblade|5217", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dharma_Cricket", "t": "Dharma Cricket"}
 {"id": "xenoblade|5218", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Derrah_Tirkin", "t": "Derrah Tirkin"}
-{"id": "xenoblade|5219", "b": 1, "n": "Doc", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Doc", "s": "Doc is an NPC in .", "t": "Doc"}
-{"id": "xenoblade|5220", "b": 1, "n": "Didimu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Didimu", "s": "Didimu is a DLC NPC in .", "t": "Didimu"}
-{"id": "xenoblade|5222", "b": 1, "n": "Dismal Umya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dismal_Umya", "s": "Dismal Umya (Japanese: , In'utsuna no Umua) is a Unique Monster in .", "t": "Dismal Umya"}
-{"id": "xenoblade|5223", "b": 1, "n": "Deputy Seagal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Deputy_Seagal", "s": "Deputy Seagal (Japanese: , Futokorogatana no Sezāru) is a Unique Monster in .", "t": "Deputy Seagal"}
-{"id": "xenoblade|5224", "b": 1, "n": "Diabolical Bana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Diabolical_Bana", "s": "Diabolical Bana (Japanese: , Gyakujō no Bān: Ribenji, Frenzied Bana: Revenge) is a Quest Exclusive Enemy in .", "t": "Diabolical Bana"}
+{"id": "xenoblade|5219", "u": "https://xenoblade.fandom.com/wiki/Doc", "t": "Doc", "b": 1, "n": "Doc", "p": [], "x": [], "f": [], "z": "none stated: NPC ether researcher, no ability stated", "st": "game", "s": "Doc is an NPC in full.", "fq": ""}
+{"id": "xenoblade|5220", "u": "https://xenoblade.fandom.com/wiki/Didimu", "t": "Didimu", "b": 1, "n": "Didimu", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC in attic; no ability stated", "st": "game", "s": "Didimu is an NPC in .", "fq": ""}
+{"id": "xenoblade|5222", "u": "https://xenoblade.fandom.com/wiki/Dismal_Umya", "t": "Dismal Umya", "b": 1, "n": "Dismal Umya", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Dismal Umya (Japanese: , In'utsuna no Umua) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|5223", "u": "https://xenoblade.fandom.com/wiki/Deputy_Seagal", "t": "Deputy Seagal", "b": 1, "n": "Deputy Seagal", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Deputy Seagal (Japanese: , Futokorogatana no Sezāru) is a Unique Monster in Xenoblade Chronicles: Future Connected.", "fq": ""}
+{"id": "xenoblade|5224", "u": "https://xenoblade.fandom.com/wiki/Diabolical_Bana", "t": "Diabolical Bana", "b": 1, "n": "Diabolical Bana", "p": [], "x": [], "f": [], "z": "none stated: quest enemy; no ability stated", "st": "game", "s": "Diabolical Bana (Japanese: , Gyakujō no Bān: Ribenji, Frenzied Bana: Revenge) is a Quest Exclusive Enemy in .", "fq": ""}
 {"id": "xenoblade|5225", "b": 2, "k": "armor", "n": "Denim Glasses", "m": 1, "q": "light head armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Denim_Glasses", "s": "Denim Glasses are light head armour in Xenoblade Chronicles: Definitive Edition.", "t": "Denim Glasses"}
 {"id": "xenoblade|5226", "b": 2, "k": "armor", "n": "Denim Top", "m": 1, "q": "light torso armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Denim_Top", "s": "Denim Tops are light torso armour in .", "t": "Denim Top"}
 {"id": "xenoblade|5227", "b": 2, "k": "armor", "n": "Denim Gauntlets", "m": 1, "q": "light arms armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Denim_Gauntlets", "s": "Denim Gauntlets are light arms armour in .", "t": "Denim Gauntlets"}
@@ -214,13 +214,13 @@
 {"id": "xenoblade|5234", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
 {"id": "xenoblade|5236", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Hands", "t": "Diamond Hands"}
 {"id": "xenoblade|5237", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Diamond_Inferno", "t": "Diamond Inferno"}
-{"id": "xenoblade|5239", "b": 1, "n": "Demonic Krenolur", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Demonic_Krenolur", "s": "Demonic Krenolur (Japanese: , Yōchū no Kureonōru) is a Unique Monster in .", "t": "Demonic Krenolur"}
+{"id": "xenoblade|5239", "u": "https://xenoblade.fandom.com/wiki/Demonic_Krenolur", "t": "Demonic Krenolur", "b": 1, "n": "Demonic Krenolur", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Demonic Krenolur (Japanese: , Yōchū no Kureonōru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|5240", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dougis_Quicksands", "t": "Dougis Quicksands"}
 {"id": "xenoblade|5241", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dino_Upper", "t": "Dino Upper"}
 {"id": "xenoblade|5243", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deodorugula", "t": "Deodorugula"}
 {"id": "xenoblade|5244", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demolition", "t": "Demolition"}
 {"id": "xenoblade|5245", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Demon_Punisher", "t": "Demon Punisher"}
-{"id": "xenoblade|5246", "b": 1, "n": "Diabolical Rindolph", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Diabolical_Rindolph", "s": "Diabolical Rindolph (Japanese: , Fukuma no Rindovuru) is a Unique Monster in .", "t": "Diabolical Rindolph"}
+{"id": "xenoblade|5246", "u": "https://xenoblade.fandom.com/wiki/Diabolical_Rindolph", "t": "Diabolical Rindolph", "b": 1, "n": "Diabolical Rindolph", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Diabolical Rindolph (Japanese: , Fukuma no Rindovuru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|5247", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dolgan_Cliff", "t": "Dolgan Cliff"}
 {"id": "xenoblade|5251", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Detector_Headgear", "t": "Detector Headgear"}
 {"id": "xenoblade|5252", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Devotional_Necklace", "t": "Devotional Necklace"}
@@ -229,14 +229,14 @@
 {"id": "xenoblade|5256", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dominion_Flower", "t": "Dominion Flower"}
 {"id": "xenoblade|5257", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Depths_Camp", "t": "Depths Camp"}
 {"id": "xenoblade|5258", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Distant_Fingertip", "t": "Distant Fingertip"}
-{"id": "xenoblade|5260", "b": 1, "n": "Doomfang Caum", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Doomfang_Caum", "s": "Doomfang Caum (Japanese: , Saiga no Gaumu) is a Unique Monster in .", "t": "Doomfang Caum"}
-{"id": "xenoblade|5261", "b": 1, "n": "Dimwitted Tirkin", "p": [], "x": [], "f": [], "z": "none stated: only a damage-boost game skill", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dimwitted_Tirkin", "s": "Dimwitted Tirkin (Japanese: , Angu no Tākin) is a Unique Monster in .", "t": "Dimwitted Tirkin"}
-{"id": "xenoblade|5262", "b": 1, "n": "Determined Vatslav", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Determined_Vatslav", "s": "Determined Vatslav (Japanese: , Futai no Vatsurafu) is a Unique Monster in .", "t": "Determined Vatslav"}
-{"id": "xenoblade|5263", "b": 1, "n": "Dishonest Karom", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dishonest_Karom", "s": "Dishonest Karom (Japanese: , Kyogen no Karuma) is a Unique Monster in .", "t": "Dishonest Karom"}
-{"id": "xenoblade|5264", "b": 1, "n": "Desired Oruria", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Desired_Oruria", "s": "Desired Oruria (Japanese: , Kyōmei no Orurowaru) is a Unique Monster in .", "t": "Desired Oruria"}
+{"id": "xenoblade|5260", "u": "https://xenoblade.fandom.com/wiki/Doomfang_Caum", "t": "Doomfang Caum", "b": 1, "n": "Doomfang Caum", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Doomfang Caum (Japanese: , Saiga no Gaumu) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|5261", "u": "https://xenoblade.fandom.com/wiki/Dimwitted_Tirkin", "t": "Dimwitted Tirkin", "b": 1, "n": "Dimwitted Tirkin", "p": [], "x": ["royal aide skill"], "f": [], "z": "", "st": "game", "s": "Dimwitted Tirkin (Japanese: , Angu no Tākin) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|5262", "u": "https://xenoblade.fandom.com/wiki/Determined_Vatslav", "t": "Determined Vatslav", "b": 1, "n": "Determined Vatslav", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Determined Vatslav (Japanese: , Futai no Vatsurafu) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|5263", "u": "https://xenoblade.fandom.com/wiki/Dishonest_Karom", "t": "Dishonest Karom", "b": 1, "n": "Dishonest Karom", "p": [], "x": [], "f": [], "z": "none stated: droid unique monster; no ability stated", "st": "game", "s": "Dishonest Karom (Japanese: , Kyogen no Karuma) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|5264", "u": "https://xenoblade.fandom.com/wiki/Desired_Oruria", "t": "Desired Oruria", "b": 1, "n": "Desired Oruria", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Desired Oruria (Japanese: , Kyōmei no Orurowaru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|5265", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Devil%27s_Skillet", "t": "Devil's Skillet"}
 {"id": "xenoblade|5266", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dimension_Ripper", "t": "Dimension Ripper"}
-{"id": "xenoblade|5267", "b": 1, "n": "Dorrick", "p": [], "x": [], "f": [], "z": "none stated: mecha boss arts are game stats", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dorrick", "s": "Dorrick (Japanese: , Dorūku) is a special Levnis in that is gradually built across 10 stages by Valdi and the Nopon of Colony 30.", "t": "Dorrick"}
+{"id": "xenoblade|5267", "u": "https://xenoblade.fandom.com/wiki/Dorrick", "t": "Dorrick", "b": 1, "n": "Dorrick", "p": [], "x": ["ether arts", "fire attacks", "stance", "topple smash", "enraged state"], "f": [], "z": "", "st": "game", "s": "Dorrick (Japanese: , Dorūku) is a special Levnis in that is gradually built across 10 stages by Valdi and the Nopon of Colony 30.", "fq": ""}
 {"id": "xenoblade|5269", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doing_It_My_Way", "t": "Doing It My Way"}
 {"id": "xenoblade|5270", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dock_No._3", "t": "Dock No. 3"}
 {"id": "xenoblade|5271", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dessica_Bean", "t": "Dessica Bean"}

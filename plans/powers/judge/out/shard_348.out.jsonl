@@ -6,7 +6,7 @@
 {"id": "world-of-warcraft|81396", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flask_of_the_Vast_Horizon", "t": "Flask of the Vast Horizon"}
 {"id": "world-of-warcraft|81402", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flawless_Band_of_Burning_Crystal", "t": "Flawless Band of Burning Crystal"}
 {"id": "world-of-warcraft|81404", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flask_of_Enraging_Vapors", "t": "Flask of Enraging Vapors"}
-{"id": "world-of-warcraft|81407", "b": 1, "n": "Flaskzertauren", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flaskzertauren", "s": "Flaskzertauren is a tauren that appeared on the PTR realms to aid players.", "t": "Flaskzertauren"}
+{"id": "world-of-warcraft|81407", "u": "https://wowpedia.fandom.com/wiki/Flaskzertauren", "t": "Flaskzertauren", "b": 1, "n": "Flaskzertauren", "p": [], "x": [], "f": [], "z": "none stated: tauren NPC selling gear, no ability stated", "st": "game", "s": "Flaskzertauren is a tauren that appeared on the PTR realms to aid players.", "fq": ""}
 {"id": "world-of-warcraft|81408", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flaskzertauren%27s_Cloth_Shoulders", "t": "Flaskzertauren's Cloth Shoulders"}
 {"id": "world-of-warcraft|81409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flaskzertauren%27s_Plate_Cuirass", "t": "Flaskzertauren's Plate Cuirass"}
 {"id": "world-of-warcraft|81410", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flaskzertauren%27s_Plate_Chestguard", "t": "Flaskzertauren's Plate Chestguard"}
@@ -39,7 +39,7 @@
 {"id": "world-of-warcraft|81455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flesh_Architect%27s_Mantle", "t": "Flesh Architect's Mantle"}
 {"id": "world-of-warcraft|81456", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fledgeling_Mistfeather", "t": "Fledgeling Mistfeather"}
 {"id": "world-of-warcraft|81458", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flesh_Construct", "t": "Flesh Construct"}
-{"id": "world-of-warcraft|81459", "b": 1, "n": "Flayer Au'khem", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flayer_Au%27khem", "s": "Flayer Au'khem is a broker located in the Hall of Shapes in Oribos.", "t": "Flayer Au'khem"}
+{"id": "world-of-warcraft|81459", "u": "https://wowpedia.fandom.com/wiki/Flayer_Au%27khem", "t": "Flayer Au'khem", "b": 1, "n": "Flayer Au'khem", "p": [], "x": [], "f": [], "z": "none stated: broker in Oribos, no ability stated", "st": "game", "s": "Flayer Au'khem is a broker located in the Hall of Shapes in Oribos.", "fq": ""}
 {"id": "world-of-warcraft|81460", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flawed_Rancor", "t": "Flawed Rancor"}
 {"id": "world-of-warcraft|81461", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flesh_Architect%27s_Greaves", "t": "Flesh Architect's Greaves"}
 {"id": "world-of-warcraft|81463", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flask_of_Measured_Discipline", "t": "Flask of Measured Discipline"}
@@ -128,12 +128,12 @@
 {"id": "world-of-warcraft|81576", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleeting_Glowspores", "t": "Fleeting Glowspores"}
 {"id": "world-of-warcraft|81577", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flashfrozen_Scroll", "t": "Flashfrozen Scroll"}
 {"id": "world-of-warcraft|81581", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleeting_Philosopher%27s_Stone", "t": "Fleeting Philosopher's Stone"}
-{"id": "world-of-warcraft|81585", "b": 1, "n": "Flint Shadowmore", "p": [], "x": ["stealth"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flint_Shadowmore", "s": ":\"Nathanos must pay for what he has done to the other SI:7 agents.\" Flint Shadowmore is a human located at Chillwind Camp in the Western Plaguelands.", "t": "Flint Shadowmore"}
+{"id": "world-of-warcraft|81585", "u": "https://wowpedia.fandom.com/wiki/Flint_Shadowmore", "t": "Flint Shadowmore", "b": 1, "n": "Flint Shadowmore", "p": [], "x": ["backstab", "slice and dice", "stealth", "gouge"], "f": [], "z": "", "st": "game", "s": "\"Nathanos must pay for what he has done to the other SI:7 agents.\" Flint Shadowmore is a human located at Chillwind Camp in the Western Plaguelands.", "fq": ""}
 {"id": "world-of-warcraft|81586", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Waterlogged_Wreckage", "t": "Waterlogged Wreckage"}
 {"id": "world-of-warcraft|81588", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flirt", "t": "Flirt"}
 {"id": "world-of-warcraft|81590", "b": 2, "k": "armor", "n": "Flowing Ritual Robes", "m": 1, "q": "Flowing Ritual Robes are cloth chest armor", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Flowing_Ritual_Robes", "s": "Flowing Ritual Robes are cloth chest armor with spirit, intellect, and stamina that drops from High Priestess Mar'li in Zul'Gurub with the estimated droprate of 5%.", "t": "Flowing Ritual Robes"}
 {"id": "world-of-warcraft|81591", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flowerpicker_clan", "t": "Flowerpicker clan"}
-{"id": "world-of-warcraft|81596", "b": 1, "n": "Floyd Pinkus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Floyd_Pinkus", "s": "Floyd Pinkus is a Forsaken innkeeper located at Thrallmar in Hellfire Peninsula.", "t": "Floyd Pinkus"}
+{"id": "world-of-warcraft|81596", "u": "https://wowpedia.fandom.com/wiki/Floyd_Pinkus", "t": "Floyd Pinkus", "b": 1, "n": "Floyd Pinkus", "p": [], "x": [], "f": [], "z": "none stated: Forsaken innkeeper, no ability stated", "st": "game", "s": "Floyd Pinkus is a Forsaken innkeeper located at Thrallmar in Hellfire Peninsula.", "fq": ""}
 {"id": "world-of-warcraft|81601", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fluorescent_Tanzanite", "t": "Fluorescent Tanzanite"}
 {"id": "world-of-warcraft|81602", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fletcher%27s_Gloves", "t": "Fletcher's Gloves"}
 {"id": "world-of-warcraft|81605", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flimsy_Chain_Belt", "t": "Flimsy Chain Belt"}
@@ -151,10 +151,10 @@
 {"id": "world-of-warcraft|81620", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flintweed_Seed", "t": "Flintweed Seed"}
 {"id": "world-of-warcraft|81621", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flimsy_Chain_Bracers", "t": "Flimsy Chain Bracers"}
 {"id": "world-of-warcraft|81623", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Floating_Skull", "t": "Floating Skull"}
-{"id": "world-of-warcraft|81626", "b": 1, "n": "__NOTOC__\nFloon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Floon", "s": "__NOTOC__ Floon is an arakkoa ghost wandering Veil Rhaze in western Terokkar Forest.", "t": "Floon"}
+{"id": "world-of-warcraft|81626", "u": "https://wowpedia.fandom.com/wiki/Floon", "t": "Floon", "b": 1, "n": "Floon", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Floon is an arakkoa ghost wandering Veil Rhaze in western Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|81628", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fletcher%27s_Gloves_of_the_Phoenix", "t": "Fletcher's Gloves of the Phoenix"}
 {"id": "world-of-warcraft|81634", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flourish", "t": "Flourish"}
-{"id": "world-of-warcraft|81635", "b": 1, "n": "Flora", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flora", "s": "Flora the skunk—along with Thudder the rabbit, Bambina the deer, and Mother of Bambina—all frolic together through the woods just west of the Westfall Brigade Encampment.", "t": "Flora"}
+{"id": "world-of-warcraft|81635", "u": "https://wowpedia.fandom.com/wiki/Flora", "t": "Flora", "b": 1, "n": "Flora", "p": [], "x": [], "f": [], "z": "none stated: named skunk critter, no ability stated", "st": "game", "s": "Flora the skunk—along with Thudder the rabbit, Bambina the deer, and Mother of Bambina—all frolic together through the woods just west of the Westfall Brigade Encampment.", "fq": ""}
 {"id": "world-of-warcraft|81636", "b": 0, "u": "", "t": "", "z": "no source page: no source page found"}
 {"id": "world-of-warcraft|81637", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshwerks", "t": "Fleshwerks"}
 {"id": "world-of-warcraft|81638", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Floor_Log_Rap", "t": "Floor Log Rap"}
@@ -165,7 +165,7 @@
 {"id": "world-of-warcraft|81647", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flintlocke_vs._The_Horde", "t": "Flintlocke vs. The Horde"}
 {"id": "world-of-warcraft|81648", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flexweave_Underlay", "t": "Flexweave Underlay"}
 {"id": "world-of-warcraft|81651", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Florist", "t": "Florist"}
-{"id": "world-of-warcraft|81652", "b": 1, "n": "Flickin Gearspanner", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flickin_Gearspanner", "s": "Flickin Gearspanner can be found at the Silver Covenant Pavilion in the Argent Tournament Grounds in Icecrown as part of the Argent Tournament.", "t": "Flickin Gearspanner"}
+{"id": "world-of-warcraft|81652", "u": "https://wowpedia.fandom.com/wiki/Flickin_Gearspanner", "t": "Flickin Gearspanner", "b": 1, "n": "Flickin Gearspanner", "p": [], "x": [], "f": [], "z": "none stated: tournament NPC, no ability stated", "st": "game", "s": "Flickin Gearspanner can be found at the Silver Covenant Pavilion in the Argent Tournament Grounds in Icecrown as part of the Argent Tournament.", "fq": ""}
 {"id": "world-of-warcraft|81653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flourishing_Band", "t": "Flourishing Band"}
 {"id": "world-of-warcraft|81661", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flu_Shot_Shortage_%2810_player%29", "t": "Flu Shot Shortage (10 player)"}
 {"id": "world-of-warcraft|81665", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshrender", "t": "Fleshrender"}
@@ -174,19 +174,19 @@
 {"id": "world-of-warcraft|81679", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flintlocke%27s_Chuckshooter", "t": "Flintlocke's Chuckshooter"}
 {"id": "world-of-warcraft|81680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flintlocke%27s_Explosives", "t": "Flintlocke's Explosives"}
 {"id": "world-of-warcraft|81683", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshrender%27s_Workshop", "t": "Fleshrender's Workshop"}
-{"id": "world-of-warcraft|81685", "b": 1, "n": "Flint Oremantle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flint_Oremantle", "s": "Flint Oremantle, son of Stonefather Oremantle, is adventurers' first contact with the earthen of Deepholm.", "t": "Flint Oremantle"}
+{"id": "world-of-warcraft|81685", "u": "https://wowpedia.fandom.com/wiki/Flint_Oremantle", "t": "Flint Oremantle", "b": 1, "n": "Flint Oremantle", "p": [], "x": [], "f": [], "z": "none stated: earthen son of Stonefather, no ability stated", "st": "game", "s": "Flint Oremantle, son of Stonefather Oremantle, is adventurers' first contact with the earthen of Deepholm.", "fq": ""}
 {"id": "world-of-warcraft|81686", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flint_Striker", "t": "Flint Striker"}
 {"id": "world-of-warcraft|81688", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flirtation_Robes", "t": "Flirtation Robes"}
 {"id": "world-of-warcraft|81696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flintlocke%27s_Woodchucker", "t": "Flintlocke's Woodchucker"}
-{"id": "world-of-warcraft|81699", "b": 1, "n": "Flinn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flinn", "s": "Flinn is a human quest giver located in the small camp of Gunstan's Dig in Tanaris.", "t": "Flinn"}
+{"id": "world-of-warcraft|81699", "u": "https://wowpedia.fandom.com/wiki/Flinn", "t": "Flinn", "b": 1, "n": "Flinn", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Flinn is a human quest giver located in the small camp of Gunstan's Dig in Tanaris.", "fq": ""}
 {"id": "world-of-warcraft|81701", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fluffy_Fox_Tail", "t": "Fluffy Fox Tail"}
-{"id": "world-of-warcraft|81704", "b": 1, "n": "Flooz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flooz", "s": "Flooz is a goblin quest giver in the Horde outpost of Silverwind Refuge recently taken in Ashenvale.", "t": "Flooz"}
-{"id": "world-of-warcraft|81707", "b": 1, "n": "Kun-Lai Summit\nFloof", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Floof", "s": "Floof is a yak located in the Pranksters' Hollow in Kun-Lai Summit.", "t": "Floof"}
+{"id": "world-of-warcraft|81704", "u": "https://wowpedia.fandom.com/wiki/Flooz", "t": "Flooz", "b": 1, "n": "Flooz", "p": [], "x": [], "f": [], "z": "none stated: goblin quest giver, no ability stated", "st": "game", "s": "Flooz is a goblin quest giver in the Horde outpost of Silverwind Refuge recently taken in Ashenvale.", "fq": ""}
+{"id": "world-of-warcraft|81707", "u": "https://wowpedia.fandom.com/wiki/Floof", "t": "Floof", "b": 1, "n": "Floof", "p": [], "x": [], "f": [], "z": "none stated: named yak, no ability stated", "st": "game", "s": "Kun-Lai Summit Floof is a yak located in the Pranksters' Hollow in Kun-Lai Summit.", "fq": ""}
 {"id": "world-of-warcraft|81708", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Florawing_Hive_Queen", "t": "Florawing Hive Queen"}
-{"id": "world-of-warcraft|81716", "b": 1, "n": "Flutterby", "p": [], "x": ["battle_pet_abilities"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flutterby_%28moth%29", "s": "Flutterby is a level 5 battle pet found next to its tamer Analynn in Ashenvale.", "t": "Flutterby (moth)"}
+{"id": "world-of-warcraft|81716", "u": "https://wowpedia.fandom.com/wiki/Flutterby_%28moth%29", "t": "Flutterby (moth)", "b": 1, "n": "Flutterby", "p": [], "x": ["cocoon strike", "moth balls", "moth dust"], "f": [], "z": "", "st": "game", "s": "Flutterby is a level 5 battle pet found next to its tamer Analynn in Ashenvale.", "fq": ""}
 {"id": "world-of-warcraft|81717", "b": 2, "k": "weapon", "n": "Flintlocke's Blasthammer", "m": 1, "q": "Flintlocke's Blasthammer is a gun", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Flintlocke%27s_Blasthammer", "s": "Flintlocke's Blasthammer is a gun that is available to both factions.", "t": "Flintlocke's Blasthammer"}
 {"id": "world-of-warcraft|81732", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flexible_Raid", "t": "Flexible Raid"}
-{"id": "world-of-warcraft|81733", "b": 1, "n": "Flintlord Gairan", "p": [], "x": ["summon_golem"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flintlord_Gairan", "s": "Flintlord Gairan is a yaungol located at various locations outside the Ordon Sanctuary of Timeless Isle.", "t": "Flintlord Gairan"}
+{"id": "world-of-warcraft|81733", "u": "https://wowpedia.fandom.com/wiki/Flintlord_Gairan", "t": "Flintlord Gairan", "b": 1, "n": "Flintlord Gairan", "p": [], "x": ["summoning", "fire buff", "line melee attack", "fiery charge"], "f": [], "z": "", "st": "game", "s": "Flintlord Gairan is a yaungol located at various locations outside the Ordon Sanctuary of Timeless Isle.", "fq": ""}
 {"id": "world-of-warcraft|81735", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshsmoke_Chain_Shoulders", "t": "Fleshsmoke Chain Shoulders"}
 {"id": "world-of-warcraft|81738", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Floot-Tooter%27s_Tunic", "t": "Floot-Tooter's Tunic"}
 {"id": "world-of-warcraft|81739", "b": 0, "u": "", "t": "", "z": "no source page: no source page found"}
@@ -195,40 +195,40 @@
 {"id": "world-of-warcraft|81746", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshmelter_Bracers", "t": "Fleshmelter Bracers"}
 {"id": "world-of-warcraft|81747", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flickering_Felspark", "t": "Flickering Felspark"}
 {"id": "world-of-warcraft|81756", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flock_Together", "t": "Flock Together"}
-{"id": "world-of-warcraft|81757", "b": 1, "n": "Floyd Van Buskirk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Floyd_Van_Buskirk", "s": "Floyd Van Buskirk is a voice actor who has provided voices for World of Warcraft and its various expansions.", "t": "Floyd Van Buskirk"}
+{"id": "world-of-warcraft|81757", "u": "https://wowpedia.fandom.com/wiki/Floyd_Van_Buskirk", "t": "Floyd Van Buskirk", "b": 1, "n": "Floyd Van Buskirk", "p": [], "x": [], "f": [], "z": "none stated: voice actor, no ability stated", "st": "game", "s": "Floyd Van Buskirk is a voice actor who has provided voices for World of Warcraft and its various expansions.", "fq": ""}
 {"id": "world-of-warcraft|81760", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fluctuating_Energy", "t": "Fluctuating Energy"}
-{"id": "world-of-warcraft|81766", "b": 1, "n": "Flitz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flitz", "s": "Flitz is a goblin located in the Circle of Wills in Dalaran.", "t": "Flitz"}
+{"id": "world-of-warcraft|81766", "u": "https://wowpedia.fandom.com/wiki/Flitz", "t": "Flitz", "b": 1, "n": "Flitz", "p": [], "x": [], "f": [], "z": "none stated: goblin in Dalaran, no ability stated", "st": "game", "s": "Flitz is a goblin located in the Circle of Wills in Dalaran.", "fq": ""}
 {"id": "world-of-warcraft|81769", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Floodwaters", "t": "Floodwaters"}
-{"id": "world-of-warcraft|81771", "b": 1, "n": "March of the Tadpoles\nFlops", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flops", "s": "Flops is a murloc located at the Winterfin Retreat in the Borean Tundra.", "t": "Flops"}
+{"id": "world-of-warcraft|81771", "u": "https://wowpedia.fandom.com/wiki/Flops", "t": "Flops", "b": 1, "n": "Flops", "p": [], "x": [], "f": [], "z": "none stated: murloc at Winterfin Retreat, no ability stated", "st": "game", "s": "March of the Tadpoles Flops is a murloc located at the Winterfin Retreat in the Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|81773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flickering_Shadows", "t": "Flickering Shadows"}
 {"id": "world-of-warcraft|81774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fluffy%2C_Go", "t": "Fluffy, Go"}
-{"id": "world-of-warcraft|81775", "b": 1, "n": "__NOTOC__\nFleuris Asterleaf", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fleuris_Asterleaf", "s": "__NOTOC__ Fleuris Asterleaf is a night elf druid located at The Traveler's Den in Val'sharah.", "t": "Fleuris Asterleaf"}
-{"id": "world-of-warcraft|81776", "b": 1, "n": "Flint Seanegle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flint_Seanegle", "s": "Flint Seanegle is a goblin located at Deliverance Point in the Broken Shore.", "t": "Flint Seanegle"}
+{"id": "world-of-warcraft|81775", "u": "https://wowpedia.fandom.com/wiki/Fleuris_Asterleaf", "t": "Fleuris Asterleaf", "b": 1, "n": "Fleuris Asterleaf", "p": [], "x": [], "f": [], "z": "none stated: herb-collecting night elf, no ability stated", "st": "game", "s": "__NOTOC__ Fleuris Asterleaf is a night elf druid located at The Traveler's Den in Val'sharah.", "fq": ""}
+{"id": "world-of-warcraft|81776", "u": "https://wowpedia.fandom.com/wiki/Flint_Seanegle", "t": "Flint Seanegle", "b": 1, "n": "Flint Seanegle", "p": [], "x": [], "f": [], "z": "none stated: goblin at Deliverance Point, no ability stated", "st": "game", "s": "Flint Seanegle is a goblin located at Deliverance Point in the Broken Shore.", "fq": ""}
 {"id": "world-of-warcraft|81777", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Floating_Garbage", "t": "Floating Garbage"}
 {"id": "world-of-warcraft|81778", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flinty_Firestarter", "t": "Flinty Firestarter"}
 {"id": "world-of-warcraft|81780", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Florid_Malachite", "t": "Florid Malachite"}
 {"id": "world-of-warcraft|81782", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flourishing_Dreamleaf", "t": "Flourishing Dreamleaf"}
 {"id": "world-of-warcraft|81784", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Floor_Thirteen", "t": "Floor Thirteen"}
-{"id": "world-of-warcraft|81785", "b": 1, "n": "__NOTOC__\nFlllurlokkr", "p": [], "x": ["fish_bomb"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flllurlokkr", "s": "__NOTOC__ Flllurlokkr is a murloc located in a cave at Stonefin Shoals on the Broken Shore.", "t": "Flllurlokkr"}
+{"id": "world-of-warcraft|81785", "u": "https://wowpedia.fandom.com/wiki/Flllurlokkr", "t": "Flllurlokkr", "b": 1, "n": "Flllurlokkr", "p": [], "x": ["nature bomb", "immobilizing net", "skewer melee"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Flllurlokkr is a murloc located in a cave at Stonefin Shoals on the Broken Shore.", "fq": ""}
 {"id": "world-of-warcraft|81787", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshripper_Helsquid", "t": "Fleshripper Helsquid"}
 {"id": "world-of-warcraft|81790", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshripper_Vulture", "t": "Fleshripper Vulture"}
 {"id": "world-of-warcraft|81792", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fletcher%27s_Hollow", "t": "Fletcher's Hollow"}
 {"id": "world-of-warcraft|81793", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fletcher%27s_Hollow_Villager", "t": "Fletcher's Hollow Villager"}
 {"id": "world-of-warcraft|81794", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fletcher%27s_Hollow_Conscript", "t": "Fletcher's Hollow Conscript"}
 {"id": "world-of-warcraft|81795", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flintwill_family", "t": "Flintwill family"}
-{"id": "world-of-warcraft|81797", "b": 1, "n": "Flrgl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flrgl", "s": "Flrgl is a deep sea murloc located at Heyman's Hideaway in Vol'dun.", "t": "Flrgl"}
+{"id": "world-of-warcraft|81797", "u": "https://wowpedia.fandom.com/wiki/Flrgl", "t": "Flrgl", "b": 1, "n": "Flrgl", "p": [], "x": [], "f": [], "z": "none stated: deep sea murloc, no ability stated", "st": "game", "s": "Flrgl is a deep sea murloc located at Heyman's Hideaway in Vol'dun.", "fq": ""}
 {"id": "world-of-warcraft|81800", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flow_of_the_Tides_%28artifact_trait%29", "t": "Flow of the Tides (artifact trait)"}
 {"id": "world-of-warcraft|81804", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flowing_Honey", "t": "Flowing Honey"}
 {"id": "world-of-warcraft|81805", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flutterby_Collector", "t": "Flutterby Collector"}
-{"id": "world-of-warcraft|81806", "b": 1, "n": "bfa\nFlicka", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flicka", "s": "Flicka was faerie dragon located in Darnassus and Darkshore.", "t": "Flicka"}
+{"id": "world-of-warcraft|81806", "u": "https://wowpedia.fandom.com/wiki/Flicka", "t": "Flicka", "b": 1, "n": "Flicka", "p": [], "x": [], "f": [], "z": "none stated: named faerie dragon, no ability stated", "st": "game", "s": "bfa Flicka was faerie dragon located in Darnassus and Darkshore.", "fq": ""}
 {"id": "world-of-warcraft|81810", "b": 0, "u": "", "t": "", "z": "no source page: no source page found"}
 {"id": "world-of-warcraft|81816", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshrender_Roc_Essence", "t": "Fleshrender Roc Essence"}
 {"id": "world-of-warcraft|81817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flourishing_Sea_Stalk", "t": "Flourishing Sea Stalk"}
 {"id": "world-of-warcraft|81818", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flourishing_Riverbud", "t": "Flourishing Riverbud"}
-{"id": "world-of-warcraft|81819", "b": 1, "n": "Island Expedition\n__NOTOC__\nFlickerwick", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flickerwick", "s": "__NOTOC__ Flickerwick is a kobold located on the expedition isles.", "t": "Flickerwick"}
+{"id": "world-of-warcraft|81819", "u": "https://wowpedia.fandom.com/wiki/Flickerwick", "t": "Flickerwick", "b": 1, "n": "Flickerwick", "p": [], "x": [], "f": [], "z": "none stated: kobold needing help, no ability stated", "st": "game", "s": "Island Expedition __NOTOC__ Flickerwick is a kobold located on the expedition isles.", "fq": ""}
 {"id": "world-of-warcraft|81832", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flood_Elemental", "t": "Flood Elemental"}
 {"id": "world-of-warcraft|81833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flutterby_Catcher", "t": "Flutterby Catcher"}
-{"id": "world-of-warcraft|81835", "b": 1, "n": "Flrgrrl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flrgrrl", "s": "Flrgrrl is a deep sea murloc located in Mezzamere and Newhome in Nazjatar.", "t": "Flrgrrl"}
+{"id": "world-of-warcraft|81835", "u": "https://wowpedia.fandom.com/wiki/Flrgrrl", "t": "Flrgrrl", "b": 1, "n": "Flrgrrl", "p": [], "x": [], "f": [], "z": "none stated: deep sea murloc, no ability stated", "st": "game", "s": "Flrgrrl is a deep sea murloc located in Mezzamere and Newhome in Nazjatar.", "fq": ""}
 {"id": "world-of-warcraft|81836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fluctuating_Worldvein", "t": "Fluctuating Worldvein"}
 {"id": "world-of-warcraft|81837", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fleshrender%27s_Painbringer", "t": "Fleshrender's Painbringer"}
 {"id": "world-of-warcraft|81840", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flopping_Fish", "t": "Flopping Fish"}
@@ -245,6 +245,6 @@
 {"id": "world-of-warcraft|81853", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flower_of_Solemnity", "t": "Flower of Solemnity"}
 {"id": "world-of-warcraft|81854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flexible_Ectoplasmic_Specs", "t": "Flexible Ectoplasmic Specs"}
 {"id": "world-of-warcraft|81855", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Floral_Foundations", "t": "Floral Foundations"}
-{"id": "world-of-warcraft|81856", "b": 1, "n": "Flockmaster Sergio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Flockmaster_Sergio", "s": "Flockmaster Sergio is a venthyr located in the Grove of Terror in Revendreth.", "t": "Flockmaster Sergio"}
+{"id": "world-of-warcraft|81856", "u": "https://wowpedia.fandom.com/wiki/Flockmaster_Sergio", "t": "Flockmaster Sergio", "b": 1, "n": "Flockmaster Sergio", "p": [], "x": [], "f": [], "z": "none stated: venthyr flockmaster, no ability stated", "st": "game", "s": "Flockmaster Sergio is a venthyr located in the Grove of Terror in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|81860", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flourishing_Starlight_Rose_Petals", "t": "Flourishing Starlight Rose Petals"}
 {"id": "world-of-warcraft|81862", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Flourishing_Fjarnskaggl", "t": "Flourishing Fjarnskaggl"}

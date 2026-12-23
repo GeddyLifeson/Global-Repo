@@ -1,7 +1,7 @@
 {"id": "world-of-warcraft|69798", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empyrean_Legacy", "t": "Empyrean Legacy"}
 {"id": "world-of-warcraft|69799", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Obsidian_Vial", "t": "Empty Obsidian Vial"}
 {"id": "world-of-warcraft|69800", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empower_with_Training_Matrix", "t": "Empower with Training Matrix"}
-{"id": "world-of-warcraft|69808", "b": 1, "n": "Companion\nEmmah", "p": [], "x": [], "f": [], "z": "none stated: pet battle abilities only, no stated powers", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Emmah", "s": "Emmah is fished from Disgusting Vats in the Zskera Vaults in the Forbidden Reach.", "t": "Emmah"}
+{"id": "world-of-warcraft|69808", "u": "https://wowpedia.fandom.com/wiki/Emmah", "t": "Emmah", "b": 1, "n": "Emmah", "p": [], "x": ["water jet", "cleansing rain", "whirlpool surge", "healing wave", "pump"], "f": [], "z": "", "st": "game", "s": "Companion Emmah is fished from Disgusting Vats in the Zskera Vaults in the Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|69810", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empty_Life_Pools_Vial", "t": "Empty Life Pools Vial"}
 {"id": "world-of-warcraft|69814", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchant_Cloak_-_Greater_Resistance", "t": "Enchant Cloak - Greater Resistance"}
 {"id": "world-of-warcraft|69817", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchant_Cloak_-_Greater_Fire_Resistance", "t": "Enchant Cloak - Greater Fire Resistance"}
@@ -61,7 +61,7 @@
 {"id": "world-of-warcraft|69901", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchant_Ring_-_Intellect", "t": "Enchant Ring - Intellect"}
 {"id": "world-of-warcraft|69903", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchant_Weapon_-_Elemental_Force", "t": "Enchant Weapon - Elemental Force"}
 {"id": "world-of-warcraft|69914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Encapsulated_Essence_of_Immerseus", "t": "Encapsulated Essence of Immerseus"}
-{"id": "world-of-warcraft|69915", "b": 1, "n": "Enally", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enally", "s": "Enally is a draenei located at the Shattrath Commons of in Talador.", "t": "Enally"}
+{"id": "world-of-warcraft|69915", "u": "https://wowpedia.fandom.com/wiki/Enally", "t": "Enally", "b": 1, "n": "Enally", "p": [], "x": [], "f": [], "z": "none stated: Draenei NPC; phasing is a game mechanic, not an ability", "st": "game", "s": "Enally is a draenei located at the Shattrath Commons of Shattrath City in Talador.", "fq": ""}
 {"id": "world-of-warcraft|69921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empyrium", "t": "Empyrium"}
 {"id": "world-of-warcraft|69922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empyrium_Deposit", "t": "Empyrium Deposit"}
 {"id": "world-of-warcraft|69923", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Empyrium_Seam", "t": "Empyrium Seam"}
@@ -78,7 +78,7 @@
 {"id": "world-of-warcraft|69937", "b": 0, "u": "https://wowpedia.fandom.com/wiki/En%27kilah_Necrolord", "t": "En'kilah Necrolord"}
 {"id": "world-of-warcraft|69951", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchant%3A_True_Aim", "t": "Enchant: True Aim"}
 {"id": "world-of-warcraft|69955", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Encased_Riftwalker_Essence", "t": "Encased Riftwalker Essence"}
-{"id": "world-of-warcraft|69959", "b": 1, "n": "Enceladus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enceladus", "s": "Enceladus is a skeleton working at an anvil next to Bonesmith Heirmir in the laboratory in the northwestern part of the Seat of the Primus.", "t": "Enceladus"}
+{"id": "world-of-warcraft|69959", "u": "https://wowpedia.fandom.com/wiki/Enceladus", "t": "Enceladus", "b": 1, "n": "Enceladus", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Enceladus is a skeleton working at an anvil next to Bonesmith Heirmir in the laboratory in the northwestern part of the Seat of the Primus.", "fq": ""}
 {"id": "world-of-warcraft|69960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Encased_Arthropod", "t": "Encased Arthropod"}
 {"id": "world-of-warcraft|69961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emulsified_Soul", "t": "Emulsified Soul"}
 {"id": "world-of-warcraft|69962", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Encarmine_Pauldrons", "t": "Encarmine Pauldrons"}
@@ -155,7 +155,7 @@
 {"id": "world-of-warcraft|70088", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Alliance_Breastplate", "t": "Enchanted Alliance Breastplate"}
 {"id": "world-of-warcraft|70094", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Touch_of_Light_%28wand%29", "t": "Touch of Light (wand)"}
 {"id": "world-of-warcraft|70095", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Tiki_Warrior", "t": "Enchanted Tiki Warrior"}
-{"id": "world-of-warcraft|70096", "b": 1, "n": "Enchanter Erodin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enchanter_Erodin", "s": "Enchanter Erodin was an heirloom vendor found in the Sunreaver's Sanctuary in Dalaran.", "t": "Enchanter Erodin"}
+{"id": "world-of-warcraft|70096", "u": "https://wowpedia.fandom.com/wiki/Enchanter_Erodin", "t": "Enchanter Erodin", "b": 1, "n": "Enchanter Erodin", "p": [], "x": [], "f": [], "z": "none stated: Former heirloom vendor, no ability stated", "st": "game", "s": "Enchanter Erodin was an heirloom vendor found in the Sunreaver's Sanctuary in Dalaran.", "fq": ""}
 {"id": "world-of-warcraft|70100", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Sea_Snack", "t": "Enchanted Sea Snack"}
 {"id": "world-of-warcraft|70102", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Jade", "t": "Enchanted Jade"}
 {"id": "world-of-warcraft|70105", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanting_Vellum", "t": "Enchanting Vellum"}
@@ -183,7 +183,7 @@
 {"id": "world-of-warcraft|70146", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanter%27s_Study%2C_Level_2", "t": "Enchanter's Study, Level 2"}
 {"id": "world-of-warcraft|70147", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanter%27s_Study%2C_Level_3", "t": "Enchanter's Study, Level 3"}
 {"id": "world-of-warcraft|70148", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Highmaul_Bracer", "t": "Enchanted Highmaul Bracer"}
-{"id": "world-of-warcraft|70149", "b": 1, "n": "__NOTOC__\nEnchantress Ismae", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Ismae", "s": "__NOTOC__ Enchantress Ismae is a draenei quest giver and vendor that can show up at the Town Hall of the Alliance Tier 3 garrison in Lunarfall.", "t": "Enchantress Ismae"}
+{"id": "world-of-warcraft|70149", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Ismae", "t": "Enchantress Ismae", "b": 1, "n": "Enchantress Ismae", "p": [], "x": [], "f": [], "z": "none stated: Draenei quest giver and vendor, no ability stated", "st": "game", "s": "__NOTOC__ Enchantress Ismae is a draenei quest giver and vendor that can show up at the Town Hall of the Alliance Tier 3 garrison in Lunarfall.", "fq": ""}
 {"id": "world-of-warcraft|70153", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanter%27s_Illusion_-_Glorious_Tyranny", "t": "Enchanter's Illusion - Glorious Tyranny"}
 {"id": "world-of-warcraft|70154", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanter%27s_Illusion_-_Primal_Victory", "t": "Enchanter's Illusion - Primal Victory"}
 {"id": "world-of-warcraft|70156", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Pool_Garnet", "t": "Enchanted Pool Garnet"}
@@ -191,11 +191,11 @@
 {"id": "world-of-warcraft|70159", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Dust", "t": "Enchanted Dust"}
 {"id": "world-of-warcraft|70161", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Nightborne_Coin", "t": "Enchanted Nightborne Coin"}
 {"id": "world-of-warcraft|70166", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Party_Mask", "t": "Enchanted Party Mask"}
-{"id": "world-of-warcraft|70167", "b": 1, "n": "Endgineer Omegaplugg", "p": [], "x": ["steam armor"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Endgineer_Omegaplugg", "s": "Endgineer Omegaplugg is a hidden leper gnome boss that is riding a steam armor that can be summoned in the Tinkers' Court in Gnomeregan after defeating Mekgineer Thermaplugg.", "t": "Endgineer Omegaplugg"}
+{"id": "world-of-warcraft|70167", "u": "https://wowpedia.fandom.com/wiki/Endgineer_Omegaplugg", "t": "Endgineer Omegaplugg", "b": 1, "n": "Endgineer Omegaplugg", "p": [{"id": "barrage", "m": 1, "q": "All The Missiles — Fire all available missiles.", "c": "m"}], "x": ["healing magic", "nature damage", "static charge"], "f": [], "z": "", "st": "game", "s": "Endgineer Omegaplugg is a hidden leper gnome boss that is riding a steam armor that can be summoned in the Tinkers' Court in Gnomeregan after defeating Mekgineer Thermaplugg.", "fq": ""}
 {"id": "world-of-warcraft|70169", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Sin%27dorei_Banner", "t": "Enchanted Sin'dorei Banner"}
 {"id": "world-of-warcraft|70171", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Burial_Urn", "t": "Enchanted Burial Urn"}
-{"id": "world-of-warcraft|70172", "b": 1, "n": "__NOTOC__\nEnchantress Ilanya", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Ilanya", "s": "__NOTOC__ Enchantress Ilanya is a night elf ghost located in the Crumbled Palace in Azsuna.", "t": "Enchantress Ilanya"}
-{"id": "world-of-warcraft|70176", "b": 1, "n": "Enchanted Claw of Ceruledan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enchanted_Claw_of_Ceruledan", "s": "Enchanted Claw of Ceruledan is a blacksmithing supplies vendor located at Azurewing Repose in Azsuna.", "t": "Enchanted Claw of Ceruledan"}
+{"id": "world-of-warcraft|70172", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Ilanya", "t": "Enchantress Ilanya", "b": 1, "n": "Enchantress Ilanya", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Enchantress Ilanya is a night elf ghost located in the Crumbled Palace in Azsuna.", "fq": ""}
+{"id": "world-of-warcraft|70176", "u": "https://wowpedia.fandom.com/wiki/Enchanted_Claw_of_Ceruledan", "t": "Enchanted Claw of Ceruledan", "b": 1, "n": "Enchanted Claw of Ceruledan", "p": [], "x": [], "f": [], "z": "none stated: Blacksmithing supplies vendor, no ability stated", "st": "game", "s": "Enchanted Claw of Ceruledan is a blacksmithing supplies vendor located at Azurewing Repose in Azsuna.", "fq": ""}
 {"id": "world-of-warcraft|70178", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Elven_Tome", "t": "Enchanted Elven Tome"}
 {"id": "world-of-warcraft|70182", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Cauldron", "t": "Enchanted Cauldron"}
 {"id": "world-of-warcraft|70183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Torch", "t": "Enchanted Torch"}
@@ -214,7 +214,7 @@
 {"id": "world-of-warcraft|70203", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enclave_Aspirant%27s_Cleaver", "t": "Enclave Aspirant's Cleaver"}
 {"id": "world-of-warcraft|70205", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanter%27s_Umbral_Wand", "t": "Enchanter's Umbral Wand"}
 {"id": "world-of-warcraft|70206", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanter%27s_Sorcerous_Scepter", "t": "Enchanter's Sorcerous Scepter"}
-{"id": "world-of-warcraft|70207", "b": 1, "n": "__NOTOC__\nEnchantress Quinni", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Quinni", "s": "__NOTOC__ Enchantress Quinni is a blood elf enchanting trainer located in the Hall of Glimmers in the Terrace of Crafters.", "t": "Enchantress Quinni"}
+{"id": "world-of-warcraft|70207", "u": "https://wowpedia.fandom.com/wiki/Enchantress_Quinni", "t": "Enchantress Quinni", "b": 1, "n": "Enchantress Quinni", "p": [], "x": [], "f": [], "z": "none stated: Blood elf enchanting trainer, no combat ability stated", "st": "game", "s": "__NOTOC__ Enchantress Quinni is a blood elf enchanting trainer located in the Hall of Glimmers in the Terrace of Crafters.", "fq": ""}
 {"id": "world-of-warcraft|70210", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Shroud", "t": "Enchanted Shroud"}
 {"id": "world-of-warcraft|70213", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Endgame_Moves", "t": "Endgame Moves"}
 {"id": "world-of-warcraft|70214", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enchanted_Lodestone", "t": "Enchanted Lodestone"}

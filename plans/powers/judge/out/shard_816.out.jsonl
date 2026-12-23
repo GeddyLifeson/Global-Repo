@@ -22,12 +22,12 @@
 {"id": "world-of-warcraft|303373", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vale_Tempest", "t": "Vale Tempest"}
 {"id": "world-of-warcraft|303374", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Valanaar_Port_Authority", "t": "Valanaar Port Authority"}
 {"id": "world-of-warcraft|303375", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Valak_the_Vortex", "t": "Valak the Vortex"}
-{"id": "world-of-warcraft|303378", "b": 1, "n": "Vaniik the Stormtouched", "p": [], "x": [], "f": [], "z": "none stated: game damage abilities only (Storm Burst, Talon Rip)", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vaniik_the_Stormtouched", "s": "Vaniik the Stormtouched is a rare ohuna located in Sagecrest Pines in the Ohn'ahran Plains.", "t": "Vaniik the Stormtouched"}
+{"id": "world-of-warcraft|303378", "u": "https://warcraft.wiki.gg/wiki/Vaniik_the_Stormtouched", "t": "Vaniik the Stormtouched", "b": 1, "n": "Vaniik the Stormtouched", "p": [], "x": ["storm burst", "talon rip"], "f": [], "z": "", "st": "game", "s": "Vaniik the Stormtouched is a rare ohuna located in Sagecrest Pines in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|303379", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vampiric_Boot_Knife", "t": "Vampiric Boot Knife"}
-{"id": "world-of-warcraft|303380", "b": 1, "n": "Valroth Brightcharge", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Valroth_Brightcharge", "s": "__NOTOC__ Valroth Brightcharge is a blood elf vendor located at the Gala of Gifts in Durotar during Love is in the Air.", "t": "Valroth Brightcharge"}
-{"id": "world-of-warcraft|303381", "b": 1, "n": "Vana Gillscorhe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vana_Gillscorhe", "s": "Vana Gillscorhe is an Arathi located in Mereldar in Hallowfall.", "t": "Vana Gillscorhe"}
+{"id": "world-of-warcraft|303380", "u": "https://warcraft.wiki.gg/wiki/Valroth_Brightcharge", "t": "Valroth Brightcharge", "b": 1, "n": "Valroth Brightcharge", "p": [], "x": [], "f": [], "z": "none stated: vendor selling drinks, no ability stated", "st": "game", "s": "__NOTOC__ Valroth Brightcharge is a blood elf vendor located at the Gala of Gifts in Durotar during Love is in the Air.", "fq": ""}
+{"id": "world-of-warcraft|303381", "u": "https://warcraft.wiki.gg/wiki/Vana_Gillscorhe", "t": "Vana Gillscorhe", "b": 1, "n": "Vana Gillscorhe", "p": [], "x": [], "f": [], "z": "none stated: vendor selling food and drink, no ability stated", "st": "game", "s": "Vana Gillscorhe is an Arathi located in Mereldar in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|303382", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Valorstones", "t": "Valorstones"}
-{"id": "world-of-warcraft|303383", "b": 1, "n": "Valow, Timesworn Keeper", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power or measurable feat", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Valow%2C_Timesworn_Keeper", "s": "Valow, Timesworn Keeper is a titanic watcher located at the Infinite Conflux in the Dawn of the Infinite.", "t": "Valow, Timesworn Keeper"}
+{"id": "world-of-warcraft|303383", "u": "https://warcraft.wiki.gg/wiki/Valow%2C_Timesworn_Keeper", "t": "Valow, Timesworn Keeper", "b": 1, "n": "Valow, Timesworn Keeper", "p": [{"id": "giant_size", "m": 1, "q": "Valow, Timesworn Keeper is a titanic watcher located at the Infinite Conflux", "c": "l"}], "x": ["temporal strike", "titanic bulwark"], "f": [], "z": "", "st": "game", "s": "Valow, Timesworn Keeper is a titanic watcher located at the Infinite Conflux in the Dawn of the Infinite.", "fq": ""}
 {"id": "world-of-warcraft|303384", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_the_Lost_Catacomb", "t": "Vambraces of the Lost Catacomb"}
 {"id": "world-of-warcraft|303385", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_the_All-Consuming_Maw", "t": "Vambraces of the All-Consuming Maw"}
 {"id": "world-of-warcraft|303386", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_Cyclopean_Dread", "t": "Vambraces of Cyclopean Dread"}
@@ -36,14 +36,14 @@
 {"id": "world-of-warcraft|303389", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_the_Last_Mogu", "t": "Vambraces of the Last Mogu"}
 {"id": "world-of-warcraft|303390", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_the_Prehistoric_Marauder", "t": "Vambraces of the Prehistoric Marauder"}
 {"id": "world-of-warcraft|303391", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Valuable_Parts", "t": "Valuable Parts"}
-{"id": "world-of-warcraft|303395", "b": 1, "n": "NPC\nVanni Thorngage", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vanni_Thorngage", "s": "Vanni Thorngage is a gnome located outside the Caverns of Time in Tanaris.", "t": "Vanni Thorngage"}
+{"id": "world-of-warcraft|303395", "u": "https://warcraft.wiki.gg/wiki/Vanni_Thorngage", "t": "Vanni Thorngage", "b": 1, "n": "Vanni Thorngage", "p": [], "x": [], "f": [], "z": "none stated: photo shop gnome NPC, no ability stated", "st": "game", "s": "NPC Vanni Thorngage is a gnome located outside the Caverns of Time in Tanaris.", "fq": ""}
 {"id": "world-of-warcraft|303398", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_Ten_Storms", "t": "Vambraces of Ten Storms"}
 {"id": "world-of-warcraft|303399", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vampiric_Cowl", "t": "Vampiric Cowl"}
 {"id": "world-of-warcraft|303400", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vampiric_Shawl", "t": "Vampiric Shawl"}
 {"id": "world-of-warcraft|303401", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vampiric_Robe", "t": "Vampiric Robe"}
 {"id": "world-of-warcraft|303402", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vandal%27s_Skullplating", "t": "Vandal's Skullplating"}
 {"id": "world-of-warcraft|303404", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vanguard%27s_Seal_of_the_Dawn", "t": "Vanguard's Seal of the Dawn"}
-{"id": "world-of-warcraft|303405", "b": 1, "n": "Vanezza", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vanezza", "s": "Vanezza is a goblin walking around Pleasant Heights and Less-4-More in Undermine.", "t": "Vanezza"}
+{"id": "world-of-warcraft|303405", "u": "https://warcraft.wiki.gg/wiki/Vanezza", "t": "Vanezza", "b": 1, "n": "Vanezza", "p": [], "x": [], "f": [], "z": "none stated: goblin walking NPC, no ability stated", "st": "game", "s": "Vanezza is a goblin walking around Pleasant Heights and Less-4-More in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|303406", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vanguard_of_the_Alliance", "t": "Vanguard of the Alliance"}
 {"id": "world-of-warcraft|303407", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_Deepening_Darkness", "t": "Vambraces of Deepening Darkness"}
 {"id": "world-of-warcraft|303408", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vandal%27s_Gearglider", "t": "Vandal's Gearglider"}
@@ -54,11 +54,11 @@
 {"id": "world-of-warcraft|303414", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Valrin%27s_Sweetrolls", "t": "Valrin's Sweetrolls"}
 {"id": "world-of-warcraft|303415", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_the_Lucent_Battalion", "t": "Vambraces of the Lucent Battalion"}
 {"id": "world-of-warcraft|303416", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vambraces_of_Remembered_Eternity", "t": "Vambraces of Remembered Eternity"}
-{"id": "world-of-warcraft|303420", "b": 1, "n": "Eversong Woods\nVanatha", "p": [], "x": [], "f": [], "z": "none stated: standard shaman spells (totem, flame shock, lightning bolt), no scale", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vanatha", "s": "Vanatha is a forest troll located at Tor'Watha in Eversong Woods.", "t": "Vanatha"}
-{"id": "world-of-warcraft|303421", "b": 1, "n": "NPC\nValreaa Valewind", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Valreaa_Valewind", "s": "Valreaa Valewind is a Skyborne located in Thendal Village on Zephras Isle.", "t": "Valreaa Valewind"}
+{"id": "world-of-warcraft|303420", "u": "https://warcraft.wiki.gg/wiki/Vanatha", "t": "Vanatha", "b": 1, "n": "Vanatha", "p": [], "x": ["earthbind totem", "flame shock", "lightning bolt"], "f": [], "z": "", "st": "game", "s": "Eversong Woods Vanatha is a forest troll located at Tor'Watha in Eversong Woods.", "fq": ""}
+{"id": "world-of-warcraft|303421", "u": "https://warcraft.wiki.gg/wiki/Valreaa_Valewind", "t": "Valreaa Valewind", "b": 1, "n": "Valreaa Valewind", "p": [], "x": [], "f": [], "z": "none stated: named Skyborne NPC, no ability stated", "st": "game", "s": "NPC Valreaa Valewind is a Skyborne located in Thendal Village on Zephras Isle.", "fq": ""}
 {"id": "world-of-warcraft|303423", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vandos%2C_Herald_of_War", "t": "Vandos, Herald of War"}
 {"id": "world-of-warcraft|303425", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Valytha_Colton", "t": "Valytha Colton"}
-{"id": "world-of-warcraft|303427", "b": 1, "n": "Varden Dawngrasp", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Varden_Dawngrasp", "s": "__NOTOC__ Varden Dawngrasp is a blood elf mage located at the Saltheril's Haven in the Eversong Woods, attending the soiree.", "t": "Varden Dawngrasp"}
+{"id": "world-of-warcraft|303427", "u": "https://warcraft.wiki.gg/wiki/Varden_Dawngrasp", "t": "Varden Dawngrasp", "b": 1, "n": "Varden Dawngrasp", "p": [], "x": ["arcane magic"], "f": [], "z": "", "st": "game", "s": "Eversong Woods __NOTOC__ Varden Dawngrasp is a blood elf mage located at the Saltheril's Haven in the Eversong Woods, attending the soiree.", "fq": ""}
 {"id": "world-of-warcraft|303430", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vargul_Mystic", "t": "Vargul Mystic"}
 {"id": "world-of-warcraft|303431", "b": 0, "u": "", "t": "", "z": "no source page: no source page for Vateya Timberhoof"}
 {"id": "world-of-warcraft|303432", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_Raider%27s_Primal_Greatstaff", "t": "Vault Raider's Primal Greatstaff"}
@@ -133,14 +133,14 @@
 {"id": "world-of-warcraft|303501", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_Raider%27s_Frozen_Slicer", "t": "Vault Raider's Frozen Slicer"}
 {"id": "world-of-warcraft|303502", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_Raider%27s_Earthen_Slicer", "t": "Vault Raider's Earthen Slicer"}
 {"id": "world-of-warcraft|303503", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_Raider%27s_Crystal_Fists", "t": "Vault Raider's Crystal Fists"}
-{"id": "world-of-warcraft|303505", "b": 1, "n": "Varden Claridge", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Varden_Claridge", "s": "Varden Claridge is a worgen found with Netheril Swiftstream at the Artisan's Market in Valdrakken during Who Are You?.", "t": "Varden Claridge"}
+{"id": "world-of-warcraft|303505", "u": "https://warcraft.wiki.gg/wiki/Varden_Claridge", "t": "Varden Claridge", "b": 1, "n": "Varden Claridge", "p": [], "x": ["lycanthropy"], "f": [], "z": "", "st": "game", "s": "Varden Claridge is a worgen found with Netheril Swiftstream at the Artisan's Market in Valdrakken during Who Are You?.", "fq": ""}
 {"id": "world-of-warcraft|303506", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_Raider%27s_Crystal_Thumper", "t": "Vault Raider's Crystal Thumper"}
 {"id": "world-of-warcraft|303508", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_of_the_Incarnates%3A_Break_a_Few_Eggs", "t": "Vault of the Incarnates: Break a Few Eggs"}
 {"id": "world-of-warcraft|303509", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_Approach", "t": "Vault Approach"}
 {"id": "world-of-warcraft|303510", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Varric%27s_Damaged_Ironstrider", "t": "Varric's Damaged Ironstrider"}
-{"id": "world-of-warcraft|303511", "b": 1, "n": "Varerko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Varerko", "s": "Varerko is a stasis-locked earthen located in the Waterworks in the Ringing Deeps.", "t": "Varerko"}
+{"id": "world-of-warcraft|303511", "u": "https://warcraft.wiki.gg/wiki/Varerko", "t": "Varerko", "b": 1, "n": "Varerko", "p": [], "x": [], "f": [], "z": "none stated: stasis-locked earthen NPC, no ability stated", "st": "game", "s": "Varerko is a stasis-locked earthen located in the Waterworks in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|303512", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vault_of_Aggramar", "t": "Vault of Aggramar"}
-{"id": "world-of-warcraft|303513", "b": 1, "n": "Vant", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vant", "s": "Vant is an earthen located in the Dread Pit.", "t": "Vant"}
+{"id": "world-of-warcraft|303513", "u": "https://warcraft.wiki.gg/wiki/Vant", "t": "Vant", "b": 1, "n": "Vant", "p": [], "x": [], "f": [], "z": "none stated: earthen quest NPC, no ability stated", "st": "game", "s": "Vant is an earthen located in the Dread Pit.", "fq": ""}
 {"id": "world-of-warcraft|303514", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Varasha%27s_Egg", "t": "Varasha's Egg"}
 {"id": "world-of-warcraft|303515", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vatworks", "t": "Vatworks"}
 {"id": "world-of-warcraft|303516", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vatwork_Janitor%27s_Wasteband", "t": "Vatwork Janitor's Wasteband"}
@@ -165,9 +165,9 @@
 {"id": "world-of-warcraft|303541", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Varian%27s_Azure_Dragon_Crown", "t": "Varian's Azure Dragon Crown"}
 {"id": "world-of-warcraft|303542", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Varian%27s_Azure_Dragon_Greaves", "t": "Varian's Azure Dragon Greaves"}
 {"id": "world-of-warcraft|303543", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Varian%27s_Azure_Dragon_Pauldron", "t": "Varian's Azure Dragon Pauldron"}
-{"id": "world-of-warcraft|303544", "b": 1, "n": "Admiral Vash Lady Vashj\nEversong Woods\nVash", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vash", "s": "Vash is an elfhound located at the Brightwing Estate in Eversong Woods.", "t": "Vash"}
-{"id": "world-of-warcraft|303545", "b": 1, "n": "Zul'Aman\nVari", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vari", "s": "Vari is a forest troll stable master located at the Witherbark Bluffs in Zul'Aman.", "t": "Vari"}
-{"id": "world-of-warcraft|303546", "b": 1, "n": "NPC\nVartha Rockmane", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vartha_Rockmane", "s": "Vartha Rockmane is a tauren mining trainer located in Camp Narache in .", "t": "Vartha Rockmane"}
+{"id": "world-of-warcraft|303544", "u": "https://warcraft.wiki.gg/wiki/Vash", "t": "Vash", "b": 1, "n": "Vash", "p": [], "x": [], "f": [], "z": "none stated: named elfhound, no ability stated", "st": "game", "s": "Admiral Vash Lady Vashj Eversong Woods Vash is an elfhound located at the Brightwing Estate in Eversong Woods.", "fq": ""}
+{"id": "world-of-warcraft|303545", "u": "https://warcraft.wiki.gg/wiki/Vari", "t": "Vari", "b": 1, "n": "Vari", "p": [], "x": [], "f": [], "z": "none stated: forest troll stable master, no ability stated", "st": "game", "s": "Zul'Aman Vari is a forest troll stable master located at the Witherbark Bluffs in Zul'Aman.", "fq": ""}
+{"id": "world-of-warcraft|303546", "u": "https://warcraft.wiki.gg/wiki/Vartha_Rockmane", "t": "Vartha Rockmane", "b": 1, "n": "Vartha Rockmane", "p": [], "x": [], "f": [], "z": "none stated: tauren mining trainer, no ability stated", "st": "game", "s": "NPC Vartha Rockmane is a tauren mining trainer located in Camp Narache in Mulgore.", "fq": ""}
 {"id": "world-of-warcraft|303547", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vassti%27s_Claw", "t": "Vassti's Claw"}
 {"id": "world-of-warcraft|303548", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Varandas_Silverleaf", "t": "Varandas Silverleaf"}
 {"id": "world-of-warcraft|303549", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Melting_Fluid", "t": "Venerated Melting Fluid"}
@@ -180,16 +180,16 @@
 {"id": "world-of-warcraft|303557", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Ventilation_Fluid", "t": "Venerated Ventilation Fluid"}
 {"id": "world-of-warcraft|303558", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Mixing_Fluid", "t": "Venerated Mixing Fluid"}
 {"id": "world-of-warcraft|303559", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Corrupting_Fluid", "t": "Venerated Corrupting Fluid"}
-{"id": "world-of-warcraft|303560", "b": 1, "n": "Vazerrion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vazerrion", "s": "Vazerrion was one of Fyrakk's wingleaders during the War of the Scaleborn.", "t": "Vazerrion"}
+{"id": "world-of-warcraft|303560", "u": "https://warcraft.wiki.gg/wiki/Vazerrion", "t": "Vazerrion", "b": 1, "n": "Vazerrion", "p": [], "x": [], "f": [], "z": "none stated: Fyrakk's wingleader, no ability stated", "st": "game", "s": "Vazerrion was one of Fyrakk's wingleaders during the War of the Scaleborn.", "fq": ""}
 {"id": "world-of-warcraft|303562", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Topaz_Forgestone", "t": "Venerated Topaz Forgestone"}
 {"id": "world-of-warcraft|303563", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Lapis_Forgestone", "t": "Venerated Lapis Forgestone"}
 {"id": "world-of-warcraft|303564", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Jade_Forgestone", "t": "Venerated Jade Forgestone"}
 {"id": "world-of-warcraft|303565", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Garnet_Forgestone", "t": "Venerated Garnet Forgestone"}
 {"id": "world-of-warcraft|303566", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Amethyst_Forgestone", "t": "Venerated Amethyst Forgestone"}
 {"id": "world-of-warcraft|303573", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Veilstrider", "t": "Veilstrider"}
-{"id": "world-of-warcraft|303574", "b": 1, "n": "Vaultkeeper Xir", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vaultkeeper_Xir", "s": "Vaultkeeper Xir is an ethereal located in the Ether House in the Fissure in Dornogal.", "t": "Vaultkeeper Xir"}
+{"id": "world-of-warcraft|303574", "u": "https://warcraft.wiki.gg/wiki/Vaultkeeper_Xir", "t": "Vaultkeeper Xir", "b": 1, "n": "Vaultkeeper Xir", "p": [], "x": [], "f": [], "z": "none stated: ethereal vaultkeeper, no ability stated", "st": "game", "s": "Vaultkeeper Xir is an ethereal located in the Ether House in the Fissure in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|303576", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Veneration_Grounds", "t": "Veneration Grounds"}
-{"id": "world-of-warcraft|303578", "b": 1, "n": "Velerd", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Velerd", "s": "Velerd is an earthen located at the Contender's Gate in Dornogal.", "t": "Velerd"}
+{"id": "world-of-warcraft|303578", "u": "https://warcraft.wiki.gg/wiki/Velerd", "t": "Velerd", "b": 1, "n": "Velerd", "p": [], "x": [], "f": [], "z": "none stated: PvP gear vendor, no ability stated", "st": "game", "s": "Velerd is an earthen located at the Contender's Gate in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|303579", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Quickened_Bronzestone", "t": "Venerated Quickened Bronzestone"}
 {"id": "world-of-warcraft|303580", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dreadful_Ephemeral_Hypersphere", "t": "Dreadful Ephemeral Hypersphere"}
 {"id": "world-of-warcraft|303581", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Fleeting_Hourglass", "t": "Venerated Fleeting Hourglass"}
@@ -202,15 +202,15 @@
 {"id": "world-of-warcraft|303588", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Conniver%27s_Badge", "t": "Venerated Conniver's Badge"}
 {"id": "world-of-warcraft|303590", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Velen%27s_Memory_Stone", "t": "Velen's Memory Stone"}
 {"id": "world-of-warcraft|303591", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Velvetfur_Ferret", "t": "Velvetfur Ferret"}
-{"id": "world-of-warcraft|303592", "b": 1, "n": "Velkura", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Velkura", "s": "__NOTOC__ Velkura is an earthen blacksmithing vendor located in Freywold Village on the Isle of Dorn.", "t": "Velkura"}
-{"id": "world-of-warcraft|303595", "b": 1, "n": "Venedaz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Venedaz", "s": "Venedaz is an earthen located in Gundargaz in the Ringing Deeps.", "t": "Venedaz"}
+{"id": "world-of-warcraft|303592", "u": "https://warcraft.wiki.gg/wiki/Velkura", "t": "Velkura", "b": 1, "n": "Velkura", "p": [], "x": [], "f": [], "z": "none stated: blacksmithing vendor, no ability stated", "st": "game", "s": "__NOTOC__ Velkura is an earthen blacksmithing vendor located in Freywold Village on the Isle of Dorn.", "fq": ""}
+{"id": "world-of-warcraft|303595", "u": "https://warcraft.wiki.gg/wiki/Venedaz", "t": "Venedaz", "b": 1, "n": "Venedaz", "p": [], "x": [], "f": [], "z": "none stated: earthen, no ability stated", "st": "game", "s": "Venedaz is an earthen located in Gundargaz in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|303597", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Bloody_Gallybux", "t": "Venerated Bloody Gallybux"}
 {"id": "world-of-warcraft|303598", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Polished_Gallybux", "t": "Venerated Polished Gallybux"}
 {"id": "world-of-warcraft|303599", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Rusty_Gallybux", "t": "Venerated Rusty Gallybux"}
 {"id": "world-of-warcraft|303600", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Greased_Gallybux", "t": "Venerated Greased Gallybux"}
 {"id": "world-of-warcraft|303601", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Gilded_Gallybux", "t": "Venerated Gilded Gallybux"}
-{"id": "world-of-warcraft|303602", "b": 1, "n": "Vedo Quickwit", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vedo_Quickwit", "s": "Vedo Quickwit is a goblin located at Hovel Hill in the Undermine.", "t": "Vedo Quickwit"}
-{"id": "world-of-warcraft|303603", "b": 1, "n": "tww 1 Delves\nVelo", "p": [], "x": [], "f": [], "z": "none stated: game damage abilities only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Velo", "s": "Velo is an ascended nerubian and is one of the minions that can spawn from Zekvir's Influence, effectively replacing a group of mobs in a delve.", "t": "Velo"}
+{"id": "world-of-warcraft|303602", "u": "https://warcraft.wiki.gg/wiki/Vedo_Quickwit", "t": "Vedo Quickwit", "b": 1, "n": "Vedo Quickwit", "p": [], "x": [], "f": [], "z": "none stated: goblin, no ability stated", "st": "game", "s": "Vedo Quickwit is a goblin located at Hovel Hill in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|303603", "u": "https://warcraft.wiki.gg/wiki/Velo", "t": "Velo", "b": 1, "n": "Velo", "p": [], "x": ["shadow magic", "pull", "damage absorb"], "f": [], "z": "", "st": "game", "s": "tww 1 Delves Velo is an ascended nerubian and is one of the minions that can spawn from Zekvir's Influence, effectively replacing a group of mobs in a delve.", "fq": ""}
 {"id": "world-of-warcraft|303604", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vein_Excavator", "t": "Vein Excavator"}
 {"id": "world-of-warcraft|303605", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ve%27nari%27s_Parcel", "t": "Ve'nari's Parcel"}
 {"id": "world-of-warcraft|303606", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venedaz%27s_Plaque", "t": "Venedaz's Plaque"}
@@ -219,10 +219,10 @@
 {"id": "world-of-warcraft|303609", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Foreboding_Beaker", "t": "Venerated Foreboding Beaker"}
 {"id": "world-of-warcraft|303610", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Yearning_Cursemark", "t": "Venerated Yearning Cursemark"}
 {"id": "world-of-warcraft|303611", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerated_Voidglass_Contaminant", "t": "Venerated Voidglass Contaminant"}
-{"id": "world-of-warcraft|303612", "b": 1, "n": "Vaultkeeper Xy'vez", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vaultkeeper_Xy%27vez", "s": "Vaultkeeper Xy'vez is a broker located in Astral Getaways in Tazavesh, the Veiled Market.", "t": "Vaultkeeper Xy'vez"}
+{"id": "world-of-warcraft|303612", "u": "https://warcraft.wiki.gg/wiki/Vaultkeeper_Xy%27vez", "t": "Vaultkeeper Xy'vez", "b": 1, "n": "Vaultkeeper Xy'vez", "p": [], "x": [], "f": [], "z": "none stated: broker quest giver, no ability stated", "st": "game", "s": "Vaultkeeper Xy'vez is a broker located in Astral Getaways in Tazavesh, the Veiled Market.", "fq": ""}
 {"id": "world-of-warcraft|303613", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venerable_Potion_of_Invisibility", "t": "Venerable Potion of Invisibility"}
 {"id": "world-of-warcraft|303615", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Veiled_Manta_Vest", "t": "Veiled Manta Vest"}
-{"id": "world-of-warcraft|303616", "b": 1, "n": "Vaultwarden Falnora", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vaultwarden_Falnora", "s": "Vaultwarden Falnora is a blue dragonspawn located in Archival Assault.", "t": "Vaultwarden Falnora"}
+{"id": "world-of-warcraft|303616", "u": "https://warcraft.wiki.gg/wiki/Vaultwarden_Falnora", "t": "Vaultwarden Falnora", "b": 1, "n": "Vaultwarden Falnora", "p": [], "x": [], "f": [], "z": "none stated: named blue dragonspawn, no ability stated", "st": "game", "s": "Vaultwarden Falnora is a blue dragonspawn located in Archival Assault.", "fq": ""}
 {"id": "world-of-warcraft|303618", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Velhan%27s_Claim_Defender", "t": "Velhan's Claim Defender"}
 {"id": "world-of-warcraft|303619", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Velhanite_Citizen", "t": "Velhanite Citizen"}
 {"id": "world-of-warcraft|303620", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Velhanite_Child", "t": "Velhanite Child"}

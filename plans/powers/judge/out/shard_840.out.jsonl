@@ -2,12 +2,12 @@
 {"id": "xenoblade|4344", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Copper_Ephem_Statue", "t": "Copper Ephem Statue"}
 {"id": "xenoblade|4345", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Coral_Casino", "t": "Coral Casino"}
 {"id": "xenoblade|4346", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Coralweave_Towel", "t": "Coralweave Towel"}
-{"id": "xenoblade|4347", "b": 1, "n": "Cudsy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cudsy", "s": "Cudsy is an NPC in .", "t": "Cudsy"}
-{"id": "xenoblade|4348", "b": 1, "n": "Cybine", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cybine", "s": "Cybine is an NPC in .", "t": "Cybine"}
-{"id": "xenoblade|4349", "b": 1, "n": "Cunning Saggie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cunning_Saggie", "s": "Cunning Saggie (Japanese: , Rikōna Sagi) is a Unique Monster in .", "t": "Cunning Saggie"}
+{"id": "xenoblade|4347", "u": "https://xenoblade.fandom.com/wiki/Cudsy", "t": "Cudsy", "b": 1, "n": "Cudsy", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper NPC, no ability stated", "st": "game", "s": "Cudsy is an NPC in . He is a Gormotti who can be found in Torigoth in the Gormott Province.", "fq": ""}
+{"id": "xenoblade|4348", "u": "https://xenoblade.fandom.com/wiki/Cybine", "t": "Cybine", "b": 1, "n": "Cybine", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper NPC, no ability stated", "st": "game", "s": "Cybine is an NPC in .", "fq": ""}
+{"id": "xenoblade|4349", "u": "https://xenoblade.fandom.com/wiki/Cunning_Saggie", "t": "Cunning Saggie", "b": 1, "n": "Cunning Saggie", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Cunning Saggie (Japanese: , Rikōna Sagi) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4350", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crinkly_Wool", "t": "Crinkly Wool"}
 {"id": "xenoblade|4351", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cranberry_Bell", "t": "Cranberry Bell"}
-{"id": "xenoblade|4352", "b": 1, "n": "Cox", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cox", "s": "Cox is an NPC in .", "t": "Cox"}
+{"id": "xenoblade|4352", "u": "https://xenoblade.fandom.com/wiki/Cox", "t": "Cox", "b": 1, "n": "Cox", "p": [], "x": [], "f": [], "z": "none stated: Phonex NPC, no ability stated", "st": "game", "s": "Cox is an NPC in . Cox is a Phonex who can be found in Port Anangham in the Empire of Mor Ardain.", "fq": ""}
 {"id": "xenoblade|4354", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Corcaja_Greengrocers", "t": "Corcaja Greengrocers"}
 {"id": "xenoblade|4355", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Coral_Leaf_Fresh_Fish", "t": "Coral Leaf Fresh Fish"}
 {"id": "xenoblade|4356", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Corcaja_Deeds", "t": "Corcaja Deeds"}
@@ -40,17 +40,17 @@
 {"id": "xenoblade|4391", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cruel_Musket", "t": "Cruel Musket"}
 {"id": "xenoblade|4392", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cross_Edge", "t": "Cross Edge"}
 {"id": "xenoblade|4394", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crazed_Bazooka", "t": "Crazed Bazooka"}
-{"id": "xenoblade|4395", "b": 1, "n": "Crafty Zofka", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Crafty_Zofka", "s": "Crafty Zofka (Japanese: , Kōkatsu no Zofu) is a quest-exclusive enemy in .", "t": "Crafty Zofka"}
+{"id": "xenoblade|4395", "u": "https://xenoblade.fandom.com/wiki/Crafty_Zofka", "t": "Crafty Zofka", "b": 1, "n": "Crafty Zofka", "p": [], "x": ["enraged", "sword bite", "hazy moon", "blowdown", "bared counter", "swordsmanship"], "f": [], "z": "", "st": "game", "s": "Crafty Zofka (Japanese: , Kōkatsu no Zofu) is a quest-exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|4396", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crustip_Chitin", "t": "Crustip Chitin"}
 {"id": "xenoblade|4397", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Critical_Restore", "t": "Critical Restore"}
-{"id": "xenoblade|4398", "b": 1, "n": "Cultock", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cultock", "s": "Cultock is an NPC in .", "t": "Cultock"}
+{"id": "xenoblade|4398", "u": "https://xenoblade.fandom.com/wiki/Cultock", "t": "Cultock", "b": 1, "n": "Cultock", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no ability stated", "st": "game", "s": "Cultock is an NPC in .", "fq": ""}
 {"id": "xenoblade|4399", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Curse_of_the_Zekenator", "t": "Curse of the Zekenator"}
-{"id": "xenoblade|4400", "b": 1, "n": "Custavio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Custavio", "s": "Custavio is an NPC in .", "t": "Custavio"}
+{"id": "xenoblade|4400", "u": "https://xenoblade.fandom.com/wiki/Custavio", "t": "Custavio", "b": 1, "n": "Custavio", "p": [], "x": [], "f": [], "z": "none stated: Indoline shopkeeper, no ability stated", "st": "game", "s": "Custavio is an NPC in .", "fq": ""}
 {"id": "xenoblade|4401", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Core_Chips", "t": "Core Chips"}
 {"id": "xenoblade|4402", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crystal_Fortunes", "t": "Crystal Fortunes"}
 {"id": "xenoblade|4404", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crossing_Bridges", "t": "Crossing Bridges"}
-{"id": "xenoblade|4405", "b": 1, "n": "Custinah", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Custinah", "s": "Custinah is an NPC in .", "t": "Custinah"}
-{"id": "xenoblade|4406", "b": 1, "n": "Corden", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Corden", "s": "Corden is an NPC in .", "t": "Corden"}
+{"id": "xenoblade|4405", "u": "https://xenoblade.fandom.com/wiki/Custinah", "t": "Custinah", "b": 1, "n": "Custinah", "p": [], "x": [], "f": [], "z": "none stated: Indoline NPC running a deli, no ability stated", "st": "game", "s": "Custinah is an NPC in .", "fq": ""}
+{"id": "xenoblade|4406", "u": "https://xenoblade.fandom.com/wiki/Corden", "t": "Corden", "b": 1, "n": "Corden", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no ability stated", "st": "game", "s": "Corden is an NPC in .", "fq": ""}
 {"id": "xenoblade|4407", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Covn_Pippito", "t": "Covn Pippito"}
 {"id": "xenoblade|4408", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crimson_Headband_%28XC2%29", "t": "Crimson Headband (XC2)"}
 {"id": "xenoblade|4409", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crimson_Orchid_Brighid", "t": "Crimson Orchid Brighid"}
@@ -73,7 +73,7 @@
 {"id": "xenoblade|4430", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cragmaw_Caverns", "t": "Cragmaw Caverns"}
 {"id": "xenoblade|4431", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cream_Wheat", "t": "Cream Wheat"}
 {"id": "xenoblade|4432", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Cyclonic Yughana not found on wiki"}
-{"id": "xenoblade|4433", "b": 1, "n": "Custodian Barreldart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Custodian_Barreldart", "s": "Custodian Barreldart (Japanese: , Chingo no Barerudaruto) is a Unique Monster in .", "t": "Custodian Barreldart"}
+{"id": "xenoblade|4433", "u": "https://xenoblade.fandom.com/wiki/Custodian_Barreldart", "t": "Custodian Barreldart", "b": 1, "n": "Custodian Barreldart", "p": [], "x": [], "f": [], "z": "none stated: unique Fogbeast monster, no ability stated", "st": "game", "s": "Custodian Barreldart (Japanese: , Chingo no Barerudaruto) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4434", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cutpurse_Igna", "t": "Cutpurse Igna"}
 {"id": "xenoblade|4435", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dadapon%27s_Gift", "t": "Dadapon's Gift"}
 {"id": "xenoblade|4436", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crushing_Twister", "t": "Crushing Twister"}
@@ -83,7 +83,7 @@
 {"id": "xenoblade|4446", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Costa_Balgas", "t": "Costa Balgas"}
 {"id": "xenoblade|4448", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crash_Out", "t": "Crash Out"}
 {"id": "xenoblade|4449", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cotte_Fountainhead", "t": "Cotte Fountainhead"}
-{"id": "xenoblade|4451", "b": 1, "n": "Craven Piggard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Craven_Piggard", "s": "Craven Piggard (Japanese: , Kyōda no Pogādo) is a Unique Monster in .", "t": "Craven Piggard"}
+{"id": "xenoblade|4451", "u": "https://xenoblade.fandom.com/wiki/Craven_Piggard", "t": "Craven Piggard", "b": 1, "n": "Craven Piggard", "p": [], "x": ["enraged"], "f": [], "z": "", "st": "game", "s": "Craven Piggard (Japanese: , Kyōda no Pogādo) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4452", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cotte_Outlook", "t": "Cotte Outlook"}
 {"id": "xenoblade|4453", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cotte_Trick_Ruins", "t": "Cotte Trick Ruins"}
 {"id": "xenoblade|4454", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cracked_Crystal", "t": "Cracked Crystal"}
@@ -92,11 +92,11 @@
 {"id": "xenoblade|4457", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Coolley_Pool", "t": "Coolley Pool"}
 {"id": "xenoblade|4458", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cradle_Convoy_Shelter", "t": "Cradle Convoy Shelter"}
 {"id": "xenoblade|4461", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Culinary_Repertoire", "t": "Culinary Repertoire"}
-{"id": "xenoblade|4462", "b": 1, "n": "Crystalline DuGarre", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Crystalline_DuGarre", "s": "Crystalline DuGarre (Japanese: , Gōshō no Dugarū) is a Unique Monster in .", "t": "Crystalline DuGarre"}
-{"id": "xenoblade|4463", "b": 1, "n": "Crafty Anskey", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Crafty_Anskey", "s": "Crafty Anskey (Japanese: , Kōchi no Ansukī) is a Unique Monster in .", "t": "Crafty Anskey"}
-{"id": "xenoblade|4464", "b": 1, "n": "Covetous Gerondon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Covetous_Gerondon", "s": "Covetous Gerondon (Japanese: , Yokushin no Geronodon) is a Unique Monster in .", "t": "Covetous Gerondon"}
-{"id": "xenoblade|4465", "b": 1, "n": "Cruelfist Rojou", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cruelfist_Rojou", "s": "Cruelfist Rojou (Japanese: , Jaken no Ribyou) is a Unique Monster in .", "t": "Cruelfist Rojou"}
-{"id": "xenoblade|4466", "b": 1, "n": "Creeping Hameel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Creeping_Hameel", "s": "Creeping Hameel (Japanese: , Haiyoru Hamaeru) is a Unique Monster in .", "t": "Creeping Hameel"}
+{"id": "xenoblade|4462", "u": "https://xenoblade.fandom.com/wiki/Crystalline_DuGarre", "t": "Crystalline DuGarre", "b": 1, "n": "Crystalline DuGarre", "p": [], "x": ["enraged"], "f": [], "z": "", "st": "game", "s": "Crystalline DuGarre (Japanese: , Gōshō no Dugarū) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|4463", "u": "https://xenoblade.fandom.com/wiki/Crafty_Anskey", "t": "Crafty Anskey", "b": 1, "n": "Crafty Anskey", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Crafty Anskey (Japanese: , Kōchi no Ansukī) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|4464", "u": "https://xenoblade.fandom.com/wiki/Covetous_Gerondon", "t": "Covetous Gerondon", "b": 1, "n": "Covetous Gerondon", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Covetous Gerondon (Japanese: , Yokushin no Geronodon) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|4465", "u": "https://xenoblade.fandom.com/wiki/Cruelfist_Rojou", "t": "Cruelfist Rojou", "b": 1, "n": "Cruelfist Rojou", "p": [], "x": [], "f": [], "z": "none stated: unique Droid monster; no ability stated", "st": "game", "s": "Cruelfist Rojou (Japanese: , Jaken no Ribyou) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|4466", "u": "https://xenoblade.fandom.com/wiki/Creeping_Hameel", "t": "Creeping Hameel", "b": 1, "n": "Creeping Hameel", "p": [], "x": [], "f": [], "z": "none stated: unique monster; no ability stated", "st": "game", "s": "Creeping Hameel (Japanese: , Haiyoru Hamaeru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4467", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cross-Maktha_Elevator", "t": "Cross-Maktha Elevator"}
 {"id": "xenoblade|4470", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crispy_Peach", "t": "Crispy Peach"}
 {"id": "xenoblade|4471", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Curegrass", "t": "Curegrass"}
@@ -135,7 +135,7 @@
 {"id": "xenoblade|4515", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cyclone_Form", "t": "Cyclone Form"}
 {"id": "xenoblade|4517", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cyclone_Onslaught", "t": "Cyclone Onslaught"}
 {"id": "xenoblade|4518", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Corporal_Igna", "t": "Corporal Igna"}
-{"id": "xenoblade|4519", "b": 1, "n": "Cryoconite Laurel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cryoconite_Laurel", "s": "Cryoconite Laurel (Japanese: , Yūketsu no Aguakate) is a Unique Monster in .", "t": "Cryoconite Laurel"}
+{"id": "xenoblade|4519", "u": "https://xenoblade.fandom.com/wiki/Cryoconite_Laurel", "t": "Cryoconite Laurel", "b": 1, "n": "Cryoconite Laurel", "p": [], "x": ["basic attack", "water beam", "spark", "lifesteal", "attack buff", "art recharge boost"], "f": [], "z": "", "st": "game", "s": "Cryoconite Laurel (Japanese: , Yūketsu no Aguakate) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4520", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cradle", "t": "Cradle"}
 {"id": "xenoblade|4521", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Counterattack", "t": "Counterattack"}
 {"id": "xenoblade|4522", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Crisp_Will_Peppers", "t": "Crisp Will Peppers"}
@@ -152,18 +152,18 @@
 {"id": "xenoblade|4533", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Crown End not found"}
 {"id": "xenoblade|4534", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Crall NPC page not found"}
 {"id": "xenoblade|4536", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Cylinder", "t": "Cylinder"}
-{"id": "xenoblade|4537", "b": 1, "n": "Cyua", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Cyua", "s": "Cyua is a Japanese vocalist.", "t": "Cyua"}
-{"id": "xenoblade|4538", "b": 1, "n": "Da Dorde", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Da_Dorde", "s": "Da Dorde (Japanese: , Da Dorude) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Da Dorde"}
+{"id": "xenoblade|4537", "u": "https://xenoblade.fandom.com/wiki/Cyua", "t": "Cyua", "b": 1, "n": "Cyua", "p": [], "x": [], "f": [], "z": "none stated: Japanese vocalist; no ability stated", "st": "game", "s": "Cyua is a Japanese vocalist.", "fq": ""}
+{"id": "xenoblade|4538", "u": "https://xenoblade.fandom.com/wiki/Da_Dorde", "t": "Da Dorde", "b": 1, "n": "Da Dorde", "p": [], "x": [], "f": [], "z": "none stated: Wrothian mission enemy; no ability stated", "st": "game", "s": "Da Dorde (Japanese: , Da Dorude) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4539", "b": 2, "k": "weapon", "n": "Cracker-PD", "m": 1, "q": "spare weapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Cracker-PD", "s": "The Cracker-PD is an spare weapon for Skells in Xenoblade Chronicles X.", "t": "Cracker-PD"}
 {"id": "xenoblade|4540", "b": 2, "k": "weapon", "n": "Cracker-BM", "m": 1, "q": "spare weapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Cracker-BM", "s": "The Cracker-BM is an spare weapon for Skells in Xenoblade Chronicles X.", "t": "Cracker-BM"}
 {"id": "xenoblade|4541", "b": 2, "k": "weapon", "n": "Cracker-FL", "m": 1, "q": "spare weapon for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Cracker-FL", "s": "The Cracker-FL is an spare weapon for Skells in Xenoblade Chronicles X.", "t": "Cracker-FL"}
 {"id": "xenoblade|4542", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Critical_Chance_Down", "t": "Critical Chance Down"}
 {"id": "xenoblade|4543", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dark_Mango", "t": "Dark Mango"}
 {"id": "xenoblade|4544", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dawn_Hydrangea_%28XC1%29", "t": "Dawn Hydrangea (XC1)"}
-{"id": "xenoblade|4545", "b": 1, "n": "Deki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Deki", "s": "Deki (Japanese: , Deku) is a Nopon in Xenoblade Chronicles.", "t": "Deki"}
-{"id": "xenoblade|4546", "b": 1, "n": "Dean", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dean", "s": "Dean (Japanese: , Dīn) is a Homs in .", "t": "Dean"}
+{"id": "xenoblade|4545", "u": "https://xenoblade.fandom.com/wiki/Deki", "t": "Deki", "b": 1, "n": "Deki", "p": [], "x": [], "f": [], "z": "none stated: Nopon merchant; no ability stated", "st": "game", "s": "Deki (Japanese: , Deku) is a Nopon in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|4546", "u": "https://xenoblade.fandom.com/wiki/Dean", "t": "Dean", "b": 1, "n": "Dean", "p": [], "x": [], "f": [], "z": "none stated: Homs townsperson; no ability stated", "st": "game", "s": "Dean (Japanese: , Dīn) is a Homs in .", "fq": ""}
 {"id": "xenoblade|4548", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dark_Grape_%28XC1%29", "t": "Dark Grape (XC1)"}
-{"id": "xenoblade|4549", "b": 1, "n": "Dark Murakmor", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dark_Murakmor", "s": "Dark Murakmor (Japanese: , Tokoyami no Murakumo) is a Unique Monster in .", "t": "Dark Murakmor"}
+{"id": "xenoblade|4549", "u": "https://xenoblade.fandom.com/wiki/Dark_Murakmor", "t": "Dark Murakmor", "b": 1, "n": "Dark Murakmor", "p": [{"id": "freeze_breath", "m": 1, "q": "Blizzard Breath Ether 1.8 - 2.0 Frontal Arc ChillBind", "c": "m"}], "x": ["gore", "squall", "winged fury", "crazed"], "f": [], "z": "", "st": "game", "s": "Dark Murakmor (Japanese: , Tokoyami no Murakumo) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4552", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dance_Apple_%28XC1%29", "t": "Dance Apple (XC1)"}
 {"id": "xenoblade|4553", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dean%27s_Shady_Request", "t": "Dean's Shady Request"}
 {"id": "xenoblade|4554", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Delerium_Foxglove_%28XC1%29", "t": "Delerium Foxglove (XC1)"}
@@ -176,13 +176,13 @@
 {"id": "xenoblade|4564", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dark_Fish", "t": "Dark Fish"}
 {"id": "xenoblade|4565", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daksha_Shrine", "t": "Daksha Shrine"}
 {"id": "xenoblade|4566", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dark_Swamp", "t": "Dark Swamp"}
-{"id": "xenoblade|4567", "b": 1, "n": "Daza", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Daza", "s": "Daza (Japanese: , Gaza) is a Nopon in Xenoblade Chronicles.", "t": "Daza"}
+{"id": "xenoblade|4567", "u": "https://xenoblade.fandom.com/wiki/Daza", "t": "Daza", "b": 1, "n": "Daza", "p": [], "x": [], "f": [], "z": "none stated: Nopon shop owner; no ability stated", "st": "game", "s": "Daza (Japanese: , Gaza) is a Nopon in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|4568", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Debuff_Resist", "t": "Debuff Resist"}
 {"id": "xenoblade|4569", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Delicious_Vang_Tail", "t": "Delicious Vang Tail"}
 {"id": "xenoblade|4570", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daze_Tension", "t": "Daze Tension"}
 {"id": "xenoblade|4571", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Delivering_Food", "t": "Delivering Food"}
 {"id": "xenoblade|4573", "b": 2, "k": "weapon", "n": "Defence Knives", "m": 1, "q": "Defence Knives (Japanese: , Difensunaifu) are weapons in . They are Fiora's knives, and can be dropped by enemies in Tephra Cave or traded for with Peppino.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Defence_Knives", "s": "Defence Knives (Japanese: , Difensunaifu) are weapons in .", "t": "Defence Knives"}
-{"id": "xenoblade|4574", "b": 1, "n": "Dazzling Tolosnia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dazzling_Tolosnia", "s": "Dazzling Tolosnia (Japanese: , Senkō no Torosunia) is a quest exclusive Unique Monster in .", "t": "Dazzling Tolosnia"}
+{"id": "xenoblade|4574", "u": "https://xenoblade.fandom.com/wiki/Dazzling_Tolosnia", "t": "Dazzling Tolosnia", "b": 1, "n": "Dazzling Tolosnia", "p": [], "x": ["virgin bite", "binding web", "slow", "queen's order"], "f": [], "z": "", "st": "game", "s": "Dazzling Tolosnia (Japanese: , Senkō no Torosunia) is a quest exclusive Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4576", "b": 2, "k": "weapon", "n": "Defender", "m": 1, "q": "efenders (Japanese: , Difendā) are unique weapons in .", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Defender_%28XC1%29", "s": "Defenders (Japanese: , Difendā) are unique weapons in .", "t": "Defender (XC1)"}
 {"id": "xenoblade|4577", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dadapon_in_Trouble", "t": "Dadapon in Trouble"}
 {"id": "xenoblade|4578", "b": 2, "k": "weapon", "n": "Darkness Sickle", "m": 1, "q": "Darkness Sickles (Japanese: , Mumyōjōya no Kama) are weapons in . They are swords wielded by Dunban.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Darkness_Sickle", "s": "Darkness Sickles (Japanese: , Mumyōjōya no Kama) are weapons in .", "t": "Darkness Sickle"}
@@ -202,13 +202,13 @@
 {"id": "xenoblade|4593", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daze_Plus", "t": "Daze Plus"}
 {"id": "xenoblade|4594", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Debuff_Plus", "t": "Debuff Plus"}
 {"id": "xenoblade|4595", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Damage_Heal_%28XC1%29", "t": "Damage Heal (XC1)"}
-{"id": "xenoblade|4596", "b": 1, "n": "Dark King Barbarus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dark_King_Barbarus", "s": "Dark King Barbarus (Japanese: , Meiō no Barubarusu) is a Unique Monster in .", "t": "Dark King Barbarus"}
+{"id": "xenoblade|4596", "u": "https://xenoblade.fandom.com/wiki/Dark_King_Barbarus", "t": "Dark King Barbarus", "b": 1, "n": "Dark King Barbarus", "p": [], "x": ["killer dive", "killer tail", "ether particles", "killer sky"], "f": [], "z": "", "st": "game", "s": "Dark King Barbarus (Japanese: , Meiō no Barubarusu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|4597", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Defend_Colony_6_-_Reptile", "t": "Defend Colony 6 - Reptile"}
-{"id": "xenoblade|4598", "b": 1, "n": "Dark Kisling", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dark_Kisling", "s": "Dark Kisling (Japanese: , Kurayami no Kisuringu) is a Unique Monster in .", "t": "Dark Kisling"}
-{"id": "xenoblade|4599", "b": 1, "n": "Defective Ipos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Defective_Ipos", "s": "Defective Ipos (Japanese: , Rōkyū no Iposu) is a Unique Monster in Xenoblade Chronicles.", "t": "Defective Ipos"}
+{"id": "xenoblade|4598", "u": "https://xenoblade.fandom.com/wiki/Dark_Kisling", "t": "Dark Kisling", "b": 1, "n": "Dark Kisling", "p": [{"id": "flight", "m": 1, "q": "Winged Awakening Status - - - Awakening - - Double Peck", "c": "l"}], "x": ["air attack", "air dive", "binding noise", "high frequency", "silent noise", "double peck"], "f": [], "z": "", "st": "game", "s": "Dark Kisling (Japanese: , Kurayami no Kisuringu) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|4599", "u": "https://xenoblade.fandom.com/wiki/Defective_Ipos", "t": "Defective Ipos", "b": 1, "n": "Defective Ipos", "p": [], "x": ["over eater", "break screw", "hard attack", "head shock"], "f": [], "z": "", "st": "game", "s": "Defective Ipos (Japanese: , Rōkyū no Iposu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|4600", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Defensive_Kromar", "t": "Defensive Kromar"}
 {"id": "xenoblade|4601", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Defend_Colony_6_-_Demon", "t": "Defend Colony 6 - Demon"}
-{"id": "xenoblade|4602", "b": 1, "n": "Daughter Empress", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Daughter_Empress", "s": "Daughter Empress (Japanese: , Dōtā Enpuresu) is a one-of-a-kind quest exclusive enemy in Xenoblade Chronicles.", "t": "Daughter Empress"}
+{"id": "xenoblade|4602", "u": "https://xenoblade.fandom.com/wiki/Daughter_Empress", "t": "Daughter Empress", "b": 1, "n": "Daughter Empress", "p": [], "x": ["pheromone enhance", "slow-footed net", "ankle bite", "crushing blow"], "f": [], "z": "", "st": "game", "s": "Daughter Empress (Japanese: , Dōtā Enpuresu) is a one-of-a-kind quest exclusive enemy in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|4603", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daksha_Pod", "t": "Daksha Pod"}
 {"id": "xenoblade|4604", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daring_Assault", "t": "Daring Assault"}
 {"id": "xenoblade|4606", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Defensive_Guard_Unit", "t": "Defensive Guard Unit"}
@@ -232,7 +232,7 @@
 {"id": "xenoblade|4629", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dagger_Puge", "t": "Dagger Puge"}
 {"id": "xenoblade|4630", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dead_Man%27s_Gulch", "t": "Dead Man's Gulch"}
 {"id": "xenoblade|4631", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dead_Man%27s_Ingress", "t": "Dead Man's Ingress"}
-{"id": "xenoblade|4632", "b": 1, "n": "Dana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dana_%28XCX%29", "s": "Dana is a NPC in .", "t": "Dana (XCX)"}
+{"id": "xenoblade|4632", "u": "https://xenoblade.fandom.com/wiki/Dana_%28XCX%29", "t": "Dana (XCX)", "b": 1, "n": "Dana (XCX)", "p": [], "x": [], "f": [], "z": "none stated: NPC in the Interceptors Division, no ability stated", "st": "game", "s": "Dana is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4633", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Dagger_Pugilith", "t": "Dagger Pugilith"}
 {"id": "xenoblade|4635", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daredevil", "t": "Daredevil"}
 {"id": "xenoblade|4636", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Deep_Fang", "t": "Deep Fang"}
@@ -243,8 +243,8 @@
 {"id": "xenoblade|4641", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Debuff_Immunity", "t": "Debuff Immunity"}
 {"id": "xenoblade|4642", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Delft_Turba", "t": "Delft Turba"}
 {"id": "xenoblade|4643", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Decapotamon", "t": "Decapotamon"}
-{"id": "xenoblade|4644", "b": 1, "n": "Dazbeno", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dazbeno", "s": "Dazbeno is an NPC in Xenoblade Chronicles X.", "t": "Dazbeno"}
-{"id": "xenoblade|4645", "b": 1, "n": "Dalton", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Dalton", "s": "Dalton is an NPC in Xenoblade Chronicles X.", "t": "Dalton"}
+{"id": "xenoblade|4644", "u": "https://xenoblade.fandom.com/wiki/Dazbeno", "t": "Dazbeno", "b": 1, "n": "Dazbeno", "p": [], "x": [], "f": [], "z": "none stated: NPC at Integrated Production Plant; no ability stated", "st": "game", "s": "Dazbeno is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|4645", "u": "https://xenoblade.fandom.com/wiki/Dalton", "t": "Dalton", "b": 1, "n": "Dalton", "p": [], "x": [], "f": [], "z": "none stated: NPC outside Outfitters Test Hangar; no ability stated", "st": "game", "s": "Dalton is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|4646", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Darting_Caecus", "t": "Darting Caecus"}
 {"id": "xenoblade|4647", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Daimyo_Ictus", "t": "Daimyo Ictus"}
 {"id": "xenoblade|4648", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Decapotamon_Vista", "t": "Decapotamon Vista"}

@@ -42,23 +42,23 @@
 {"id": "world-of-warcraft|291163", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Secondhand_set", "t": "Secondhand set"}
 {"id": "world-of-warcraft|291165", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sebastian_Malak", "t": "Sebastian Malak"}
 {"id": "world-of-warcraft|291166", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seer%27s_Den", "t": "Seer's Den"}
-{"id": "world-of-warcraft|291167", "b": 1, "n": "Seer Bahura", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seer_Bahura", "s": "Seer Bahura was a tauren of the Earthen Ring.", "t": "Seer Bahura"}
+{"id": "world-of-warcraft|291167", "u": "https://warcraft.wiki.gg/wiki/Seer_Bahura", "t": "Seer Bahura", "b": 1, "n": "Seer Bahura", "p": [], "x": [], "f": [], "z": "none stated: tauren NPC, no ability stated", "st": "game", "s": "Seer Bahura was a tauren of the Earthen Ring.", "fq": ""}
 {"id": "world-of-warcraft|291168", "b": 2, "k": "weapon", "n": "Seetheras, Broadsword of the Sunderer", "m": 2, "q": "They both emanate the same energies as the Sword of Sargeras.", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Seetheras%2C_Broadsword_of_the_Sunderer", "s": "__NOTOC__ Seetheras, Broadsword of the Sunderer is obtained from Arsenal: Cosmic Weapons Cache, the November 2023 reward for filling out the Traveler's Log for the Trading Post.", "t": "Seetheras, Broadsword of the Sunderer"}
 {"id": "world-of-warcraft|291169", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seething_Spitfire", "t": "Seething Spitfire"}
 {"id": "world-of-warcraft|291171", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Segmenting_Broadaxe", "t": "Segmenting Broadaxe"}
 {"id": "world-of-warcraft|291173", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seething_Seakelp", "t": "Seething Seakelp"}
 {"id": "world-of-warcraft|291175", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seereel%2C_the_Spring", "t": "Seereel, the Spring"}
-{"id": "world-of-warcraft|291176", "b": 1, "n": "Season of Discovery\ndiscovery\nSeductress Ceeyna", "p": [], "x": [], "f": [], "z": "none stated: abilities are game spell damage only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seductress_Ceeyna", "s": "Seductress Ceeyna is a succubus summoned by warlocks at the Sacrificial Altar in Shadowbreak Ravine in .", "t": "Seductress Ceeyna"}
+{"id": "world-of-warcraft|291176", "u": "https://warcraft.wiki.gg/wiki/Seductress_Ceeyna", "t": "Seductress Ceeyna", "b": 1, "n": "Seductress Ceeyna", "p": [], "x": ["fire magic", "shadow shield", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Season of Discovery discovery Seductress Ceeyna is a succubus summoned by warlocks at the Sacrificial Altar in Shadowbreak Ravine in Desolace.", "fq": ""}
 {"id": "world-of-warcraft|291177", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seed_of_Renewal", "t": "Seed of Renewal"}
 {"id": "world-of-warcraft|291181", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeds_of_Renewal_Launch_Trailer", "t": "Seeds of Renewal Launch Trailer"}
 {"id": "world-of-warcraft|291185", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sedition", "t": "Sedition"}
-{"id": "world-of-warcraft|291188", "b": 1, "n": "Waking Shores\nSeera Flametamed", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seera_Flametamed", "s": "Seera Flametamed is a djaradin located in Scalecracker Keep in the Waking Shores.", "t": "Seera Flametamed"}
+{"id": "world-of-warcraft|291188", "u": "https://warcraft.wiki.gg/wiki/Seera_Flametamed", "t": "Seera Flametamed", "b": 1, "n": "Seera Flametamed", "p": [], "x": [], "f": [], "z": "none stated: djaradin NPC, no ability stated", "st": "game", "s": "Waking Shores Seera Flametamed is a djaradin located in Scalecracker Keep in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|291189", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seismic_Rumbler", "t": "Seismic Rumbler"}
 {"id": "world-of-warcraft|291190", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seed_Bag", "t": "Seed Bag"}
 {"id": "world-of-warcraft|291191", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeping_Fleshmite", "t": "Seeping Fleshmite"}
 {"id": "world-of-warcraft|291192", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeping_Crustbreaker", "t": "Seeping Crustbreaker"}
 {"id": "world-of-warcraft|291193", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeping_Jawcrawler", "t": "Seeping Jawcrawler"}
-{"id": "world-of-warcraft|291194", "b": 1, "n": "Seeker Ke'rath", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seeker_Ke%27rath", "s": "Seeker Ke'rath is an ethereal vendor located in the Drag in Orgrimmar.", "t": "Seeker Ke'rath"}
+{"id": "world-of-warcraft|291194", "u": "https://warcraft.wiki.gg/wiki/Seeker_Ke%27rath", "t": "Seeker Ke'rath", "b": 1, "n": "Seeker Ke'rath", "p": [], "x": ["ethereal"], "f": [], "z": "", "st": "game", "s": "Seeker Ke'rath is an ethereal vendor located in the Drag in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|291197", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeking_Seasoned_Adventurers%21", "t": "Seeking Seasoned Adventurers!"}
 {"id": "world-of-warcraft|291198", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seething_Orb", "t": "Seething Orb"}
 {"id": "world-of-warcraft|291199", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeking_Knowledge_of_the_Past", "t": "Seeking Knowledge of the Past"}
@@ -69,29 +69,29 @@
 {"id": "world-of-warcraft|291212", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seething_Blood", "t": "Seething Blood"}
 {"id": "world-of-warcraft|291215", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seed_of_Radiant_Hope", "t": "Seed of Radiant Hope"}
 {"id": "world-of-warcraft|291216", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seed_of_the_Devouring_Wild", "t": "Seed of the Devouring Wild"}
-{"id": "world-of-warcraft|291217", "b": 1, "n": "__NOTOC__\nSeeker Hilda", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seeker_Hilda", "s": "__NOTOC__ Seeker Hilda is a venthyr found in the Endmire in Revendreth.", "t": "Seeker Hilda"}
+{"id": "world-of-warcraft|291217", "u": "https://warcraft.wiki.gg/wiki/Seeker_Hilda", "t": "Seeker Hilda", "b": 1, "n": "Seeker Hilda", "p": [], "x": ["summoning"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Seeker Hilda is a venthyr found in the Endmire in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|291218", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeing_Eye_to_Eye", "t": "Seeing Eye to Eye"}
 {"id": "world-of-warcraft|291220", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sedge_Crawler_Gumbo", "t": "Sedge Crawler Gumbo"}
 {"id": "world-of-warcraft|291221", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeping_Gore", "t": "Seeping Gore"}
 {"id": "world-of-warcraft|291223", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seductive_Sayaad", "t": "Seductive Sayaad"}
 {"id": "world-of-warcraft|291225", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeking_Knowledge_Week_1_of_5%3A_The_Omnium_Folio", "t": "Seeking Knowledge Week 1 of 5: The Omnium Folio"}
-{"id": "world-of-warcraft|291233", "b": 1, "n": "Vaults of Atal'Utek\nSeh'ka the Sturdy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seh%27ka_the_Sturdy", "s": "Seh'ka the Sturdy is the story mode NPC outside the entrance to the Venomous Abyss raid.", "t": "Seh'ka the Sturdy"}
-{"id": "world-of-warcraft|291234", "b": 1, "n": "NPC\nSeena Skybreaker", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seena_Skybreaker", "s": "Seena Skybreaker is a Skyborne located in the Hall of Arms in Valanaar on Zephras Isle.", "t": "Seena Skybreaker"}
+{"id": "world-of-warcraft|291233", "u": "https://warcraft.wiki.gg/wiki/Seh%27ka_the_Sturdy", "t": "Seh'ka the Sturdy", "b": 1, "n": "Seh'ka the Sturdy", "p": [], "x": [], "f": [], "z": "none stated: story mode NPC, no ability stated", "st": "game", "s": "Vaults of Atal'Utek Seh'ka the Sturdy is the story mode NPC outside the entrance to the Venomous Abyss raid.", "fq": ""}
+{"id": "world-of-warcraft|291234", "u": "https://warcraft.wiki.gg/wiki/Seena_Skybreaker", "t": "Seena Skybreaker", "b": 1, "n": "Seena Skybreaker", "p": [], "x": [], "f": [], "z": "none stated: Skyborne trainer, no ability stated", "st": "game", "s": "NPC Seena Skybreaker is a Skyborne located in the Hall of Arms in Valanaar on Zephras Isle.", "fq": ""}
 {"id": "world-of-warcraft|291235", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seeking_Refuge", "t": "Seeking Refuge"}
 {"id": "world-of-warcraft|291238", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Self-Baking_Herb_Based_Cookies", "t": "Self-Baking Herb Based Cookies"}
 {"id": "world-of-warcraft|291241", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel_Pauldrons", "t": "Sentinel Pauldrons"}
 {"id": "world-of-warcraft|291252", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel_War_Wolf", "t": "Sentinel War Wolf"}
 {"id": "world-of-warcraft|291253", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Self-Reflecting_Mask", "t": "Self-Reflecting Mask"}
 {"id": "world-of-warcraft|291256", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sending_Sigil", "t": "Sending Sigil"}
-{"id": "world-of-warcraft|291259", "b": 1, "u": "https://warcraft.wiki.gg/wiki/Selestrasza", "t": "Selestrasza", "z": "none stated: only ordinary game combat abilities, no pool power", "n": "Selestrasza", "p": [], "x": [], "f": [], "st": "", "s": "Selestrasza is a member of the Brood of Alexstrasza inside the , who gives players silithid mounts to use within the raid."}
+{"id": "world-of-warcraft|291259", "u": "https://warcraft.wiki.gg/wiki/Selestrasza", "t": "Selestrasza", "b": 1, "n": "Selestrasza", "p": [], "x": [], "f": [], "z": "none stated: Brood member who gives mounts; no ability stated", "st": "game", "s": "Selestrasza is a member of the Brood of Alexstrasza inside the Temple of Ahn'Qiraj, who gives players silithid mounts to use within the raid.", "fq": ""}
 {"id": "world-of-warcraft|291260", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Semi-Deluxe_Noggenfogger_Elixirs", "t": "Semi-Deluxe Noggenfogger Elixirs"}
 {"id": "world-of-warcraft|291261", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Semi-Charmed_Amulet", "t": "Semi-Charmed Amulet"}
-{"id": "world-of-warcraft|291262", "b": 1, "n": "Senior Slimediver Boxenkle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Senior_Slimediver_Boxenkle", "s": "Senior Slimediver Boxenkle is a Steamwheedle Cartel goblin located at the Vatworks in the Undermine.", "t": "Senior Slimediver Boxenkle"}
-{"id": "world-of-warcraft|291263", "b": 1, "n": "Senior Slimediver Glinkee", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Senior_Slimediver_Glinkee", "s": "Senior Slimediver Glinkee is a Steamwheedle Cartel goblin located at the Vatworks in the Undermine.", "t": "Senior Slimediver Glinkee"}
-{"id": "world-of-warcraft|291264", "b": 1, "n": "Senior Slimediver Welqart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Senior_Slimediver_Welqart", "s": "Senior Slimediver Welqart is a Steamwheedle Cartel goblin located at the Vatworks in the Undermine.", "t": "Senior Slimediver Welqart"}
+{"id": "world-of-warcraft|291262", "u": "https://warcraft.wiki.gg/wiki/Senior_Slimediver_Boxenkle", "t": "Senior Slimediver Boxenkle", "b": 1, "n": "Senior Slimediver Boxenkle", "p": [], "x": [], "f": [], "z": "none stated: goblin worker, no ability stated", "st": "game", "s": "Senior Slimediver Boxenkle is a Steamwheedle Cartel goblin located at the Vatworks in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|291263", "u": "https://warcraft.wiki.gg/wiki/Senior_Slimediver_Glinkee", "t": "Senior Slimediver Glinkee", "b": 1, "n": "Senior Slimediver Glinkee", "p": [], "x": [], "f": [], "z": "none stated: goblin worker, no ability stated", "st": "game", "s": "Senior Slimediver Glinkee is a Steamwheedle Cartel goblin located at the Vatworks in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|291264", "u": "https://warcraft.wiki.gg/wiki/Senior_Slimediver_Welqart", "t": "Senior Slimediver Welqart", "b": 1, "n": "Senior Slimediver Welqart", "p": [], "x": [], "f": [], "z": "none stated: goblin worker, no ability stated", "st": "game", "s": "Senior Slimediver Welqart is a Steamwheedle Cartel goblin located at the Vatworks in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|291265", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentry%27s_Padded_Doublet", "t": "Sentry's Padded Doublet"}
 {"id": "world-of-warcraft|291267", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Selora", "t": "Selora"}
-{"id": "world-of-warcraft|291270", "b": 1, "n": "Itsero", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Itsero", "s": "Itsero is a vulpera located at the Bloom in Razorwind Shores.", "t": "Itsero"}
+{"id": "world-of-warcraft|291270", "u": "https://warcraft.wiki.gg/wiki/Itsero", "t": "Itsero", "b": 1, "n": "Itsero", "p": [], "x": [], "f": [], "z": "none stated: vulpera NPC by a campfire, no ability stated", "st": "game", "s": "Itsero is a vulpera located at the Bloom in Razorwind Shores.", "fq": ""}
 {"id": "world-of-warcraft|291272", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentry_Cannon", "t": "Sentry Cannon"}
 {"id": "world-of-warcraft|291274", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel_Challenger%27s_Prize", "t": "Sentinel Challenger's Prize"}
 {"id": "world-of-warcraft|291276", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel%27s_Night_Quiver", "t": "Sentinel's Night Quiver"}
@@ -99,14 +99,14 @@
 {"id": "world-of-warcraft|291278", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Selune%27s_Stormarion_Core", "t": "Selune's Stormarion Core"}
 {"id": "world-of-warcraft|291279", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel%27s_Blessing", "t": "Sentinel's Blessing"}
 {"id": "world-of-warcraft|291280", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel_Shard", "t": "Sentinel Shard"}
-{"id": "world-of-warcraft|291281", "b": 1, "n": "Bastion\nSelena the Reborn", "p": [], "x": [], "f": [], "z": "none stated: abilities are game spell damage only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Selena_the_Reborn", "s": "Selena the Reborn is a kyrian who spawns at Sophia's Overture in Bastion during the Vesper Repair: Sophia's Overture event.", "t": "Selena the Reborn"}
-{"id": "world-of-warcraft|291282", "b": 1, "n": "Eversong Woods\nSenior Tinker Ozwold", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Senior_Tinker_Ozwold", "s": "Senior Tinker Ozwold is a gnome tinker and a target of Prey hunts.", "t": "Senior Tinker Ozwold"}
+{"id": "world-of-warcraft|291281", "u": "https://warcraft.wiki.gg/wiki/Selena_the_Reborn", "t": "Selena the Reborn", "b": 1, "n": "Selena the Reborn", "p": [], "x": ["shield magic", "arcane magic"], "f": [], "z": "", "st": "game", "s": "Bastion Selena the Reborn is a kyrian who spawns at Sophia's Overture in Bastion during the Vesper Repair: Sophia's Overture event.", "fq": ""}
+{"id": "world-of-warcraft|291282", "u": "https://warcraft.wiki.gg/wiki/Senior_Tinker_Ozwold", "t": "Senior Tinker Ozwold", "b": 1, "n": "Senior Tinker Ozwold", "p": [], "x": [], "f": [], "z": "none stated: gnome tinker and prey hunt target; no ability stated", "st": "game", "s": "Eversong Woods Senior Tinker Ozwold is a gnome tinker and a target of Prey hunts.", "fq": ""}
 {"id": "world-of-warcraft|291283", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel%27s_Vitriolic_Chain", "t": "Sentinel's Vitriolic Chain"}
 {"id": "world-of-warcraft|291284", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Self-Pouring_Thalassian_Sunwine", "t": "Self-Pouring Thalassian Sunwine"}
 {"id": "world-of-warcraft|291285", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Self-Sharpening_Sin%27dorei_Snippers", "t": "Self-Sharpening Sin'dorei Snippers"}
 {"id": "world-of-warcraft|291288", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentinel%27s_Bunkhouse", "t": "Sentinel's Bunkhouse"}
 {"id": "world-of-warcraft|291289", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Self-Sealing_Stembarrel", "t": "Self-Sealing Stembarrel"}
-{"id": "world-of-warcraft|291291", "b": 1, "n": "Sergeant Quackers", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sergeant_Quackers", "s": "Sergeant Quackers is a duckling companion, rewarded by the achievement Ducks In A Row.", "t": "Sergeant Quackers"}
+{"id": "world-of-warcraft|291291", "u": "https://warcraft.wiki.gg/wiki/Sergeant_Quackers", "t": "Sergeant Quackers", "b": 1, "n": "Sergeant Quackers", "p": [], "x": ["weakening blow", "shield block", "clobber", "surge", "counterstrike", "pump"], "f": [], "z": "", "st": "game", "s": "Sergeant Quackers is a duckling companion, rewarded by the achievement Ducks In A Row.", "fq": ""}
 {"id": "world-of-warcraft|291292", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sepia_Treads_of_the_Kalu%27ak", "t": "Sepia Treads of the Kalu'ak"}
 {"id": "world-of-warcraft|291293", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serena", "t": "Serena"}
 {"id": "world-of-warcraft|291310", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serpent_Loa", "t": "Serpent Loa"}
@@ -139,15 +139,15 @@
 {"id": "world-of-warcraft|291341", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serene_Belt", "t": "Serene Belt"}
 {"id": "world-of-warcraft|291342", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serene_Bands", "t": "Serene Bands"}
 {"id": "world-of-warcraft|291343", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentry_Flare", "t": "Sentry Flare"}
-{"id": "world-of-warcraft|291346", "b": 1, "n": "Sergeant Shaynemail", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sergeant_Shaynemail", "s": "Sergeant Shaynemail is an Arathi located at Sanctified Grounds in the Priory of the Sacred Flame.", "t": "Sergeant Shaynemail"}
-{"id": "world-of-warcraft|291347", "b": 1, "n": "Seraphine Seedheart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seraphine_Seedheart", "s": "Seraphine Seedheart is an Arathi child located in the Fungal Fields in Hallowfall.", "t": "Seraphine Seedheart"}
+{"id": "world-of-warcraft|291346", "u": "https://warcraft.wiki.gg/wiki/Sergeant_Shaynemail", "t": "Sergeant Shaynemail", "b": 1, "n": "Sergeant Shaynemail", "p": [], "x": [], "f": [], "z": "none stated: Arathi sergeant; no ability stated", "st": "game", "s": "Sergeant Shaynemail is an Arathi located at Sanctified Grounds in the Priory of the Sacred Flame.", "fq": ""}
+{"id": "world-of-warcraft|291347", "u": "https://warcraft.wiki.gg/wiki/Seraphine_Seedheart", "t": "Seraphine Seedheart", "b": 1, "n": "Seraphine Seedheart", "p": [], "x": [], "f": [], "z": "none stated: Arathi child vendor and quest giver; no ability stated", "st": "game", "s": "Seraphine Seedheart is an Arathi child located in the Fungal Fields in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|291348", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sentry_Statue", "t": "Sentry Statue"}
 {"id": "world-of-warcraft|291351", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seraphic_Wraps_of_the_Ordained", "t": "Seraphic Wraps of the Ordained"}
 {"id": "world-of-warcraft|291352", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serpent_Swiftness", "t": "Serpent Swiftness"}
 {"id": "world-of-warcraft|291353", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sepia_Sweatshirt", "t": "Sepia Sweatshirt"}
 {"id": "world-of-warcraft|291354", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sepia_Sweatpants", "t": "Sepia Sweatpants"}
 {"id": "world-of-warcraft|291355", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serape_of_the_Reshii", "t": "Serape of the Reshii"}
-{"id": "world-of-warcraft|291357", "b": 1, "n": "Seranel Sunlash", "p": [], "x": [], "f": [], "z": "none stated: abilities are game spell damage only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Seranel_Sunlash", "s": "Seranel Sunlash is a boss in the Magisters' Terrace.", "t": "Seranel Sunlash"}
+{"id": "world-of-warcraft|291357", "u": "https://warcraft.wiki.gg/wiki/Seranel_Sunlash", "t": "Seranel Sunlash", "b": 1, "n": "Seranel Sunlash", "p": [], "x": ["suppression zone", "feedback", "null reaction", "wave of silence", "runic mark", "hastening ward", "arcane magic", "glaive combat"], "f": [], "z": "", "st": "game", "s": "Seranel Sunlash is a boss in the Magisters' Terrace.", "fq": ""}
 {"id": "world-of-warcraft|291361", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serene_Surge", "t": "Serene Surge"}
 {"id": "world-of-warcraft|291365", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serene_Windsteed", "t": "Serene Windsteed"}
 {"id": "world-of-warcraft|291366", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Septarian_Nodule", "t": "Septarian Nodule"}
@@ -156,7 +156,7 @@
 {"id": "world-of-warcraft|291371", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serpentine_Mixing_Belt", "t": "Serpentine Mixing Belt"}
 {"id": "world-of-warcraft|291372", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serenity_Peak_Tent", "t": "Serenity Peak Tent"}
 {"id": "world-of-warcraft|291374", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serpent-Caller_Spike", "t": "Serpent-Caller Spike"}
-{"id": "world-of-warcraft|291376", "b": 1, "n": "Eversong Woods\nSeptimus", "p": [], "x": [], "f": [], "z": "none stated: abilities are game spell damage only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Septimus", "s": "Septimus is a domanaar located at Farstrider Enclave in Eversong Woods.", "t": "Septimus"}
+{"id": "world-of-warcraft|291376", "u": "https://warcraft.wiki.gg/wiki/Septimus", "t": "Septimus", "b": 1, "n": "Septimus", "p": [{"id": "phase", "m": 1, "q": "Phasing into this plane from the nearby Void Portal.", "c": "m"}], "x": ["debilitating reciprocation", "null strike", "void crash"], "f": [], "z": "", "st": "game", "s": "Eversong Woods Septimus is a domanaar located at Farstrider Enclave in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|291377", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Serpent%27s_Feather", "t": "Serpent's Feather"}
 {"id": "world-of-warcraft|291378", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sergeant_Corsetti", "t": "Sergeant Corsetti"}
 {"id": "world-of-warcraft|291379", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Seraxa_Brightmix", "t": "Seraxa Brightmix"}
@@ -218,7 +218,7 @@
 {"id": "world-of-warcraft|291463", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Severed_Wendigo_Paw", "t": "Severed Wendigo Paw"}
 {"id": "world-of-warcraft|291465", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Severed_Centaur_Head", "t": "Severed Centaur Head"}
 {"id": "world-of-warcraft|291467", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shabby_Battleaxe", "t": "Shabby Battleaxe"}
-{"id": "world-of-warcraft|291468", "b": 1, "n": "The Shabby Swabbie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shabby_Swabbie", "s": "The Shabby Swabbie is a dwarf located in Brew Bay in the Arathi Highlands during Plunderstorm.", "t": "Shabby Swabbie"}
+{"id": "world-of-warcraft|291468", "u": "https://warcraft.wiki.gg/wiki/Shabby_Swabbie", "t": "Shabby Swabbie", "b": 1, "n": "Shabby Swabbie", "p": [], "x": [], "f": [], "z": "none stated: dwarf display model; no ability stated", "st": "game", "s": "The Shabby Swabbie is a dwarf located in Brew Bay in the Arathi Highlands during Plunderstorm.", "fq": ""}
 {"id": "world-of-warcraft|291469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sha-Skin_Shirt", "t": "Sha-Skin Shirt"}
 {"id": "world-of-warcraft|291471", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sewer_Turtle_Half-Shell", "t": "Sewer Turtle Half-Shell"}
 {"id": "world-of-warcraft|291472", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sha-Skin_Wristwraps", "t": "Sha-Skin Wristwraps"}

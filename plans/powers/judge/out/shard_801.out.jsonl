@@ -27,7 +27,7 @@
 {"id": "world-of-warcraft|297380", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stygian_Hide_Cape", "t": "Stygian Hide Cape"}
 {"id": "world-of-warcraft|297381", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stygian_Hide_Drape", "t": "Stygian Hide Drape"}
 {"id": "world-of-warcraft|297382", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stygian_Hide_Shawl", "t": "Stygian Hide Shawl"}
-{"id": "world-of-warcraft|297384", "b": 1, "n": "NPC\nStunky", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stunky", "s": "Stunky is a Rotten Little Helper who accompanies the Abominable Greench at Growless Cave in the Hillsbrad Foothills.", "t": "Stunky"}
+{"id": "world-of-warcraft|297384", "u": "https://warcraft.wiki.gg/wiki/Stunky", "t": "Stunky", "b": 1, "n": "Stunky", "p": [], "x": [], "f": [], "z": "none stated: minor creature companion, no ability stated", "st": "game", "s": "NPC Stunky is a Rotten Little Helper who accompanies the Abominable Greench at Growless Cave in the Hillsbrad Foothills.", "fq": ""}
 {"id": "world-of-warcraft|297386", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Studies_on_Succubi_and_other_Sayaad", "t": "Studies on Succubi and other Sayaad"}
 {"id": "world-of-warcraft|297389", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sturdy_Wooden_Shelf", "t": "Sturdy Wooden Shelf"}
 {"id": "world-of-warcraft|297390", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sturdy_Fireplace", "t": "Sturdy Fireplace"}
@@ -95,7 +95,7 @@
 {"id": "world-of-warcraft|297469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summerpetal_Cuffs", "t": "Summerpetal Cuffs"}
 {"id": "world-of-warcraft|297470", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoned_Scalebiter", "t": "Summoned Scalebiter"}
 {"id": "world-of-warcraft|297471", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sulfurous_Icon", "t": "Sulfurous Icon"}
-{"id": "world-of-warcraft|297472", "b": 1, "n": "Sulfurion", "p": [], "x": [], "f": [], "z": "none stated: abilities are only unquantified fire damage attacks", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sulfurion", "s": "Sulfurion is a rare water elemental located in a cave at the Roaring Dragonsprings in the Ohn'ahran Plains.", "t": "Sulfurion"}
+{"id": "world-of-warcraft|297472", "u": "https://warcraft.wiki.gg/wiki/Sulfurion", "t": "Sulfurion", "b": 1, "n": "Sulfurion", "p": [], "x": ["water elemental", "fire attacks", "boiling steam", "scalding strike", "vapor blast"], "f": [], "z": "", "st": "game", "s": "Sulfurion is a rare water elemental located in a cave at the Roaring Dragonsprings in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|297474", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sugar_Orchid", "t": "Sugar Orchid"}
 {"id": "world-of-warcraft|297475", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summerjoy_Shoal", "t": "Summerjoy Shoal"}
 {"id": "world-of-warcraft|297476", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summit_Strider", "t": "Summit Strider"}
@@ -111,14 +111,14 @@
 {"id": "world-of-warcraft|297493", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sufaadi_Skiff_Candle", "t": "Sufaadi Skiff Candle"}
 {"id": "world-of-warcraft|297494", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sugar_Slurry", "t": "Sugar Slurry"}
 {"id": "world-of-warcraft|297496", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoned_Acolyte", "t": "Summoned Acolyte"}
-{"id": "world-of-warcraft|297497", "b": 1, "n": "Sukjoo Choi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sukjoo_Choi", "s": "Sukjoo Choi is a Senior 3D Artist at Blizzard Entertainment.", "t": "Sukjoo Choi"}
+{"id": "world-of-warcraft|297497", "u": "https://warcraft.wiki.gg/wiki/Sukjoo_Choi", "t": "Sukjoo Choi", "b": 1, "n": "Sukjoo Choi", "p": [], "x": [], "f": [], "z": "none stated: real artist, no ability stated", "st": "game", "s": "Sukjoo Choi is a Senior 3D Artist at Blizzard Entertainment.", "fq": ""}
 {"id": "world-of-warcraft|297498", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Subwoofer", "t": "Subwoofer"}
 {"id": "world-of-warcraft|297499", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sufaadi_Bladetamer", "t": "Sufaadi Bladetamer"}
 {"id": "world-of-warcraft|297500", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sufaadi_Soulbinder", "t": "Sufaadi Soulbinder"}
 {"id": "world-of-warcraft|297501", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sufaadi_Headhunter", "t": "Sufaadi Headhunter"}
 {"id": "world-of-warcraft|297502", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sufaadi_Enforcer", "t": "Sufaadi Enforcer"}
 {"id": "world-of-warcraft|297505", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sultry_Desecrator", "t": "Sultry Desecrator"}
-{"id": "world-of-warcraft|297506", "b": 1, "n": "Sufran", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sufran", "s": "Sufran is a broker vendor found near Eco-Dome: Primus in K'aresh.", "t": "Sufran"}
+{"id": "world-of-warcraft|297506", "u": "https://warcraft.wiki.gg/wiki/Sufran", "t": "Sufran", "b": 1, "n": "Sufran", "p": [], "x": [], "f": [], "z": "none stated: broker vendor, no ability stated", "st": "game", "s": "Sufran is a broker vendor found near Eco-Dome: Primus in K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|297507", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoned_Felhound", "t": "Summoned Felhound"}
 {"id": "world-of-warcraft|297508", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoned_Fiend", "t": "Summoned Fiend"}
 {"id": "world-of-warcraft|297509", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Succulent_Lasher", "t": "Succulent Lasher"}
@@ -158,7 +158,7 @@
 {"id": "world-of-warcraft|297557", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sumptuous_Legwraps_of_Lost_Embaari", "t": "Sumptuous Legwraps of Lost Embaari"}
 {"id": "world-of-warcraft|297558", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sun_Pearl_Clothing", "t": "Sun Pearl Clothing"}
 {"id": "world-of-warcraft|297559", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sun_Pearl_Wristguards", "t": "Sun Pearl Wristguards"}
-{"id": "world-of-warcraft|297560", "b": 1, "n": "Sunfire the Elder", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sunfire_the_Elder", "s": "Sunfire the Elder is a high elf author.", "t": "Sunfire the Elder"}
+{"id": "world-of-warcraft|297560", "u": "https://warcraft.wiki.gg/wiki/Sunfire_the_Elder", "t": "Sunfire the Elder", "b": 1, "n": "Sunfire the Elder", "p": [], "x": [], "f": [], "z": "none stated: high elf author, no ability stated", "st": "game", "s": "Sunfire the Elder is a high elf author.", "fq": ""}
 {"id": "world-of-warcraft|297563", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoning_Brazier", "t": "Summoning Brazier"}
 {"id": "world-of-warcraft|297565", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sun-Baked_Ransom_Note", "t": "Sun-Baked Ransom Note"}
 {"id": "world-of-warcraft|297566", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sun-Soaked_Beach_Shorts", "t": "Sun-Soaked Beach Shorts"}

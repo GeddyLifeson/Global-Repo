@@ -16,24 +16,24 @@
 {"id": "world-of-warcraft|301449", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tommi_Spazzratchet", "t": "Tommi Spazzratchet"}
 {"id": "world-of-warcraft|301455", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tormented_Hood", "t": "Tormented Hood"}
 {"id": "world-of-warcraft|301457", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tormented_Steam", "t": "Tormented Steam"}
-{"id": "world-of-warcraft|301458", "b": 1, "n": "Torgando Featherhoof", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Torgando_Featherhoof", "s": "Torgando Featherhoof is a tauren located at the Gala of Gifts in Durotar during Love is in the Air.", "t": "Torgando Featherhoof"}
+{"id": "world-of-warcraft|301458", "u": "https://warcraft.wiki.gg/wiki/Torgando_Featherhoof", "t": "Torgando Featherhoof", "b": 1, "n": "Torgando Featherhoof", "p": [], "x": [], "f": [], "z": "none stated: donation NPC, no ability stated", "st": "game", "s": "Torgando Featherhoof is a tauren located at the Gala of Gifts in Durotar during Love is in the Air.", "fq": ""}
 {"id": "world-of-warcraft|301459", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Letter", "t": "Torn Letter"}
 {"id": "world-of-warcraft|301460", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Shaman%27s_Notes", "t": "Torn Shaman's Notes"}
 {"id": "world-of-warcraft|301461", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torchlight_Mine", "t": "Torchlight Mine"}
 {"id": "world-of-warcraft|301462", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torchbearer%27s_Haversack", "t": "Torchbearer's Haversack"}
 {"id": "world-of-warcraft|301463", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tor_Kieldaz", "t": "Tor Kieldaz"}
 {"id": "world-of-warcraft|301464", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Spell_Notes", "t": "Torn Spell Notes", "z": ""}
-{"id": "world-of-warcraft|301466", "b": 1, "n": "Torchsnarl", "p": [], "x": ["stun"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Torchsnarl", "s": "Torchsnarl is a swolbold located in the Ringing Deeps.", "t": "Torchsnarl"}
-{"id": "world-of-warcraft|301467", "b": 1, "n": "Tordrin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tordrin", "s": "Tordrin is an earthen located in Rambleshire on the Isle of Dorn.", "t": "Tordrin"}
+{"id": "world-of-warcraft|301466", "u": "https://warcraft.wiki.gg/wiki/Torchsnarl", "t": "Torchsnarl", "b": 1, "n": "Torchsnarl", "p": [], "x": ["grappling", "fire melee"], "f": [], "z": "", "st": "game", "s": "Torchsnarl is a swolbold located in the Ringing Deeps.", "fq": ""}
+{"id": "world-of-warcraft|301467", "u": "https://warcraft.wiki.gg/wiki/Tordrin", "t": "Tordrin", "b": 1, "n": "Tordrin", "p": [], "x": [], "f": [], "z": "none stated: flight master dialogue, no ability stated", "st": "game", "s": "Tordrin is an earthen located in Rambleshire on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|301468", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tormented_Ancient", "t": "Tormented Ancient"}
 {"id": "world-of-warcraft|301469", "b": 0, "u": "", "t": "", "z": "no source page: no page"}
 {"id": "world-of-warcraft|301470", "b": 0, "u": "", "t": "", "z": "no source page: no page"}
 {"id": "world-of-warcraft|301471", "b": 0, "u": "", "t": "", "z": "no source page: no page"}
 {"id": "world-of-warcraft|301472", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Dreams", "t": "Torn Dreams"}
 {"id": "world-of-warcraft|301473", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tormented_Dead", "t": "Tormented Dead"}
-{"id": "world-of-warcraft|301476", "b": 1, "n": "Torky Greasepalm", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Torky_Greasepalm", "s": "Torky Greasepalm is a goblin located in Slam Central Station in Undermine.", "t": "Torky Greasepalm"}
+{"id": "world-of-warcraft|301476", "u": "https://warcraft.wiki.gg/wiki/Torky_Greasepalm", "t": "Torky Greasepalm", "b": 1, "n": "Torky Greasepalm", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Torky Greasepalm is a goblin located in Slam Central Station in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|301477", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Paper", "t": "Torn Paper"}
-{"id": "world-of-warcraft|301479", "b": 1, "n": "Torie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Torie", "s": "__NOTOC__ Torie, whose real name is Toridormi, is a bronze dragon in human visage located south of the Coreway in Dornogal, as part of the Horrific Visions Revisited base camp.", "t": "Torie"}
+{"id": "world-of-warcraft|301479", "u": "https://warcraft.wiki.gg/wiki/Torie", "t": "Torie", "b": 1, "n": "Torie", "p": [{"id": "dragon_form", "m": 1, "q": "is a bronze dragon in human visage located south of the Coreway in Dornogal", "c": "m"}], "x": ["shapeshifting"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Torie, whose real name is Toridormi, is a bronze dragon in human visage located south of the Coreway in Dornogal, as part of the Horrific Visions Revisited base camp.", "fq": ""}
 {"id": "world-of-warcraft|301481", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Gossamer_Scrap", "t": "Torn Gossamer Scrap"}
 {"id": "world-of-warcraft|301482", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Manuscript_Page", "t": "Torn Manuscript Page"}
 {"id": "world-of-warcraft|301484", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torn_Voidscript_Page", "t": "Torn Voidscript Page"}
@@ -57,7 +57,7 @@
 {"id": "world-of-warcraft|301523", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torrent_Elemental", "t": "Torrent Elemental"}
 {"id": "world-of-warcraft|301524", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Totem_of_Tormented_Ancestry", "t": "Totem of Tormented Ancestry"}
 {"id": "world-of-warcraft|301529", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Totem_of_Earthen_Vitality", "t": "Totem of Earthen Vitality"}
-{"id": "world-of-warcraft|301530", "b": 1, "n": "Torran Dellain", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Torran_Dellain", "s": "Torran Dellain is an Arathi stable master located in Dunelle's Kindness in Hallowfall.", "t": "Torran Dellain"}
+{"id": "world-of-warcraft|301530", "u": "https://warcraft.wiki.gg/wiki/Torran_Dellain", "t": "Torran Dellain", "b": 1, "n": "Torran Dellain", "p": [], "x": [], "f": [], "z": "none stated: stable master vendor, no ability stated", "st": "game", "s": "Torran Dellain is an Arathi stable master located in Dunelle's Kindness in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|301532", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Totem_of_Conductive_Currents", "t": "Totem of Conductive Currents"}
 {"id": "world-of-warcraft|301533", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Totem_of_the_Elements", "t": "Totem of the Elements"}
 {"id": "world-of-warcraft|301534", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Totem_of_Relentless_Thunder", "t": "Totem of Relentless Thunder"}
@@ -71,12 +71,12 @@
 {"id": "world-of-warcraft|301543", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torrential_Runekey", "t": "Torrential Runekey"}
 {"id": "world-of-warcraft|301544", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torq%27s_Big_Red_Button", "t": "Torq's Big Red Button"}
 {"id": "world-of-warcraft|301545", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torq%27s_Biggest_Fan", "t": "Torq's Biggest Fan"}
-{"id": "world-of-warcraft|301546", "b": 1, "n": "__NOTOC__\nTorq", "p": [], "x": [], "f": [], "z": "none stated: Abilities section empty", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Torq", "s": "__NOTOC__ Torq is a gorilla champion of the Cauldron of Carnage in Undermine and rival to the molten mechasaur Flarendo the Furious.", "t": "Torq"}
+{"id": "world-of-warcraft|301546", "u": "https://warcraft.wiki.gg/wiki/Torq", "t": "Torq", "b": 1, "n": "Torq", "p": [], "x": [], "f": [], "z": "none stated: gorilla champion, no ability stated", "st": "game", "s": "__NOTOC__ Torq is a gorilla champion of the Cauldron of Carnage in Undermine and rival to the molten mechasaur Flarendo the Furious.", "fq": ""}
 {"id": "world-of-warcraft|301548", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tossed_and_Torqued", "t": "Tossed and Torqued"}
 {"id": "world-of-warcraft|301549", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tortured_Student", "t": "Tortured Student"}
 {"id": "world-of-warcraft|301552", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Touch_of_Malice", "t": "Touch of Malice"}
 {"id": "world-of-warcraft|301556", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Touch_of_Renewal", "t": "Touch of Renewal"}
-{"id": "world-of-warcraft|301558", "b": 1, "n": "Torundo the Grizzled", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Torundo_the_Grizzled", "s": "Torundo the Grizzled is an elder and war advisor of the Amani tribe, who has served his tribe ever since the times of Zul'jin, advising later both his daughter-in-law and granddaughter.", "t": "Torundo the Grizzled"}
+{"id": "world-of-warcraft|301558", "u": "https://warcraft.wiki.gg/wiki/Torundo_the_Grizzled", "t": "Torundo the Grizzled", "b": 1, "n": "Torundo the Grizzled", "p": [], "x": [], "f": [], "z": "none stated: elder war advisor, no ability stated", "st": "game", "s": "Torundo the Grizzled is an elder and war advisor of the Amani tribe, who has served his tribe ever since the times of Zul'jin, advising later both his daughter-in-law and granddaughter.", "fq": ""}
 {"id": "world-of-warcraft|301559", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tortollan_Visitor", "t": "Tortollan Visitor"}
 {"id": "world-of-warcraft|301560", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Totem_Remnant", "t": "Totem Remnant"}
 {"id": "world-of-warcraft|301561", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Toughened_Amani_Leather_Wrap", "t": "Toughened Amani Leather Wrap"}
@@ -163,7 +163,7 @@
 {"id": "world-of-warcraft|301665", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trader%27s_Crimson_Sarong", "t": "Trader's Crimson Sarong"}
 {"id": "world-of-warcraft|301666", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trader%27s_Lively_Sarong", "t": "Trader's Lively Sarong"}
 {"id": "world-of-warcraft|301668", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trailblazer%27s_Toughened_Coif", "t": "Trailblazer's Toughened Coif"}
-{"id": "world-of-warcraft|301670", "b": 1, "n": "Tracker Zo'korss", "p": [], "x": ["arcane trap", "root"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tracker_Zo%27korss", "s": "Tracker Zo'korss is a broker located at the bridge leading to the Grand Menagerie in Tazavesh, the Veiled Market.", "t": "Tracker Zo'korss"}
+{"id": "world-of-warcraft|301670", "u": "https://warcraft.wiki.gg/wiki/Tracker_Zo%27korss", "t": "Tracker Zo'korss", "b": 1, "n": "Tracker Zo'korss", "p": [], "x": ["arcane trap", "binding magic", "root magic"], "f": [], "z": "", "st": "game", "s": "Tracker Zo'korss is a broker located at the bridge leading to the Grand Menagerie in Tazavesh, the Veiled Market.", "fq": ""}
 {"id": "world-of-warcraft|301672", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trainee%27s_Outrider_Wolf", "t": "Trainee's Outrider Wolf"}
 {"id": "world-of-warcraft|301673", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trader%27s_Brick_Sarong", "t": "Trader's Brick Sarong"}
 {"id": "world-of-warcraft|301675", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trailseeker%27s_Armbands", "t": "Trailseeker's Armbands"}
@@ -174,18 +174,18 @@
 {"id": "world-of-warcraft|301680", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trailseeker%27s_Chain", "t": "Trailseeker's Chain"}
 {"id": "world-of-warcraft|301681", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trailseeker%27s_Pauldrons", "t": "Trailseeker's Pauldrons"}
 {"id": "world-of-warcraft|301682", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trailseeker%27s_Legguards", "t": "Trailseeker's Legguards"}
-{"id": "world-of-warcraft|301684", "b": 1, "n": "Trader Harthan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trader_Harthan", "s": "Trader Harthan is an earthen located at the Forgegrounds in Dornogal.", "t": "Trader Harthan"}
+{"id": "world-of-warcraft|301684", "u": "https://warcraft.wiki.gg/wiki/Trader_Harthan", "t": "Trader Harthan", "b": 1, "n": "Trader Harthan", "p": [], "x": [], "f": [], "z": "none stated: earthen NPC, no ability stated", "st": "game", "s": "Trader Harthan is an earthen located at the Forgegrounds in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|301687", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trade_Partners", "t": "Trade Partners"}
 {"id": "world-of-warcraft|301688", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trained_Stormrook", "t": "Trained Stormrook"}
 {"id": "world-of-warcraft|301689", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trained_Sandsnapper", "t": "Trained Sandsnapper"}
 {"id": "world-of-warcraft|301690", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Traditional_Nuptial_Shoulderpads", "t": "Traditional Nuptial Shoulderpads"}
-{"id": "world-of-warcraft|301691", "b": 1, "n": "NPC\nTraeya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Traeya", "s": "Traeya is a tauren armor vendor located outside the Caverns of Time in Tanaris during WoW's Anniversary events.", "t": "Traeya"}
+{"id": "world-of-warcraft|301691", "u": "https://warcraft.wiki.gg/wiki/Traeya", "t": "Traeya", "b": 1, "n": "Traeya", "p": [], "x": [], "f": [], "z": "none stated: armor vendor, no ability stated", "st": "game", "s": "NPC Traeya is a tauren armor vendor located outside the Caverns of Time in Tanaris during WoW's Anniversary events.", "fq": ""}
 {"id": "world-of-warcraft|301693", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tracking_Quest", "t": "Tracking Quest"}
 {"id": "world-of-warcraft|301695", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Toy_Trouble", "t": "Toy Trouble"}
 {"id": "world-of-warcraft|301700", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Toy_Pile", "t": "Toy Pile", "z": ""}
 {"id": "world-of-warcraft|301701", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trained_Shalewing", "t": "Trained Shalewing"}
-{"id": "world-of-warcraft|301702", "b": 1, "n": "Blackrock Depths\nmob\nToxitron Mk. II", "p": [], "x": ["poison"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Toxitron_Mk._II", "s": "Toxitron Mk.", "t": "Toxitron Mk. II"}
-{"id": "world-of-warcraft|301704", "b": 1, "n": "Trackpit King", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trackpit_King", "s": "The Trackpit King is a rat located with several Trackpit Nibblers below the Slam Central Station in the Undermine.", "t": "Trackpit King"}
+{"id": "world-of-warcraft|301702", "u": "https://warcraft.wiki.gg/wiki/Toxitron_Mk._II", "t": "Toxitron Mk. II", "b": 1, "n": "Toxitron Mk. II", "p": [{"id": "immortal_body", "m": 1, "q": "Immortality is mine!", "c": "l"}], "x": ["chemical bombs", "golem buff", "poison", "poison debuff"], "f": [], "z": "", "st": "game", "s": "Blackrock Depths mob Toxitron Mk.", "fq": ""}
+{"id": "world-of-warcraft|301704", "u": "https://warcraft.wiki.gg/wiki/Trackpit_King", "t": "Trackpit King", "b": 1, "n": "Trackpit King", "p": [], "x": [], "f": [], "z": "none stated: rat creature, no ability stated", "st": "game", "s": "The Trackpit King is a rat located with several Trackpit Nibblers below the Slam Central Station in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|301705", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trackpit_Nibbler", "t": "Trackpit Nibbler"}
 {"id": "world-of-warcraft|301706", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tradewind_%26_Crow%3A_Dreamgrove_Detectives", "t": "Tradewind & Crow: Dreamgrove Detectives"}
 {"id": "world-of-warcraft|301707", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trade-Duke", "t": "Trade-Duke"}
@@ -200,8 +200,8 @@
 {"id": "world-of-warcraft|301716", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tracker%27s_Goggles", "t": "Tracker's Goggles"}
 {"id": "world-of-warcraft|301717", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trainee_Swooppup", "t": "Trainee Swooppup"}
 {"id": "world-of-warcraft|301718", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trade_Prince_Gallywix_%28Worldbreaker%29", "t": "Trade Prince Gallywix (Worldbreaker)"}
-{"id": "world-of-warcraft|301721", "b": 1, "n": "Tazavesh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trader_Ba%27kril", "s": "Trader Ba'kril is a broker located in Tazavesh, the Veiled Market.", "t": "Trader Ba'kril"}
-{"id": "world-of-warcraft|301722", "b": 1, "n": "Trader Ba'no", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trader_Ba%27no", "s": "Trader Ba'no is a broker that can be found standing next to Lady Darkglen at Shadow Point on K'aresh.", "t": "Trader Ba'no"}
+{"id": "world-of-warcraft|301721", "u": "https://warcraft.wiki.gg/wiki/Trader_Ba%27kril", "t": "Trader Ba'kril", "b": 1, "n": "Trader Ba'kril", "p": [], "x": [], "f": [], "z": "none stated: broker, no ability stated", "st": "game", "s": "Tazavesh, the Veiled Market Trader Ba'kril is a broker located in Tazavesh, the Veiled Market.", "fq": ""}
+{"id": "world-of-warcraft|301722", "u": "https://warcraft.wiki.gg/wiki/Trader_Ba%27no", "t": "Trader Ba'no", "b": 1, "n": "Trader Ba'no", "p": [], "x": [], "f": [], "z": "none stated: broker retainer, no ability stated", "st": "game", "s": "Trader Ba'no is a broker that can be found standing next to Lady Darkglen at Shadow Point on K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|301724", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trained_Jungle_Lory", "t": "Trained Jungle Lory"}
 {"id": "world-of-warcraft|301726", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trained_Mana_Saber", "t": "Trained Mana Saber"}
 {"id": "world-of-warcraft|301727", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trained_Hawk", "t": "Trained Hawk"}
@@ -226,7 +226,7 @@
 {"id": "world-of-warcraft|301752", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trapped_Critter", "t": "Trapped Critter"}
 {"id": "world-of-warcraft|301753", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trap_Card", "t": "Trap Card"}
 {"id": "world-of-warcraft|301754", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tranquil_Strand", "t": "Tranquil Strand"}
-{"id": "world-of-warcraft|301755", "b": 1, "n": "Trangad", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trangad", "s": "Trangad is an earthen located in the Lapidarium in the Fissure in Dornogal.", "t": "Trangad"}
+{"id": "world-of-warcraft|301755", "u": "https://warcraft.wiki.gg/wiki/Trangad", "t": "Trangad", "b": 1, "n": "Trangad", "p": [], "x": [], "f": [], "z": "none stated: earthen craftsman, no ability stated", "st": "game", "s": "Trangad is an earthen located in the Lapidarium in the Fissure in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|301756", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Transcendence%3A_Linked_Spirits", "t": "Transcendence: Linked Spirits"}
 {"id": "world-of-warcraft|301758", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Transpositional_Anomaly", "t": "Transpositional Anomaly"}
 {"id": "world-of-warcraft|301763", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Transformatory_Drudge", "t": "Transformatory Drudge"}

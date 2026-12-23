@@ -81,7 +81,7 @@
 {"id": "world-of-warcraft|197958", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Start_Location", "t": "Start Location"}
 {"id": "world-of-warcraft|197960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stardust", "t": "Stardust"}
 {"id": "world-of-warcraft|197962", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starlight_Gauntlets", "t": "Starlight Gauntlets"}
-{"id": "world-of-warcraft|197963", "b": 1, "n": "Stanley", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stanley_%28dog%29", "s": "Stanley is a dog found in the Hillsbrad Foothills.", "t": "Stanley (dog)"}
+{"id": "world-of-warcraft|197963", "u": "https://wowpedia.fandom.com/wiki/Stanley_%28dog%29", "t": "Stanley (dog)", "b": 1, "n": "Stanley (dog)", "p": [], "x": ["enraged"], "f": [], "z": "", "st": "game", "s": "Stanley is a dog found in the Hillsbrad Foothills.", "fq": ""}
 {"id": "world-of-warcraft|197964", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starving_Dire_Wolf", "t": "Starving Dire Wolf"}
 {"id": "world-of-warcraft|197971", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starlight_Dagger", "t": "Starlight Dagger"}
 {"id": "world-of-warcraft|197972", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steady_Bastard_Sword", "t": "Steady Bastard Sword"}
@@ -112,7 +112,7 @@
 {"id": "world-of-warcraft|198060", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starfall_Girdle", "t": "Starfall Girdle"}
 {"id": "world-of-warcraft|198061", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starwatcher%27s_Binding", "t": "Starwatcher's Binding"}
 {"id": "world-of-warcraft|198064", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stark_Ametrine", "t": "Stark Ametrine"}
-{"id": "world-of-warcraft|198066", "b": 1, "n": "Steadfast", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Steadfast", "s": "Steadfast was the mount of the legendary Uther the Lightbringer.", "t": "Steadfast"}
+{"id": "world-of-warcraft|198066", "u": "https://wowpedia.fandom.com/wiki/Steadfast", "t": "Steadfast", "b": 1, "n": "Steadfast", "p": [], "x": [], "f": [], "z": "none stated: warhorse mount of Uther, no ability stated", "st": "game", "s": "Steadfast was the mount of the legendary Uther the Lightbringer.", "fq": ""}
 {"id": "world-of-warcraft|198067", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Startled", "t": "Startled"}
 {"id": "world-of-warcraft|198072", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starvation_Vest", "t": "Starvation Vest"}
 {"id": "world-of-warcraft|198078", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starsurge", "t": "Starsurge"}
@@ -138,16 +138,16 @@
 {"id": "world-of-warcraft|198160", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starfall_Outpost", "t": "Starfall Outpost"}
 {"id": "world-of-warcraft|198162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starrgo%27s_Walking_Stick", "t": "Starrgo's Walking Stick"}
 {"id": "world-of-warcraft|198163", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starlight_Beacon", "t": "Starlight Beacon"}
-{"id": "world-of-warcraft|198168", "b": 1, "n": "Starlys Strongbow", "p": [], "x": ["archery"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Starlys_Strongbow", "s": "__NOTOC__ Starlys Strongbow is an undead night elf located at Ravencourt in Val'sharah.", "t": "Starlys Strongbow"}
+{"id": "world-of-warcraft|198168", "u": "https://wowpedia.fandom.com/wiki/Starlys_Strongbow", "t": "Starlys Strongbow", "b": 1, "n": "Starlys Strongbow", "p": [], "x": ["undead", "shoot", "acrobatic strike", "rebounding blades"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Starlys Strongbow is an undead night elf located at Ravencourt in Val'sharah.", "fq": ""}
 {"id": "world-of-warcraft|198169", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stareye%27s_Orders", "t": "Stareye's Orders"}
 {"id": "world-of-warcraft|198172", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stareye_Gem", "t": "Stareye Gem"}
 {"id": "world-of-warcraft|198176", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starstalker%27s_Point", "t": "Starstalker's Point"}
 {"id": "world-of-warcraft|198177", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starfall_Sentinel", "t": "Starfall Sentinel"}
 {"id": "world-of-warcraft|198183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starsong_Refuge", "t": "Starsong Refuge"}
-{"id": "world-of-warcraft|198185", "b": 1, "n": "Starbuck", "p": [], "x": [], "f": [], "z": "none stated: only generic damage abilities (hoof stomp, charge, arcane damage) with no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Starbuck", "s": "__NOTOC__ Starbuck is a stag located in Stormtorn Foothills in Stormheim.", "t": "Starbuck"}
-{"id": "world-of-warcraft|198190", "b": 1, "n": "Starlight Sinclair", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Starlight_Sinclair", "s": "Starlight Sinclair is a gnome Alliance Prideful Gladiator quartermaster found inside the Lion's Redoubt tower on the Serpent's Spine.", "t": "Starlight Sinclair"}
+{"id": "world-of-warcraft|198185", "u": "https://wowpedia.fandom.com/wiki/Starbuck", "t": "Starbuck", "b": 1, "n": "Starbuck", "p": [], "x": ["hoof stomp", "rising star", "territorial charge"], "f": [], "z": "", "st": "game", "s": "Stormheim __NOTOC__ Starbuck is a stag located in Stormtorn Foothills in Stormheim.", "fq": ""}
+{"id": "world-of-warcraft|198190", "u": "https://wowpedia.fandom.com/wiki/Starlight_Sinclair", "t": "Starlight Sinclair", "b": 1, "n": "Starlight Sinclair", "p": [], "x": [], "f": [], "z": "none stated: gnome quartermaster vendor, no ability stated", "st": "game", "s": "Starlight Sinclair is a gnome Alliance Prideful Gladiator quartermaster found inside the Lion's Redoubt tower on the Serpent's Spine.", "fq": ""}
 {"id": "world-of-warcraft|198198", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starving_Ettin", "t": "Starving Ettin"}
-{"id": "world-of-warcraft|198200", "b": 1, "n": "Stavvius the Cutthrat", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stavvius_the_Cutthrat", "s": "Stavvius the Cutthrat is a man'ari eredar who was a part of the Legion hunting party that found Graham Silverclaw and his scouts on the edge of Suramar and Azsuna.", "t": "Stavvius the Cutthrat"}
+{"id": "world-of-warcraft|198200", "u": "https://wowpedia.fandom.com/wiki/Stavvius_the_Cutthrat", "t": "Stavvius the Cutthrat", "b": 1, "n": "Stavvius the Cutthrat", "p": [], "x": [], "f": [], "z": "none stated: eredar Legion hunter, no ability stated", "st": "game", "s": "Stavvius the Cutthrat is a man'ari eredar who was a part of the Legion hunting party that found Graham Silverclaw and his scouts on the edge of Suramar and Azsuna.", "fq": ""}
 {"id": "world-of-warcraft|198205", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starcursed_Voidstrider", "t": "Starcursed Voidstrider"}
 {"id": "world-of-warcraft|198209", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stashed_Emergency_Rucksack", "t": "Stashed Emergency Rucksack"}
 {"id": "world-of-warcraft|198212", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stasis_Block%3A_Trion", "t": "Stasis Block: Trion"}
@@ -161,7 +161,7 @@
 {"id": "world-of-warcraft|198235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stanley_Townsend", "t": "Stanley Townsend"}
 {"id": "world-of-warcraft|198237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starhook_Special_Blend", "t": "Starhook Special Blend"}
 {"id": "world-of-warcraft|198239", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starfall_Relic", "t": "Starfall Relic"}
-{"id": "world-of-warcraft|198240", "b": 1, "n": "Starcaller Ellana", "p": [], "x": [], "f": [], "z": "none stated: only generic Arcane damage spells (Moonfire, Starfall) with no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Starcaller_Ellana", "s": "__NOTOC__ Starcaller Ellana is a worgen located on the expedition isles.", "t": "Starcaller Ellana"}
+{"id": "world-of-warcraft|198240", "u": "https://wowpedia.fandom.com/wiki/Starcaller_Ellana", "t": "Starcaller Ellana", "b": 1, "n": "Starcaller Ellana", "p": [], "x": ["moonfire", "starfall"], "f": [], "z": "", "st": "game", "s": "Island Expedition __NOTOC__ Starcaller Ellana is a worgen located on the expedition isles.", "fq": ""}
 {"id": "world-of-warcraft|198242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Static_Induction_Matrix", "t": "Static Induction Matrix"}
 {"id": "world-of-warcraft|198243", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stasis_Rune", "t": "Stasis Rune"}
 {"id": "world-of-warcraft|198246", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starfish_Meat", "t": "Starfish Meat"}
@@ -186,11 +186,11 @@
 {"id": "world-of-warcraft|198280", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starshroud_Boots", "t": "Starshroud Boots"}
 {"id": "world-of-warcraft|198282", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starry_Dreamfoal", "t": "Starry Dreamfoal"}
 {"id": "world-of-warcraft|198283", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starshroud_Breeches", "t": "Starshroud Breeches"}
-{"id": "world-of-warcraft|198285", "b": 1, "n": "Starbright", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Starbright", "s": "Starbright is a faerie located in Darkreach in Ardenweald.", "t": "Starbright"}
+{"id": "world-of-warcraft|198285", "u": "https://wowpedia.fandom.com/wiki/Starbright", "t": "Starbright", "b": 1, "n": "Starbright", "p": [], "x": [], "f": [], "z": "none stated: faerie in Ardenweald, no ability stated", "st": "game", "s": "Ardenweald Starbright is a faerie located in Darkreach in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|198287", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steak_a_la_Mode", "t": "Steak a la Mode"}
 {"id": "world-of-warcraft|198292", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Standing_Rock", "t": "Standing Rock"}
 {"id": "world-of-warcraft|198293", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starlight_Crane", "t": "Starlight Crane"}
-{"id": "world-of-warcraft|198297", "b": 1, "n": "Stanikos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stanikos", "s": "Stanikos is a steward located in Stanikos's Hollow in Bastion.", "t": "Stanikos"}
+{"id": "world-of-warcraft|198297", "u": "https://wowpedia.fandom.com/wiki/Stanikos", "t": "Stanikos", "b": 1, "n": "Stanikos", "p": [], "x": [], "f": [], "z": "none stated: steward and fan, no ability stated", "st": "game", "s": "Stanikos is a steward located in Stanikos's Hollow in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|198298", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stanikos%27s_Hollow", "t": "Stanikos's Hollow"}
 {"id": "world-of-warcraft|198299", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Statue_to_Ravnyr", "t": "Statue to Ravnyr"}
 {"id": "world-of-warcraft|198303", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stave_of_Dark_Passions", "t": "Stave of Dark Passions"}
@@ -208,10 +208,10 @@
 {"id": "world-of-warcraft|198326", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Static_Field_Totem", "t": "Static Field Totem"}
 {"id": "world-of-warcraft|198327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Statue_of_Tyr%27s_Herald", "t": "Statue of Tyr's Herald"}
 {"id": "world-of-warcraft|198328", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steady_Nozdorite", "t": "Steady Nozdorite"}
-{"id": "world-of-warcraft|198332", "b": 1, "n": "Starsha", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Starsha", "s": "Starsha is a porcupine located in in Shady Sanctuary the Ohn'ahran Plains.", "t": "Starsha"}
+{"id": "world-of-warcraft|198332", "u": "https://wowpedia.fandom.com/wiki/Starsha", "t": "Starsha", "b": 1, "n": "Starsha", "p": [], "x": [], "f": [], "z": "none stated: porcupine, no ability stated", "st": "game", "s": "Starsha is a porcupine located in in Shady Sanctuary the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|198333", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Starving_Proto-Drake", "t": "Starving Proto-Drake"}
 {"id": "world-of-warcraft|198335", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Static-Charged_Hippogryph", "t": "Static-Charged Hippogryph"}
-{"id": "world-of-warcraft|198336", "b": 1, "n": "Stargazer Zenoth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stargazer_Zenoth", "s": "__NOTOC__ Stargazer Zenoth is a dracthyr located in Thaldraszus.", "t": "Stargazer Zenoth"}
+{"id": "world-of-warcraft|198336", "u": "https://wowpedia.fandom.com/wiki/Stargazer_Zenoth", "t": "Stargazer Zenoth", "b": 1, "n": "Stargazer Zenoth", "p": [], "x": [], "f": [], "z": "none stated: dracthyr in Thaldraszus, no ability stated", "st": "game", "s": "__NOTOC__ Stargazer Zenoth is a dracthyr located in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|198337", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stasis_Sand", "t": "Stasis Sand"}
 {"id": "world-of-warcraft|198340", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steadfast_Cobalt_Bulwark", "t": "Steadfast Cobalt Bulwark"}
 {"id": "world-of-warcraft|198341", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stasis-Freed_Leggings", "t": "Stasis-Freed Leggings"}
@@ -221,14 +221,14 @@
 {"id": "world-of-warcraft|198350", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steel", "t": "Steel"}
 {"id": "world-of-warcraft|198351", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steelgrill%27s_Depot", "t": "Steelgrill's Depot"}
 {"id": "world-of-warcraft|198352", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steel_Weapon_Chain", "t": "Steel Weapon Chain"}
-{"id": "world-of-warcraft|198355", "b": 1, "n": "Stephanie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stephanie", "s": "Stephanie was a villager who greeted Arthas Menethil at a village between the Silver Hand encampment and Strahnbrad.", "t": "Stephanie"}
+{"id": "world-of-warcraft|198355", "u": "https://wowpedia.fandom.com/wiki/Stephanie", "t": "Stephanie", "b": 1, "n": "Stephanie", "p": [], "x": [], "f": [], "z": "none stated: villager greeting Arthas, no ability stated", "st": "game", "s": "Stephanie was a villager who greeted Arthas Menethil at a village between the Silver Hand encampment and Strahnbrad.", "fq": ""}
 {"id": "world-of-warcraft|198356", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stendel%27s_Pond", "t": "Stendel's Pond"}
 {"id": "world-of-warcraft|198358", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steamed_Mandu", "t": "Steamed Mandu"}
 {"id": "world-of-warcraft|198359", "b": 2, "k": "armor", "n": "Steel Breastplate", "m": 1, "q": "encases the wearer in a steel cage that protects their vital organs from harm", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Steel_Breastplate", "s": "The Steel Breastplate encases the wearer in a steel cage that protects their vital organs from harm.", "t": "Steel Breastplate"}
 {"id": "world-of-warcraft|198360", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steel_Plate_Helm", "t": "Steel Plate Helm"}
 {"id": "world-of-warcraft|198364", "b": 2, "k": "vehicle", "n": "Steam tank", "m": 3, "q": "cumbersome, heavily armored vehicles, that are mobile siege weapons", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Steam_tank", "s": "Dwarven steam tanks are cumbersome, heavily armored vehicles, that are mobile siege weapons piloted by brave and sometimes reckless dwarves.", "t": "Steam tank"}
-{"id": "world-of-warcraft|198365", "b": 1, "n": "Sten Stoutarm", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sten_Stoutarm", "s": "Sten Stoutarm is a dwarf quest giver located in Coldridge Valley in Dun Morogh.", "t": "Sten Stoutarm"}
-{"id": "world-of-warcraft|198366", "b": 1, "n": "Stephen Bhartec", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Stephen_Bhartec", "s": "Stephen Bhartec is a skeleton at a roadside camp northeast of Deathknell in Tirisfal Glades.", "t": "Stephen Bhartec"}
+{"id": "world-of-warcraft|198365", "u": "https://wowpedia.fandom.com/wiki/Sten_Stoutarm", "t": "Sten Stoutarm", "b": 1, "n": "Sten Stoutarm", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Sten Stoutarm is a dwarf quest giver located in Coldridge Valley in Dun Morogh.", "fq": ""}
+{"id": "world-of-warcraft|198366", "u": "https://wowpedia.fandom.com/wiki/Stephen_Bhartec", "t": "Stephen Bhartec", "b": 1, "n": "Stephen Bhartec", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Stephen Bhartec is a skeleton at a roadside camp northeast of Deathknell in Tirisfal Glades.", "fq": ""}
 {"id": "world-of-warcraft|198367", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steelsnap_%28quest%29", "t": "Steelsnap (quest)"}
 {"id": "world-of-warcraft|198368", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Steamvault", "t": "Steamvault"}
 {"id": "world-of-warcraft|198370", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Stealing_Supplies", "t": "Stealing Supplies"}

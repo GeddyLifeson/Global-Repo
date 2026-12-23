@@ -1,4 +1,4 @@
-{"id": "xenoblade|7358", "b": 1, "n": "Gerugu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gerugu", "s": "Gerugu (Japanese: , Gurerī) is a Nopon in Xenoblade Chronicles .", "t": "Gerugu"}
+{"id": "xenoblade|7358", "u": "https://xenoblade.fandom.com/wiki/Gerugu", "t": "Gerugu", "b": 1, "n": "Gerugu", "p": [], "x": [], "f": [], "z": "none stated: merchant, no ability stated", "st": "game", "s": "Gerugu (Japanese: , Gurerī) is a Nopon in Xenoblade Chronicles .", "fq": ""}
 {"id": "xenoblade|7359", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Getting_Bigger%21", "t": "Getting Bigger!"}
 {"id": "xenoblade|7360", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gem_Man%27s_Stall", "t": "Gem Man's Stall"}
 {"id": "xenoblade|7361", "b": 2, "k": "armor", "n": "General's Boots", "m": 1, "q": "The General's Boots are light feet armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/General%27s_Boots", "s": "The General's Boots are light feet armour in .", "t": "General's Boots"}
@@ -12,18 +12,18 @@
 {"id": "xenoblade|7369", "b": 2, "k": "armor", "n": "Gemini Leggings", "m": 1, "q": "Gemini Leggings are medium legs armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gemini_Leggings", "s": "Gemini Leggings are medium legs armour in Xenoblade Chronicles.", "t": "Gemini Leggings"}
 {"id": "xenoblade|7370", "b": 2, "k": "armor", "n": "Gemini Boots", "m": 1, "q": "Gemini Boots are medium feet armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gemini_Boots", "s": "Gemini Boots are medium feet armour in Xenoblade Chronicles.", "t": "Gemini Boots"}
 {"id": "xenoblade|7371", "b": 2, "k": "armor", "n": "Gemini Gauntlets", "m": 1, "q": "Gemini Gauntlets are medium arms armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gemini_Gauntlets", "s": "Gemini Gauntlets are medium arms armour in Xenoblade Chronicles.", "t": "Gemini Gauntlets"}
-{"id": "xenoblade|7372", "b": 1, "n": "Gentle Mother Armu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gentle_Mother_Armu", "s": "Gentle Mother Armu (Japanese: , Onkōna Bikkumamu) is a Unique Monster in .", "t": "Gentle Mother Armu"}
+{"id": "xenoblade|7372", "u": "https://xenoblade.fandom.com/wiki/Gentle_Mother_Armu", "t": "Gentle Mother Armu", "b": 1, "n": "Gentle Mother Armu", "p": [], "x": ["retreat to water", "armu plough", "armu call", "gore", "ferocious gore"], "f": [], "z": "", "st": "game", "s": "Gentle Mother Armu (Japanese: , Onkōna Bikkumamu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|7373", "b": 2, "k": "weapon", "n": "Gale Shot", "m": 1, "q": "It is an ether rifle wielded by Sharla", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gale_Shot", "s": "The Gale Shot (Japanese: , Geirushotto) is a weapon in .", "t": "Gale Shot"}
-{"id": "xenoblade|7374", "b": 1, "n": "Gentle Rodriguez", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gentle_Rodriguez", "s": "Gentle Rodriguez (Japanese: , Jūnanna Rodorigesu, lit.", "t": "Gentle Rodriguez"}
+{"id": "xenoblade|7374", "u": "https://xenoblade.fandom.com/wiki/Gentle_Rodriguez", "t": "Gentle Rodriguez", "b": 1, "n": "Gentle Rodriguez", "p": [], "x": ["gorge", "hp steal", "smash", "big body press", "bind"], "f": [], "z": "", "st": "game", "s": "Gentle Rodriguez (Japanese: , Jūnanna Rodorigesu, lit.", "fq": ""}
 {"id": "xenoblade|7375", "b": 2, "k": "weapon", "n": "Gadolt's Rifle", "m": 1, "q": "It is an ether rifle, usable by Sharla.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gadolt%27s_Rifle", "s": "Gadolt's Rifle (Japanese: , Gadokasutamuraifuru, Gadolt Custom Rifle) is a weapon in .", "t": "Gadolt's Rifle"}
 {"id": "xenoblade|7376", "b": 2, "k": "weapon", "n": "General Driver", "m": 1, "q": "They are gunlances wielded by Reyn.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/General_Driver", "s": "General Drivers (Japanese: , Jenerarubankā) are weapons in Xenoblade Chronicles.", "t": "General Driver"}
 {"id": "xenoblade|7377", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Generic_Shaft", "t": "Generic Shaft"}
 {"id": "xenoblade|7378", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Generic_Blade", "t": "Generic Blade"}
-{"id": "xenoblade|7379", "b": 1, "n": "Furious Jozan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Furious_Jozan", "s": "Furious Jozan (Japanese: , Fundo no Jōzan) is a Unique Monster in .", "t": "Furious Jozan"}
+{"id": "xenoblade|7379", "u": "https://xenoblade.fandom.com/wiki/Furious_Jozan", "t": "Furious Jozan", "b": 1, "n": "Furious Jozan", "p": [{"id": "energy_beam", "m": 1, "q": "Ether Laser VI Talent (Ether) 1.8 – 2.0 Frontal Line", "c": "m"}], "x": ["attention seek", "invite to despair", "soul read", "predation", "delta cannon", "ether storm"], "f": [], "z": "", "st": "game", "s": "Furious Jozan (Japanese: , Fundo no Jōzan) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|7380", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Frost_Nebula", "t": "Frost Nebula"}
 {"id": "xenoblade|7382", "b": 0, "u": "https://xenoblade.fandom.com/wiki/General_Arachno_%28XC1%29", "t": "General Arachno (XC1)"}
 {"id": "xenoblade|7384", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Galahad_Fortress_Unique_Monsters", "t": "Galahad Fortress Unique Monsters"}
-{"id": "xenoblade|7385", "b": 1, "n": "Gem Man", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gem_Man", "s": "Gem Man (Japanese: , Jemu-jii) is a Homs in .", "t": "Gem Man"}
+{"id": "xenoblade|7385", "u": "https://xenoblade.fandom.com/wiki/Gem_Man", "t": "Gem Man", "b": 1, "n": "Gem Man", "p": [], "x": [], "f": [], "z": "none stated: craftsman shopkeeper, no ability stated", "st": "game", "s": "Gem Man (Japanese: , Jemu-jii) is a Homs in .", "fq": ""}
 {"id": "xenoblade|7387", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Getting_to_Know_Minnie", "t": "Getting to Know Minnie"}
 {"id": "xenoblade|7388", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Getting_to_Know_Dorothy", "t": "Getting to Know Dorothy"}
 {"id": "xenoblade|7389", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Get_the_3rd_Lift_Moving", "t": "Get the 3rd Lift Moving"}
@@ -41,11 +41,11 @@
 {"id": "xenoblade|7406", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gadolt%27s_Gun_Turret", "t": "Gadolt's Gun Turret"}
 {"id": "xenoblade|7409", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Futures_That_Lie_Ahead", "t": "Futures That Lie Ahead"}
 {"id": "xenoblade|7410", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ganglion_Antropolis", "t": "Ganglion Antropolis"}
-{"id": "xenoblade|7411", "b": 1, "n": "\"From this day forth", "p": [], "x": [], "f": [], "z": "none stated: only game arts and combat quotes, no stated supernatural power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ga_Jiarg", "s": "Ga Jiarg (Japanese: , Ga Derugu, Ga Derg; English dub: or ), or Prince Jiarg to his subjects, is a character in .", "t": "Ga Jiarg"}
+{"id": "xenoblade|7411", "u": "https://xenoblade.fandom.com/wiki/Ga_Jiarg", "t": "Ga Jiarg", "b": 1, "n": "Ga Jiarg", "p": [], "x": ["swordsmanship", "raygun", "galactic knight", "sky sunder", "bahamut wave", "starfall blade", "beam barrage", "gravity cloak", "astral healing", "gravity blast", "ether blast", "pathogen blast", "galactic cataclysm", "starfall rondo", "novalibrium", "astrolibrium", "subterfuge", "myopic screen", "inner search", "beam boost", "healing touch", "aura assault", "supreme sword", "appendage erosion", "tactical analyst", "fast forward", "starfall blossom"], "f": [], "z": "", "st": "game", "s": "\"From this day forth, we are lawless vagabonds, subject to no one!", "fq": ""}
 {"id": "xenoblade|7413", "b": 2, "k": "weapon", "n": "Gadolt's Cannon", "m": 1, "q": "They were rifles to be wielded by Sharla", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gadolt%27s_Cannon", "s": "Gadolt's Cannon were weapons designed for Xenoblade Chronicles.", "t": "Gadolt's Cannon"}
 {"id": "xenoblade|7414", "b": 0, "u": "https://xenoblade.fandom.com/wiki/G-LOW-S%E2%86%92F.S.K.O", "t": "G-LOW-S→F.S.K.O"}
 {"id": "xenoblade|7415", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ganglion", "t": "Ganglion"}
-{"id": "xenoblade|7416", "b": 1, "n": "Gerhardt", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gerhardt%2C_the_Lone_and_Proud", "s": "Gerhardt, the Lone and Proud (Japanese: , Kokō no Gēaharuto) is a Tyrant in Xenoblade Chronicles X.", "t": "Gerhardt, the Lone and Proud"}
+{"id": "xenoblade|7416", "u": "https://xenoblade.fandom.com/wiki/Gerhardt%2C_the_Lone_and_Proud", "t": "Gerhardt, the Lone and Proud", "b": 1, "n": "Gerhardt, the Lone and Proud", "p": [], "x": [], "f": [], "z": "none stated: named Tyrant monster; no abilities stated", "st": "game", "s": "Gerhardt, the Lone and Proud (Japanese: , Kokō no Gēaharuto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7417", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garden_Spring", "t": "Garden Spring"}
 {"id": "xenoblade|7418", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gardener_Mortifole", "t": "Gardener Mortifole"}
 {"id": "xenoblade|7419", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fukai_Pass", "t": "Fukai Pass"}
@@ -59,7 +59,7 @@
 {"id": "xenoblade|7428", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost_Adsecula", "t": "Ghost Adsecula"}
 {"id": "xenoblade|7429", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garnet_Scirpo", "t": "Garnet Scirpo"}
 {"id": "xenoblade|7432", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost_Factory", "t": "Ghost Factory"}
-{"id": "xenoblade|7434", "b": 1, "n": "Gerome", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gerome", "s": "Gerome is an NPC in Xenoblade Chronicles X.", "t": "Gerome"}
+{"id": "xenoblade|7434", "u": "https://xenoblade.fandom.com/wiki/Gerome", "t": "Gerome", "b": 1, "n": "Gerome", "p": [], "x": [], "f": [], "z": "none stated: NPC in Reclaimers Division; no ability stated", "st": "game", "s": "Gerome is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7435", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fullbelly_Gecko", "t": "Fullbelly Gecko"}
 {"id": "xenoblade|7436", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garudo_Pellionia_Minima", "t": "Garudo Pellionia Minima"}
 {"id": "xenoblade|7437", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gesture_Glove", "t": "Gesture Glove"}
@@ -68,23 +68,23 @@
 {"id": "xenoblade|7440", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gadolinium_Petramand", "t": "Gadolinium Petramand"}
 {"id": "xenoblade|7441", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gehenna_Span", "t": "Gehenna Span"}
 {"id": "xenoblade|7442", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ganglion_Weapons_Hangar", "t": "Ganglion Weapons Hangar"}
-{"id": "xenoblade|7444", "b": 1, "n": "Germaine", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Germaine%2C_the_Treasure_Keeper", "s": "Germaine, the Treasure Keeper (Japanese: , Gohō no Jerumēnu) is a Tyrant in Xenoblade Chronicles X.", "t": "Germaine, the Treasure Keeper"}
-{"id": "xenoblade|7445", "b": 1, "n": "Froste", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Froste%2C_the_Courteous", "s": "Froste, the Courteous (, Onkōna Furosuto) is a Tyrant in Xenoblade Chronicles X.", "t": "Froste, the Courteous"}
-{"id": "xenoblade|7446", "b": 1, "n": "Gesserith", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gesserith%2C_the_Wileworm", "s": "Gesserith, the Wileworm (Japanese: , Rōkainaru Geseritto) is a Tyrant in Xenoblade Chronicles X.", "t": "Gesserith, the Wileworm"}
-{"id": "xenoblade|7447", "b": 1, "n": "Gadaf", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gadaf%2C_the_Pulverizer", "s": "Gadaf, the Pulverizer (Japanese: , Funsai no Gadafu) is a Tyrant in Xenoblade Chronicles X.", "t": "Gadaf, the Pulverizer"}
-{"id": "xenoblade|7448", "b": 1, "n": "Ga-uhl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ga-uhl%2C_the_Precept-Keeper", "s": "Ga-uhl, the Precept-Keeper (Japanese: , Kairitsu no Ga-uru) is a Tyrant in Xenoblade Chronicles X.", "t": "Ga-uhl, the Precept-Keeper"}
+{"id": "xenoblade|7444", "u": "https://xenoblade.fandom.com/wiki/Germaine%2C_the_Treasure_Keeper", "t": "Germaine, the Treasure Keeper", "b": 1, "n": "Germaine, the Treasure Keeper", "p": [], "x": ["headbutt", "viscid acid", "charging attack"], "f": [], "z": "", "st": "game", "s": "Germaine, the Treasure Keeper (Japanese: , Gohō no Jerumēnu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7445", "u": "https://xenoblade.fandom.com/wiki/Froste%2C_the_Courteous", "t": "Froste, the Courteous", "b": 1, "n": "Froste, the Courteous", "p": [], "x": ["tackle", "acid shot", "tail spear", "thunder flash", "flash"], "f": [], "z": "", "st": "game", "s": "Froste, the Courteous (, Onkōna Furosuto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7446", "u": "https://xenoblade.fandom.com/wiki/Gesserith%2C_the_Wileworm", "t": "Gesserith, the Wileworm", "b": 1, "n": "Gesserith, the Wileworm", "p": [], "x": ["needle missile", "roar", "ether bomb", "massive swing", "massive stomp", "sandstorm", "lightning storm", "poison gas", "maximum charge", "bionic bomb"], "f": [], "z": "", "st": "game", "s": "Gesserith, the Wileworm (Japanese: , Rōkainaru Geseritto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7447", "u": "https://xenoblade.fandom.com/wiki/Gadaf%2C_the_Pulverizer", "t": "Gadaf, the Pulverizer", "b": 1, "n": "Gadaf, the Pulverizer", "p": [], "x": [], "f": [], "z": "none stated: named Tyrant monster; no abilities stated", "st": "game", "s": "Gadaf, the Pulverizer (Japanese: , Funsai no Gadafu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7448", "u": "https://xenoblade.fandom.com/wiki/Ga-uhl%2C_the_Precept-Keeper", "t": "Ga-uhl, the Precept-Keeper", "b": 1, "n": "Ga-uhl, the Precept-Keeper", "p": [], "x": [], "f": [], "z": "none stated: Fal-swo machine boss, no ability stated", "st": "game", "s": "Ga-uhl, the Precept-Keeper (Japanese: , Kairitsu no Ga-uru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7449", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Frontline_Medic_Quo", "t": "Frontline Medic Quo"}
 {"id": "xenoblade|7450", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gadaf%27s_Qmoeva", "t": "Gadaf's Qmoeva"}
 {"id": "xenoblade|7453", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gale_Auravis", "t": "Gale Auravis"}
 {"id": "xenoblade|7454", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Frozen_Pizza", "t": "Frozen Pizza"}
 {"id": "xenoblade|7455", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gaur", "t": "Gaur"}
 {"id": "xenoblade|7456", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gaia_Gularth", "t": "Gaia Gularth"}
-{"id": "xenoblade|7457", "b": 1, "n": "Galba Vassago", "p": [], "x": [], "f": [], "z": "none stated: only game battle arts, no stated power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Galba_Vassago", "s": "Galba Vassago (Japanese: , Garuba Vasago) is a NPC in Xenoblade Chronicles X.", "t": "Galba Vassago"}
-{"id": "xenoblade|7458", "b": 1, "n": "Ga Bewhe", "p": [], "x": [], "f": [], "z": "none stated: only game battle stats, no stated power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ga_Bewhe", "s": "Ga Bewhe (Japanese: , Ga Biyu) is a NPC in Xenoblade Chronicles X.", "t": "Ga Bewhe"}
+{"id": "xenoblade|7457", "u": "https://xenoblade.fandom.com/wiki/Galba_Vassago", "t": "Galba Vassago", "b": 1, "n": "Galba Vassago", "p": [], "x": ["assault", "furious blast", "shrapnel"], "f": [], "z": "", "st": "game", "s": "Galba Vassago (Japanese: , Garuba Vasago) is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7458", "u": "https://xenoblade.fandom.com/wiki/Ga_Bewhe", "t": "Ga Bewhe", "b": 1, "n": "Ga Bewhe", "p": [], "x": [], "f": [], "z": "none stated: Wrothian thief NPC, no ability stated", "st": "game", "s": "Ga Bewhe (Japanese: , Ga Biyu) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7459", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost", "t": "Ghost"}
-{"id": "xenoblade|7460", "b": 1, "n": "Gadd", "p": [], "x": [], "f": [], "z": "none stated: only game battle stats, no stated power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gadd", "s": "Gadd (Japanese: , Gaddo) is an NPC in Xenoblade Chronicles X.", "t": "Gadd"}
+{"id": "xenoblade|7460", "u": "https://xenoblade.fandom.com/wiki/Gadd", "t": "Gadd", "b": 1, "n": "Gadd", "p": [], "x": [], "f": [], "z": "none stated: Human BLADE enemy, no ability stated", "st": "game", "s": "Gadd (Japanese: , Gaddo) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7461", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gentle_Approach", "t": "Gentle Approach"}
-{"id": "xenoblade|7462", "b": 1, "n": "Ge Jewhe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ge_Jewhe", "s": "Ge Jewhe (Japanese: , Ge Jiyu) is an NPC in Xenoblade Chronicles X.", "t": "Ge Jewhe"}
+{"id": "xenoblade|7462", "u": "https://xenoblade.fandom.com/wiki/Ge_Jewhe", "t": "Ge Jewhe", "b": 1, "n": "Ge Jewhe", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC, no ability stated", "st": "game", "s": "Ge Jewhe (Japanese: , Ge Jiyu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7463", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ganglion_Command", "t": "Ganglion Command"}
 {"id": "xenoblade|7464", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gaff_Pugilith", "t": "Gaff Pugilith"}
 {"id": "xenoblade|7466", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Frontier_Spirit", "t": "Frontier Spirit"}
@@ -132,10 +132,10 @@
 {"id": "xenoblade|7512", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Genuine_Frame_%28XC1%29", "t": "Genuine Frame (XC1)"}
 {"id": "xenoblade|7513", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Genuine_Plate_%28XC1%29", "t": "Genuine Plate (XC1)"}
 {"id": "xenoblade|7514", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Genuine_Shaft_%28XC1%29", "t": "Genuine Shaft (XC1)"}
-{"id": "xenoblade|7515", "b": 1, "n": "Genbu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Genbu", "s": "Genbu (Japanese: ) is a Titan in .", "t": "Genbu"}
+{"id": "xenoblade|7515", "u": "https://xenoblade.fandom.com/wiki/Genbu", "t": "Genbu", "b": 1, "n": "Genbu", "p": [], "x": [], "f": [], "z": "none stated: Titan creature, no ability stated", "st": "game", "s": "Genbu (Japanese: ) is a Titan in .", "fq": ""}
 {"id": "xenoblade|7516", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fusion_Combo", "t": "Fusion Combo"}
-{"id": "xenoblade|7517", "b": 1, "n": "Garram", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Garram", "s": "Garram is an NPC in .", "t": "Garram"}
-{"id": "xenoblade|7518", "b": 1, "n": "Gegebi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gegebi", "s": "Gegebi (Japanese: , Kebikebi) is an NPC in .", "t": "Gegebi"}
+{"id": "xenoblade|7517", "u": "https://xenoblade.fandom.com/wiki/Garram", "t": "Garram", "b": 1, "n": "Garram", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no ability stated", "st": "game", "s": "Garram is an NPC in .", "fq": ""}
+{"id": "xenoblade|7518", "u": "https://xenoblade.fandom.com/wiki/Gegebi", "t": "Gegebi", "b": 1, "n": "Gegebi", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Gegebi (Japanese: , Kebikebi) is an NPC in .", "fq": ""}
 {"id": "xenoblade|7519", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fuel_Tank_2", "t": "Fuel Tank 2"}
 {"id": "xenoblade|7520", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fuel_Tank_1", "t": "Fuel Tank 1"}
 {"id": "xenoblade|7522", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gemini_Loop", "t": "Gemini Loop"}
@@ -158,7 +158,7 @@
 {"id": "xenoblade|7541", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fruity_Rice_Ball", "t": "Fruity Rice Ball"}
 {"id": "xenoblade|7543", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Funky_Conga", "t": "Funky Conga"}
 {"id": "xenoblade|7545", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garaffa", "t": "Garaffa"}
-{"id": "xenoblade|7546", "b": 1, "n": "Garddi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Garddi", "s": "Garddi is an NPC in .", "t": "Garddi"}
+{"id": "xenoblade|7546", "u": "https://xenoblade.fandom.com/wiki/Garddi", "t": "Garddi", "b": 1, "n": "Garddi", "p": [], "x": [], "f": [], "z": "none stated: Urayan shopkeeper, no ability stated", "st": "game", "s": "Garddi is an NPC in .", "fq": ""}
 {"id": "xenoblade|7547", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fuvor_Aligo", "t": "Fuvor Aligo"}
 {"id": "xenoblade|7548", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gazzam_Igna", "t": "Gazzam Igna"}
 {"id": "xenoblade|7549", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Future_Crafts", "t": "Future Crafts"}
@@ -178,7 +178,7 @@
 {"id": "xenoblade|7565", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fusty_Fungus", "t": "Fusty Fungus"}
 {"id": "xenoblade|7566", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost_Dudleya", "t": "Ghost Dudleya"}
 {"id": "xenoblade|7567", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gabondo_Lexos", "t": "Gabondo Lexos"}
-{"id": "xenoblade|7568", "b": 1, "n": "Gheena", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gheena", "s": "Gheena is an NPC in .", "t": "Gheena"}
+{"id": "xenoblade|7568", "u": "https://xenoblade.fandom.com/wiki/Gheena", "t": "Gheena", "b": 1, "n": "Gheena", "p": [], "x": [], "f": [], "z": "none stated: Urayan child NPC, no ability stated", "st": "game", "s": "Gheena is an NPC in .", "fq": ""}
 {"id": "xenoblade|7570", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fury_Dropkick", "t": "Fury Dropkick"}
 {"id": "xenoblade|7571", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Galahem_Symbol", "t": "Galahem Symbol"}
 {"id": "xenoblade|7572", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gargen_Parisax", "t": "Gargen Parisax"}
@@ -192,9 +192,9 @@
 {"id": "xenoblade|7581", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Genni_Pagul", "t": "Genni Pagul"}
 {"id": "xenoblade|7582", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garasha_Sovereign", "t": "Garasha Sovereign"}
 {"id": "xenoblade|7583", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gerolf_Sovereign", "t": "Gerolf Sovereign"}
-{"id": "xenoblade|7584", "b": 1, "n": "Geross", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Geross", "s": "Geross is an NPC in .", "t": "Geross"}
-{"id": "xenoblade|7585", "b": 1, "n": "Gavyth", "p": [], "x": [], "f": [], "z": "none stated: only game battle arts, no stated power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gavyth", "s": "Gavyth (Japanese: , Garuro) is an NPC in .", "t": "Gavyth"}
-{"id": "xenoblade|7586", "b": 1, "n": "Gamri", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gamri", "s": "Gamri is an NPC in .", "t": "Gamri"}
+{"id": "xenoblade|7584", "u": "https://xenoblade.fandom.com/wiki/Geross", "t": "Geross", "b": 1, "n": "Geross", "p": [], "x": [], "f": [], "z": "none stated: Urayan mercenary NPC, no ability stated", "st": "game", "s": "Geross is an NPC in .", "fq": ""}
+{"id": "xenoblade|7585", "u": "https://xenoblade.fandom.com/wiki/Gavyth", "t": "Gavyth", "b": 1, "n": "Gavyth", "p": [], "x": ["blade", "auto-attack", "sword bite", "hazy moon", "bared counter"], "f": [], "z": "", "st": "game", "s": "Gavyth (Japanese: , Garuro) is an NPC in .", "fq": ""}
+{"id": "xenoblade|7586", "u": "https://xenoblade.fandom.com/wiki/Gamri", "t": "Gamri", "b": 1, "n": "Gamri", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Gamri is an NPC in . He is an Urayan who can be found at Fonsa Myma Port in the Kingdom of Uraya.", "fq": ""}
 {"id": "xenoblade|7587", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gardyll_Driver", "t": "Gardyll Driver"}
 {"id": "xenoblade|7588", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fusion_Combo_Up", "t": "Fusion Combo Up"}
 {"id": "xenoblade|7589", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gentlemen%3A_A_Study", "t": "Gentlemen: A Study"}
@@ -202,7 +202,7 @@
 {"id": "xenoblade|7592", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gel%C3%A9e_Tart_Contract", "t": "Gelée Tart Contract"}
 {"id": "xenoblade|7594", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gale_Upper", "t": "Gale Upper"}
 {"id": "xenoblade|7595", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Galeforce_Blow", "t": "Galeforce Blow"}
-{"id": "xenoblade|7596", "b": 1, "n": "Gagachi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gagachi", "s": "Gagachi is an NPC in .", "t": "Gagachi"}
+{"id": "xenoblade|7596", "u": "https://xenoblade.fandom.com/wiki/Gagachi", "t": "Gagachi", "b": 1, "n": "Gagachi", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Gagachi is an NPC in .", "fq": ""}
 {"id": "xenoblade|7597", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Getting_Core_Chips", "t": "Getting Core Chips"}
 {"id": "xenoblade|7598", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gavyth_the_Merc%27s_Info", "t": "Gavyth the Merc's Info"}
 {"id": "xenoblade|7599", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fusion_Combos_1", "t": "Fusion Combos 1"}
@@ -211,7 +211,7 @@
 {"id": "xenoblade|7602", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fungicide", "t": "Fungicide"}
 {"id": "xenoblade|7603", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gattle_Tirkin", "t": "Gattle Tirkin"}
 {"id": "xenoblade|7604", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ganaf_Driver", "t": "Ganaf Driver"}
-{"id": "xenoblade|7605", "b": 1, "n": "Genedd", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Genedd", "s": "Genedd is an NPC in .", "t": "Genedd"}
+{"id": "xenoblade|7605", "u": "https://xenoblade.fandom.com/wiki/Genedd", "t": "Genedd", "b": 1, "n": "Genedd", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Genedd is an NPC in .", "fq": ""}
 {"id": "xenoblade|7606", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gargantuan_Feather", "t": "Gargantuan Feather"}
 {"id": "xenoblade|7607", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fumbol_Peng", "t": "Fumbol Peng"}
 {"id": "xenoblade|7608", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Galottra_Guldo", "t": "Galottra Guldo"}
@@ -234,10 +234,10 @@
 {"id": "xenoblade|7627", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Geometric_Gear", "t": "Geometric Gear"}
 {"id": "xenoblade|7628", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gale_Braid", "t": "Gale Braid"}
 {"id": "xenoblade|7631", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gemini_Volff", "t": "Gemini Volff"}
-{"id": "xenoblade|7632", "b": 1, "n": "Gedd", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gedd", "s": "Gedd is an NPC in .", "t": "Gedd"}
-{"id": "xenoblade|7633", "b": 1, "n": "Geoffili", "p": [], "x": [], "f": [], "z": "none stated: only game battle arts, no stated power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Geoffili", "s": "Geoffili (Japanese: , Goffurēdo) is an NPC in .", "t": "Geoffili"}
-{"id": "xenoblade|7634", "b": 1, "n": "Gamel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gamel", "s": "Gamel is an NPC in .", "t": "Gamel"}
-{"id": "xenoblade|7635", "b": 1, "n": "Gerba", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gerba", "s": "Gerba is an NPC in .", "t": "Gerba"}
+{"id": "xenoblade|7632", "u": "https://xenoblade.fandom.com/wiki/Gedd", "t": "Gedd", "b": 1, "n": "Gedd", "p": [], "x": [], "f": [], "z": "none stated: Tornan shiphand NPC, no ability stated", "st": "game", "s": "Gedd is an NPC in full.", "fq": ""}
+{"id": "xenoblade|7633", "u": "https://xenoblade.fandom.com/wiki/Geoffili", "t": "Geoffili", "b": 1, "n": "Geoffili", "p": [], "x": ["swordsmanship", "counterattack", "enraged state", "blowdown", "hazy moon", "sword bite"], "f": [], "z": "", "st": "game", "s": "Geoffili (Japanese: , Goffurēdo) is an NPC in .", "fq": ""}
+{"id": "xenoblade|7634", "u": "https://xenoblade.fandom.com/wiki/Gamel", "t": "Gamel", "b": 1, "n": "Gamel", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Gamel is an NPC in . He is a Gormotti who can be found at Rigitte Harbor in the Leftherian Archipelago.", "fq": ""}
+{"id": "xenoblade|7635", "u": "https://xenoblade.fandom.com/wiki/Gerba", "t": "Gerba", "b": 1, "n": "Gerba", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Gerba is an NPC in . She is a Tantalese who is found at Elmos Square in the Kingdom of Tantal.", "fq": ""}
 {"id": "xenoblade|7637", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fyme_Lane", "t": "Fyme Lane"}
 {"id": "xenoblade|7638", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gamaro_Hollow", "t": "Gamaro Hollow"}
 {"id": "xenoblade|7639", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gentleclam", "t": "Gentleclam"}

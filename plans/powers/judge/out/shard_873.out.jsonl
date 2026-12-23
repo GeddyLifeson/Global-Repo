@@ -5,22 +5,22 @@
 {"id": "xenoblade|14180", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pile_of_Letters", "t": "Pile of Letters"}
 {"id": "xenoblade|14181", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Phosphorescent_Flare", "t": "Phosphorescent Flare"}
 {"id": "xenoblade|14182", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Photon_Slash", "t": "Photon Slash"}
-{"id": "xenoblade|14183", "b": 1, "n": "Pnaddio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pnaddio", "s": "Pnaddio is an NPC in .", "t": "Pnaddio"}
+{"id": "xenoblade|14183", "u": "https://xenoblade.fandom.com/wiki/Pnaddio", "t": "Pnaddio", "b": 1, "n": "Pnaddio", "p": [], "x": [], "f": [], "z": "none stated: Indoline guard NPC, no ability stated", "st": "game", "s": "Pnaddio is an NPC in .", "fq": ""}
 {"id": "xenoblade|14184", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Platinum_Music_Box", "t": "Platinum Music Box"}
 {"id": "xenoblade|14186", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pinpoint_Weakness", "t": "Pinpoint Weakness"}
-{"id": "xenoblade|14187", "b": 1, "n": "Picnates", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Picnates", "s": "Picnates is an NPC in .", "t": "Picnates"}
-{"id": "xenoblade|14189", "b": 1, "n": "Plyme", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Plyme", "s": "Plyme is an NPC in .", "t": "Plyme"}
+{"id": "xenoblade|14187", "u": "https://xenoblade.fandom.com/wiki/Picnates", "t": "Picnates", "b": 1, "n": "Picnates", "p": [], "x": [], "f": [], "z": "none stated: Tantalese NPC, merc mission giver, no ability stated", "st": "game", "s": "Picnates is an NPC in .", "fq": ""}
+{"id": "xenoblade|14189", "u": "https://xenoblade.fandom.com/wiki/Plyme", "t": "Plyme", "b": 1, "n": "Plyme", "p": [], "x": [], "f": [], "z": "none stated: Gormotti NPC, no ability stated", "st": "game", "s": "Plyme is an NPC in . She is a Gormotti who can be found at the Beraf Industry Ward in the Empire of Mor Ardain.", "fq": ""}
 {"id": "xenoblade|14190", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Piercing_Lunge", "t": "Piercing Lunge"}
 {"id": "xenoblade|14191", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Perfect_Range_Sensor", "t": "Perfect Range Sensor"}
-{"id": "xenoblade|14193", "b": 1, "n": "Phormyne", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Phormyne", "s": "Phormyne is an NPC in .", "t": "Phormyne"}
-{"id": "xenoblade|14194", "b": 1, "n": "Pittman", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pittman", "s": "Pittman is an NPC in .", "t": "Pittman"}
+{"id": "xenoblade|14193", "u": "https://xenoblade.fandom.com/wiki/Phormyne", "t": "Phormyne", "b": 1, "n": "Phormyne", "p": [], "x": [], "f": [], "z": "none stated: Indoline informant shopkeeper, no ability stated", "st": "game", "s": "Phormyne is an NPC in .", "fq": ""}
+{"id": "xenoblade|14194", "u": "https://xenoblade.fandom.com/wiki/Pittman", "t": "Pittman", "b": 1, "n": "Pittman", "p": [], "x": [], "f": [], "z": "none stated: Ardainian ship owner NPC, no ability stated", "st": "game", "s": "Pittman is an NPC in .", "fq": ""}
 {"id": "xenoblade|14195", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Poetic_License", "t": "Poetic License"}
-{"id": "xenoblade|14196", "b": 1, "n": "Pelagic Vincent", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pelagic_Vincent", "s": "Pelagic Vincent (Japanese: , Umi no Vaisu) is a quest-exclusive boss in .", "t": "Pelagic Vincent"}
+{"id": "xenoblade|14196", "u": "https://xenoblade.fandom.com/wiki/Pelagic_Vincent", "t": "Pelagic Vincent", "b": 1, "n": "Pelagic Vincent", "p": [{"id": "regeneration", "m": 1, "q": "The enemy recovers 0.1% HP every 3 seconds.", "c": "h"}], "x": ["enraged", "counterattack", "dragon attacks"], "f": [], "z": "", "st": "game", "s": "Pelagic Vincent (Japanese: , Umi no Vaisu) is a quest-exclusive boss in .", "fq": ""}
 {"id": "xenoblade|14197", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pekt_Rapchor", "t": "Pekt Rapchor"}
 {"id": "xenoblade|14198", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Platinum_Nopon_Mask", "t": "Platinum Nopon Mask"}
 {"id": "xenoblade|14199", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Petal_Flier", "t": "Petal Flier"}
 {"id": "xenoblade|14200", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Phoenix_Dance", "t": "Phoenix Dance"}
-{"id": "xenoblade|14201", "b": 1, "n": "Phaedlico", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Phaedlico", "s": "Phaedlico is an NPC in .", "t": "Phaedlico"}
+{"id": "xenoblade|14201", "u": "https://xenoblade.fandom.com/wiki/Phaedlico", "t": "Phaedlico", "b": 1, "n": "Phaedlico", "p": [], "x": [], "f": [], "z": "none stated: Indoline NPC, no ability stated", "st": "game", "s": "Phaedlico is an NPC in .", "fq": ""}
 {"id": "xenoblade|14202", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Poisoned_Paradise", "t": "Poisoned Paradise"}
 {"id": "xenoblade|14203", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Phantom_Pivot", "t": "Phantom Pivot"}
 {"id": "xenoblade|14204", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pedestal_of_Stargazing", "t": "Pedestal of Stargazing"}
@@ -37,17 +37,17 @@
 {"id": "xenoblade|14216", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pinch_Bunnit", "t": "Pinch Bunnit"}
 {"id": "xenoblade|14217", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Planning_for_the_Future", "t": "Planning for the Future"}
 {"id": "xenoblade|14218", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Picker_Buloofo", "t": "Picker Buloofo"}
-{"id": "xenoblade|14219", "b": 1, "n": "Pewpew", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pewpew", "s": "Pewpew is a DLC NPC in .", "t": "Pewpew"}
-{"id": "xenoblade|14220", "b": 1, "n": "Piper", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Piper", "s": "Piper is an NPC in .", "t": "Piper"}
+{"id": "xenoblade|14219", "u": "https://xenoblade.fandom.com/wiki/Pewpew", "t": "Pewpew", "b": 1, "n": "Pewpew", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Pewpew is an NPC in .", "fq": ""}
+{"id": "xenoblade|14220", "u": "https://xenoblade.fandom.com/wiki/Piper", "t": "Piper", "b": 1, "n": "Piper", "p": [], "x": [], "f": [], "z": "none stated: Tornan shopkeeper, no ability stated", "st": "game", "s": "Piper is an NPC in full.", "fq": ""}
 {"id": "xenoblade|14221", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
 {"id": "xenoblade|14222", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Perpetual_Music_Box", "t": "Perpetual Music Box"}
 {"id": "xenoblade|14223", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pillar_Knoll", "t": "Pillar Knoll"}
-{"id": "xenoblade|14224", "b": 1, "n": "Gwinneath", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gwinneath", "s": "Phaedlus is a High Entia in .", "t": "Gwinneath"}
+{"id": "xenoblade|14224", "u": "https://xenoblade.fandom.com/wiki/Gwinneath", "t": "Gwinneath", "b": 1, "n": "Gwinneath", "p": [], "x": [], "f": [], "z": "none stated: High Entia NPC, no ability stated", "st": "game", "s": "Gwinneath is a High Entia in .", "fq": ""}
 {"id": "xenoblade|14225", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Plump_Pickings", "t": "Plump Pickings"}
 {"id": "xenoblade|14226", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Plump_Wildgrass", "t": "Plump Wildgrass"}
 {"id": "xenoblade|14227", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Peppity_Herb", "t": "Peppity Herb"}
-{"id": "xenoblade|14228", "b": 1, "n": "Perceptive Quinops", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Perceptive_Quinops", "s": "Perceptive Quinops (Japanese: , Enbō no Kunōpusu) is a Unique Monster in .", "t": "Perceptive Quinops"}
-{"id": "xenoblade|14229", "b": 1, "n": "Swift Zektol", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Swift_Zektol", "s": "Phlegmatic Jamir (Japanese: , Yūzen no Jamīru) is a Unique Monster in .", "t": "Swift Zektol"}
+{"id": "xenoblade|14228", "u": "https://xenoblade.fandom.com/wiki/Perceptive_Quinops", "t": "Perceptive Quinops", "b": 1, "n": "Perceptive Quinops", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Perceptive Quinops (Japanese: , Enbō no Kunōpusu) is a Unique Monster in Xenoblade Chronicles: Future Connected.", "fq": ""}
+{"id": "xenoblade|14229", "u": "https://xenoblade.fandom.com/wiki/Swift_Zektol", "t": "Swift Zektol", "b": 1, "n": "Swift Zektol", "p": [], "x": ["all-out attack", "ardent howl", "beast rampage", "freeze intimidate", "shudder intimidate", "taunt", "terrible howl", "poison fang"], "f": [], "z": "", "st": "game", "s": "Swift Zektol (Japanese: , Shippū no Zekutōru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14230", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Peddler", "t": "Peddler"}
 {"id": "xenoblade|14231", "b": 2, "k": "armor", "n": "Pineapple Glasses", "m": 1, "q": "are light head armour in Xenoblade Chronicles: Definitive Edition", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Pineapple_Glasses", "s": "Pineapple Glasses are light head armour in Xenoblade Chronicles: Definitive Edition.", "t": "Pineapple Glasses"}
 {"id": "xenoblade|14232", "b": 2, "k": "armor", "n": "Pineapple Tops", "m": 1, "q": "are light torso armour in Xenoblade Chronicles: Definitive Edition", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Pineapple_Top", "s": "Pineapple Tops are light torso armour in Xenoblade Chronicles: Definitive Edition.", "t": "Pineapple Top"}
@@ -58,14 +58,14 @@
 {"id": "xenoblade|14238", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Perfect_Storm", "t": "Perfect Storm"}
 {"id": "xenoblade|14239", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Phogrium", "t": "Phogrium"}
 {"id": "xenoblade|14240", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Phantom_Slash", "t": "Phantom Slash"}
-{"id": "xenoblade|14241", "b": 1, "n": "Perilwing Ryuho", "p": [], "x": [], "f": [], "z": "none stated: only innate game skills (launch/daze duration), no pool power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Perilwing_Ryuho", "s": "Perilwing Ryuho (Japanese: , Ka tsu Tsubasa Ryuuhou; Ryuho, Wings of Disaster) is a Superboss in .", "t": "Perilwing Ryuho"}
-{"id": "xenoblade|14242", "b": 1, "n": "Perspicacious Oldar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Perspicacious_Oldar", "s": "Perspicacious Oldar (Japanese: , Rōken no Oruda) is a Unique Monster in .", "t": "Perspicacious Oldar"}
+{"id": "xenoblade|14241", "u": "https://xenoblade.fandom.com/wiki/Perilwing_Ryuho", "t": "Perilwing Ryuho", "b": 1, "n": "Perilwing Ryuho", "p": [{"id": "flight", "m": 1, "q": "Ryuho, Wings of Disaster", "c": "l"}], "x": ["freeze attacks", "enraged", "launch attacks", "ether ray", "assault hawk"], "f": [], "z": "", "st": "game", "s": "Perilwing Ryuho (Japanese: , Ka tsu Tsubasa Ryuuhou; Ryuho, Wings of Disaster) is a Superboss in .", "fq": ""}
+{"id": "xenoblade|14242", "u": "https://xenoblade.fandom.com/wiki/Perspicacious_Oldar", "t": "Perspicacious Oldar", "b": 1, "n": "Perspicacious Oldar", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Perspicacious Oldar (Japanese: , Rōken no Oruda) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14243", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pinion_Primed", "t": "Pinion Primed"}
-{"id": "xenoblade|14245", "b": 1, "n": "Pollux", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pollux", "s": "Pollux is a NPC in who can be found in Colony 9, as well as Yzana Plains.", "t": "Pollux"}
+{"id": "xenoblade|14245", "u": "https://xenoblade.fandom.com/wiki/Pollux", "t": "Pollux", "b": 1, "n": "Pollux", "p": [], "x": [], "f": [], "z": "none stated: NPC with quests and affinity links, no ability stated", "st": "game", "s": "Pollux is a NPC in who can be found in Colony 9, as well as Yzana Plains.", "fq": ""}
 {"id": "xenoblade|14246", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pentelas_Region", "t": "Pentelas Region"}
-{"id": "xenoblade|14247", "b": 1, "n": "Petrivore Judomar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Petrivore_Judomar", "s": "Petrivore Judomar (Japanese: , Iwakui Judōma) is a Unique Monster in .", "t": "Petrivore Judomar"}
-{"id": "xenoblade|14248", "b": 1, "n": "Phantasmagorical Rist", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Phantasmagorical_Rist", "s": "Phantasmagorical Rist (Japanese: , Genkō no Asutarisuku) is a Unique Monster in .", "t": "Phantasmagorical Rist"}
-{"id": "xenoblade|14249", "b": 1, "n": "Phantom Streya", "p": [], "x": [], "f": [], "z": "none stated: only a damage-boost skill vs Toxin, no pool power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Phantom_Streya", "s": "Phantom Streya (Japanese: , Yūhyō no Sutoreia) is a Unique Monster in .", "t": "Phantom Streya"}
+{"id": "xenoblade|14247", "u": "https://xenoblade.fandom.com/wiki/Petrivore_Judomar", "t": "Petrivore Judomar", "b": 1, "n": "Petrivore Judomar", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Petrivore Judomar (Japanese: , Iwakui Judōma) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|14248", "u": "https://xenoblade.fandom.com/wiki/Phantasmagorical_Rist", "t": "Phantasmagorical Rist", "b": 1, "n": "Phantasmagorical Rist", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Phantasmagorical Rist (Japanese: , Genkō no Asutarisuku) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|14249", "u": "https://xenoblade.fandom.com/wiki/Phantom_Streya", "t": "Phantom Streya", "b": 1, "n": "Phantom Streya", "p": [], "x": ["toxin damage boost"], "f": [], "z": "", "st": "game", "s": "Phantom Streya (Japanese: , Yūhyō no Sutoreia) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14250", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Piento_Basin", "t": "Piento Basin"}
 {"id": "xenoblade|14251", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Perrato_Cave", "t": "Perrato Cave"}
 {"id": "xenoblade|14252", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pelza%27s_Pass", "t": "Pelza's Pass"}
@@ -73,7 +73,7 @@
 {"id": "xenoblade|14256", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Perimeter_Bridge", "t": "Perimeter Bridge"}
 {"id": "xenoblade|14257", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Perimeter_Outlet", "t": "Perimeter Outlet"}
 {"id": "xenoblade|14258", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Perimeter_Woodland", "t": "Perimeter Woodland"}
-{"id": "xenoblade|14259", "b": 1, "n": "Phony Temnos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Phony_Temnos", "s": "Phony Temnos (Japanese: , Kyomō no Temenasu) is a Unique Monster in .", "t": "Phony Temnos"}
+{"id": "xenoblade|14259", "u": "https://xenoblade.fandom.com/wiki/Phony_Temnos", "t": "Phony Temnos", "b": 1, "n": "Phony Temnos", "p": [], "x": [], "f": [], "z": "none stated: droid unique monster, no ability stated", "st": "game", "s": "Phony Temnos (Japanese: , Kyomō no Temenasu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14260", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Place_of_Heroes_Past", "t": "Place of Heroes Past"}
 {"id": "xenoblade|14261", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pioneer%27s_Inlet", "t": "Pioneer's Inlet"}
 {"id": "xenoblade|14262", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Piula_Path", "t": "Piula Path"}
@@ -104,7 +104,7 @@
 {"id": "xenoblade|14290", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Polima_Amoney", "t": "Polima Amoney"}
 {"id": "xenoblade|14291", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pirate_Merigna", "t": "Pirate Merigna"}
 {"id": "xenoblade|14292", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Polka_Pippito", "t": "Polka Pippito"}
-{"id": "xenoblade|14294", "b": 1, "n": "Pitapata", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pitapata", "s": "Pitapata is a NPC in .", "t": "Pitapata"}
+{"id": "xenoblade|14294", "u": "https://xenoblade.fandom.com/wiki/Pitapata", "t": "Pitapata", "b": 1, "n": "Pitapata", "p": [], "x": [], "f": [], "z": "none stated: NPC; weather change is a paid service, not an ability", "st": "game", "s": "Pitapata is a NPC in .", "fq": ""}
 {"id": "xenoblade|14295", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Planaa_Ansel", "t": "Planaa Ansel"}
 {"id": "xenoblade|14296", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Philharmonic_Dust-Up", "t": "Philharmonic Dust-Up"}
 {"id": "xenoblade|14297", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Photon_Storm", "t": "Photon Storm"}
@@ -113,7 +113,7 @@
 {"id": "xenoblade|14300", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Piercing_Laser", "t": "Piercing Laser"}
 {"id": "xenoblade|14301", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Poison_Spray", "t": "Poison Spray"}
 {"id": "xenoblade|14302", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pointy_Stick", "t": "Pointy Stick"}
-{"id": "xenoblade|14303", "b": 1, "n": "Pharod", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pharod", "s": "Pharod is a NPC in who can be found in Fort O'Virbus in the Syra Hovering Reefs.", "t": "Pharod"}
+{"id": "xenoblade|14303", "u": "https://xenoblade.fandom.com/wiki/Pharod", "t": "Pharod", "b": 1, "n": "Pharod", "p": [], "x": [], "f": [], "z": "none stated: NPC with affinity links, no ability stated", "st": "game", "s": "Pharod is a NPC in who can be found in Fort O'Virbus in the Syra Hovering Reefs.", "fq": ""}
 {"id": "xenoblade|14304", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Platinum_Shards", "t": "Platinum Shards"}
 {"id": "xenoblade|14305", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Physical_Defense_Down", "t": "Physical Defense Down"}
 {"id": "xenoblade|14306", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pioneer%27s_Camp", "t": "Pioneer's Camp"}
@@ -121,8 +121,8 @@
 {"id": "xenoblade|14308", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pioneer%27s_Point", "t": "Pioneer's Point"}
 {"id": "xenoblade|14309", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pilgrims%27_Rest_Remains", "t": "Pilgrims' Rest Remains"}
 {"id": "xenoblade|14310", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Photonium", "t": "Photonium"}
-{"id": "xenoblade|14312", "b": 1, "n": "Perambulator Moritz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Perambulator_Moritz", "s": "Perambulator Moritz (Japanese: , Junkai no Mōrittsu) is a Unique Monster in .", "t": "Perambulator Moritz"}
-{"id": "xenoblade|14313", "b": 1, "n": "Peridot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Peridot", "s": "Peridot is an NPC in .", "t": "Peridot"}
+{"id": "xenoblade|14312", "u": "https://xenoblade.fandom.com/wiki/Perambulator_Moritz", "t": "Perambulator Moritz", "b": 1, "n": "Perambulator Moritz", "p": [], "x": ["art recharge boost", "arm shot", "impulse switch", "uplift buff"], "f": [], "z": "", "st": "game", "s": "Perambulator Moritz (Japanese: , Junkai no Mōrittsu) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|14313", "u": "https://xenoblade.fandom.com/wiki/Peridot", "t": "Peridot", "b": 1, "n": "Peridot", "p": [], "x": [], "f": [], "z": "none stated: NPC former soldier, no ability stated", "st": "game", "s": "Peridot is an NPC in .", "fq": ""}
 {"id": "xenoblade|14314", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Platinum_Jewel", "t": "Platinum Jewel"}
 {"id": "xenoblade|14315", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Plauss_Igna", "t": "Plauss Igna"}
 {"id": "xenoblade|14317", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pointy_Stake", "t": "Pointy Stake"}
@@ -135,10 +135,10 @@
 {"id": "xenoblade|14324", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Physical_Resistance", "t": "Physical Resistance"}
 {"id": "xenoblade|14325", "b": 0, "u": "https://xenoblade.fandom.com/wiki/PianoX3", "t": "PianoX3"}
 {"id": "xenoblade|14326", "b": 2, "k": "weapon", "n": "Phoenixes", "m": 2, "q": "are back weapons for Skells in Xenoblade Chronicles X", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Phoenix", "s": "Phoenixes are back weapons for Skells in Xenoblade Chronicles X.", "t": "Phoenix"}
-{"id": "xenoblade|14327", "b": 1, "n": "Periperi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Periperi", "s": "Periperi is a Nopon in .", "t": "Periperi"}
-{"id": "xenoblade|14328", "b": 1, "n": "Pelala", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pelala", "s": "Pelala is an NPC in .", "t": "Pelala"}
+{"id": "xenoblade|14327", "u": "https://xenoblade.fandom.com/wiki/Periperi", "t": "Periperi", "b": 1, "n": "Periperi", "p": [], "x": [], "f": [], "z": "none stated: Nopon waiting for a ship, no ability stated", "st": "game", "s": "Periperi is a Nopon in .", "fq": ""}
+{"id": "xenoblade|14328", "u": "https://xenoblade.fandom.com/wiki/Pelala", "t": "Pelala", "b": 1, "n": "Pelala", "p": [], "x": [], "f": [], "z": "none stated: Nopon bookseller, no ability stated", "st": "game", "s": "Pelala is an NPC in .", "fq": ""}
 {"id": "xenoblade|14329", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Princess_Daffodil", "t": "Princess Daffodil"}
-{"id": "xenoblade|14330", "b": 1, "n": "Popipo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Popipo", "s": "Popipo (Japanese: , Popie) is a Nopon in Xenoblade Chronicles.", "t": "Popipo"}
+{"id": "xenoblade|14330", "u": "https://xenoblade.fandom.com/wiki/Popipo", "t": "Popipo", "b": 1, "n": "Popipo", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC and trader, no ability stated", "st": "game", "s": "Popipo (Japanese: , Popie) is a Nopon in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|14331", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ponio_Hoof_Seal", "t": "Ponio Hoof Seal"}
 {"id": "xenoblade|14332", "b": 2, "k": "weapon", "n": "Pride Snipers", "m": 1, "q": "are rifles that can be wielded by Sharla", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Pride_Sniper", "s": "Pride Snipers (Japanese: , Buraitosunaipu, Bright Sniper) are weapons in .", "t": "Pride Sniper"}
 {"id": "xenoblade|14333", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prairie_Dragonfly_%28XC1%29", "t": "Prairie Dragonfly (XC1)"}
@@ -161,7 +161,7 @@
 {"id": "xenoblade|14369", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Preparing_for_Adventure_3", "t": "Preparing for Adventure 3"}
 {"id": "xenoblade|14371", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pretty_Flamii_Leg", "t": "Pretty Flamii Leg"}
 {"id": "xenoblade|14384", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ponio_Neck_Meat", "t": "Ponio Neck Meat"}
-{"id": "xenoblade|14385", "b": 1, "n": "Precious Retratro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Precious_Retrato", "s": "Precious Retratro (Japanese: , Hōju no Retorāto) is a Unique Monster in Xenoblade Chronicles.", "t": "Precious Retrato"}
+{"id": "xenoblade|14385", "u": "https://xenoblade.fandom.com/wiki/Precious_Retrato", "t": "Precious Retrato", "b": 1, "n": "Precious Retratro", "p": [], "x": ["dead shot iv", "hard attack", "side swing", "blood screw", "power down", "strength down", "bleed"], "f": [], "z": "", "st": "game", "s": "Precious Retratro (Japanese: , Hōju no Retorāto) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|14386", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Presents", "t": "Presents"}
 {"id": "xenoblade|14387", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prom_Skeeter_%28XC1%29", "t": "Prom Skeeter (XC1)"}
 {"id": "xenoblade|14388", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prairie_Antol", "t": "Prairie Antol"}
@@ -198,12 +198,12 @@
 {"id": "xenoblade|14431", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Primordia_Collectopedia", "t": "Primordia Collectopedia"}
 {"id": "xenoblade|14432", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Bully", "t": "Prone Bully"}
 {"id": "xenoblade|14433", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Port_Side", "t": "Port Side"}
-{"id": "xenoblade|14436", "b": 1, "n": "Powell", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Powell", "s": "Powell is an NPC in Xenoblade Chronicles X.", "t": "Powell"}
+{"id": "xenoblade|14436", "u": "https://xenoblade.fandom.com/wiki/Powell", "t": "Powell", "b": 1, "n": "Powell", "p": [], "x": [], "f": [], "z": "none stated: pizzeria owner NPC, no ability stated", "st": "game", "s": "Powell is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14437", "b": 2, "k": "vehicle", "n": "Prog Ares", "m": 3, "q": "Human-Made Skell fought at level 45", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Prog_Ares", "s": "The Prog Ares (English dub: , Japanese: , Purogu Aresu) is a Main Boss in .", "t": "Prog Ares"}
 {"id": "xenoblade|14438", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prankster_Mephite", "t": "Prankster Mephite"}
-{"id": "xenoblade|14439", "b": 1, "n": "Prinsipe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Prinsipe%2C_the_Ravenous", "s": "Prinsipe, the Ravenous (Japanese: , Donshoku no Puransu) is a Tyrant in Xenoblade Chronicles X.", "t": "Prinsipe, the Ravenous"}
+{"id": "xenoblade|14439", "u": "https://xenoblade.fandom.com/wiki/Prinsipe%2C_the_Ravenous", "t": "Prinsipe, the Ravenous", "b": 1, "n": "Prinsipe, the Ravenous", "p": [], "x": [], "f": [], "z": "none stated: tyrant monster, no ability stated", "st": "game", "s": "Prinsipe, the Ravenous (Japanese: , Donshoku no Puransu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14441", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prapaya", "t": "Prapaya"}
-{"id": "xenoblade|14442", "b": 1, "n": "Popote", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Popote", "s": "Popote (Japanese: , Potepote) is an NPC in .", "t": "Popote"}
+{"id": "xenoblade|14442", "u": "https://xenoblade.fandom.com/wiki/Popote", "t": "Popote", "b": 1, "n": "Popote", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC and challenge enemy, no ability stated", "st": "game", "s": "Popote (Japanese: , Potepote) is an NPC in .", "fq": ""}
 {"id": "xenoblade|14443", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Primitive_Colossus_Statue", "t": "Primitive Colossus Statue"}
 {"id": "xenoblade|14444", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pomio_Spore", "t": "Pomio Spore"}
 {"id": "xenoblade|14445", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Poron_Tulip", "t": "Poron Tulip"}
@@ -211,13 +211,13 @@
 {"id": "xenoblade|14447", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Coin_Purse", "t": "Prone Coin Purse"}
 {"id": "xenoblade|14448", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Potamus_Life_Lung", "t": "Potamus Life Lung"}
 {"id": "xenoblade|14449", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pristine_Pincer", "t": "Pristine Pincer"}
-{"id": "xenoblade|14450", "b": 1, "n": "Professor B", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Professor_B", "s": "Professor B (Japanese: , Dokutā B) is an NPC in .", "t": "Professor B"}
+{"id": "xenoblade|14450", "u": "https://xenoblade.fandom.com/wiki/Professor_B", "t": "Professor B", "b": 1, "n": "Professor B", "p": [], "x": [], "f": [], "z": "none stated: inventor and CEO NPC, no ability stated", "st": "game", "s": "Professor B (Japanese: , Dokutā B) is an NPC in .", "fq": ""}
 {"id": "xenoblade|14451", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Professor_B%27s_Lab", "t": "Professor B's Lab"}
 {"id": "xenoblade|14452", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pristine_Spicule", "t": "Pristine Spicule"}
 {"id": "xenoblade|14453", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pristine_Insect_Leg", "t": "Pristine Insect Leg"}
 {"id": "xenoblade|14454", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Promethium_Petramand", "t": "Promethium Petramand"}
 {"id": "xenoblade|14455", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Praseodymium_Petramand", "t": "Praseodymium Petramand"}
-{"id": "xenoblade|14456", "b": 1, "n": "Poppy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Poppy%2C_the_Pyromaniac", "s": "Poppy, the Pyromaniac (Japanese: , Sakuyaku no Popī) is a Tyrant in Xenoblade Chronicles X.", "t": "Poppy, the Pyromaniac"}
+{"id": "xenoblade|14456", "u": "https://xenoblade.fandom.com/wiki/Poppy%2C_the_Pyromaniac", "t": "Poppy, the Pyromaniac", "b": 1, "n": "Poppy, the Pyromaniac", "p": [], "x": [], "f": [], "z": "none stated: tyrant monster, no ability stated", "st": "game", "s": "Poppy, the Pyromaniac (Japanese: , Sakuyaku no Popī) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14457", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prisoner_Saltat", "t": "Prisoner Saltat"}
 {"id": "xenoblade|14458", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prometheus_Petramand", "t": "Prometheus Petramand"}
 {"id": "xenoblade|14459", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prairie_Blatta", "t": "Prairie Blatta"}
@@ -228,14 +228,14 @@
 {"id": "xenoblade|14464", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Condemned", "t": "Prone Condemned"}
 {"id": "xenoblade|14465", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Progen_Hoof_Seal", "t": "Progen Hoof Seal"}
 {"id": "xenoblade|14466", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Professor_B%27s_Return", "t": "Professor B's Return"}
-{"id": "xenoblade|14467", "b": 1, "n": "Prea Slarth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Prea_Slarth", "s": "Prea Slarth is an NPC in Xenoblade Chronicles X.", "t": "Prea Slarth"}
+{"id": "xenoblade|14467", "u": "https://xenoblade.fandom.com/wiki/Prea_Slarth", "t": "Prea Slarth", "b": 1, "n": "Prea Slarth", "p": [], "x": [], "f": [], "z": "none stated: Tree Clan Prone NPC, no ability stated", "st": "game", "s": "Prea Slarth is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14468", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Predator_and_Prey", "t": "Predator and Prey"}
 {"id": "xenoblade|14469", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Primordian_Cavern_Crawl", "t": "Primordian Cavern Crawl"}
 {"id": "xenoblade|14470", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Potential_Up", "t": "Potential Up"}
 {"id": "xenoblade|14471", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Potential_Boost", "t": "Potential Boost"}
 {"id": "xenoblade|14472", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pounding_Puges_%28Knight%29", "t": "Pounding Puges (Knight)"}
 {"id": "xenoblade|14473", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Promises_Made", "t": "Promises Made"}
-{"id": "xenoblade|14474", "b": 1, "n": "Popo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Popo", "s": "Popo is a Nopon in Xenoblade Chronicles X.", "t": "Popo"}
+{"id": "xenoblade|14474", "u": "https://xenoblade.fandom.com/wiki/Popo", "t": "Popo", "b": 1, "n": "Popo", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Popo is a Nopon in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14475", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Professorial", "t": "Professorial"}
 {"id": "xenoblade|14476", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pristine_Whiskers", "t": "Pristine Whiskers"}
 {"id": "xenoblade|14477", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Practice_Data_Probe", "t": "Practice Data Probe"}

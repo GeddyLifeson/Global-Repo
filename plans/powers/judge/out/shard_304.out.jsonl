@@ -18,7 +18,7 @@
 {"id": "world-of-warcraft|305046", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Void_Rip", "t": "Void Rip"}
 {"id": "world-of-warcraft|305052", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Volatile_Magic", "t": "Volatile Magic"}
 {"id": "world-of-warcraft|305063", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voidstorm_%28Telogrus_Rift%29", "t": "Voidstorm (Telogrus Rift)"}
-{"id": "world-of-warcraft|305065", "b": 1, "n": "NPC\nVoidfire", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Voidfire", "s": "Voidfire is a black whelp located outside the Caverns of Time in Tanaris during the Bronze Celebration.", "t": "Voidfire"}
+{"id": "world-of-warcraft|305065", "u": "https://warcraft.wiki.gg/wiki/Voidfire", "t": "Voidfire", "b": 1, "n": "Voidfire", "p": [], "x": [], "f": [], "z": "none stated: dragon whelp, no ability stated", "st": "game", "s": "NPC Voidfire is a black whelp located outside the Caverns of Time in Tanaris during the Bronze Celebration.", "fq": ""}
 {"id": "world-of-warcraft|305092", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voidlight_Surger", "t": "Voidlight Surger"}
 {"id": "world-of-warcraft|305104", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Volatile_Magics", "t": "Volatile Magics"}
 {"id": "world-of-warcraft|305106", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voidscar_Arena", "t": "Voidscar Arena"}
@@ -33,10 +33,10 @@
 {"id": "world-of-warcraft|305238", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Volatile_Poison", "t": "Volatile Poison"}
 {"id": "world-of-warcraft|305250", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voidmancer%27s_Starcarver", "t": "Voidmancer's Starcarver"}
 {"id": "world-of-warcraft|305267", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voyaging_Wilderling%27s_Harness", "t": "Voyaging Wilderling's Harness"}
-{"id": "world-of-warcraft|305271", "b": 1, "n": "Volyta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Volyta", "s": "Volyta is an earthen located at the Forge behind the Stormwind Embassy in Stormwind City.", "t": "Volyta"}
+{"id": "world-of-warcraft|305271", "u": "https://warcraft.wiki.gg/wiki/Volyta", "t": "Volyta", "b": 1, "n": "Volyta", "p": [], "x": [], "f": [], "z": "none stated: earthen construct, no ability stated", "st": "game", "s": "Volyta is an earthen located at the Forge behind the Stormwind Embassy in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|305276", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Voltaic_Blaze_%28shaman_talent%29", "t": "Voltaic Blaze (shaman talent)"}
 {"id": "world-of-warcraft|305333", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vultures_%28Rumble%29", "t": "Vultures (Rumble)"}
-{"id": "world-of-warcraft|305337", "b": 1, "n": "Vx", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vx", "s": "Vx is an ascended nerubian located in the City of Threads.", "t": "Vx"}
+{"id": "world-of-warcraft|305337", "u": "https://warcraft.wiki.gg/wiki/Vx", "t": "Vx", "b": 1, "n": "Vx", "p": [], "x": [], "f": [], "z": "none stated: nerubian Fang of the Queen, no ability stated", "st": "game", "s": "Vx is an ascended nerubian located in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|305350", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vulnerable_%28pet_ability%29", "t": "Vulnerable (pet ability)"}
 {"id": "world-of-warcraft|305361", "b": 0, "u": "https://warcraft.wiki.gg/wiki/W-47CH_D0G", "t": "W-47CH D0G"}
 {"id": "world-of-warcraft|305376", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waking_Duck", "t": "Waking Duck"}
@@ -58,7 +58,7 @@
 {"id": "world-of-warcraft|305620", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlock_customization", "t": "Warlock customization"}
 {"id": "world-of-warcraft|305632", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlands", "t": "Warlands"}
 {"id": "world-of-warcraft|305676", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wardens_Champion%27s_Insignia", "t": "Wardens Champion's Insignia"}
-{"id": "world-of-warcraft|305697", "b": 1, "n": "Warlord Sargha", "p": [], "x": ["molten gold and magma shield"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warlord_Sargha", "s": "Warlord Sargha is a boss in Neltharus.", "t": "Warlord Sargha"}
+{"id": "world-of-warcraft|305697", "u": "https://warcraft.wiki.gg/wiki/Warlord_Sargha", "t": "Warlord Sargha", "b": 1, "n": "Warlord Sargha", "p": [{"id": "fireball", "m": 1, "q": "Warlord Sargha launches an empowered fire ember, inflicting X Fire damage to all players within 7 yards of the point of impact.", "c": "l"}], "x": ["molten gold", "magma shield", "flame eruption", "fire cone", "curse", "summoning"], "f": [], "z": "", "st": "game", "s": "Warlord Sargha is a boss in Neltharus.", "fq": ""}
 {"id": "world-of-warcraft|305763", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warrior%27s_Bounty", "t": "Warrior's Bounty"}
 {"id": "world-of-warcraft|305806", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warping_Wise", "t": "Warping Wise"}
 {"id": "world-of-warcraft|305808", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warp_Spark", "t": "Warp Spark"}
@@ -76,7 +76,7 @@
 {"id": "world-of-warcraft|306230", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Web_Pet_Leash", "t": "Web Pet Leash"}
 {"id": "world-of-warcraft|306234", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Weathered_Northrend_Sigil", "t": "Weathered Northrend Sigil"}
 {"id": "world-of-warcraft|306240", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Webbed_Ore_Deposit", "t": "Webbed Ore Deposit"}
-{"id": "world-of-warcraft|306249", "b": 1, "n": "Weed Reaper Basir", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Weed_Reaper_Basir", "s": "Weed Reaper Basir is an Arathi located in Hallowfall.", "t": "Weed Reaper Basir"}
+{"id": "world-of-warcraft|306249", "u": "https://warcraft.wiki.gg/wiki/Weed_Reaper_Basir", "t": "Weed Reaper Basir", "b": 1, "n": "Weed Reaper Basir", "p": [], "x": [], "f": [], "z": "none stated: Flame's Radiance soldier, no ability stated", "st": "game", "s": "HallowfallAzj-Kahet Flame's Radiance Basir the Hammer Weed Reaper Basir is an Arathi located in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|306251", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Web_Terror", "t": "Web Terror"}
 {"id": "world-of-warcraft|306255", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Web_Marauder", "t": "Web Marauder"}
 {"id": "world-of-warcraft|306261", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Weathered_of_the_Undermine", "t": "Weathered of the Undermine"}
@@ -85,7 +85,7 @@
 {"id": "world-of-warcraft|306287", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Weald_Wall", "t": "Weald Wall"}
 {"id": "world-of-warcraft|306296", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Weaver%27s_Facade", "t": "Weaver's Facade"}
 {"id": "world-of-warcraft|306318", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Weaver%27s_Wares", "t": "Weaver's Wares"}
-{"id": "world-of-warcraft|306334", "b": 1, "n": "Wenren Althal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wenren_Althal", "s": "Wenren Althal was an Arathi quest giver located at Beledar's Bounty in Hallowfall.", "t": "Wenren Althal"}
+{"id": "world-of-warcraft|306334", "u": "https://warcraft.wiki.gg/wiki/Wenren_Althal", "t": "Wenren Althal", "b": 1, "n": "Wenren Althal", "p": [], "x": ["arcane magic"], "f": [], "z": "", "st": "game", "s": "Wenren Althal was an Arathi quest giver located at Beledar's Bounty in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|306343", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Well_of_Purity", "t": "Well of Purity"}
 {"id": "world-of-warcraft|306352", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Welcome_to_Undermine", "t": "Welcome to Undermine"}
 {"id": "world-of-warcraft|306379", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Weeping_Despair", "t": "Weeping Despair"}
@@ -120,7 +120,7 @@
 {"id": "world-of-warcraft|306564", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Whirlwind_Dance", "t": "Whirlwind Dance"}
 {"id": "world-of-warcraft|306568", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Whirly-Giggle_Windwhir_Wrap", "t": "Whirly-Giggle Windwhir Wrap"}
 {"id": "world-of-warcraft|306588", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Whitewash_River_Basket", "t": "Whitewash River Basket"}
-{"id": "world-of-warcraft|306602", "b": 1, "n": "Whizbang", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Whizbang", "s": "Whizbang is a gnome that emerges from Ominous Portals during Hearthstone's 10th Anniversary at the event locations in Valdrakken, Stormwind City, and Durotar.", "t": "Whizbang"}
+{"id": "world-of-warcraft|306602", "u": "https://warcraft.wiki.gg/wiki/Whizbang", "t": "Whizbang", "b": 1, "n": "Whizbang", "p": [{"id": "levitation", "m": 1, "q": "Whizbang emerges from the Ominous Portal, floating.", "c": "m"}], "x": ["summoning"], "f": [], "z": "", "st": "game", "s": "Whizbang is a gnome that emerges from Ominous Portals during Hearthstone's 10th Anniversary at the event locations in Valdrakken, Stormwind City, and Durotar.", "fq": ""}
 {"id": "world-of-warcraft|306629", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Whose_Key_is_This%3F", "t": "Whose Key is This?"}
 {"id": "world-of-warcraft|306671", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Combatant%27s_Emblem_of_Tenacity", "t": "Wild Combatant's Emblem of Tenacity"}
 {"id": "world-of-warcraft|306686", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wild_Combatant%27s_Medallion_of_Tenacity", "t": "Wild Combatant's Medallion of Tenacity"}
@@ -144,7 +144,7 @@
 {"id": "world-of-warcraft|306925", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windforce_Elixir", "t": "Windforce Elixir"}
 {"id": "world-of-warcraft|306934", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winds_of_Particularly_Mysterious_Fortune", "t": "Winds of Particularly Mysterious Fortune"}
 {"id": "world-of-warcraft|306940", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Windguard_Totem", "t": "Windguard Totem"}
-{"id": "world-of-warcraft|306985", "b": 1, "n": "Wings of the Widow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wings_of_the_Widow", "s": "Wings of the Widow is a nerubian flight master located in the Weaver's Lair in Azj-Kahet.", "t": "Wings of the Widow"}
+{"id": "world-of-warcraft|306985", "u": "https://warcraft.wiki.gg/wiki/Wings_of_the_Widow", "t": "Wings of the Widow", "b": 1, "n": "Wings of the Widow", "p": [], "x": [], "f": [], "z": "none stated: flight master NPC, no ability stated", "st": "game", "s": "Wings of the Widow is a nerubian flight master located in the Weaver's Lair in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|306986", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wings_of_Shattered_Sorrow", "t": "Wings of Shattered Sorrow"}
 {"id": "world-of-warcraft|306997", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winning_Outfit", "t": "Winning Outfit"}
 {"id": "world-of-warcraft|307008", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Winter_Spirit", "t": "Winter Spirit"}
@@ -164,13 +164,13 @@
 {"id": "world-of-warcraft|307244", "b": 0, "u": "https://warcraft.wiki.gg/wiki/World_of_Warcraft%3A_The_War_Within_Features_Overview", "t": "World of Warcraft: The War Within Features Overview"}
 {"id": "world-of-warcraft|307254", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Worldvein_Resonance", "t": "Worldvein Resonance"}
 {"id": "world-of-warcraft|307255", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Worldsoul%3A_Ara-Kara%2C_City_of_Echoes", "t": "Worldsoul: Ara-Kara, City of Echoes"}
-{"id": "world-of-warcraft|307277", "b": 1, "n": "__NOTOC__\nWormcaller Iz'tikrine", "p": [], "x": ["sound magic summoning of worms"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wormcaller_Iz%27tikrine", "s": "__NOTOC__ Wormcaller Iz'tikrine is a nerubian located at the bottom of a cave (entrance at ) in the Wormlands in Azj-Kahet, where he is channeling on an Ancient Resonance Pylon.", "t": "Wormcaller Iz'tikrine"}
+{"id": "world-of-warcraft|307277", "u": "https://warcraft.wiki.gg/wiki/Wormcaller_Iz%27tikrine", "t": "Wormcaller Iz'tikrine", "b": 1, "n": "Wormcaller Iz'tikrine", "p": [], "x": ["deepsong", "web bolt", "web lash", "sound magic", "summoning"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Wormcaller Iz'tikrine is a nerubian located at the bottom of a cave (entrance at 40.1 39.81 Azj-Kahet) in the Wormlands in Azj-Kahet, where he is channeling on an Ancient Resonance Pylon.", "fq": ""}
 {"id": "world-of-warcraft|307281", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Worn_Scroll-Reader", "t": "Worn Scroll-Reader"}
 {"id": "world-of-warcraft|307292", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Worst_Fear", "t": "Worst Fear"}
 {"id": "world-of-warcraft|307374", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Worn-Down_Flyer", "t": "Worn-Down Flyer"}
 {"id": "world-of-warcraft|307375", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wormhole_Generator%3A_Quel%27Thalas", "t": "Wormhole Generator: Quel'Thalas"}
 {"id": "world-of-warcraft|307385", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wounded_Adventurer", "t": "Wounded Adventurer"}
-{"id": "world-of-warcraft|307397", "b": 1, "n": "Wotwin", "p": [], "x": [], "f": [], "z": "none stated: only a joke buff, no powers", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wotwin", "s": "Wotwin is an earthen located in the fountain in the Dwarven District in Stormwind City.", "t": "Wotwin"}
+{"id": "world-of-warcraft|307397", "u": "https://warcraft.wiki.gg/wiki/Wotwin", "t": "Wotwin", "b": 1, "n": "Wotwin", "p": [], "x": ["unbothered and moisturized"], "f": [], "z": "", "st": "game", "s": "Wotwin is an earthen located in the fountain in the Dwarven District in Stormwind City.", "fq": ""}
 {"id": "world-of-warcraft|307420", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wrapped_Spool", "t": "Wrapped Spool"}
 {"id": "world-of-warcraft|307465", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wristguards_of_Instability", "t": "Wristguards of Instability"}
 {"id": "world-of-warcraft|307483", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wrathstalker", "t": "Wrathstalker"}
@@ -182,30 +182,30 @@
 {"id": "world-of-warcraft|307576", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Xy_Trustee%27s_Gearglider", "t": "Xy Trustee's Gearglider"}
 {"id": "world-of-warcraft|307585", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Xal%27atath%27s_Bargain%3A_Voidbound", "t": "Xal'atath's Bargain: Voidbound"}
 {"id": "world-of-warcraft|307588", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Xal%27atath%27s_Bargain%3A_Devour", "t": "Xal'atath's Bargain: Devour"}
-{"id": "world-of-warcraft|307590", "b": 1, "n": "Xevex", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Xevex", "s": "Xevex is a nerubian depicted by a statue in the Skeins in the City of Threads, southeast of the Royal Preservatorium.", "t": "Xevex"}
-{"id": "world-of-warcraft|307592", "b": 1, "n": "Xal'in", "p": [], "x": [], "f": [], "z": "none stated: only a basic web bolt", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Xal%27in", "s": "Xal'in is a nerubian located in Klaskin's Hollow in the City of Threads.", "t": "Xal'in"}
-{"id": "world-of-warcraft|307595", "b": 1, "n": "Xishorr", "p": [], "x": [], "f": [], "z": "none stated: only a poison attack", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Xishorr", "s": "Xishorr is the broodmother of the undercrawlers located in Pillar-nest Xesh in the City of Threads in Azj-Kahet.", "t": "Xishorr"}
+{"id": "world-of-warcraft|307590", "u": "https://warcraft.wiki.gg/wiki/Xevex", "t": "Xevex", "b": 1, "n": "Xevex", "p": [], "x": [], "f": [], "z": "none stated: statue plaque lore, no ability stated", "st": "game", "s": "Xevex is a nerubian depicted by a statue in the Skeins in the City of Threads, southeast of the Royal Preservatorium.36.07 43.78 City of Threads The statue's plaque can only be understood while under ", "fq": ""}
+{"id": "world-of-warcraft|307592", "u": "https://warcraft.wiki.gg/wiki/Xal%27in", "t": "Xal'in", "b": 1, "n": "Xal'in", "p": [], "x": ["web bolt"], "f": [], "z": "", "st": "game", "s": "Xal'in is a nerubian located in Klaskin's Hollow in the City of Threads.", "fq": ""}
+{"id": "world-of-warcraft|307595", "u": "https://warcraft.wiki.gg/wiki/Xishorr", "t": "Xishorr", "b": 1, "n": "Xishorr", "p": [], "x": ["poison"], "f": [], "z": "", "st": "game", "s": "Xishorr is the broodmother of the undercrawlers located in Pillar-nest Xesh in the City of Threads in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|307601", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Xu%27rakas%2C_Glaive_of_Command", "t": "Xu'rakas, Glaive of Command"}
-{"id": "world-of-warcraft|307606", "b": 1, "n": "Xir'ra", "p": [], "x": [], "f": [], "z": "none stated: only a basic poison web bolt", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Xir%27ra", "s": "Xir'ra is an ascended nerubian located in the Office of the Grand Acquisitioner in the City of Threads.", "t": "Xir'ra"}
+{"id": "world-of-warcraft|307606", "u": "https://warcraft.wiki.gg/wiki/Xir%27ra", "t": "Xir'ra", "b": 1, "n": "Xir'ra", "p": [], "x": ["toxic web bolt"], "f": [], "z": "", "st": "game", "s": "Xir'ra is an ascended nerubian located in the Office of the Grand Acquisitioner in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|307607", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Xal%27atath%27s_Bargain%3A_Pulsar", "t": "Xal'atath's Bargain: Pulsar"}
-{"id": "world-of-warcraft|307615", "b": 1, "n": "Xithixxin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Xithixxin", "s": "Xithixxin is a C'Thrax located in Ny'alotha in Ny'alotha, the Waking City during Lorewalking.", "t": "Xithixxin"}
+{"id": "world-of-warcraft|307615", "u": "https://warcraft.wiki.gg/wiki/Xithixxin", "t": "Xithixxin", "b": 1, "n": "Xithixxin", "p": [], "x": [], "f": [], "z": "none stated: general of N'Zoth, no ability stated", "st": "game", "s": "Xithixxin is a C'Thrax located in Ny'alotha in Ny'alotha, the Waking City during Lorewalking.", "fq": ""}
 {"id": "world-of-warcraft|307631", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Xy_Imports_Receiving", "t": "Xy Imports Receiving"}
-{"id": "world-of-warcraft|307645", "b": 1, "n": "Xy'gin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Xy%27gin", "s": "Xy'gin is a broker located in Tazavesh's Bazaar of Tangible Delights on K'aresh.", "t": "Xy'gin"}
-{"id": "world-of-warcraft|307664", "b": 1, "n": "Ymistrasza", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ymistrasza", "s": "Ymistrasza was a flightleader of the Heart's Guard who participated in the Battle of Harrowsdeep alongside Bojsanz.", "t": "Ymistrasza"}
+{"id": "world-of-warcraft|307645", "u": "https://warcraft.wiki.gg/wiki/Xy%27gin", "t": "Xy'gin", "b": 1, "n": "Xy'gin", "p": [], "x": [], "f": [], "z": "none stated: broker vendor, no ability stated", "st": "game", "s": "Xy'gin is a broker located in Tazavesh's Bazaar of Tangible Delights on K'aresh.", "fq": ""}
+{"id": "world-of-warcraft|307664", "u": "https://warcraft.wiki.gg/wiki/Ymistrasza", "t": "Ymistrasza", "b": 1, "n": "Ymistrasza", "p": [], "x": [], "f": [], "z": "none stated: flightleader title, no ability stated", "st": "game", "s": "Ymistrasza was a flightleader of the Heart's Guard who participated in the Battle of Harrowsdeep alongside Bojsanz.", "fq": ""}
 {"id": "world-of-warcraft|307743", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Yesterday%27s_Eggs", "t": "Yesterday's Eggs"}
-{"id": "world-of-warcraft|307756", "b": 1, "n": "Yaggi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Yaggi", "s": "Yaggi is a skitterling vendor located in the Everything on a Stick shop in the Umbral Bazaar in the City of Threads.", "t": "Yaggi"}
+{"id": "world-of-warcraft|307756", "u": "https://warcraft.wiki.gg/wiki/Yaggi", "t": "Yaggi", "b": 1, "n": "Yaggi", "p": [], "x": [], "f": [], "z": "none stated: skitterling vendor, no ability stated", "st": "game", "s": "Yaggi is a skitterling vendor located in the Everything on a Stick shop in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|307768", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ysergle_The_Dreamurk", "t": "Ysergle The Dreamurk"}
-{"id": "world-of-warcraft|307769", "b": 1, "n": "blizzcon 2023 companion\nYsergle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ysergle", "s": "Ysergle, the Dreamurk, is an Ysera-themed murloc companion obtained by purchasing the Epic Pack or Legendary Pack of the BlizzCon Collection from BlizzCon 2023.", "t": "Ysergle"}
+{"id": "world-of-warcraft|307769", "u": "https://warcraft.wiki.gg/wiki/Ysergle", "t": "Ysergle", "b": 1, "n": "Ysergle", "p": [], "x": ["emerald bite", "amplify magic", "elune's grace", "tail sweep", "emerald presence", "emerald dream"], "f": [], "z": "", "st": "game", "s": "blizzcon 2023 companion Ysergle, the Dreamurk, is an Ysera-themed murloc companion obtained by purchasing the Epic Pack or Legendary Pack of the BlizzCon Collection from BlizzCon 2023.", "fq": ""}
 {"id": "world-of-warcraft|307779", "b": 0, "u": "https://warcraft.wiki.gg/wiki/You_Can%27t_Hang_With_Us", "t": "You Can't Hang With Us"}
-{"id": "world-of-warcraft|307782", "b": 1, "n": "Ysabel Gleamgaard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ysabel_Gleamgaard", "s": "Ysabel Gleamgaard is an Arathi located in Wildcamp Or'lay in Azj-Kahet.", "t": "Ysabel Gleamgaard"}
+{"id": "world-of-warcraft|307782", "u": "https://warcraft.wiki.gg/wiki/Ysabel_Gleamgaard", "t": "Ysabel Gleamgaard", "b": 1, "n": "Ysabel Gleamgaard", "p": [], "x": [], "f": [], "z": "none stated: Arathi soldier, no ability stated", "st": "game", "s": "Ysabel Gleamgaard is an Arathi located in Wildcamp Or'lay in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|307798", "b": 0, "u": "https://warcraft.wiki.gg/wiki/You_Conduit%21", "t": "You Conduit!"}
 {"id": "world-of-warcraft|307805", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Young_Riverwallow", "t": "Young Riverwallow"}
 {"id": "world-of-warcraft|307818", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Youtooz", "t": "Youtooz"}
-{"id": "world-of-warcraft|307839", "b": 1, "n": "Zalnax", "p": [], "x": [], "f": [], "z": "none stated: only a basic web bolt", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zalnax", "s": "Zalnax is a nerubian located in Klaskin's Hollow in the City of Threads.", "t": "Zalnax"}
+{"id": "world-of-warcraft|307839", "u": "https://warcraft.wiki.gg/wiki/Zalnax", "t": "Zalnax", "b": 1, "n": "Zalnax", "p": [], "x": ["web bolt"], "f": [], "z": "", "st": "game", "s": "Zalnax is a nerubian located in Klaskin's Hollow in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|307870", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zaqali_Adornments", "t": "Zaqali Adornments"}
 {"id": "world-of-warcraft|307881", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zaqali_Devastator", "t": "Zaqali Devastator"}
 {"id": "world-of-warcraft|307917", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zaqali_tribe", "t": "Zaqali tribe"}
-{"id": "world-of-warcraft|307925", "b": 1, "n": "Zara'azj the Magnificent", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zara%27azj_the_Magnificent", "s": "Zara'azj the Magnificent is a nerubian located in the Burrows in the City of Threads.", "t": "Zara'azj the Magnificent"}
+{"id": "world-of-warcraft|307925", "u": "https://warcraft.wiki.gg/wiki/Zara%27azj_the_Magnificent", "t": "Zara'azj the Magnificent", "b": 1, "n": "Zara'azj the Magnificent", "p": [], "x": [], "f": [], "z": "none stated: nerubian vendor, no ability stated", "st": "game", "s": "Zara'azj the Magnificent is a nerubian located in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|307950", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zealous_Pyreknight%27s_Warplate", "t": "Zealous Pyreknight's Warplate"}
 {"id": "world-of-warcraft|307951", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zealous_Pyreknight%27s_Dreamstompers", "t": "Zealous Pyreknight's Dreamstompers"}
 {"id": "world-of-warcraft|307952", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zealous_Pyreknight%27s_Jeweled_Gauntlets", "t": "Zealous Pyreknight's Jeweled Gauntlets"}
@@ -228,22 +228,22 @@
 {"id": "world-of-warcraft|308020", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zealous_Amulet", "t": "Zealous Amulet"}
 {"id": "world-of-warcraft|308021", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zealous_Scepter", "t": "Zealous Scepter"}
 {"id": "world-of-warcraft|308033", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zekvir%27s_Lair", "t": "Zekvir's Lair"}
-{"id": "world-of-warcraft|308044", "b": 1, "n": "City of Threads\nZeki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zeki", "s": "Zeki is a stagshell that wanders the High Hollows with its master in City of Threads.", "t": "Zeki"}
+{"id": "world-of-warcraft|308044", "u": "https://warcraft.wiki.gg/wiki/Zeki", "t": "Zeki", "b": 1, "n": "Zeki", "p": [], "x": [], "f": [], "z": "none stated: named stagshell pet, no ability stated", "st": "game", "s": "City of Threads Zeki is a stagshell that wanders the High Hollows with its master in City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|308051", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zekvir%27s_Influence", "t": "Zekvir's Influence"}
 {"id": "world-of-warcraft|308061", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zen_Pilgrimage%3A_Return", "t": "Zen Pilgrimage: Return"}
-{"id": "world-of-warcraft|308081", "b": 1, "n": "NPC\nZeglo Kruptorr", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zeglo_Kruptorr", "s": "Zeglo Kruptorr is a Forsaken located in the Rogues' Quarter in the Undercity.", "t": "Zeglo Kruptorr"}
-{"id": "world-of-warcraft|308095", "b": 1, "n": "Zenodormu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zenodormu", "s": "Zenodormu was one of the bronze drakes that Talinstrasz believed had been stolen from primal nests as an egg and infused with Order magic.", "t": "Zenodormu"}
-{"id": "world-of-warcraft|308101", "b": 1, "n": "discovery\nZiri \"The Wrench\" Littlesprocket", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ziri_%22The_Wrench%22_Littlesprocket", "s": "Ziri \"The Wrench\" Littlesprocket is a gnome found in the Clean Zone in Gnomeregan.", "t": "Ziri \"The Wrench\" Littlesprocket"}
+{"id": "world-of-warcraft|308081", "u": "https://warcraft.wiki.gg/wiki/Zeglo_Kruptorr", "t": "Zeglo Kruptorr", "b": 1, "n": "Zeglo Kruptorr", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "NPC Zeglo Kruptorr is a Forsaken located in the Rogues' Quarter in the Undercity.", "fq": ""}
+{"id": "world-of-warcraft|308095", "u": "https://warcraft.wiki.gg/wiki/Zenodormu", "t": "Zenodormu", "b": 1, "n": "Zenodormu", "p": [], "x": ["order magic"], "f": [], "z": "", "st": "game", "s": "Zenodormu was one of the bronze drakes that Talinstrasz believed had been stolen from primal nests as an egg and infused with Order magic.", "fq": ""}
+{"id": "world-of-warcraft|308101", "u": "https://warcraft.wiki.gg/wiki/Ziri_%22The_Wrench%22_Littlesprocket", "t": "Ziri \"The Wrench\" Littlesprocket", "b": 1, "n": "Ziri \"The Wrench\" Littlesprocket", "p": [], "x": [], "f": [], "z": "none stated: gnome vendor and quest giver, no ability stated", "st": "game", "s": "discovery Ziri \"The Wrench\" Littlesprocket is a gnome found in the Clean Zone in Gnomeregan.", "fq": ""}
 {"id": "world-of-warcraft|308115", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zirene%27s_Guide_to_Getting_Punched", "t": "Zirene's Guide to Getting Punched"}
-{"id": "world-of-warcraft|308120", "b": 1, "n": "Zil'kra", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zil%27kra", "s": "Zil'kra is a nerubian located in the Puppet Theater in the City of Threads.", "t": "Zil'kra"}
+{"id": "world-of-warcraft|308120", "u": "https://warcraft.wiki.gg/wiki/Zil%27kra", "t": "Zil'kra", "b": 1, "n": "Zil'kra", "p": [], "x": [], "f": [], "z": "none stated: nerubian NPC, no ability stated", "st": "game", "s": "Zil'kra is a nerubian located in the Puppet Theater in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|308144", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zin-Azshari_Court_Scepter", "t": "Zin-Azshari Court Scepter"}
-{"id": "world-of-warcraft|308153", "b": 1, "n": "Zo'kita", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zo%27kita", "s": "Zo'kita is a broker located in Tazavesh, the Veiled Market in K'aresh.", "t": "Zo'kita"}
+{"id": "world-of-warcraft|308153", "u": "https://warcraft.wiki.gg/wiki/Zo%27kita", "t": "Zo'kita", "b": 1, "n": "Zo'kita", "p": [], "x": [], "f": [], "z": "none stated: broker and fruit grower, no ability stated", "st": "game", "s": "Zo'kita is a broker located in Tazavesh, the Veiled Market in K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|308161", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zesty_Nibblers", "t": "Zesty Nibblers"}
 {"id": "world-of-warcraft|308173", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zhevra-Stripe_Rug", "t": "Zhevra-Stripe Rug"}
-{"id": "world-of-warcraft|308193", "b": 1, "n": "Zskarn", "p": [], "x": ["animates dragonfire golems and traps"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zskarn", "s": "Zskarn is a boss in Aberrus, the Shadowed Crucible.", "t": "Zskarn"}
+{"id": "world-of-warcraft|308193", "u": "https://warcraft.wiki.gg/wiki/Zskarn", "t": "Zskarn", "b": 1, "n": "Zskarn", "p": [], "x": ["tactical destruction", "blast wave", "searing claws", "shrapnel bomb", "unstable embers", "elimination protocol", "dragonfire traps", "animate golems"], "f": [], "z": "", "st": "game", "s": "Zskarn is a boss in Aberrus, the Shadowed Crucible.", "fq": ""}
 {"id": "world-of-warcraft|308204", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Zoomy_Treat", "t": "Zoomy Treat"}
-{"id": "world-of-warcraft|308206", "b": 1, "n": "Season of Discovery\ndiscovery\nZotl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zotl", "s": "Zotl is a bat found in Moonglade.", "t": "Zotl"}
-{"id": "world-of-warcraft|308209", "b": 1, "n": "Zul'jarra", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Zul%27jarra", "s": "Zul'jarra ( ) is a forest troll located in Zul'Aman.", "t": "Zul'jarra"}
+{"id": "world-of-warcraft|308206", "u": "https://warcraft.wiki.gg/wiki/Zotl", "t": "Zotl", "b": 1, "n": "Zotl", "p": [], "x": [], "f": [], "z": "none stated: named bat companion, no ability stated", "st": "game", "s": "Season of Discovery discovery Zotl is a bat found in Moonglade.", "fq": ""}
+{"id": "world-of-warcraft|308209", "u": "https://warcraft.wiki.gg/wiki/Zul%27jarra", "t": "Zul'jarra", "b": 1, "n": "Zul'jarra", "p": [], "x": ["axe combat", "loa blessing"], "f": [], "z": "", "st": "game", "s": "Zul'jarra (/ˈzuːl.ˌdʒɑːrə/ ZOOL JAHR-ə) is a forest troll located in Zul'Aman.", "fq": ""}
 {"id": "xcom|0", "b": 0, "u": "https://xcom.fandom.com/wiki/2K_Marin", "t": "2K Marin", "z": ""}
 {"id": "xcom|15", "b": 0, "u": "https://xcom.fandom.com/wiki/Aggression", "t": "Aggression", "z": ""}
 {"id": "xcom|16", "b": 0, "u": "https://xcom.fandom.com/wiki/Close_and_Personal", "t": "Close and Personal", "z": ""}

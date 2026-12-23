@@ -1,6 +1,6 @@
 {"id": "world-of-warcraft|298593", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|298594", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
-{"id": "world-of-warcraft|298600", "b": 1, "n": "NPC\nTanis Alderwood", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tanis_Alderwood", "s": "Tanis Alderwood is a Forsaken located in the Trade Quarter in the Undercity.", "t": "Tanis Alderwood"}
+{"id": "world-of-warcraft|298600", "u": "https://warcraft.wiki.gg/wiki/Tanis_Alderwood", "t": "Tanis Alderwood", "b": 1, "n": "Tanis Alderwood", "p": [], "x": [], "f": [], "z": "none stated: beggar asking help for his wife; no ability stated", "st": "game", "s": "NPC Tanis Alderwood is a Forsaken located in the Trade Quarter in the Undercity.", "fq": ""}
 {"id": "world-of-warcraft|298617", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tauren_Plainswalker", "t": "Tauren Plainswalker"}
 {"id": "world-of-warcraft|298671", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Taste_True_Power", "t": "Taste True Power"}
 {"id": "world-of-warcraft|298676", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tauren_Waterwheel", "t": "Tauren Waterwheel"}
@@ -19,10 +19,10 @@
 {"id": "world-of-warcraft|298808", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tears_of_Aessina", "t": "Tears of Aessina"}
 {"id": "world-of-warcraft|298811", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Teleportal_Creator", "t": "Teleportal Creator"}
 {"id": "world-of-warcraft|298839", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Teerakai", "t": "Teerakai"}
-{"id": "world-of-warcraft|298841", "b": 1, "n": "Tefferty Ulreth", "p": [], "x": [], "f": [], "z": "none stated: only generic damage abilities", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tefferty_Ulreth", "s": "Tefferty Ulreth is an Arathi located at Beledar's Bounty in Hallowfall.", "t": "Tefferty Ulreth"}
-{"id": "world-of-warcraft|298843", "b": 1, "n": "Tekazza of the Aimless Few", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tekazza_of_the_Aimless_Few", "s": "Tekazza of the Aimless Few is a nerubian flight master located in the Burrows in Azj-Kahet.", "t": "Tekazza of the Aimless Few"}
-{"id": "world-of-warcraft|298866", "b": 1, "n": "Teddo Bridgeblaster", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Teddo_Bridgeblaster", "s": "Teddo Bridgeblaster is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Teddo Bridgeblaster"}
-{"id": "world-of-warcraft|298870", "b": 1, "n": "Tej the Undying", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tej_the_Undying", "s": "Tej the Undying is a skitterling located in the City of Threads.", "t": "Tej the Undying"}
+{"id": "world-of-warcraft|298841", "u": "https://warcraft.wiki.gg/wiki/Tefferty_Ulreth", "t": "Tefferty Ulreth", "b": 1, "n": "Tefferty Ulreth", "p": [], "x": ["fan of knives", "impale"], "f": [], "z": "", "st": "game", "s": "Tefferty Ulreth is an Arathi located at Beledar's Bounty in Hallowfall.", "fq": ""}
+{"id": "world-of-warcraft|298843", "u": "https://warcraft.wiki.gg/wiki/Tekazza_of_the_Aimless_Few", "t": "Tekazza of the Aimless Few", "b": 1, "n": "Tekazza of the Aimless Few", "p": [], "x": [], "f": [], "z": "none stated: flight master service NPC, no ability stated", "st": "game", "s": "Tekazza of the Aimless Few is a nerubian flight master located in the Burrows in Azj-Kahet.", "fq": ""}
+{"id": "world-of-warcraft|298866", "u": "https://warcraft.wiki.gg/wiki/Teddo_Bridgeblaster", "t": "Teddo Bridgeblaster", "b": 1, "n": "Teddo Bridgeblaster", "p": [], "x": [], "f": [], "z": "none stated: goblin located in Undermine hotel, no ability stated", "st": "game", "s": "Teddo Bridgeblaster is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|298870", "u": "https://warcraft.wiki.gg/wiki/Tej_the_Undying", "t": "Tej the Undying", "b": 1, "n": "Tej the Undying", "p": [], "x": [], "f": [], "z": "none stated: skitterling vendor, no ability stated", "st": "game", "s": "Tej the Undying is a skitterling located in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|298886", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Teleportation_Nexus", "t": "Teleportation Nexus"}
 {"id": "world-of-warcraft|298948", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Temporal_Thread_of_Power", "t": "Temporal Thread of Power"}
 {"id": "world-of-warcraft|298968", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Temporal_Vestibule", "t": "Temporal Vestibule"}
@@ -44,8 +44,8 @@
 {"id": "world-of-warcraft|299144", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Testament_of_Martyrdom", "t": "Testament of Martyrdom"}
 {"id": "world-of-warcraft|299145", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Testament_of_Divine_Steed", "t": "Testament of Divine Steed"}
 {"id": "world-of-warcraft|299146", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Testament_of_Horn_of_Lordaeron", "t": "Testament of Horn of Lordaeron"}
-{"id": "world-of-warcraft|299149", "b": 1, "n": "Tes'ka", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tes%27ka", "s": "Tes'ka is a nerubian located in the Umbral Bazaar in the City of Threads.", "t": "Tes'ka"}
-{"id": "world-of-warcraft|299157", "b": 1, "n": "Th'z of the Dark Web", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Th%27z_of_the_Dark_Web", "s": "Th'z of the Dark Web is a nerubian sage located in the Burrows in the City of Threads.", "t": "Th'z of the Dark Web"}
+{"id": "world-of-warcraft|299149", "u": "https://warcraft.wiki.gg/wiki/Tes%27ka", "t": "Tes'ka", "b": 1, "n": "Tes'ka", "p": [], "x": [], "f": [], "z": "none stated: silk vendor, no ability stated", "st": "game", "s": "Tes'ka is a nerubian located in the Umbral Bazaar in the City of Threads.", "fq": ""}
+{"id": "world-of-warcraft|299157", "u": "https://warcraft.wiki.gg/wiki/Th%27z_of_the_Dark_Web", "t": "Th'z of the Dark Web", "b": 1, "n": "Th'z of the Dark Web", "p": [], "x": [], "f": [], "z": "none stated: shop owner sage, no ability stated", "st": "game", "s": "Th'z of the Dark Web is a nerubian sage located in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|299186", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Token_of_Merit", "t": "Thalassian Token of Merit"}
 {"id": "world-of-warcraft|299200", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thalassian_Strait", "t": "Thalassian Strait"}
 {"id": "world-of-warcraft|299324", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thaumaturgy_%28transmute%29", "t": "Thaumaturgy (transmute)"}
@@ -56,7 +56,7 @@
 {"id": "world-of-warcraft|299495", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Cryptic", "t": "The Cryptic"}
 {"id": "world-of-warcraft|299507", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Diary_of_CV_-_Part_IV", "t": "The Diary of CV - Part IV"}
 {"id": "world-of-warcraft|299527", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Dark_Riders_of_Karazhan", "t": "The Dark Riders of Karazhan"}
-{"id": "world-of-warcraft|299540", "b": 1, "n": "The Decaying Diamondback", "p": [], "x": [], "f": [], "z": "none stated: only generic damage abilities", "st": "game", "u": "https://warcraft.wiki.gg/wiki/The_Decaying_Diamondback", "s": "The Decaying Diamondback is a tidal guardian being empowered by Vilebranch worm wranglers in a pool within the Maisara Deeps in Zul'Aman.", "t": "The Decaying Diamondback"}
+{"id": "world-of-warcraft|299540", "u": "https://warcraft.wiki.gg/wiki/The_Decaying_Diamondback", "t": "The Decaying Diamondback", "b": 1, "n": "The Decaying Diamondback", "p": [], "x": ["decroding puddle", "decroding spittle"], "f": [], "z": "", "st": "game", "s": "The Decaying Diamondback is a tidal guardian being empowered by Vilebranch worm wranglers in a pool within the Maisara Deeps in Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|299547", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Dark_Web", "t": "The Dark Web"}
 {"id": "world-of-warcraft|299554", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Eternal_Moon", "t": "The Eternal Moon"}
 {"id": "world-of-warcraft|299568", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Failed_Apprentice", "t": "The Failed Apprentice"}
@@ -65,7 +65,7 @@
 {"id": "world-of-warcraft|299573", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Enterprising_Dungeon_Master", "t": "The Enterprising Dungeon Master"}
 {"id": "world-of-warcraft|299604", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fold", "t": "Fold"}
 {"id": "world-of-warcraft|299678", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Firelord%27s_Gift", "t": "The Firelord's Gift"}
-{"id": "world-of-warcraft|299695", "b": 1, "n": "The Groundskeeper", "p": [], "x": [], "f": [], "z": "none stated: only generic combat abilities", "st": "game", "u": "https://warcraft.wiki.gg/wiki/The_Groundskeeper", "s": "The Groundskeeper is a nerubian spiderlord located at the Skeins in the City of Threads in Azj-Kahet.", "t": "The Groundskeeper"}
+{"id": "world-of-warcraft|299695", "u": "https://warcraft.wiki.gg/wiki/The_Groundskeeper", "t": "The Groundskeeper", "b": 1, "n": "The Groundskeeper", "p": [], "x": ["carrion beetles", "hulking might", "impale"], "f": [], "z": "", "st": "game", "s": "The Groundskeeper is a nerubian spiderlord located at the Skeins in the City of Threads in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|299741", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Isles_Awaken", "t": "The Isles Awaken"}
 {"id": "world-of-warcraft|299818", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Lick_King", "t": "The Lick King"}
 {"id": "world-of-warcraft|299829", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Light_of_the_Dawntower", "t": "The Light of the Dawntower"}
@@ -84,7 +84,7 @@
 {"id": "world-of-warcraft|299929", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Power_of_Temptation", "t": "The Power of Temptation"}
 {"id": "world-of-warcraft|299930", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Power_of_Dreams", "t": "The Power of Dreams"}
 {"id": "world-of-warcraft|299931", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Power_of_Dreams", "t": "The Power of Dreams"}
-{"id": "world-of-warcraft|299942", "b": 1, "n": "The Puppetmaster", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/The_Puppetmaster", "s": "The Puppetmaster is an ascended nerubian located in the High Hollows in City of Threads and the Spiral Weave.", "t": "The Puppetmaster"}
+{"id": "world-of-warcraft|299942", "u": "https://warcraft.wiki.gg/wiki/The_Puppetmaster", "t": "The Puppetmaster", "b": 1, "n": "The Puppetmaster", "p": [], "x": [], "f": [], "z": "none stated: final encounter nerubian, no ability stated", "st": "game", "s": "Puppetmaster the removed priest talent Puppet Master the final encounter in the Spiral Weave The Puppetmaster?", "fq": ""}
 {"id": "world-of-warcraft|299969", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Poisonous", "t": "The Poisonous"}
 {"id": "world-of-warcraft|299970", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Proud", "t": "The Proud"}
 {"id": "world-of-warcraft|300000", "b": 2, "k": "vehicle", "n": "The Resolute Flame", "m": 2, "q": "is an Arathi airship that continually travels counterclockwise in a circular route", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/The_Resolute_Flame", "s": "The Resolute Flame is an Arathi airship that continually travels counterclockwise in a circular route above the islands of northern Hallowfall, from just north of Velhan's Claim to the coast northwest", "t": "The Resolute Flame"}
@@ -111,7 +111,7 @@
 {"id": "world-of-warcraft|300223", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Torgoley", "t": "The Torgoley"}
 {"id": "world-of-warcraft|300225", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Tormented", "t": "The Tormented"}
 {"id": "world-of-warcraft|300231", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_War_Within_%28Horde%29", "t": "The War Within (Horde)"}
-{"id": "world-of-warcraft|300248", "b": 1, "n": "The Weave Reader", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/The_Weave_Reader", "s": "The Weave Reader is a nerubian sage reading aloud from a book for an audience of Churlish Sages, Prescient Denizens, and Book Beetles on a balcony at the northern edge of the Skeins in the City of Thr", "t": "The Weave Reader"}
+{"id": "world-of-warcraft|300248", "u": "https://warcraft.wiki.gg/wiki/The_Weave_Reader", "t": "The Weave Reader", "b": 1, "n": "The Weave Reader", "p": [], "x": [], "f": [], "z": "none stated: lecturing sage, no ability stated", "st": "game", "s": "The Weave Reader is a nerubian sage reading aloud from a book for an audience of Churlish Sages, Prescient Denizens, and Book Beetles on a balcony at the northern edge of the Skeins in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|300254", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_War_Within_Keystone_Explorer%3A_Season_One", "t": "The War Within Keystone Explorer: Season One"}
 {"id": "world-of-warcraft|300255", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_War_Within_Keystone_Conqueror%3A_Season_One", "t": "The War Within Keystone Conqueror: Season One"}
 {"id": "world-of-warcraft|300256", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_War_Within_Keystone_Master%3A_Season_One", "t": "The War Within Keystone Master: Season One"}
@@ -147,7 +147,7 @@
 {"id": "world-of-warcraft|300302", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_War_Within_Season_3%3A_Resilient_Keystone_29", "t": "The War Within Season 3: Resilient Keystone 29"}
 {"id": "world-of-warcraft|300303", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_War_Within_Season_3%3A_Resilient_Keystone_30", "t": "The War Within Season 3: Resilient Keystone 30"}
 {"id": "world-of-warcraft|300310", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_War_Within_Recap_%28quest%29", "t": "The War Within Recap (quest)"}
-{"id": "world-of-warcraft|300311", "b": 1, "n": "Isle of Quel'Danas\nThe Wasting", "p": [], "x": [], "f": [], "z": "none stated: only generic damage abilities", "st": "game", "u": "https://warcraft.wiki.gg/wiki/The_Wasting", "s": "The Wasting is a slime giant patrolling around the central building in Dawnstar Village on the Isle of Quel'Danas during the assault by the Devouring Host.", "t": "The Wasting"}
+{"id": "world-of-warcraft|300311", "u": "https://warcraft.wiki.gg/wiki/The_Wasting", "t": "The Wasting", "b": 1, "n": "The Wasting", "p": [{"id": "giant_size", "m": 1, "q": "The Wasting is a slime giant patrolling around the central building in Dawnstar Village", "c": "l"}], "x": ["abyssal plunge", "shadow magic", "oozing void", "grasping shadows", "waste away"], "f": [], "z": "", "st": "game", "s": "Isle of Quel'Danas The Wasting is a slime giant patrolling around the central building in Dawnstar Village on the Isle of Quel'Danas during the assault by the Devouring Host.", "fq": ""}
 {"id": "world-of-warcraft|300327", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Windlord%27s_Gift", "t": "The Windlord's Gift"}
 {"id": "world-of-warcraft|300344", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Theories_of_Bodily_Transmutation%2C_Chapter_8", "t": "Theories of Bodily Transmutation, Chapter 8"}
 {"id": "world-of-warcraft|300372", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thorim%27s_Might", "t": "Thorim's Might"}
@@ -169,7 +169,7 @@
 {"id": "world-of-warcraft|300533", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thrall%27s_Fury", "t": "Thrall's Fury"}
 {"id": "world-of-warcraft|300536", "b": 0, "u": "https://wowpedia.fandom.com/wiki/The_Three_Winds", "t": "The Three Winds"}
 {"id": "world-of-warcraft|300562", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Three_of_Serpents", "t": "Three of Serpents"}
-{"id": "world-of-warcraft|300587", "b": 1, "n": "July 2026\nThrillbot 9000", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Thrillbot_9000", "s": "Thrillbot 9000 is a robot companion that can be purchased at the Trading Post for 250 Trader's Tender.", "t": "Thrillbot 9000"}
+{"id": "world-of-warcraft|300587", "u": "https://warcraft.wiki.gg/wiki/Thrillbot_9000", "t": "Thrillbot 9000", "b": 1, "n": "Thrillbot 9000", "p": [], "x": ["interrupt", "jolt", "sticky grenade", "lock-on", "supercharge", "ion cannon"], "f": [], "z": "", "st": "game", "s": "July 2026 Thrillbot 9000 is a robot companion that can be purchased at the Trading Post for 250 Trader's Tender.", "fq": ""}
 {"id": "world-of-warcraft|300613", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thrill_of_the_Chase", "t": "Thrill of the Chase"}
 {"id": "world-of-warcraft|300615", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Three_of_Blood", "t": "Three of Blood"}
 {"id": "world-of-warcraft|300617", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Three_of_Rot", "t": "Three of Rot"}
@@ -184,13 +184,13 @@
 {"id": "world-of-warcraft|300709", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thunderous_Challenge", "t": "Thunderous Challenge"}
 {"id": "world-of-warcraft|300738", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidecaller%27s_Guard", "t": "Tidecaller's Guard"}
 {"id": "world-of-warcraft|300753", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thundertongue", "t": "Thundertongue"}
-{"id": "world-of-warcraft|300792", "b": 1, "n": "Tickler", "p": [], "x": [], "f": [], "z": "none stated: ability names only", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tickler", "s": "Tickler is a nerubian located next to Ziriak in the Burrows in the City of Threads.", "t": "Tickler"}
+{"id": "world-of-warcraft|300792", "u": "https://warcraft.wiki.gg/wiki/Tickler", "t": "Tickler", "b": 1, "n": "Tickler", "p": [], "x": ["contagion", "strike", "leech life", "call darkness"], "f": [], "z": "", "st": "game", "s": "Tickler is a nerubian located next to Ziriak in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|300800", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Totem", "t": "Tidal Totem"}
 {"id": "world-of-warcraft|300806", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Time-Lost_Memo", "t": "Time-Lost Memo"}
-{"id": "world-of-warcraft|300840", "b": 1, "n": "City of Threads\nTihk'ot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tihk%27ot", "s": "Tihk'ot is a nerubian found in the Burrows in the City of Threads.", "t": "Tihk'ot"}
+{"id": "world-of-warcraft|300840", "u": "https://warcraft.wiki.gg/wiki/Tihk%27ot", "t": "Tihk'ot", "b": 1, "n": "Tihk'ot", "p": [], "x": [], "f": [], "z": "none stated: nerubian NPC, no ability stated", "st": "game", "s": "City of Threads Tihk'ot is a nerubian found in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|300849", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|300855", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Clenched_Pinchers", "t": "Clenched Pinchers"}
-{"id": "world-of-warcraft|300856", "b": 1, "n": "mob\nTime-Lost Frog", "p": [], "x": [], "f": [], "z": "none stated: only toxin damage abilities", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Time-Lost_Frog", "s": "Time-Lost Frog is a frog located in the Hungering Orb cave on Heymanhoof Slope in Highmountain during Legion Remix.", "t": "Time-Lost Frog"}
+{"id": "world-of-warcraft|300856", "u": "https://warcraft.wiki.gg/wiki/Time-Lost_Frog", "t": "Time-Lost Frog", "b": 1, "n": "Time-Lost Frog", "p": [], "x": ["gulp frog toxin", "toxic skin"], "f": [], "z": "", "st": "game", "s": "mob Time-Lost Frog is a frog located in the Hungering Orb cave on Heymanhoof Slope in Highmountain during Legion Remix.", "fq": ""}
 {"id": "world-of-warcraft|300882", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timeless_Arcana", "t": "Timeless Arcana"}
 {"id": "world-of-warcraft|300963", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timerunner%27s_Draught_of_Power", "t": "Timerunner's Draught of Power"}
 {"id": "world-of-warcraft|300971", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timeless_Scroll_of_Mystic_Power", "t": "Timeless Scroll of Mystic Power"}
@@ -205,7 +205,7 @@
 {"id": "world-of-warcraft|301151", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timewarped_resources", "t": "Timewarped resources"}
 {"id": "world-of-warcraft|301159", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timeways_%28subzone%29", "t": "Timeways (subzone)"}
 {"id": "world-of-warcraft|301193", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Titan-Touched_Writhebark", "t": "Titan-Touched Writhebark"}
-{"id": "world-of-warcraft|301202", "b": 1, "n": "Tka'ktath", "p": [], "x": [], "f": [], "z": "none stated: only generic damage abilities", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tka%27ktath", "s": "Tka'ktath is a skyrazor found in the Salien Gutters in Azj-Kahet.", "t": "Tka'ktath"}
+{"id": "world-of-warcraft|301202", "u": "https://warcraft.wiki.gg/wiki/Tka%27ktath", "t": "Tka'ktath", "b": 1, "n": "Tka'ktath", "p": [{"id": "flight", "m": 1, "q": "The big goofball flies high up into the air before slamming down", "c": "h"}], "x": ["shake", "slobber", "uppies", "zoomies", "lifesteal"], "f": [], "z": "", "st": "game", "s": "Tka'ktath is a skyrazor found in the Salien Gutters in Azj-Kahet.", "fq": "After the emote appears, it takes nearly three minutes to fly to the rest location in the Salien Gutters."}
 {"id": "world-of-warcraft|301229", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Titan%27s_Grip%3A_Single-Minded_Fury", "t": "Titan's Grip: Single-Minded Fury"}
 {"id": "world-of-warcraft|301236", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Titanic_Tyrhold_Fountain", "t": "Titanic Tyrhold Fountain"}
 {"id": "world-of-warcraft|301270", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Token_Collector", "t": "Token Collector"}
@@ -235,7 +235,7 @@
 {"id": "world-of-warcraft|301571", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Torquewrench_Tractor", "t": "Torquewrench Tractor"}
 {"id": "world-of-warcraft|301579", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Totemic_Vigor", "t": "Totemic Vigor"}
 {"id": "world-of-warcraft|301580", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Toxic_Fumes", "t": "Toxic Fumes"}
-{"id": "world-of-warcraft|301604", "b": 1, "n": "Tox", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tox", "s": "Tox is an ascended nerubian located in the Memories of Conquest in the City of Threads.", "t": "Tox"}
+{"id": "world-of-warcraft|301604", "u": "https://warcraft.wiki.gg/wiki/Tox", "t": "Tox", "b": 1, "n": "Tox", "p": [], "x": [], "f": [], "z": "none stated: nerubian NPC, no ability stated", "st": "game", "s": "Tox is an ascended nerubian located in the Memories of Conquest in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|301625", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Toxic_Spray_X", "t": "Toxic Spray X"}
 {"id": "world-of-warcraft|301638", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Toxic_Ridgeworm", "t": "Toxic Ridgeworm"}
 {"id": "world-of-warcraft|301669", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trained_Scenthound", "t": "Trained Scenthound"}
@@ -245,6 +245,6 @@
 {"id": "world-of-warcraft|301759", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Translocator", "t": "Translocator"}
 {"id": "world-of-warcraft|301765", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Transport_Portal", "t": "Transport Portal"}
 {"id": "world-of-warcraft|301771", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Transmute%3A_Enemy_to_On_Fire", "t": "Transmute: Enemy to On Fire"}
-{"id": "world-of-warcraft|301778", "b": 1, "n": "Trak Tuskbender", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Trak_Tuskbender", "s": "Trak Tuskbender is a Zandalari troll located at the Saltfang Shoals in Razorwind Shores.", "t": "Trak Tuskbender"}
+{"id": "world-of-warcraft|301778", "u": "https://warcraft.wiki.gg/wiki/Trak_Tuskbender", "t": "Trak Tuskbender", "b": 1, "n": "Trak Tuskbender", "p": [], "x": [], "f": [], "z": "none stated: flight master NPC, no ability stated", "st": "game", "s": "Trak Tuskbender is a Zandalari troll located at the Saltfang Shoals in Razorwind Shores.", "fq": ""}
 {"id": "world-of-warcraft|301790", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trap_Rune", "t": "Trap Rune"}
 {"id": "world-of-warcraft|301791", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Trapdoor_Hatchling", "t": "Trapdoor Hatchling"}

@@ -1,6 +1,6 @@
-{"id": "xenoblade|14546", "b": 1, "n": "Praetorian Argus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Praetorian_Argus", "s": "Praetorian Argus (Japanese: , Hōō Chokuzoku no Āgasu) is a Unique Monster in .", "t": "Praetorian Argus"}
+{"id": "xenoblade|14546", "u": "https://xenoblade.fandom.com/wiki/Praetorian_Argus", "t": "Praetorian Argus", "b": 1, "n": "Praetorian Argus", "p": [{"id": "flight", "m": 1, "q": "It flies in a circle before settling down by the salvaging point in the middle of the dock.", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Praetorian Argus (Japanese: , Hōō Chokuzoku no Āgasu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14563", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Port_Pest_Problem", "t": "Port Pest Problem"}
-{"id": "xenoblade|14564", "b": 1, "n": "Pookapoo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pookapoo", "s": "Pookapoo is an NPC in .", "t": "Pookapoo"}
+{"id": "xenoblade|14564", "u": "https://xenoblade.fandom.com/wiki/Pookapoo", "t": "Pookapoo", "b": 1, "n": "Pookapoo", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC on Goldmouth Flight Deck; no ability stated", "st": "game", "s": "Pookapoo is an NPC in .", "fq": ""}
 {"id": "xenoblade|14581", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pretty_Seashell", "t": "Pretty Seashell"}
 {"id": "xenoblade|14589", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Porton_Village", "t": "Porton Village"}
 {"id": "xenoblade|14602", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prayer_Rock", "t": "Prayer Rock"}
@@ -34,7 +34,7 @@
 {"id": "xenoblade|14789", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pugilith", "t": "Pugilith"}
 {"id": "xenoblade|14795", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Destroyer", "t": "Prone Destroyer"}
 {"id": "xenoblade|14808", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quo", "t": "Quo"}
-{"id": "xenoblade|14832", "b": 1, "n": "Radovan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Radovan%2C_the_Sky_Baron", "s": "Radovan, the Sky Baron (, Arawashi no Radovan) is a Tyrant in Xenoblade Chronicles X.", "t": "Radovan, the Sky Baron"}
+{"id": "xenoblade|14832", "u": "https://xenoblade.fandom.com/wiki/Radovan%2C_the_Sky_Baron", "t": "Radovan, the Sky Baron", "b": 1, "n": "Radovan, the Sky Baron", "p": [{"id": "flight", "m": 1, "q": "flying above an arch over Lake Ciel in Sylvalum during the day", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "Radovan, the Sky Baron (, Arawashi no Radovan) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14833", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Qlurian", "t": "Qlurian"}
 {"id": "xenoblade|14834", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purgovent", "t": "Purgovent"}
 {"id": "xenoblade|14854", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Vix_Hawk", "t": "Prone Vix Hawk"}
@@ -43,7 +43,7 @@
 {"id": "xenoblade|14907", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radius_II_Series", "t": "Radius II Series"}
 {"id": "xenoblade|14908", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Psylans_Series", "t": "Psylans Series"}
 {"id": "xenoblade|14917", "b": 2, "k": "weapon", "n": "R-Cannon", "m": 2, "q": "R-Cannons are back weapons for Skells", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/R-Cannon", "s": "R-Cannons are back weapons for Skells in Xenoblade Chronicles X.", "t": "R-Cannon"}
-{"id": "xenoblade|14934", "b": 1, "n": "I have a request. Can you...take me to Elysium? Pyra\nPyra", "p": [], "x": ["fire_elemental_blade"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pyra", "s": "Pyra (Japanese: , Homura; English dub: ) is one of the female protagonists in .", "t": "Pyra"}
+{"id": "xenoblade|14934", "u": "https://xenoblade.fandom.com/wiki/Pyra", "t": "Pyra", "b": 1, "n": "Pyra", "p": [], "x": ["fire elemental power"], "f": [], "z": "", "st": "game", "s": "I have a request. Can you...take me to Elysium?", "fq": "Pyra remains in stasis for 500 years, until Torna discovers the location of the Ancient Ship and send a salvaging team to haul it up."}
 {"id": "xenoblade|14954", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Puri_Leaf_Cabbage", "t": "Puri Leaf Cabbage"}
 {"id": "xenoblade|14968", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Protect_the_Holy_Place", "t": "Protect the Holy Place"}
 {"id": "xenoblade|14969", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Raddon_Family", "t": "Raddon Family"}
@@ -58,7 +58,7 @@
 {"id": "xenoblade|15197", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rapture_Series", "t": "Rapture Series"}
 {"id": "xenoblade|15199", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Raygun_Series", "t": "Raygun Series"}
 {"id": "xenoblade|15200", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ratatatta_Series", "t": "Ratatatta Series"}
-{"id": "xenoblade|15340", "b": 1, "n": "Ravenwing Skull", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ravenwing_Skull", "s": "Ravenwing Skull (Japanese: , Kokuyoku no Sukaru) is a Unique Monster in .", "t": "Ravenwing Skull"}
+{"id": "xenoblade|15340", "u": "https://xenoblade.fandom.com/wiki/Ravenwing_Skull", "t": "Ravenwing Skull", "b": 1, "n": "Ravenwing Skull", "p": [{"id": "flight", "m": 1, "q": "It flies in when the player steps onto the island in the middle of the spring.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "Ravenwing Skull (Japanese: , Kokuyoku no Sukaru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|15353", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Red_Room", "t": "Red Room"}
 {"id": "xenoblade|15369", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ranger_Igna_%28XC2%29", "t": "Ranger Igna (XC2)"}
 {"id": "xenoblade|15373", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rainbow_Scope", "t": "Rainbow Scope"}
@@ -85,11 +85,11 @@
 {"id": "xenoblade|15736", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Revival_Pod", "t": "Revival Pod"}
 {"id": "xenoblade|15755", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Renowned_Goods", "t": "Renowned Goods"}
 {"id": "xenoblade|15756", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Road_Repairs", "t": "Road Repairs"}
-{"id": "xenoblade|15762", "b": 1, "n": "Rhiannon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rhiannon", "s": "Rhiannon is an NPC in .", "t": "Rhiannon"}
+{"id": "xenoblade|15762", "u": "https://xenoblade.fandom.com/wiki/Rhiannon", "t": "Rhiannon", "b": 1, "n": "Rhiannon", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti; quest character, no ability stated", "st": "game", "s": "Rhiannon is an NPC in .", "fq": ""}
 {"id": "xenoblade|15777", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rex%27s_Condition", "t": "Rex's Condition"}
 {"id": "xenoblade|15778", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Research_Results", "t": "Research Results"}
 {"id": "xenoblade|15781", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rising_Crescent", "t": "Rising Crescent"}
-{"id": "xenoblade|15789", "b": 1, "n": "Regodos Totem", "p": [], "x": ["summon"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Regodos_Totem", "s": "Regodos Totem (Japanese: , Regodosu Pōru) is a Challenge Battle Enemy in .", "t": "Regodos Totem"}
+{"id": "xenoblade|15789", "u": "https://xenoblade.fandom.com/wiki/Regodos_Totem", "t": "Regodos Totem", "b": 1, "n": "Regodos Totem", "p": [], "x": ["summoning"], "f": [], "z": "", "st": "game", "s": "Regodos Totem (Japanese: , Regodosu Pōru) is a Challenge Battle Enemy in .", "fq": ""}
 {"id": "xenoblade|15809", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Regus_Moramora", "t": "Regus Moramora"}
 {"id": "xenoblade|15847", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Remembrance_Stones", "t": "Remembrance Stones"}
 {"id": "xenoblade|15848", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ribelly_Plaza", "t": "Ribelly Plaza"}
@@ -100,28 +100,28 @@
 {"id": "xenoblade|15918", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruby_Mangosteen_%28XC1%29", "t": "Ruby Mangosteen (XC1)"}
 {"id": "xenoblade|15926", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacred_Altar", "t": "Sacred Altar"}
 {"id": "xenoblade|15951", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rotating_Bulkhead", "t": "Rotating Bulkhead"}
-{"id": "xenoblade|15955", "b": 1, "n": "Sacred Zagamei", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sacred_Zagamei", "s": "Sacred Zagamei (Japanese: , Reihō no Zagamei) is a Unique Monster in .", "t": "Sacred Zagamei"}
+{"id": "xenoblade|15955", "u": "https://xenoblade.fandom.com/wiki/Sacred_Zagamei", "t": "Sacred Zagamei", "b": 1, "n": "Sacred Zagamei", "p": [], "x": ["crush art", "strike art"], "f": [], "z": "", "st": "game", "s": "Sacred Zagamei (Japanese: , Reihō no Zagamei) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|15970", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Safety_Device_Key", "t": "Safety Device Key"}
 {"id": "xenoblade|15988", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruined_City_of_O%27rrh_Sim", "t": "Ruined City of O'rrh Sim"}
 {"id": "xenoblade|16003", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rogebra_Shockstone", "t": "Rogebra Shockstone"}
 {"id": "xenoblade|16004", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rocket_Jacul", "t": "Rocket Jacul"}
-{"id": "xenoblade|16006", "b": 1, "n": "Sacrum", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sacrum%2C_the_Noctilucent", "s": "Sacrum, the Noctilucent (Japanese: , Yakō no Seikurido) is a Tyrant in Xenoblade Chronicles X.", "t": "Sacrum, the Noctilucent"}
+{"id": "xenoblade|16006", "u": "https://xenoblade.fandom.com/wiki/Sacrum%2C_the_Noctilucent", "t": "Sacrum, the Noctilucent", "b": 1, "n": "Sacrum, the Noctilucent", "p": [], "x": ["tyrant tackle", "acid bolt", "mouth bolt strike", "tail attack", "jam ether"], "f": [], "z": "", "st": "game", "s": "Sacrum, the Noctilucent (Japanese: , Yakō no Seikurido) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|16009", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacrifole", "t": "Sacrifole"}
 {"id": "xenoblade|16022", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rubidium_Fal-swo", "t": "Rubidium Fal-swo"}
 {"id": "xenoblade|16039", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruina_Series", "t": "Ruina Series"}
 {"id": "xenoblade|16040", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruina_II_Series", "t": "Ruina II Series"}
 {"id": "xenoblade|16041", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruina_III_Series", "t": "Ruina III Series"}
 {"id": "xenoblade|16042", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saboteurs_Series", "t": "Saboteurs Series"}
-{"id": "xenoblade|16051", "b": 1, "n": "Sad Bernard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sad_Bernard", "s": "Sad Bernard (Japanese: , Kokō no Bābari) is a Unique Monster in .", "t": "Sad Bernard"}
+{"id": "xenoblade|16051", "u": "https://xenoblade.fandom.com/wiki/Sad_Bernard", "t": "Sad Bernard", "b": 1, "n": "Sad Bernard", "p": [], "x": ["auto-attack", "plunging fang", "buzz n bark", "beast howl"], "f": [], "z": "", "st": "game", "s": "Sad Bernard (Japanese: , Kokō no Bābari) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|16060", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saets_Lumber_Co.", "t": "Saets Lumber Co."}
 {"id": "xenoblade|16098", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rogue_Miners", "t": "Rogue Miners"}
 {"id": "xenoblade|16099", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saber_Igna", "t": "Saber Igna"}
-{"id": "xenoblade|16102", "b": 1, "n": "Rododo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rododo", "s": "Rododo is an NPC in .", "t": "Rododo"}
-{"id": "xenoblade|16194", "b": 1, "n": "Rozana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rozana", "s": "Rozana is an NPC in .", "t": "Rozana"}
+{"id": "xenoblade|16102", "u": "https://xenoblade.fandom.com/wiki/Rododo", "t": "Rododo", "b": 1, "n": "Rododo", "p": [], "x": [], "f": [], "z": "none stated: NPC historian; no ability stated", "st": "game", "s": "Rododo is an NPC in .", "fq": ""}
+{"id": "xenoblade|16194", "u": "https://xenoblade.fandom.com/wiki/Rozana", "t": "Rozana", "b": 1, "n": "Rozana", "p": [], "x": [], "f": [], "z": "none stated: NPC, Gray's wife; no ability stated", "st": "game", "s": "Rozana is an NPC in .", "fq": ""}
 {"id": "xenoblade|16199", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Runaeda_Torpedo_Wraps", "t": "Runaeda Torpedo Wraps"}
-{"id": "xenoblade|16208", "b": 1, "n": "Ronja", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ronja", "s": "Ronja is an NPC and in who can be found in Colony 15, and later in the City.", "t": "Ronja"}
-{"id": "xenoblade|16211", "b": 1, "n": "Romero", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Romero", "s": "Romero (Japanese: , Romero) is an NPC in who can be found in the City.", "t": "Romero"}
-{"id": "xenoblade|16222", "b": 1, "n": "Ruben", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ruben", "s": "Ruben is an NPC in .", "t": "Ruben"}
+{"id": "xenoblade|16208", "u": "https://xenoblade.fandom.com/wiki/Ronja", "t": "Ronja", "b": 1, "n": "Ronja", "p": [], "x": [], "f": [], "z": "none stated: NPC in Colony 15; no ability stated", "st": "game", "s": "Ronja is an NPC and in who can be found in Colony 15, and later in the City.", "fq": ""}
+{"id": "xenoblade|16211", "u": "https://xenoblade.fandom.com/wiki/Romero", "t": "Romero", "b": 1, "n": "Romero", "p": [], "x": [], "f": [], "z": "none stated: NPC, young man in love; no ability stated", "st": "game", "s": "Romero (Japanese: , Romero) is an NPC in who can be found in the City.", "fq": ""}
+{"id": "xenoblade|16222", "u": "https://xenoblade.fandom.com/wiki/Ruben", "t": "Ruben", "b": 1, "n": "Ruben", "p": [], "x": [], "f": [], "z": "none stated: NPC City Survivor; no ability stated", "st": "game", "s": "Ruben is an NPC in . He is a City Survivor who moves to Colony 9's Central Plaza in Yesterdale after being rescued from the Inconspicuous Cave in Vermilion Woods.", "fq": ""}
 {"id": "xenoblade|16224", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Running", "t": "Running"}
 {"id": "xenoblade|16350", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Satorl_Torta", "t": "Satorl Torta"}
 {"id": "xenoblade|16367", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Satorl_Caterpile", "t": "Satorl Caterpile"}
@@ -147,20 +147,20 @@
 {"id": "xenoblade|16612", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Scientific_Development", "t": "Scientific Development"}
 {"id": "xenoblade|16621", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saint%27s_Necklace", "t": "Saint's Necklace"}
 {"id": "xenoblade|16696", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sailor_Merigna", "t": "Sailor Merigna"}
-{"id": "xenoblade|16716", "b": 1, "n": "Searle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Searle", "s": "Searle is an NPC in .", "t": "Searle"}
+{"id": "xenoblade|16716", "u": "https://xenoblade.fandom.com/wiki/Searle", "t": "Searle", "b": 1, "n": "Searle", "p": [], "x": [], "f": [], "z": "none stated: NPC City Survivor; no ability stated", "st": "game", "s": "Searle is an NPC in .", "fq": ""}
 {"id": "xenoblade|16723", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sakuraba_Flight_Jacket", "t": "Sakuraba Flight Jacket"}
-{"id": "xenoblade|16734", "b": 1, "n": "Shimmering Forte", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Shimmering_Forte", "s": "Shimmering Forte (Japanese: , Kagerō no Forute) is a Unique Monster in .", "t": "Shimmering Forte"}
+{"id": "xenoblade|16734", "u": "https://xenoblade.fandom.com/wiki/Shimmering_Forte", "t": "Shimmering Forte", "b": 1, "n": "Shimmering Forte", "p": [], "x": ["flame shot", "gnaw", "blazing breath", "counter spike"], "f": [], "z": "", "st": "game", "s": "Shimmering Forte (Japanese: , Kagerō no Forute) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|16739", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Se%C3%B1orita_Scarab", "t": "Señorita Scarab"}
-{"id": "xenoblade|16767", "b": 1, "n": "Serene Imlaly", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Serene_Imlaly", "s": "Serene Imlaly (Japanese: , Meikyō no Imurari) is a Unique Monster in .", "t": "Serene Imlaly"}
+{"id": "xenoblade|16767", "u": "https://xenoblade.fandom.com/wiki/Serene_Imlaly", "t": "Serene Imlaly", "b": 1, "n": "Serene Imlaly", "p": [], "x": ["dark cannon", "electro shot", "flame shot", "drop kick", "gnaw", "blazing breath", "dark breath", "electro breath", "counter spike"], "f": [], "z": "", "st": "game", "s": "Serene Imlaly (Japanese: , Meikyō no Imurari) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|16771", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Setor_Eks", "t": "Setor Eks"}
 {"id": "xenoblade|16773", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sestago_Lexos", "t": "Sestago Lexos"}
 {"id": "xenoblade|16779", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Shrine_Transporter", "t": "Shrine Transporter"}
 {"id": "xenoblade|16782", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Serik_Waterfall", "t": "Serik Waterfall"}
 {"id": "xenoblade|16787", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Self-Destruct_Device", "t": "Self-Destruct Device"}
 {"id": "xenoblade|16803", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Selenium_Oc-serv", "t": "Selenium Oc-serv"}
-{"id": "xenoblade|16808", "b": 1, "n": "Shinhwa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Shinhwa%2C_the_Sagacious", "s": "Shinhwa, the Sagacious (Japanese: , Sōmeina Shinfa) is a Tyrant in Xenoblade Chronicles X.", "t": "Shinhwa, the Sagacious"}
+{"id": "xenoblade|16808", "u": "https://xenoblade.fandom.com/wiki/Shinhwa%2C_the_Sagacious", "t": "Shinhwa, the Sagacious", "b": 1, "n": "Shinhwa, the Sagacious", "p": [], "x": [], "f": [], "z": "none stated: Tyrant Terebra monster, no ability stated.", "st": "game", "s": "Shinhwa, the Sagacious (Japanese: , Sōmeina Shinfa) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|16817", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Shooting_Star", "t": "Shooting Star"}
-{"id": "xenoblade|16837", "b": 1, "n": "Seti", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Seti%2C_the_Light_of_Stars", "s": "Seti, the Light of Stars (Japanese: , Seikō no Seti) is a Tyrant in Xenoblade Chronicles X.", "t": "Seti, the Light of Stars"}
+{"id": "xenoblade|16837", "u": "https://xenoblade.fandom.com/wiki/Seti%2C_the_Light_of_Stars", "t": "Seti, the Light of Stars", "b": 1, "n": "Seti, the Light of Stars", "p": [], "x": [], "f": [], "z": "none stated: Tyrant of the Cervus family, no ability stated.", "st": "game", "s": "Seti, the Light of Stars (Japanese: , Seikō no Seti) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|16874", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Shrad_B", "t": "Shrad B"}
 {"id": "xenoblade|16884", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sharp_Ear_%28XC1%29", "t": "Sharp Ear (XC1)"}
 {"id": "xenoblade|16890", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Serprond", "t": "Serprond"}
@@ -178,11 +178,11 @@
 {"id": "xenoblade|17022", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Serene_Square", "t": "Serene Square"}
 {"id": "xenoblade|17025", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Shell_Lining", "t": "Shell Lining"}
 {"id": "xenoblade|17031", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Shattered_Pathway", "t": "Shattered Pathway"}
-{"id": "xenoblade|17034", "b": 1, "n": "Seraphic Ceratinia", "p": [], "x": ["debuff_mastery"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Seraphic_Ceratinia", "s": "Seraphic Ceratinia (Japanese: , Shiten Shinjū Seratinia; Ceratinia, Divine Beast of the Burning Skies) is one of the Superbosses in .", "t": "Seraphic Ceratinia"}
+{"id": "xenoblade|17034", "u": "https://xenoblade.fandom.com/wiki/Seraphic_Ceratinia", "t": "Seraphic Ceratinia", "b": 1, "n": "Seraphic Ceratinia", "p": [], "x": ["auto-attack", "war cry buff", "celestial dash", "ultra play bite", "doom", "sensational vortex", "transient bond", "star-spangled fan", "rite of illumination", "debuff resistance", "enraged state"], "f": [], "z": "", "st": "game", "s": "Seraphic Ceratinia (Japanese: , Shiten Shinjū Seratinia; Ceratinia, Divine Beast of the Burning Skies) is one of the Superbosses in .", "fq": ""}
 {"id": "xenoblade|17080", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Segaro_Camill", "t": "Segaro Camill"}
-{"id": "xenoblade|17082", "b": 1, "n": "Shiner", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Shiner", "s": "Shiner is an NPC in who can be found in the City.", "t": "Shiner"}
+{"id": "xenoblade|17082", "u": "https://xenoblade.fandom.com/wiki/Shiner", "t": "Shiner", "b": 1, "n": "Shiner", "p": [], "x": [], "f": [], "z": "none stated: NPC of House Ortiz, no ability stated.", "st": "game", "s": "Shiner is an NPC in who can be found in the City.", "fq": ""}
 {"id": "xenoblade|17104", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sentry", "t": "Sentry"}
-{"id": "xenoblade|17118", "b": 1, "n": "Shura", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Shura", "s": "Shura (Japanese: , Shūra) is a Homs in .", "t": "Shura"}
+{"id": "xenoblade|17118", "u": "https://xenoblade.fandom.com/wiki/Shura", "t": "Shura", "b": 1, "n": "Shura", "p": [], "x": [], "f": [], "z": "none stated: Homs NPC, no ability stated", "st": "game", "s": "Shura (Japanese: , Shūra) is a Homs in .", "fq": ""}
 {"id": "xenoblade|17120", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Antol_Fibre", "t": "Silver Antol Fibre"}
 {"id": "xenoblade|17124", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sky_Terrace", "t": "Sky Terrace"}
 {"id": "xenoblade|17137", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skeeter", "t": "Skeeter"}
@@ -205,15 +205,15 @@
 {"id": "xenoblade|17251", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Cantor_Tooth", "t": "Silver Cantor Tooth"}
 {"id": "xenoblade|17265", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sicarius_Series", "t": "Sicarius Series"}
 {"id": "xenoblade|17295", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skill_Tree", "t": "Skill Tree"}
-{"id": "xenoblade|17318", "b": 1, "n": "Slasher Buffon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Slasher_Buffon", "s": "Slasher Buffon (Japanese: , Tsujigiri no Bafome) is a Unique Monster in .", "t": "Slasher Buffon"}
+{"id": "xenoblade|17318", "u": "https://xenoblade.fandom.com/wiki/Slasher_Buffon", "t": "Slasher Buffon", "b": 1, "n": "Slasher Buffon", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Slasher Buffon (Japanese: , Tsujigiri no Bafome) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|17320", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sm%C3%B9ide_Mountain", "t": "Smùide Mountain"}
 {"id": "xenoblade|17332", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Silver_Belt_%28XC2%29", "t": "Silver Belt (XC2)"}
 {"id": "xenoblade|17349", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Snow_Flower", "t": "Snow Flower"}
-{"id": "xenoblade|17356", "b": 1, "n": "Silas", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Silas_%28XC2%29", "s": "Silas is an NPC in .", "t": "Silas (XC2)"}
+{"id": "xenoblade|17356", "u": "https://xenoblade.fandom.com/wiki/Silas_%28XC2%29", "t": "Silas (XC2)", "b": 1, "n": "Silas", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Silas is an NPC in . He can be found near the Goldmouth Flight Deck in the Argentum Trade Guild.", "fq": ""}
 {"id": "xenoblade|17361", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Snow-White_Rhino", "t": "Snow-White Rhino"}
 {"id": "xenoblade|17372", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Smuggler_Arrest", "t": "Smuggler Arrest"}
 {"id": "xenoblade|17374", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sinking_Storehouse%3F", "t": "Sinking Storehouse?"}
-{"id": "xenoblade|17376", "b": 1, "n": "Smaghi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Smaghi", "s": "Smaghi is an NPC in .", "t": "Smaghi"}
+{"id": "xenoblade|17376", "u": "https://xenoblade.fandom.com/wiki/Smaghi", "t": "Smaghi", "b": 1, "n": "Smaghi", "p": [], "x": [], "f": [], "z": "none stated: mercenary NPC, no ability stated", "st": "game", "s": "Smaghi is an NPC in .", "fq": ""}
 {"id": "xenoblade|17401", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sky_Mole", "t": "Sky Mole"}
 {"id": "xenoblade|17412", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Skirmish", "t": "Skirmish"}
 {"id": "xenoblade|17413", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sikert_Pathway", "t": "Sikert Pathway"}
@@ -234,9 +234,9 @@
 {"id": "xenoblade|17728", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Spicy_Stralu", "t": "Spicy Stralu"}
 {"id": "xenoblade|17746", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Source_Security", "t": "Source Security"}
 {"id": "xenoblade|17747", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Snow_Survey", "t": "Snow Survey"}
-{"id": "xenoblade|17764", "b": 1, "n": "Sorinosori", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sorinosori", "s": "Sorinosori is a Nopon in .", "t": "Sorinosori"}
+{"id": "xenoblade|17764", "u": "https://xenoblade.fandom.com/wiki/Sorinosori", "t": "Sorinosori", "b": 1, "n": "Sorinosori", "p": [], "x": [], "f": [], "z": "none stated: Nopon courier NPC, no ability stated", "st": "game", "s": "Sorinosori is a Nopon in .", "fq": ""}
 {"id": "xenoblade|17779", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Snowblast", "t": "Snowblast"}
-{"id": "xenoblade|17785", "b": 1, "n": "The Somnivore Lexos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Somnivore_Lexos", "s": "The Somnivore Lexos (Japanese: , Yumekui no Rekusosu) is a Quest Exclusive Enemy in .", "t": "Somnivore Lexos"}
+{"id": "xenoblade|17785", "u": "https://xenoblade.fandom.com/wiki/Somnivore_Lexos", "t": "Somnivore Lexos", "b": 1, "n": "The Somnivore Lexos", "p": [], "x": [], "f": [], "z": "none stated: quest enemy, no ability stated", "st": "game", "s": "The Somnivore Lexos (Japanese: , Yumekui no Rekusosu) is a Quest Exclusive Enemy in .", "fq": ""}
 {"id": "xenoblade|17788", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sparks_Fly%2C_You_Die", "t": "Sparks Fly, You Die"}
 {"id": "xenoblade|17811", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Solid_Weak_Guard", "t": "Solid Weak Guard"}
 {"id": "xenoblade|17826", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Soldato_Feris", "t": "Soldato Feris"}

@@ -25,7 +25,7 @@
 {"id": "xenoblade|6504", "b": 2, "k": "armor", "n": "Exhaust Arms I", "m": 1, "q": "Exhaust Arms I are light arms armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Exhaust_Arms_I", "s": "Exhaust Arms I are light arms armour in .", "t": "Exhaust Arms I"}
 {"id": "xenoblade|6505", "b": 2, "k": "armor", "n": "Untamed Shoes II", "m": 1, "q": "Untamed Shoes II are light feet armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Untamed_Shoes_II", "s": "Untamed Shoes II are light feet armour in .", "t": "Untamed Shoes II"}
 {"id": "xenoblade|6506", "b": 2, "k": "armor", "n": "Exhaust Boots I", "m": 1, "q": "Exhaust Boots I are light feet armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Exhaust_Boots_I", "s": "Exhaust Boots I are light feet armour in .", "t": "Exhaust Boots I"}
-{"id": "xenoblade|6507", "b": 1, "n": "Lelemi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lelemi", "s": "Evanion is an NPC in .", "t": "Lelemi"}
+{"id": "xenoblade|6507", "u": "https://xenoblade.fandom.com/wiki/Lelemi", "t": "Lelemi", "b": 1, "n": "Lelemi", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper NPC, no ability stated", "st": "game", "s": "Lelemi is an NPC in .", "fq": ""}
 {"id": "xenoblade|6508", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evasion", "t": "Evasion"}
 {"id": "xenoblade|6509", "b": 0, "u": "https://xenoblade.fandom.com/wiki/F-Wave", "t": "F-Wave"}
 {"id": "xenoblade|6510", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Resistance", "t": "Ether Resistance"}
@@ -33,7 +33,7 @@
 {"id": "xenoblade|6512", "b": 2, "k": "weapon", "n": "F-Arrows", "m": 1, "q": "F-Arrows are shoulder weapons for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/F-Arrow", "s": "F-Arrows are shoulder weapons for Skells in Xenoblade Chronicles X.", "t": "F-Arrow"}
 {"id": "xenoblade|6513", "b": 2, "k": "weapon", "n": "F-Grenades", "m": 1, "q": "F-Grenades are shoulder weapons for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/F-Grenade", "s": "F-Grenades are shoulder weapons for Skells in Xenoblade Chronicles X.", "t": "F-Grenade"}
 {"id": "xenoblade|6514", "b": 2, "k": "weapon", "n": "F-Rifles", "m": 1, "q": "F-Rifles are shoulder weapons for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/F-Rifle", "s": "F-Rifles are shoulder weapons for Skells in Xenoblade Chronicles X.", "t": "F-Rifle"}
-{"id": "xenoblade|6515", "b": 1, "n": "Life's little surprises", "p": [], "x": ["drone attacks (mechanised body)"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Fiora", "s": "Fiora (Japanese: , Fiorun, Fiorung; English dub: ) is one of the seven playable characters in .", "t": "Fiora"}
+{"id": "xenoblade|6515", "u": "https://xenoblade.fandom.com/wiki/Fiora", "t": "Fiora", "b": 1, "n": "Fiora", "p": [], "x": ["dagger fighting", "cyborg exoskeleton", "soul possession"], "f": [], "z": "", "st": "game", "s": "Life's little surprises are what makes it great.", "fq": "Fiora is a young woman of average stature (about 160 cm; 5'3\") and has rounded green eyes."}
 {"id": "xenoblade|6518", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Financial_Planning", "t": "Financial Planning"}
 {"id": "xenoblade|6520", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Pepper_%28XC1%29", "t": "Fire Pepper (XC1)"}
 {"id": "xenoblade|6523", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Abron", "t": "Fire Abron"}
@@ -58,7 +58,7 @@
 {"id": "xenoblade|6545", "b": 2, "k": "weapon", "n": "Falcon Blades", "m": 1, "q": "They are twin blades wielded by Fiora", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Falcon_Blades", "s": "Falcon Blades (Japanese: , Hayabusa Sōken) are weapons in Xenoblade Chronicles.", "t": "Falcon Blades"}
 {"id": "xenoblade|6546", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Filtered_Water", "t": "Filtered Water"}
 {"id": "xenoblade|6547", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Family_Picture", "t": "Family Picture"}
-{"id": "xenoblade|6549", "b": 1, "n": "Firework Geldesia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Firework_Geldesia", "s": "Firework Geldesia (Japanese: , Hibana no Gerudeshia) is a quest exclusive Unique Monster in .", "t": "Firework Geldesia"}
+{"id": "xenoblade|6549", "u": "https://xenoblade.fandom.com/wiki/Firework_Geldesia", "t": "Firework Geldesia", "b": 1, "n": "Firework Geldesia", "p": [], "x": ["virgin bite", "binding web", "frontal arc slow", "counter spike"], "f": [], "z": "", "st": "game", "s": "Firework Geldesia (Japanese: , Hibana no Gerudeshia) is a quest exclusive Unique Monster in .", "fq": ""}
 {"id": "xenoblade|6550", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Final_Challenge_of_the_Sage", "t": "Final Challenge of the Sage"}
 {"id": "xenoblade|6552", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fertile_Flamii_Egg", "t": "Fertile Flamii Egg"}
 {"id": "xenoblade|6553", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fiendish_Bunnit", "t": "Fiendish Bunnit"}
@@ -70,8 +70,8 @@
 {"id": "xenoblade|6559", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fair_Piranhax", "t": "Fair Piranhax"}
 {"id": "xenoblade|6560", "b": 0, "u": "https://xenoblade.fandom.com/wiki/First_Attack_Plus", "t": "First Attack Plus"}
 {"id": "xenoblade|6561", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fall_Defence", "t": "Fall Defence"}
-{"id": "xenoblade|6562", "b": 1, "n": "Field Altrich", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Field_Altrich", "s": "Field Altrich (Japanese: , Nakahara no Orutoritchi) is a Unique Monster in .", "t": "Field Altrich"}
-{"id": "xenoblade|6563", "b": 1, "n": "Faithful Lancelot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Faithful_Lancelot", "s": "Faithful Lancelot (Japanese: , Shinkō no Ransurotto) is a Unique Monster in .", "t": "Faithful Lancelot"}
+{"id": "xenoblade|6562", "u": "https://xenoblade.fandom.com/wiki/Field_Altrich", "t": "Field Altrich", "b": 1, "n": "Field Altrich", "p": [{"id": "flight", "m": 1, "q": "Winged Awakening Status - - - Awakening", "c": "l"}], "x": ["swipe attacks"], "f": [], "z": "", "st": "game", "s": "Field Altrich (Japanese: , Nakahara no Orutoritchi) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|6563", "u": "https://xenoblade.fandom.com/wiki/Faithful_Lancelot", "t": "Faithful Lancelot", "b": 1, "n": "Faithful Lancelot", "p": [{"id": "energy_beam", "m": 1, "q": "Laser Ether 1.8 - 2.0 Frontal Line", "c": "m"}], "x": ["ether attacks", "melee attacks"], "f": [], "z": "", "st": "game", "s": "Faithful Lancelot (Japanese: , Shinkō no Ransurotto) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|6564", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Feris", "t": "Feris"}
 {"id": "xenoblade|6565", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Final_Flicker", "t": "Final Flicker"}
 {"id": "xenoblade|6566", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fiora%27s_Conviction", "t": "Fiora's Conviction"}
@@ -79,7 +79,7 @@
 {"id": "xenoblade|6568", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Family_Secrets_%28Zel_Argentis%29", "t": "Family Secrets (Zel Argentis)"}
 {"id": "xenoblade|6569", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Feris_Blood", "t": "Feris Blood"}
 {"id": "xenoblade|6570", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fighter_Igna", "t": "Fighter Igna"}
-{"id": "xenoblade|6571", "b": 1, "n": "Fate Labolas", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Fate_Labolas", "s": "Fate Labolas (Japanese: , Unmei no Raborasu) is a Unique Monster in Xenoblade Chronicles.", "t": "Fate Labolas"}
+{"id": "xenoblade|6571", "u": "https://xenoblade.fandom.com/wiki/Fate_Labolas", "t": "Fate Labolas", "b": 1, "n": "Fate Labolas", "p": [], "x": ["ether attacks", "melee attacks"], "f": [], "z": "", "st": "game", "s": "Fate Labolas (Japanese: , Unmei no Raborasu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|6573", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fierce_Vang", "t": "Fierce Vang"}
 {"id": "xenoblade|6574", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ferocious_Volff", "t": "Ferocious Volff"}
 {"id": "xenoblade|6575", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fiora%27s_Treatment", "t": "Fiora's Treatment"}
@@ -103,7 +103,7 @@
 {"id": "xenoblade|6601", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Carnival", "t": "Fire Carnival"}
 {"id": "xenoblade|6602", "b": 0, "u": "https://xenoblade.fandom.com/wiki/FiKAIeldJOU", "t": "FiKAIeldJOU"}
 {"id": "xenoblade|6603", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Falsaxum", "t": "Falsaxum"}
-{"id": "xenoblade|6604", "b": 1, "n": "Fernando, the Immovable", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Fernando%2C_the_Immovable", "s": "Fernando, the Immovable (Japanese: , Fudō no Ferunando) is a Tyrant in Xenoblade Chronicles X.", "t": "Fernando, the Immovable"}
+{"id": "xenoblade|6604", "u": "https://xenoblade.fandom.com/wiki/Fernando%2C_the_Immovable", "t": "Fernando, the Immovable", "b": 1, "n": "Fernando, the Immovable", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster; no abilities stated on page", "st": "game", "s": "Fernando, the Immovable (Japanese: , Fudō no Ferunando) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6605", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fighter_Grex", "t": "Fighter Grex"}
 {"id": "xenoblade|6606", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fierce_Vigent", "t": "Fierce Vigent"}
 {"id": "xenoblade|6607", "b": 2, "k": "vehicle", "n": "Fighter Pugiliths", "m": 2, "q": "They are Pugilith machines, Ganglion's vehicles", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Fighter_Pugilith", "s": "Fighter Pugiliths (Japanese: , Faitā Berudero) are enemies in Xenoblade Chronicles X.", "t": "Fighter Pugilith"}
@@ -113,7 +113,7 @@
 {"id": "xenoblade|6611", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fearsome_Ictus", "t": "Fearsome Ictus"}
 {"id": "xenoblade|6613", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Falconine_Jacul", "t": "Falconine Jacul"}
 {"id": "xenoblade|6614", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Factory_1.21", "t": "Factory 1.21"}
-{"id": "xenoblade|6616", "b": 1, "n": "Ferdinand, the Fortuitous", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ferdinand%2C_the_Fortuitous", "s": "Ferdinand, the Fortuitous (Japanese: , Kyōun no Ferudinan) is a Tyrant in Xenoblade Chronicles X.", "t": "Ferdinand, the Fortuitous"}
+{"id": "xenoblade|6616", "u": "https://xenoblade.fandom.com/wiki/Ferdinand%2C_the_Fortuitous", "t": "Ferdinand, the Fortuitous", "b": 1, "n": "Ferdinand, the Fortuitous", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster; no abilities stated on page", "st": "game", "s": "Ferdinand, the Fortuitous (Japanese: , Kyōun no Ferudinan) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6618", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fitting_In", "t": "Fitting In"}
 {"id": "xenoblade|6619", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fathers_and_Sons", "t": "Fathers and Sons"}
 {"id": "xenoblade|6620", "b": 0, "u": "https://xenoblade.fandom.com/wiki/False_Cedar", "t": "False Cedar"}
@@ -124,18 +124,18 @@
 {"id": "xenoblade|6625", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fallshorn_Isle", "t": "Fallshorn Isle"}
 {"id": "xenoblade|6626", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fine_Black_Belt", "t": "Fine Black Belt"}
 {"id": "xenoblade|6627", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fine_Duoguill_Fishmeal", "t": "Fine Duoguill Fishmeal"}
-{"id": "xenoblade|6628", "b": 1, "n": "Felice", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Felice", "s": "Felice is an NPC in .", "t": "Felice"}
-{"id": "xenoblade|6629", "b": 1, "n": "Feliciano, the All-Seeing", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Feliciano%2C_the_All-Seeing", "s": "Feliciano, the All-Seeing (Japanese: , Shingan no Ferishiano) is a Tyrant in Xenoblade Chronicles X.", "t": "Feliciano, the All-Seeing"}
+{"id": "xenoblade|6628", "u": "https://xenoblade.fandom.com/wiki/Felice", "t": "Felice", "b": 1, "n": "Felice", "p": [], "x": [], "f": [], "z": "none stated: NPC at Nopon Bazaar; no ability stated", "st": "game", "s": "Felice is an NPC in .", "fq": ""}
+{"id": "xenoblade|6629", "u": "https://xenoblade.fandom.com/wiki/Feliciano%2C_the_All-Seeing", "t": "Feliciano, the All-Seeing", "b": 1, "n": "Feliciano, the All-Seeing", "p": [], "x": ["counter spike"], "f": [], "z": "", "st": "game", "s": "Feliciano, the All-Seeing (Japanese: , Shingan no Ferishiano) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6630", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Femme_Forfex", "t": "Femme Forfex"}
-{"id": "xenoblade|6632", "b": 1, "n": "Falchion, the Vibrant", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Falchion%2C_the_Vibrant", "s": "Falchion, the Vibrant (, Senretsu no Farushion) is a Tyrant in Xenoblade Chronicles X.", "t": "Falchion, the Vibrant"}
-{"id": "xenoblade|6633", "b": 1, "n": "Feld, the Indigo-Clad", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Feld%2C_the_Indigo-Clad", "s": "Feld, the Indigo-Clad (Japanese: , Hanadaodoshi no Ferudo) is a Tyrant in Xenoblade Chronicles X.", "t": "Feld, the Indigo-Clad"}
+{"id": "xenoblade|6632", "u": "https://xenoblade.fandom.com/wiki/Falchion%2C_the_Vibrant", "t": "Falchion, the Vibrant", "b": 1, "n": "Falchion, the Vibrant", "p": [{"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged 3 Single", "c": "m"}], "x": ["ether attacks", "thermal attacks", "melee attacks"], "f": [], "z": "", "st": "game", "s": "Falchion, the Vibrant (, Senretsu no Farushion) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|6633", "u": "https://xenoblade.fandom.com/wiki/Feld%2C_the_Indigo-Clad", "t": "Feld, the Indigo-Clad", "b": 1, "n": "Feld, the Indigo-Clad", "p": [], "x": ["acid attacks", "electric attacks", "ether attacks", "melee attacks"], "f": [], "z": "", "st": "game", "s": "Feld, the Indigo-Clad (Japanese: , Hanadaodoshi no Ferudo) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6634", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Filiavent", "t": "Filiavent"}
 {"id": "xenoblade|6635", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fiendish_Virago", "t": "Fiendish Virago"}
 {"id": "xenoblade|6636", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fiasco_Saltat", "t": "Fiasco Saltat"}
 {"id": "xenoblade|6637", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fine_White_Belt", "t": "Fine White Belt"}
 {"id": "xenoblade|6638", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fast_Forward", "t": "Fast Forward"}
 {"id": "xenoblade|6639", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Feather_Touch", "t": "Feather Touch"}
-{"id": "xenoblade|6640", "b": 1, "n": "Feloran", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Feloran", "s": "Feloran (Japanese: , Ferōran) is an NPC in Xenoblade Chronicles X.", "t": "Feloran"}
+{"id": "xenoblade|6640", "u": "https://xenoblade.fandom.com/wiki/Feloran", "t": "Feloran", "b": 1, "n": "Feloran", "p": [], "x": [], "f": [], "z": "none stated: NPC Zaruboggan; no ability stated", "st": "game", "s": "Feloran (Japanese: , Ferōran) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6641", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fell_Fashion", "t": "Fell Fashion"}
 {"id": "xenoblade|6642", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fine_Red_Belt", "t": "Fine Red Belt"}
 {"id": "xenoblade|6643", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Filiavent_Intestine", "t": "Filiavent Intestine"}
@@ -215,15 +215,15 @@
 {"id": "xenoblade|6729", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Familion_Sovereign", "t": "Familion Sovereign"}
 {"id": "xenoblade|6730", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Felusi_Pippito_%28XC2%29", "t": "Felusi Pippito (XC2)"}
 {"id": "xenoblade|6731", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fissa_Aligo", "t": "Fissa Aligo"}
-{"id": "xenoblade|6732", "b": 1, "n": "Feyla", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Feyla", "s": "Feyla is an NPC in .", "t": "Feyla"}
+{"id": "xenoblade|6732", "u": "https://xenoblade.fandom.com/wiki/Feyla", "t": "Feyla", "b": 1, "n": "Feyla", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti, quest giver, no ability stated", "st": "game", "s": "Feyla is an NPC in . Feyla is a Gormotti who can be found in the Grodd Residential Zone of Torigoth in the Gormott Province.", "fq": ""}
 {"id": "xenoblade|6733", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ferrii_Aligo", "t": "Ferrii Aligo"}
 {"id": "xenoblade|6734", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fast_Blade_Switch", "t": "Fast Blade Switch"}
 {"id": "xenoblade|6735", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Def_Up", "t": "Fire Def Up"}
 {"id": "xenoblade|6736", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Reflect", "t": "Fire Reflect"}
 {"id": "xenoblade|6737", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Farewell%2C_Good_Friend", "t": "Farewell, Good Friend"}
-{"id": "xenoblade|6738", "b": 1, "n": "Farraw", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Farraw", "s": "Farraw is an NPC in .", "t": "Farraw"}
+{"id": "xenoblade|6738", "u": "https://xenoblade.fandom.com/wiki/Farraw", "t": "Farraw", "b": 1, "n": "Farraw", "p": [], "x": [], "f": [], "z": "none stated: NPC Ardainian, quest giver, no ability stated", "st": "game", "s": "Farraw is an NPC in .", "fq": ""}
 {"id": "xenoblade|6739", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Filament_Globe", "t": "Filament Globe"}
-{"id": "xenoblade|6740", "b": 1, "n": "Firan Driver", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Firan_Driver", "s": "The Firan Driver (Japanese: , Firan Doraibā) is a quest-exclusive boss in .", "t": "Firan Driver"}
+{"id": "xenoblade|6740", "u": "https://xenoblade.fandom.com/wiki/Firan_Driver", "t": "Firan Driver", "b": 1, "n": "Firan Driver", "p": [], "x": ["enraged", "auto-attack", "charge", "spinning boy", "fly bash"], "f": [], "z": "", "st": "game", "s": "The Firan Driver (Japanese: , Firan Doraibā) is a quest-exclusive boss in .", "fq": ""}
 {"id": "xenoblade|6741", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Absorb", "t": "Fire Absorb"}
 {"id": "xenoblade|6743", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Favored_Hammer", "t": "Favored Hammer"}
 {"id": "xenoblade|6744", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fizz_Contract", "t": "Fizz Contract"}
@@ -236,15 +236,15 @@
 {"id": "xenoblade|6753", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Dragons_Member", "t": "Fire Dragons Member"}
 {"id": "xenoblade|6754", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fire_Dragons_Recipe", "t": "Fire Dragons Recipe"}
 {"id": "xenoblade|6755", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Famed_Gourmet_Chefs", "t": "Famed Gourmet Chefs"}
-{"id": "xenoblade|6756", "b": 1, "n": "Fadhail", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Fadhail", "s": "Fadhail is an NPC in .", "t": "Fadhail"}
+{"id": "xenoblade|6756", "u": "https://xenoblade.fandom.com/wiki/Fadhail", "t": "Fadhail", "b": 1, "n": "Fadhail", "p": [], "x": [], "f": [], "z": "none stated: NPC merc quest giver, no ability stated", "st": "game", "s": "Fadhail is an NPC in .", "fq": ""}
 {"id": "xenoblade|6757", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Family_vs._Fiends", "t": "Family vs. Fiends"}
 {"id": "xenoblade|6758", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Failure_and_Success", "t": "Failure and Success"}
-{"id": "xenoblade|6759", "b": 1, "n": "Filias", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Filias", "s": "Filias is an NPC in .", "t": "Filias"}
+{"id": "xenoblade|6759", "u": "https://xenoblade.fandom.com/wiki/Filias", "t": "Filias", "b": 1, "n": "Filias", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no ability stated", "st": "game", "s": "Filias is an NPC in .", "fq": ""}
 {"id": "xenoblade|6760", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fact_Bunnit_%28XC2%29", "t": "Fact Bunnit (XC2)"}
 {"id": "xenoblade|6761", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fashion_Show", "t": "Fashion Show"}
-{"id": "xenoblade|6762", "b": 1, "n": "Fionnagh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Fionnagh", "s": "Fionnagh is an NPC in .", "t": "Fionnagh"}
+{"id": "xenoblade|6762", "u": "https://xenoblade.fandom.com/wiki/Fionnagh", "t": "Fionnagh", "b": 1, "n": "Fionnagh", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no ability stated", "st": "game", "s": "Fionnagh is an NPC in .", "fq": ""}
 {"id": "xenoblade|6763", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE placeholder title, no page resolvable"}
 {"id": "xenoblade|6764", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Family_Ties", "t": "Family Ties"}
 {"id": "xenoblade|6765", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Farm_Riik", "t": "Farm Riik"}
 {"id": "xenoblade|6767", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fighter%27s_Circlet", "t": "Fighter's Circlet"}
-{"id": "xenoblade|6768", "b": 1, "n": "Favyola", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Favyola", "s": "Favyola is an NPC in .", "t": "Favyola"}
+{"id": "xenoblade|6768", "u": "https://xenoblade.fandom.com/wiki/Favyola", "t": "Favyola", "b": 1, "n": "Favyola", "p": [], "x": [], "f": [], "z": "none stated: Urayan NPC, no ability stated", "st": "game", "s": "Favyola is an NPC in .", "fq": ""}

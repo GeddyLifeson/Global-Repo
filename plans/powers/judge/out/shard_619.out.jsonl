@@ -16,7 +16,7 @@
 {"id": "world-of-warcraft|224992", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unliving_Guardian", "t": "Unliving Guardian"}
 {"id": "world-of-warcraft|224993", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unending_Voidwraith", "t": "Unending Voidwraith"}
 {"id": "world-of-warcraft|224998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unleashed_Arcanofiend", "t": "Unleashed Arcanofiend"}
-{"id": "world-of-warcraft|224999", "b": 1, "n": "Ungormath", "p": [], "x": ["fire_damage_buff"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ungormath", "s": "Ungormath is a fire elemental summoned in Mardivas's Laboratory in Nazjatar.", "t": "Ungormath"}
+{"id": "world-of-warcraft|224999", "u": "https://wowpedia.fandom.com/wiki/Ungormath", "t": "Ungormath", "b": 1, "n": "Ungormath", "p": [], "x": ["elemental damage boost", "fire eruption", "volcanic rock storm"], "f": [], "z": "", "st": "game", "s": "Ungormath is a fire elemental summoned in Mardivas's Laboratory in Nazjatar.", "fq": ""}
 {"id": "world-of-warcraft|225001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unleashed_Nightmare", "t": "Unleashed Nightmare"}
 {"id": "world-of-warcraft|225002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unearthed_Paragon", "t": "Unearthed Paragon"}
 {"id": "world-of-warcraft|225003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Universal_Remote", "t": "Universal Remote"}
@@ -31,9 +31,9 @@
 {"id": "world-of-warcraft|225017", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unknown_Reward", "t": "Unknown Reward"}
 {"id": "world-of-warcraft|225018", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unending_Grip", "t": "Unending Grip"}
 {"id": "world-of-warcraft|225019", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unleashed_Frenzy_%28conduit%29", "t": "Unleashed Frenzy (conduit)"}
-{"id": "world-of-warcraft|225021", "b": 1, "n": "Unexplainable Mystery Chicken", "p": [], "x": [], "f": [], "z": "none stated: Mystery-ified is a flavor ability with no stated effect", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Unexplainable_Mystery_Chicken", "s": "Unexplainable Mystery Chicken is a chicken located at the Fizzsprings Resort in Tiragarde Sound.", "t": "Unexplainable Mystery Chicken"}
+{"id": "world-of-warcraft|225021", "u": "https://wowpedia.fandom.com/wiki/Unexplainable_Mystery_Chicken", "t": "Unexplainable Mystery Chicken", "b": 1, "n": "Unexplainable Mystery Chicken", "p": [], "x": ["mystery-ified"], "f": [], "z": "", "st": "game", "s": "Unexplainable Mystery Chicken is a chicken located at the Fizzsprings Resort in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|225022", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unliving_Ritual_Guardian", "t": "Unliving Ritual Guardian"}
-{"id": "world-of-warcraft|225024", "b": 1, "n": "Unit One-Thirty Three-Seven", "p": [], "x": ["arcane_cannon"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Unit_One-Thirty_Three-Seven", "s": "Unit One-Thirty Three-Seven is a crowd pummeler piloted by a goblin that attacks Jaina Proudmoore and the Alliance champion in the Underhold during Stay of Execution (Alliance).", "t": "Unit One-Thirty Three-Seven"}
+{"id": "world-of-warcraft|225024", "u": "https://wowpedia.fandom.com/wiki/Unit_One-Thirty_Three-Seven", "t": "Unit One-Thirty Three-Seven", "b": 1, "n": "Unit One-Thirty Three-Seven", "p": [{"id": "barrage", "m": 1, "q": "Unleashes a barrage of cannon fire every 0.8 sec for 2.3 sec.", "c": "h"}], "x": ["energy shield", "shield slam"], "f": [], "z": "", "st": "game", "s": "Unit One-Thirty Three-Seven is a crowd pummeler piloted by a goblin that attacks Jaina Proudmoore and the Alliance champion in the Underhold during Stay of Execution (Alliance).", "fq": ""}
 {"id": "world-of-warcraft|225026", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unfallen%27s_Sanctum", "t": "Unfallen's Sanctum"}
 {"id": "world-of-warcraft|225027", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unfallen_Warhound", "t": "Unfallen Warhound"}
 {"id": "world-of-warcraft|225028", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Undying_Guardian", "t": "Undying Guardian"}
@@ -64,7 +64,7 @@
 {"id": "world-of-warcraft|225083", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unearthed_Trogglodicer", "t": "Unearthed Trogglodicer"}
 {"id": "world-of-warcraft|225085", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UnitArg", "t": "UnitArg"}
 {"id": "world-of-warcraft|225091", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unleashed_Rubble", "t": "Unleashed Rubble"}
-{"id": "world-of-warcraft|225093", "b": 1, "n": "The Unidentified Centaur", "p": [], "x": [], "f": [], "z": "none stated: dead centaur, no abilities", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Unidentified_Centaur", "s": "The Unidentified Centaur is a dead Nokhud centaur lying on the road between Szar Skeleth and Ridgewater Retreat in the Ohn'ahran Plains during Mystic Mystery.", "t": "Unidentified Centaur"}
+{"id": "world-of-warcraft|225093", "u": "https://wowpedia.fandom.com/wiki/Unidentified_Centaur", "t": "Unidentified Centaur", "b": 1, "n": "Unidentified Centaur", "p": [], "x": [], "f": [], "z": "none stated: dead centaur quest target, no ability stated", "st": "game", "s": "The Unidentified Centaur is a dead Nokhud centaur lying on the road between Szar Skeleth and Ridgewater Retreat in the Ohn'ahran Plains during Mystic Mystery.", "fq": ""}
 {"id": "world-of-warcraft|225095", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unleashed_Storm", "t": "Unleashed Storm"}
 {"id": "world-of-warcraft|225099", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unlocking_Our_Past", "t": "Unlocking Our Past"}
 {"id": "world-of-warcraft|225100", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unique_Headdress", "t": "Unique Headdress"}
@@ -124,7 +124,7 @@
 {"id": "world-of-warcraft|225203", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstable_Pyrelord", "t": "Unstable Pyrelord"}
 {"id": "world-of-warcraft|225206", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unmarred_Waistband", "t": "Unmarred Waistband"}
 {"id": "world-of-warcraft|225208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unruly_Alemental", "t": "Unruly Alemental"}
-{"id": "world-of-warcraft|225211", "b": 1, "n": "Wooden Spoon", "p": [], "x": [], "f": [], "z": "none stated: no abilities on page", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Wooden_Spoon", "s": "Wooden Spoon is a grummle found in front of Shado-Pan Monastery in Kun-Lai Summit.", "t": "Wooden Spoon"}
+{"id": "world-of-warcraft|225211", "u": "https://wowpedia.fandom.com/wiki/Wooden_Spoon", "t": "Wooden Spoon", "b": 1, "n": "Wooden Spoon", "p": [], "x": [], "f": [], "z": "none stated: grummle in Kun-Lai, no ability stated", "st": "game", "s": "Wooden Spoon is a grummle found in front of Shado-Pan Monastery in Kun-Lai Summit.", "fq": ""}
 {"id": "world-of-warcraft|225215", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unscathed_Egg", "t": "Unscathed Egg"}
 {"id": "world-of-warcraft|225216", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Untamed_Ambertail", "t": "Untamed Ambertail"}
 {"id": "world-of-warcraft|225217", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Untamed_Amber", "t": "Untamed Amber"}
@@ -134,7 +134,7 @@
 {"id": "world-of-warcraft|225228", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Untarnishable_Greatbelt", "t": "Untarnishable Greatbelt"}
 {"id": "world-of-warcraft|225229", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unmanned_Tank", "t": "Unmanned Tank"}
 {"id": "world-of-warcraft|225232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unmarked_Journal", "t": "Unmarked Journal"}
-{"id": "world-of-warcraft|225234", "b": 1, "n": "Untar Whitehorn", "p": [], "x": [], "f": [], "z": "none stated: no abilities on page", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Untar_Whitehorn", "s": "Untar Whitehorn is a tauren found in Warspear on Ashran.", "t": "Untar Whitehorn"}
+{"id": "world-of-warcraft|225234", "u": "https://wowpedia.fandom.com/wiki/Untar_Whitehorn", "t": "Untar Whitehorn", "b": 1, "n": "Untar Whitehorn", "p": [], "x": [], "f": [], "z": "none stated: tauren in Warspear, no ability stated", "st": "game", "s": "Untar Whitehorn is a tauren found in Warspear on Ashran.", "fq": ""}
 {"id": "world-of-warcraft|225238", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstable_Greater_Weapon_Crystal", "t": "Unstable Greater Weapon Crystal"}
 {"id": "world-of-warcraft|225241", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstable_Greater_Truesteel_Essence", "t": "Unstable Greater Truesteel Essence"}
 {"id": "world-of-warcraft|225243", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Unstable_Greater_Hexweave_Essence", "t": "Unstable Greater Hexweave Essence"}

@@ -41,7 +41,7 @@
 {"id": "world-of-warcraft|251873", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bright_Linen_Bolt", "t": "Bright Linen Bolt"}
 {"id": "world-of-warcraft|251880", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Brimstone_Lavamaw", "t": "Brimstone Lavamaw"}
 {"id": "world-of-warcraft|251882", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Brightwing_Estate", "t": "Brightwing Estate"}
-{"id": "world-of-warcraft|251891", "b": 1, "n": "Ardenweald\nBrightsparkle", "p": [], "x": ["summon allies", "enchant"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Brightsparkle", "s": "Brightsparkle is a faerie found fighting Lady Moonberry at the Heart of the Forest in Ardenweald during Drust and Ashes.", "t": "Brightsparkle"}
+{"id": "world-of-warcraft|251891", "u": "https://warcraft.wiki.gg/wiki/Brightsparkle", "t": "Brightsparkle", "b": 1, "n": "Brightsparkle", "p": [], "x": ["summoning", "enchantment", "nature magic", "energy attack"], "f": [], "z": "", "st": "game", "s": "Ardenweald Brightsparkle is a faerie found fighting Lady Moonberry at the Heart of the Forest in Ardenweald during Drust and Ashes.", "fq": ""}
 {"id": "world-of-warcraft|251950", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bristletooth_Mauler", "t": "Bristletooth Mauler"}
 {"id": "world-of-warcraft|251954", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bronze", "t": "Bronze"}
 {"id": "world-of-warcraft|251974", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bronze_Celebration_Titles%3A_Classic_Enthusiast", "t": "Bronze Celebration Titles: Classic Enthusiast"}
@@ -65,9 +65,9 @@
 {"id": "world-of-warcraft|252078", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Brown_Dragon_Turtle_%28NPC%29", "t": "Brown Dragon Turtle (NPC)"}
 {"id": "world-of-warcraft|252079", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bronze_Rewind", "t": "Bronze Rewind"}
 {"id": "world-of-warcraft|252089", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Broodling_of_Sinestra", "t": "Broodling of Sinestra"}
-{"id": "world-of-warcraft|252134", "b": 1, "n": "Brother Cloudbluff", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Brother_Cloudbluff", "s": "Brother Cloudbluff is a grummle located in any neighborhood where Friend of the Grummles is the active endeavor.", "t": "Brother Cloudbluff"}
-{"id": "world-of-warcraft|252160", "b": 1, "n": "Forever\nmob\nBroodmother Valraxx", "p": [], "x": ["web immobilize", "poison"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Broodmother_Valraxx", "s": "Broodmother Valraxx is a spider found in the Mountain Den in .", "t": "Broodmother Valraxx"}
-{"id": "world-of-warcraft|252196", "b": 1, "n": "Bruxie Slyhook", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Bruxie_Slyhook", "s": "Bruxie Slyhook is a goblin located at the G.E.T.A.", "t": "Bruxie Slyhook"}
+{"id": "world-of-warcraft|252134", "u": "https://warcraft.wiki.gg/wiki/Brother_Cloudbluff", "t": "Brother Cloudbluff", "b": 1, "n": "Brother Cloudbluff", "p": [], "x": [], "f": [], "z": "none stated: grummle quest NPC, no ability stated", "st": "game", "s": "Brother Cloudbluff is a grummle located in any neighborhood where Friend of the Grummles is the active endeavor.", "fq": ""}
+{"id": "world-of-warcraft|252160", "u": "https://warcraft.wiki.gg/wiki/Broodmother_Valraxx", "t": "Broodmother Valraxx", "b": 1, "n": "Broodmother Valraxx", "p": [], "x": ["necrotic poison", "poison", "webbing"], "f": [], "z": "", "st": "game", "s": "Forever mob Broodmother Valraxx is a spider found in the Mountain Den in Mulgore.", "fq": ""}
+{"id": "world-of-warcraft|252196", "u": "https://warcraft.wiki.gg/wiki/Bruxie_Slyhook", "t": "Bruxie Slyhook", "b": 1, "n": "Bruxie Slyhook", "p": [], "x": [], "f": [], "z": "none stated: G.E.T.A. officer giving quests, no ability stated", "st": "game", "s": "Bruxie Slyhook is a goblin located at the G.E.T.A.", "fq": ""}
 {"id": "world-of-warcraft|252203", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bubble_Blast", "t": "Bubble Blast"}
 {"id": "world-of-warcraft|252210", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Brutal_Gladiator%3A_Season_4", "t": "Brutal Gladiator: Season 4"}
 {"id": "world-of-warcraft|252221", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Brutal_Strike", "t": "Brutal Strike"}
@@ -81,9 +81,9 @@
 {"id": "world-of-warcraft|252409", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Burning_Root", "t": "Burning Root"}
 {"id": "world-of-warcraft|252411", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Burning_Winds", "t": "Burning Winds"}
 {"id": "world-of-warcraft|252436", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Burnt_Ransom_Note", "t": "Burnt Ransom Note"}
-{"id": "world-of-warcraft|252443", "b": 1, "n": "C.H.E.T.T. or Concierge. Honored Employee", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/C.H.E.T.T.", "s": "C.H.E.T.T.", "t": "C.H.E.T.T."}
+{"id": "world-of-warcraft|252443", "u": "https://warcraft.wiki.gg/wiki/C.H.E.T.T.", "t": "C.H.E.T.T.", "b": 1, "n": "C.H.E.T.T.", "p": [], "x": [], "f": [], "z": "none stated: hotel terminal selling items and giving lists, no ability", "st": "game", "s": "C.H.E.T.T. or Concierge.", "fq": ""}
 {"id": "world-of-warcraft|252445", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Burrower%27s_Cinch", "t": "Burrower's Cinch"}
-{"id": "world-of-warcraft|252449", "b": 1, "n": "CHUCK-135", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/CHUCK-135", "s": "CHUCK-135 is a mechanical dog located between Grit Alphadrill and Lathe Faceter upstairs at the Incontinental Hotel during the Liberation of Undermine.", "t": "CHUCK-135"}
+{"id": "world-of-warcraft|252449", "u": "https://warcraft.wiki.gg/wiki/CHUCK-135", "t": "CHUCK-135", "b": 1, "n": "CHUCK-135", "p": [], "x": [], "f": [], "z": "none stated: mechanical dog NPC, no ability stated", "st": "game", "s": "CHUCK-135 is a mechanical dog located between Grit Alphadrill and Lathe Faceter upstairs at the Incontinental Hotel during the Liberation of Undermine.", "fq": ""}
 {"id": "world-of-warcraft|252450", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Busted Rune Dispenser"}
 {"id": "world-of-warcraft|252452", "b": 0, "u": "https://warcraft.wiki.gg/wiki/C.H.E.T.T._List", "t": "C.H.E.T.T. List"}
 {"id": "world-of-warcraft|252453", "b": 0, "u": "https://warcraft.wiki.gg/wiki/C.H.E.T.T._a_Look", "t": "C.H.E.T.T. a Look"}
@@ -102,14 +102,14 @@
 {"id": "world-of-warcraft|252600", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Caladbolg", "t": "Caladbolg"}
 {"id": "world-of-warcraft|252603", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Call_Lightning_X", "t": "Call Lightning X"}
 {"id": "world-of-warcraft|252680", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Camouflaged_Aqirite", "t": "Camouflaged Aqirite"}
-{"id": "world-of-warcraft|252694", "b": 1, "n": "Calm Gurd", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Calm_Gurd", "s": "Calm Gurd is an ottuk located with Ruft and Puft on Longclaw Island in the Azure Span.", "t": "Calm Gurd"}
-{"id": "world-of-warcraft|252730", "b": 1, "n": "Callum Ashvow", "p": [], "x": ["radiant light healing zone"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Callum_Ashvow", "s": "Callum Ashvow is an Arathi located at Sun's Reach Sanctum on the Isle of Quel'Danas during the assault by the Devouring Host.", "t": "Callum Ashvow"}
+{"id": "world-of-warcraft|252694", "u": "https://warcraft.wiki.gg/wiki/Calm_Gurd", "t": "Calm Gurd", "b": 1, "n": "Calm Gurd", "p": [], "x": [], "f": [], "z": "none stated: ottuk NPC, no ability stated", "st": "game", "s": "Calm Gurd is an ottuk located with Ruft and Puft on Longclaw Island in the Azure Span.", "fq": ""}
+{"id": "world-of-warcraft|252730", "u": "https://warcraft.wiki.gg/wiki/Callum_Ashvow", "t": "Callum Ashvow", "b": 1, "n": "Callum Ashvow", "p": [], "x": ["holy magic", "healing magic"], "f": [], "z": "", "st": "game", "s": "Callum Ashvow is an Arathi located at Sun's Reach Sanctum on the Isle of Quel'Danas during the assault by the Devouring Host.", "fq": ""}
 {"id": "world-of-warcraft|252801", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Captured_Proto-Drake", "t": "Captured Proto-Drake"}
 {"id": "world-of-warcraft|252836", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Captured_Starlight", "t": "Captured Starlight"}
 {"id": "world-of-warcraft|252845", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Captured_Wildhammer_Dwarf", "t": "Captured Wildhammer Dwarf"}
 {"id": "world-of-warcraft|252849", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Captured_Gnarldin", "t": "Captured Gnarldin"}
 {"id": "world-of-warcraft|252861", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Carefree_Dragonhawk", "t": "Carefree Dragonhawk"}
-{"id": "world-of-warcraft|252888", "b": 1, "n": "Caretaker Hulmes", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Caretaker_Hulmes", "s": "Caretaker Hulmes is a nerubian skitterling located in the Little Strings in the City of Threads in Azj-Kahet.", "t": "Caretaker Hulmes"}
+{"id": "world-of-warcraft|252888", "u": "https://warcraft.wiki.gg/wiki/Caretaker_Hulmes", "t": "Caretaker Hulmes", "b": 1, "n": "Caretaker Hulmes", "p": [], "x": [], "f": [], "z": "none stated: nerubian NPC, no ability stated", "st": "game", "s": "Caretaker Hulmes is a nerubian skitterling located in the Little Strings in the City of Threads in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|252903", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Carved_of_the_Undermine", "t": "Carved of the Undermine"}
 {"id": "world-of-warcraft|252904", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cashing_the_Check", "t": "Cashing the Check"}
 {"id": "world-of-warcraft|252911", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Carved_of_the_Ethereal", "t": "Carved of the Ethereal"}
@@ -188,10 +188,10 @@
 {"id": "world-of-warcraft|253490", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Charging_Stone", "t": "Charging Stone"}
 {"id": "world-of-warcraft|253502", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Charred_Flamewake_Sprout", "t": "Charred Flamewake Sprout"}
 {"id": "world-of-warcraft|253516", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Charred_Stone_Spirit", "t": "Charred Stone Spirit"}
-{"id": "world-of-warcraft|253545", "b": 1, "n": "Charmy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Charmy", "s": "Charmy is a stagshell located in Umbral Bazaar in the City of Threads.", "t": "Charmy"}
-{"id": "world-of-warcraft|253549", "b": 1, "n": "__NOTOC__\nChelnen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Chelnen", "s": "__NOTOC__ Chelnen is a dracthyr located in the Sapphire Enclave in Valdrakken.", "t": "Chelnen"}
+{"id": "world-of-warcraft|253545", "u": "https://warcraft.wiki.gg/wiki/Charmy", "t": "Charmy", "b": 1, "n": "Charmy", "p": [], "x": [], "f": [], "z": "none stated: stagshell NPC, no ability stated", "st": "game", "s": "Charmy is a stagshell located in Umbral Bazaar in the City of Threads.", "fq": ""}
+{"id": "world-of-warcraft|253549", "u": "https://warcraft.wiki.gg/wiki/Chelnen", "t": "Chelnen", "b": 1, "n": "Chelnen", "p": [], "x": [], "f": [], "z": "none stated: dracthyr vendor selling insignias, no ability stated", "st": "game", "s": "__NOTOC__ Chelnen is a dracthyr located in the Sapphire Enclave in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|253613", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chillwater_Turtle", "t": "Chillwater Turtle"}
-{"id": "world-of-warcraft|253620", "b": 1, "n": "Chillwind Yeti", "p": [], "x": ["ice trap immobilize"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Chillwind_Yeti", "s": "Chillwind Yeti is one of Whizbang's minions summoned from an Ominous Portal during Hearthstone's 10th Anniversary at the event locations in Valdrakken, Stormwind City, and Durotar.", "t": "Chillwind Yeti"}
+{"id": "world-of-warcraft|253620", "u": "https://warcraft.wiki.gg/wiki/Chillwind_Yeti", "t": "Chillwind Yeti", "b": 1, "n": "Chillwind Yeti", "p": [], "x": ["ice magic", "frost trap", "ice conjuration"], "f": [], "z": "", "st": "game", "s": "Chillwind Yeti is one of Whizbang's minions summoned from an Ominous Portal during Hearthstone's 10th Anniversary at the event locations in Valdrakken, Stormwind City, and Durotar.", "fq": ""}
 {"id": "world-of-warcraft|253624", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for The Child of Apa'ro"}
 {"id": "world-of-warcraft|253637", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chipped_Drakefire_Amulet", "t": "Chipped Drakefire Amulet"}
 {"id": "world-of-warcraft|253638", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Children_of_the_Grave", "t": "Children of the Grave"}
@@ -199,13 +199,13 @@
 {"id": "world-of-warcraft|253645", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chillbot_9000", "t": "Chillbot 9000"}
 {"id": "world-of-warcraft|253650", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chilly_Rolling_Squirrel", "t": "Chilly Rolling Squirrel"}
 {"id": "world-of-warcraft|253729", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chitin_Chain_Headpiece", "t": "Chitin Chain Headpiece"}
-{"id": "world-of-warcraft|253737", "b": 1, "n": "Chrome King Gallywix", "p": [], "x": ["bombs", "giga coils lightning", "gatling cannon"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Chrome_King_Gallywix", "s": "Chrome King Gallywix is the eighth and final boss of Liberation of Undermine.", "t": "Chrome King Gallywix"}
+{"id": "world-of-warcraft|253737", "u": "https://warcraft.wiki.gg/wiki/Chrome_King_Gallywix", "t": "Chrome King Gallywix", "b": 1, "n": "Chrome King Gallywix", "p": [], "x": ["scatterblast canisters", "mechengineer's canisters", "canister detonation", "big bad buncha bombs", "blast burns", "bad belated boom", "sapper's satchel", "another in the bag", "1500-pound dud", "focused detonation", "time-release crackle", "zagging zizzler", "suppression", "venting heat", "overheating", "gatling cannon", "trick shots", "giga coils", "giga blast", "giga boom", "sabotaged controls", "control meltdown", "sabotage zone", "overloaded bolts", "fused canisters"], "f": [], "z": "", "st": "game", "s": "Chrome King Gallywix is the eighth and final boss of Liberation of Undermine.", "fq": ""}
 {"id": "world-of-warcraft|253764", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chippy_Tea", "t": "Chippy Tea"}
 {"id": "world-of-warcraft|253867", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cinch_of_Lingering_Influence", "t": "Cinch of Lingering Influence"}
 {"id": "world-of-warcraft|253880", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chronosmith%27s_Temporal_Safeguard", "t": "Chronosmith's Temporal Safeguard"}
 {"id": "world-of-warcraft|253913", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Class_mounts", "t": "Class mounts"}
 {"id": "world-of-warcraft|253919", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Circling_Somnowl", "t": "Circling Somnowl"}
-{"id": "world-of-warcraft|253952", "b": 1, "n": "Claryssa Paller", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Claryssa_Paller", "s": "Claryssa Paller is an Arathi located with her family in Dunelle's Kindness in Hallowfall.", "t": "Claryssa Paller"}
+{"id": "world-of-warcraft|253952", "u": "https://warcraft.wiki.gg/wiki/Claryssa_Paller", "t": "Claryssa Paller", "b": 1, "n": "Claryssa Paller", "p": [], "x": [], "f": [], "z": "none stated: Arathi soldier of the Flame's Radiance; no ability stated.", "st": "game", "s": "Claryssa Paller is an Arathi located with her family in Dunelle's Kindness in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|253962", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cirral_Concoctory", "t": "Cirral Concoctory"}
 {"id": "world-of-warcraft|253969", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Class_Connoisseur", "t": "Class Connoisseur"}
 {"id": "world-of-warcraft|253974", "b": 0, "u": "https://warcraft.wiki.gg/wiki/City_Guard_Enforcer", "t": "City Guard Enforcer"}
@@ -223,13 +223,13 @@
 {"id": "world-of-warcraft|254051", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Clenched_Pinchers", "t": "Clenched Pinchers"}
 {"id": "world-of-warcraft|254055", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Clearing_the_Skies%3A_A_Fel_of_a_Time", "t": "Clearing the Skies: A Fel of a Time"}
 {"id": "world-of-warcraft|254071", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Claws_of_the_Dead", "t": "Claws of the Dead"}
-{"id": "world-of-warcraft|254105", "b": 1, "n": "Clixi Fastfare", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Clixi_Fastfare", "s": "Clixi Fastfare is a goblin flight master located in Opportunity Point in the Ringing Deeps.", "t": "Clixi Fastfare"}
+{"id": "world-of-warcraft|254105", "u": "https://warcraft.wiki.gg/wiki/Clixi_Fastfare", "t": "Clixi Fastfare", "b": 1, "n": "Clixi Fastfare", "p": [], "x": [], "f": [], "z": "none stated: Goblin flight master who sells rides; no ability stated.", "st": "game", "s": "Clixi Fastfare is a goblin flight master located in Opportunity Point in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|254118", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cloak_of_the_Forest%27s_Nightmare", "t": "Cloak of the Forest's Nightmare"}
 {"id": "world-of-warcraft|254120", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cloak_of_Mecha_Shards", "t": "Cloak of Mecha Shards"}
 {"id": "world-of-warcraft|254131", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cleverer_Girl", "t": "Cleverer Girl"}
-{"id": "world-of-warcraft|254135", "b": 1, "n": "mn 1 Delves\nThe Clever Saptor", "p": [], "x": ["enrage haste"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Clever_Saptor", "s": "The Clever Saptor is a saptor located in delves as a Strange Disturbance during Midnight Season 1.", "t": "Clever Saptor"}
+{"id": "world-of-warcraft|254135", "u": "https://warcraft.wiki.gg/wiki/Clever_Saptor", "t": "Clever Saptor", "b": 1, "n": "Clever Saptor", "p": [], "x": ["festering bites", "enrage"], "f": [], "z": "", "st": "game", "s": "mn 1 Delves The Clever Saptor is a saptor located in delves as a Strange Disturbance during Midnight Season 1.", "fq": ""}
 {"id": "world-of-warcraft|254184", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Clocks%2C_Gears%2C_Sprockets%2C_and_Legs", "t": "Clocks, Gears, Sprockets, and Legs"}
-{"id": "world-of-warcraft|254194", "b": 1, "n": "Clutchmother Marn'tiq", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Clutchmother_Marn%27tiq", "s": "Clutchmother Marn'tiq is a nerubian skitterling located in the Little Strings in the City of Threads in Azj-Kahet.", "t": "Clutchmother Marn'tiq"}
+{"id": "world-of-warcraft|254194", "u": "https://warcraft.wiki.gg/wiki/Clutchmother_Marn%27tiq", "t": "Clutchmother Marn'tiq", "b": 1, "n": "Clutchmother Marn'tiq", "p": [], "x": [], "f": [], "z": "none stated: Named nerubian skitterling; no ability stated.", "st": "game", "s": "Clutchmother Marn'tiq is a nerubian skitterling located in the Little Strings in the City of Threads in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|254201", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Coagulum_Cuirass", "t": "Coagulum Cuirass"}
 {"id": "world-of-warcraft|254221", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cloudy_With_a_Chance_of_Infernals", "t": "Cloudy With a Chance of Infernals"}
 {"id": "world-of-warcraft|254234", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Coagulated_Azerite", "t": "Coagulated Azerite"}
@@ -246,5 +246,5 @@
 {"id": "world-of-warcraft|254386", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Coldshell_Snapper", "t": "Coldshell Snapper"}
 {"id": "world-of-warcraft|254461", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_I%3A_The_War_Within_Season_1", "t": "Combatant I: The War Within Season 1"}
 {"id": "world-of-warcraft|254462", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_II%3A_The_War_Within_Season_1", "t": "Combatant II: The War Within Season 1"}
-{"id": "world-of-warcraft|254468", "b": 1, "n": "Collector Il'zril", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Collector_Il%27zril", "s": "Collector Il'zril is an ascended nerubian located in the City of Threads.", "t": "Collector Il'zril"}
+{"id": "world-of-warcraft|254468", "u": "https://warcraft.wiki.gg/wiki/Collector_Il%27zril", "t": "Collector Il'zril", "b": 1, "n": "Collector Il'zril", "p": [], "x": [], "f": [], "z": "none stated: vendor NPC in City of Threads, no ability stated", "st": "game", "s": "Collector Il'zril is an ascended nerubian located in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|254469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_II%3A_The_War_Within_Season_2", "t": "Combatant II: The War Within Season 2"}

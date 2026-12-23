@@ -3,7 +3,7 @@
 {"id": "world-of-warcraft|254472", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_II%3A_The_War_Within_Season_3", "t": "Combatant II: The War Within Season 3"}
 {"id": "world-of-warcraft|254486", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_I%3A_Midnight_Season_1", "t": "Combatant I: Midnight Season 1"}
 {"id": "world-of-warcraft|254487", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_II%3A_Midnight_Season_1", "t": "Combatant II: Midnight Season 1"}
-{"id": "world-of-warcraft|254509", "b": 1, "n": "Collector Z'til", "p": [], "x": ["ascended"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Collector_Z%27til", "s": "Collector Z'til is an Ascended nerubian located in High Hollows in the City of Threads.", "t": "Collector Z'til"}
+{"id": "world-of-warcraft|254509", "u": "https://warcraft.wiki.gg/wiki/Collector_Z%27til", "t": "Collector Z'til", "b": 1, "n": "Collector Z'til", "p": [], "x": ["ascended"], "f": [], "z": "", "st": "game", "s": "Collector Z'til is an Ascended nerubian located in High Hollows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|254516", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_I%3A_Midnight_Season_2", "t": "Combatant I: Midnight Season 2"}
 {"id": "world-of-warcraft|254517", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Combatant_II%3A_Midnight_Season_2", "t": "Combatant II: Midnight Season 2"}
 {"id": "world-of-warcraft|254525", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Command_of_Undeath", "t": "Command of Undeath"}
@@ -20,7 +20,7 @@
 {"id": "world-of-warcraft|254560", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Complicated_Fuse_Box", "t": "Complicated Fuse Box"}
 {"id": "world-of-warcraft|254582", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Community_Discords_Program", "t": "Community Discords Program"}
 {"id": "world-of-warcraft|254602", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Communal_Flamewrought_Key", "t": "Communal Flamewrought Key"}
-{"id": "world-of-warcraft|254632", "b": 1, "n": "Eversong Woods\nCommander Gravok", "p": [], "x": ["shadow_magic"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Commander_Gravok", "s": "Commander Gravok is an ogre located in Eversong Woods.", "t": "Commander Gravok"}
+{"id": "world-of-warcraft|254632", "u": "https://warcraft.wiki.gg/wiki/Commander_Gravok", "t": "Commander Gravok", "b": 1, "n": "Commander Gravok", "p": [{"id": "whirlwind", "m": 1, "q": "Caster slashes all nearby targets with a cursed blade, inflicting Shadowstrike damage", "c": "m"}], "x": ["shadow shield", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Eversong Woods Commander Gravok is an ogre located in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|254634", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Commendation_of_the_Dragonscale_Expedition", "t": "Commendation of the Dragonscale Expedition"}
 {"id": "world-of-warcraft|254635", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Commendation_of_the_Dream_Wardens", "t": "Commendation of the Dream Wardens"}
 {"id": "world-of-warcraft|254636", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Commendation_of_the_Iskaara_Tuskarr", "t": "Commendation of the Iskaara Tuskarr"}
@@ -39,7 +39,7 @@
 {"id": "world-of-warcraft|254724", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Conjure_Elementals", "t": "Conjure Elementals"}
 {"id": "world-of-warcraft|254740", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Confounding_Flash", "t": "Confounding Flash"}
 {"id": "world-of-warcraft|254748", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Conservatory_Outpost", "t": "Conservatory Outpost"}
-{"id": "world-of-warcraft|254790", "b": 1, "n": "Constable Zo'ardaz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Constable_Zo%27ardaz", "s": "Constable Zo'ardaz is a broker located in Tazavesh, the Veiled Market in K'aresh.", "t": "Constable Zo'ardaz"}
+{"id": "world-of-warcraft|254790", "u": "https://warcraft.wiki.gg/wiki/Constable_Zo%27ardaz", "t": "Constable Zo'ardaz", "b": 1, "n": "Constable Zo'ardaz", "p": [], "x": [], "f": [], "z": "none stated: broker and warrant seller, no ability stated", "st": "game", "s": "Constable Zo'ardaz is a broker located in Tazavesh, the Veiled Market in K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|254832", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Contagion_Strike", "t": "Contagion Strike"}
 {"id": "world-of-warcraft|254842", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Control_of_the_Dream", "t": "Control of the Dream"}
 {"id": "world-of-warcraft|254849", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Consuming_Fire", "t": "Consuming Fire"}
@@ -48,7 +48,7 @@
 {"id": "world-of-warcraft|254876", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Containment_Override", "t": "Containment Override"}
 {"id": "world-of-warcraft|254894", "b": 0, "u": "https://warcraft.wiki.gg/wiki/The_Real_Deal", "t": "The Real Deal"}
 {"id": "world-of-warcraft|254899", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Contagious_Poison", "t": "Contagious Poison"}
-{"id": "world-of-warcraft|254900", "b": 1, "n": "Sentinel Cordressa Briarbow", "p": [], "x": [], "f": [], "z": "none stated: quest giver, page lists no powers", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sentinel_Cordressa_Briarbow", "s": "Sentinel Cordressa Briarbow is a night elf quest giver located inside the Temple of the Moon in Darnassus, not far from Tyrande Whisperwind.", "t": "Sentinel Cordressa Briarbow"}
+{"id": "world-of-warcraft|254900", "u": "https://wowpedia.fandom.com/wiki/Sentinel_Cordressa_Briarbow", "t": "Sentinel Cordressa Briarbow", "b": 1, "n": "Sentinel Cordressa Briarbow", "p": [], "x": [], "f": [], "z": "none stated: night elf sentinel captain quest giver, no ability stated", "st": "game", "s": "Sentinel Cordressa Briarbow is a night elf quest giver located inside the Temple of the Moon in Darnassus, not far from Tyrande Whisperwind.", "fq": ""}
 {"id": "world-of-warcraft|254909", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Copy_of_a_Damaged_Apprentice_Journal", "t": "Copy of a Damaged Apprentice Journal"}
 {"id": "world-of-warcraft|254910", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text is only a Copy of Kirin Tor Monthly stub, no matching being"}
 {"id": "world-of-warcraft|254912", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Copy_of_The_Worst_Mage_in_Dalaran%3A_A_Children%27s_Book", "t": "Copy of The Worst Mage in Dalaran: A Children's Book"}
@@ -67,7 +67,7 @@
 {"id": "world-of-warcraft|254935", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Copy_of_Losses_of_the_Third_War", "t": "Copy of Losses of the Third War"}
 {"id": "world-of-warcraft|254959", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Convenient_Grapnel", "t": "Convenient Grapnel"}
 {"id": "world-of-warcraft|254963", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cool_Guts", "t": "Cool Guts"}
-{"id": "world-of-warcraft|254970", "b": 1, "n": "Rufinwag nicknamed Cooktholomew", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Cooktholomew", "s": "Rufinwag nicknamed Cooktholomew is a chef from Booty Bay.", "t": "Cooktholomew"}
+{"id": "world-of-warcraft|254970", "u": "https://warcraft.wiki.gg/wiki/Cooktholomew", "t": "Cooktholomew", "b": 1, "n": "Cooktholomew", "p": [], "x": [], "f": [], "z": "none stated: Booty Bay chef, no ability stated", "st": "game", "s": "Rufinwag nicknamed Cooktholomew is a chef from Booty Bay.", "fq": ""}
 {"id": "world-of-warcraft|254982", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cooking_Impossible", "t": "Cooking Impossible"}
 {"id": "world-of-warcraft|254983", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Coolant_Flush", "t": "Coolant Flush"}
 {"id": "world-of-warcraft|255001", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Coppertooth_Pup", "t": "Coppertooth Pup"}
@@ -88,9 +88,9 @@
 {"id": "world-of-warcraft|255165", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Corruption_Corpuscle", "t": "Corruption Corpuscle"}
 {"id": "world-of-warcraft|255188", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Course_Racer", "t": "Course Racer"}
 {"id": "world-of-warcraft|255189", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Course_Tracer", "t": "Course Tracer"}
-{"id": "world-of-warcraft|255196", "b": 1, "n": "Courier Lyan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Courier_Lyan", "s": "Courier Lyan is an Arathi flight master located at Wildcamp Ul'ar in Azj-Kahet.", "t": "Courier Lyan"}
-{"id": "world-of-warcraft|255205", "b": 1, "n": "Courier Nailen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Courier_Nailen", "s": "Courier Nailen is an Arathi flight master located at Wildcamp Or'lay in Azj-Kahet.", "t": "Courier Nailen"}
-{"id": "world-of-warcraft|255206", "b": 1, "n": "Courier Aidal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Courier_Aidal", "s": "Courier Aidal is an Arathi flight master located at Faerin's Advance in Azj-Kahet.", "t": "Courier Aidal"}
+{"id": "world-of-warcraft|255196", "u": "https://warcraft.wiki.gg/wiki/Courier_Lyan", "t": "Courier Lyan", "b": 1, "n": "Courier Lyan", "p": [], "x": [], "f": [], "z": "none stated: flight master taxi service, no ability stated", "st": "game", "s": "Courier Lyan is an Arathi flight master located at Wildcamp Ul'ar in Azj-Kahet.", "fq": ""}
+{"id": "world-of-warcraft|255205", "u": "https://warcraft.wiki.gg/wiki/Courier_Nailen", "t": "Courier Nailen", "b": 1, "n": "Courier Nailen", "p": [], "x": [], "f": [], "z": "none stated: flight master, no ability stated", "st": "game", "s": "Courier Nailen is an Arathi flight master located at Wildcamp Or'lay in Azj-Kahet.", "fq": ""}
+{"id": "world-of-warcraft|255206", "u": "https://warcraft.wiki.gg/wiki/Courier_Aidal", "t": "Courier Aidal", "b": 1, "n": "Courier Aidal", "p": [], "x": [], "f": [], "z": "none stated: flight master taxi service, no ability stated", "st": "game", "s": "Courier Aidal is an Arathi flight master located at Faerin's Advance in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|255208", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cosmic_Gladiator", "t": "Cosmic Gladiator"}
 {"id": "world-of-warcraft|255212", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Counterfeit_Dealer%27s_Chip", "t": "Counterfeit Dealer's Chip"}
 {"id": "world-of-warcraft|255215", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Counterstrike_X", "t": "Counterstrike X"}
@@ -156,9 +156,9 @@
 {"id": "world-of-warcraft|256599", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Curio_Shards", "t": "Curio Shards"}
 {"id": "world-of-warcraft|256608", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cull", "t": "Cull"}
 {"id": "world-of-warcraft|256622", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Curious_Red_Button", "t": "Curious Red Button"}
-{"id": "world-of-warcraft|256629", "b": 1, "n": "Curator Ix'klik", "p": [], "x": ["ironweave_lance"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Curator_Ix%27klik", "s": "Curator Ix'klik is an ascended nerubian located in the Memories of Conquest in the City of Threads.", "t": "Curator Ix'klik"}
+{"id": "world-of-warcraft|256629", "u": "https://warcraft.wiki.gg/wiki/Curator_Ix%27klik", "t": "Curator Ix'klik", "b": 1, "n": "Curator Ix'klik", "p": [], "x": ["webbing", "leap"], "f": [], "z": "", "st": "game", "s": "Curator Ix'klik is an ascended nerubian located in the Memories of Conquest in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|256635", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Curse_of_the_Fel", "t": "Curse of the Fel"}
-{"id": "world-of-warcraft|256636", "b": 1, "n": "Cynthia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Cynthia_Hammond", "s": "__NOTOC__ Cynthia Hammond is a human child found in Gilneas and Gilneas City.", "t": "Cynthia Hammond"}
+{"id": "world-of-warcraft|256636", "u": "https://warcraft.wiki.gg/wiki/Cynthia_Hammond", "t": "Cynthia Hammond", "b": 1, "n": "Cynthia Hammond", "p": [], "x": [], "f": [], "z": "none stated: human survivor, trained with Stormwind Guard, no ability stated", "st": "game", "s": "Cynthia (beta) Cynthia Cloudwhisper Cynthia Sprout __NOTOC__ Cynthia Hammond is a human child found in Gilneas and Gilneas City.", "fq": ""}
 {"id": "world-of-warcraft|256637", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cutting_Edge%3A_Fyrakk_the_Blazing", "t": "Cutting Edge: Fyrakk the Blazing"}
 {"id": "world-of-warcraft|256647", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cut-throat_Mugger", "t": "Cut-throat Mugger"}
 {"id": "world-of-warcraft|256650", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cutting_Edge%3A_Queen_Ansurek", "t": "Cutting Edge: Queen Ansurek"}
@@ -174,7 +174,7 @@
 {"id": "world-of-warcraft|256728", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cut_Ruby", "t": "Cut Ruby"}
 {"id": "world-of-warcraft|256739", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dalaran_Civilian", "t": "Dalaran Civilian"}
 {"id": "world-of-warcraft|256742", "b": 0, "u": "https://warcraft.wiki.gg/wiki/DELVER%27S_CALL%3A_Skittering_Breach", "t": "DELVER'S CALL: Skittering Breach"}
-{"id": "world-of-warcraft|256744", "b": 1, "n": "Azj-Kahet Flame's Radiance\nDaeyana Gleamgaard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Daeyana_Gleamgaard", "s": "Daeyana Gleamgaard is an Arathi located in Wildcamp Or'lay in Azj-Kahet.", "t": "Daeyana Gleamgaard"}
+{"id": "world-of-warcraft|256744", "u": "https://warcraft.wiki.gg/wiki/Daeyana_Gleamgaard", "t": "Daeyana Gleamgaard", "b": 1, "n": "Daeyana Gleamgaard", "p": [], "x": [], "f": [], "z": "none stated: Flame's Radiance soldier, no ability stated", "st": "game", "s": "Azj-Kahet Flame's Radiance Daeyana Gleamgaard is an Arathi located in Wildcamp Or'lay in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|256764", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Daggerspine_Point", "t": "Daggerspine Point"}
 {"id": "world-of-warcraft|256775", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cypher_of_the_First_Ones", "t": "Cypher of the First Ones"}
 {"id": "world-of-warcraft|256881", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Damaged_Biofuel_Rocket_Gear", "t": "Damaged Biofuel Rocket Gear"}
@@ -186,7 +186,7 @@
 {"id": "world-of-warcraft|256919", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Dalaran Sewer Key, name stripped"}
 {"id": "world-of-warcraft|256930", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dark_Heart_campaign", "t": "Dark Heart campaign"}
 {"id": "world-of-warcraft|256934", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dark_Deliverance", "t": "Dark Deliverance"}
-{"id": "world-of-warcraft|256935", "b": 1, "n": "The Dark Eagle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dark_Eagle", "s": "The Dark Eagle was an eagle with gold-and-brown feathers, tortured and cruelly warped by the Amani trolls and their dark magic, twisting it into a true monster.", "t": "Dark Eagle"}
+{"id": "world-of-warcraft|256935", "u": "https://warcraft.wiki.gg/wiki/Dark_Eagle", "t": "Dark Eagle", "b": 1, "n": "Dark Eagle", "p": [], "x": [], "f": [], "z": "none stated: tortured eagle slain at Battle of Seven Arrows, no ability stated", "st": "game", "s": "The Dark Eagle was an eagle with gold-and-brown feathers, tortured and cruelly warped by the Amani trolls and their dark magic, twisting it into a true monster.", "fq": ""}
 {"id": "world-of-warcraft|256940", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dangling_Drinks", "t": "Dangling Drinks"}
 {"id": "world-of-warcraft|256945", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dark_Blue_Balloon", "t": "Dark Blue Balloon"}
 {"id": "world-of-warcraft|256951", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dark_Bombardier", "t": "Dark Bombardier"}
@@ -218,10 +218,10 @@
 {"id": "world-of-warcraft|257294", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Darkspear_circle", "t": "Darkspear circle"}
 {"id": "world-of-warcraft|257300", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Darktunnel_Ambusher", "t": "Darktunnel Ambusher"}
 {"id": "world-of-warcraft|257306", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Darkwarren_Ravager", "t": "Darkwarren Ravager"}
-{"id": "world-of-warcraft|257348", "b": 1, "n": "Dava", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dava", "s": "Dava is an earthen found in a tribute site on a mountain top between Mourning Rise and Boulder Springs in the Isle of Dorn.", "t": "Dava"}
+{"id": "world-of-warcraft|257348", "u": "https://warcraft.wiki.gg/wiki/Dava", "t": "Dava", "b": 1, "n": "Dava", "p": [], "x": [], "f": [], "z": "none stated: named earthen NPC, no ability stated", "st": "game", "s": "Dava is an earthen found in a tribute site on a mountain top between Mourning Rise and Boulder Springs in the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|257352", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dawnfeather_Flyer", "t": "Dawnfeather Flyer"}
 {"id": "world-of-warcraft|257445", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dauntless_Defender", "t": "Dauntless Defender"}
-{"id": "world-of-warcraft|257475", "b": 1, "n": "Daznak Scratchbolt", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Daznak_Scratchbolt", "s": "Daznak Scratchbolt is a goblin located in Slam Central Station in the Undermine.", "t": "Daznak Scratchbolt"}
+{"id": "world-of-warcraft|257475", "u": "https://warcraft.wiki.gg/wiki/Daznak_Scratchbolt", "t": "Daznak Scratchbolt", "b": 1, "n": "Daznak Scratchbolt", "p": [], "x": [], "f": [], "z": "none stated: goblin official, no ability stated", "st": "game", "s": "Daznak Scratchbolt is a goblin located in Slam Central Station in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|257476", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deadly_Dreaming", "t": "Deadly Dreaming"}
 {"id": "world-of-warcraft|257499", "b": 0, "u": "https://warcraft.wiki.gg/wiki/De-Powered_Lightforged_Siegebreaker", "t": "De-Powered Lightforged Siegebreaker"}
 {"id": "world-of-warcraft|257535", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deafening_Elixir", "t": "Deafening Elixir"}

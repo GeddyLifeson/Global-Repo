@@ -1,19 +1,19 @@
-{"id": "world-of-warcraft|178820", "b": 1, "n": "Scalecommander Emberthal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scalecommander_Emberthal", "s": "Scalecommander Emberthal is one of the five Scalecommanders of the dracthyr.", "t": "Scalecommander Emberthal"}
+{"id": "world-of-warcraft|178820", "u": "https://wowpedia.fandom.com/wiki/Scalecommander_Emberthal", "t": "Scalecommander Emberthal", "b": 1, "n": "Scalecommander Emberthal", "p": [], "x": [], "f": [], "z": "none stated: Dracthyr Scalecommander and faction leader; no ability stated.", "st": "game", "s": "Scalecommander Emberthal is one of the five Scalecommanders of the dracthyr.", "fq": ""}
 {"id": "world-of-warcraft|178821", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalesworn_Guardian", "t": "Scalesworn Guardian"}
-{"id": "world-of-warcraft|178823", "b": 1, "n": "Scalecommander Viridia", "p": [], "x": [], "f": [], "z": "none stated: Abilities lists only Scarred Lungs (unable to cast)", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scalecommander_Viridia", "s": "Scalecommander Viridia is one of the five Scalecommanders of the dracthyr.", "t": "Scalecommander Viridia"}
-{"id": "world-of-warcraft|178824", "b": 1, "n": "Scaravelle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scaravelle", "s": "Scaravelle is a dracthyr located at the Artisan's Market in Valdrakken.", "t": "Scaravelle"}
+{"id": "world-of-warcraft|178823", "u": "https://wowpedia.fandom.com/wiki/Scalecommander_Viridia", "t": "Scalecommander Viridia", "b": 1, "n": "Scalecommander Viridia", "p": [], "x": ["scarred lungs"], "f": [], "z": "", "st": "game", "s": "Scalecommander Viridia is one of the five Scalecommanders of the dracthyr.", "fq": ""}
+{"id": "world-of-warcraft|178824", "u": "https://wowpedia.fandom.com/wiki/Scaravelle", "t": "Scaravelle", "b": 1, "n": "Scaravelle", "p": [], "x": [], "f": [], "z": "none stated: dracthyr crafting NPC, no ability stated", "st": "game", "s": "Scaravelle is a dracthyr located at the Artisan's Market in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|178826", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scaleshell_Hatchling", "t": "Scaleshell Hatchling"}
 {"id": "world-of-warcraft|178827", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scaralesh%27s_Special", "t": "Scaralesh's Special"}
 {"id": "world-of-warcraft|178829", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarab_Blaster", "t": "Scarab Blaster"}
 {"id": "world-of-warcraft|178830", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalewatch_Cage_Key", "t": "Scalewatch Cage Key"}
-{"id": "world-of-warcraft|178831", "b": 1, "n": "Scalesmith Viro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scalesmith_Viro", "s": "Scalesmith Viro is a black drakonid located in the Obsidian Citadel in the Waking Shores.", "t": "Scalesmith Viro"}
-{"id": "world-of-warcraft|178834", "b": 1, "n": "Ohn'ahran Plains\n__NOTOC__\nScaleseeker Mezeri", "p": [], "x": ["nature damage"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scaleseeker_Mezeri", "s": "__NOTOC__ Scaleseeker Mezeri is a corrupted dracthyr located in the Ancient Bough in the Ohn'ahran Plains.", "t": "Scaleseeker Mezeri"}
+{"id": "world-of-warcraft|178831", "u": "https://wowpedia.fandom.com/wiki/Scalesmith_Viro", "t": "Scalesmith Viro", "b": 1, "n": "Scalesmith Viro", "p": [], "x": [], "f": [], "z": "none stated: black drakonid smith, no ability stated", "st": "game", "s": "Scalesmith Viro is a black drakonid located in the Obsidian Citadel in the Waking Shores.", "fq": ""}
+{"id": "world-of-warcraft|178834", "u": "https://wowpedia.fandom.com/wiki/Scaleseeker_Mezeri", "t": "Scaleseeker Mezeri", "b": 1, "n": "Scaleseeker Mezeri", "p": [], "x": ["nature magic", "healing magic", "corrupted"], "f": [], "z": "", "st": "game", "s": "Ohn'ahran Plains __NOTOC__ Scaleseeker Mezeri is a corrupted dracthyr located in the Ancient Bough in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|178837", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalewatch_Hunter", "t": "Scalewatch Hunter"}
-{"id": "world-of-warcraft|178838", "b": 1, "n": "__NOTOC__\nScaletender Allis", "p": [], "x": ["stabilizing heal"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scaletender_Allis", "s": "__NOTOC__ Scaletender Allis is a red dragonspawn located on the bridge in Gelikyr Overlook in Thaldraszus.", "t": "Scaletender Allis"}
+{"id": "world-of-warcraft|178838", "u": "https://wowpedia.fandom.com/wiki/Scaletender_Allis", "t": "Scaletender Allis", "b": 1, "n": "Scaletender Allis", "p": [], "x": ["healing magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Scaletender Allis is a red dragonspawn located on the bridge in Gelikyr Overlook in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|178839", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scaly_Stone_Hide", "t": "Scaly Stone Hide"}
 {"id": "world-of-warcraft|178842", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalesworn_Constable", "t": "Scalesworn Constable"}
 {"id": "world-of-warcraft|178843", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalesworn_Sergeant", "t": "Scalesworn Sergeant"}
-{"id": "world-of-warcraft|178848", "b": 1, "n": "Scalesmith Mita", "p": [], "x": ["physical damage"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scalesmith_Mita", "s": "Scalesmith Mita is a black drakonid located in the Waking Shores.", "t": "Scalesmith Mita"}
+{"id": "world-of-warcraft|178848", "u": "https://wowpedia.fandom.com/wiki/Scalesmith_Mita", "t": "Scalesmith Mita", "b": 1, "n": "Scalesmith Mita", "p": [], "x": ["earth attack"], "f": [], "z": "", "st": "game", "s": "Scalesmith Mita is a black drakonid located in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|178849", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalewatch_Captain", "t": "Scalewatch Captain"}
 {"id": "world-of-warcraft|178850", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalewatch_Whelpling", "t": "Scalewatch Whelpling"}
 {"id": "world-of-warcraft|178851", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scareloc_Parts", "t": "Scareloc Parts"}
@@ -82,7 +82,7 @@
 {"id": "world-of-warcraft|178928", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarlet_Disguise", "t": "Scarlet Disguise"}
 {"id": "world-of-warcraft|178930", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scatter_Shot", "t": "Scatter Shot"}
 {"id": "world-of-warcraft|178932", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scepter_of_the_False_Prophet", "t": "Scepter of the False Prophet"}
-{"id": "world-of-warcraft|178933", "b": 1, "n": "Magna Scavell", "p": [], "x": ["Tirisfalen power"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scavell", "s": "Magna Scavell of the Order of Tirisfal was the Guardian for several centuries, starting around more than a millennium prior to the First War.", "t": "Scavell"}
+{"id": "world-of-warcraft|178933", "u": "https://wowpedia.fandom.com/wiki/Scavell", "t": "Scavell", "b": 1, "n": "Scavell", "p": [], "x": ["scythe combat", "soul binding"], "f": [], "z": "", "st": "game", "s": "Magna Scavell of the Order of Tirisfal was the Guardian for several centuries, starting around more than a millennium prior to the First War.", "fq": ""}
 {"id": "world-of-warcraft|178934", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarlet_Wristguards", "t": "Scarlet Wristguards"}
 {"id": "world-of-warcraft|178935", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarlet_Watch_Post", "t": "Scarlet Watch Post"}
 {"id": "world-of-warcraft|178937", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarshield_Legion", "t": "Scarshield Legion"}
@@ -190,7 +190,7 @@
 {"id": "world-of-warcraft|179131", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scepter_of_Azshara", "t": "Scepter of Azshara"}
 {"id": "world-of-warcraft|179133", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Bolt-Action_Headgun_%28Rank_3%29", "t": "Schematic: Bolt-Action Headgun (Rank 3)"}
 {"id": "world-of-warcraft|179135", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scatter_the_Shadows", "t": "Scatter the Shadows"}
-{"id": "world-of-warcraft|179140", "b": 1, "n": "__NOTOC__\nScarleth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scarleth", "s": "__NOTOC__ Scarleth is a nightborne located at Shal'Aran in Suramar.", "t": "Scarleth"}
+{"id": "world-of-warcraft|179140", "u": "https://wowpedia.fandom.com/wiki/Scarleth", "t": "Scarleth", "b": 1, "n": "Scarleth", "p": [], "x": [], "f": [], "z": "none stated: nightborne, no ability stated", "st": "game", "s": "__NOTOC__ Scarleth is a nightborne located at Shal'Aran in Suramar.", "fq": ""}
 {"id": "world-of-warcraft|179141", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Gunshoes", "t": "Schematic: Gunshoes"}
 {"id": "world-of-warcraft|179142", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Gunpack", "t": "Schematic: Gunpack"}
 {"id": "world-of-warcraft|179143", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Failure_Detection_Pylon", "t": "Schematic: Failure Detection Pylon"}
@@ -200,7 +200,7 @@
 {"id": "world-of-warcraft|179150", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarlet_Templar", "t": "Scarlet Templar"}
 {"id": "world-of-warcraft|179152", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenger_Shark", "t": "Scavenger Shark"}
 {"id": "world-of-warcraft|179154", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_Goblin_Flame_Thrower%2C_Mark_II", "t": "Schematic: Goblin Flame Thrower, Mark II"}
-{"id": "world-of-warcraft|179159", "b": 1, "n": "Scavenger Felios", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scavenger_Felios", "s": "Scavenger Felios was a fel beast located on the Broken Shore.", "t": "Scavenger Felios"}
+{"id": "world-of-warcraft|179159", "u": "https://wowpedia.fandom.com/wiki/Scavenger_Felios", "t": "Scavenger Felios", "b": 1, "n": "Scavenger Felios", "p": [], "x": [], "f": [], "z": "none stated: fel beast, killed by priests, no ability stated", "st": "game", "s": "Scavenger Felios was a fel beast located on the Broken Shore.", "fq": ""}
 {"id": "world-of-warcraft|179160", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarlet_Sentinel", "t": "Scarlet Sentinel"}
 {"id": "world-of-warcraft|179161", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarlet_Spellbinder", "t": "Scarlet Spellbinder"}
 {"id": "world-of-warcraft|179162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scarlet_Worker", "t": "Scarlet Worker"}
@@ -239,8 +239,8 @@
 {"id": "world-of-warcraft|179221", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenging_Soul_Eater", "t": "Scavenging Soul Eater"}
 {"id": "world-of-warcraft|179222", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenging_Mawrat", "t": "Scavenging Mawrat"}
 {"id": "world-of-warcraft|179223", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenged_Soul", "t": "Scavenged Soul"}
-{"id": "world-of-warcraft|179229", "b": 1, "n": "Scavenger Bajard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scavenger_Bajard", "s": "Scavenger Bajard is a Maldraxxi skeleton located at Keres' Rest in Maldraxxus.", "t": "Scavenger Bajard"}
-{"id": "world-of-warcraft|179230", "b": 1, "n": "The Scenery Chewing Gorm", "p": [{"id": "blink", "m": 1, "q": "Teleports to a location.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scenery_Chewing_Gorm", "s": "__NOTOC__ The Scenery Chewing Gorm is a gorm located in Dominance Keep of Revendreth.", "t": "Scenery Chewing Gorm"}
+{"id": "world-of-warcraft|179229", "u": "https://wowpedia.fandom.com/wiki/Scavenger_Bajard", "t": "Scavenger Bajard", "b": 1, "n": "Scavenger Bajard", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Scavenger Bajard is a Maldraxxi skeleton located at Keres' Rest in Maldraxxus.", "fq": ""}
+{"id": "world-of-warcraft|179230", "u": "https://wowpedia.fandom.com/wiki/Scenery_Chewing_Gorm", "t": "Scenery Chewing Gorm", "b": 1, "n": "Scenery Chewing Gorm", "p": [{"id": "blink", "m": 1, "q": "Burrowing Impact — Teleports to a location.", "c": "h"}], "x": ["burrowing attack"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ The Scenery Chewing Gorm is a gorm located in Dominance Keep of Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|179231", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenging_Razorwing", "t": "Scavenging Razorwing"}
 {"id": "world-of-warcraft|179232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scavenging_Skrat", "t": "Scavenging Skrat"}
 {"id": "world-of-warcraft|179233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Schematic%3A_A-N0M-A-L0U5_Orthogonal_Optics", "t": "Schematic: A-N0M-A-L0U5 Orthogonal Optics"}

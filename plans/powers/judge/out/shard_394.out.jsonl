@@ -3,23 +3,23 @@
 {"id": "world-of-warcraft|105373", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hir%27eek_Spawnling", "t": "Hir'eek Spawnling"}
 {"id": "world-of-warcraft|105381", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hillstalker_Worg", "t": "Hillstalker Worg"}
 {"id": "world-of-warcraft|105382", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hired_Caravan_Guardian", "t": "Hired Caravan Guardian"}
-{"id": "world-of-warcraft|105383", "b": 1, "n": "Island Expedition\n__NOTOC__\nHivelord Vix'ick", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hivelord_Vix%27ick", "s": "__NOTOC__ Hivelord Vix'ick is a mantid located in Un'gol Ruins.", "t": "Hivelord Vix'ick"}
-{"id": "world-of-warcraft|105384", "b": 1, "n": "__NOTOC__\nHoarder Moarrgl", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hoarder_Moarrgl", "s": "__NOTOC__ Hoarder Moarrgl is a murloc located in Bloodfin Village in Nazjatar.", "t": "Hoarder Moarrgl"}
-{"id": "world-of-warcraft|105385", "b": 1, "n": "Historian Ma'di", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Historian_Ma%27di", "s": "Historian Ma'di is a jungle troll located in the Caverns of Time.", "t": "Historian Ma'di"}
+{"id": "world-of-warcraft|105383", "u": "https://wowpedia.fandom.com/wiki/Hivelord_Vix%27ick", "t": "Hivelord Vix'ick", "b": 1, "n": "Hivelord Vix'ick", "p": [], "x": ["bladestorm", "impale", "wind slash"], "f": [], "z": "", "st": "game", "s": "Island Expedition __NOTOC__ Hivelord Vix'ick is a mantid located in Un'gol Ruins.", "fq": ""}
+{"id": "world-of-warcraft|105384", "u": "https://wowpedia.fandom.com/wiki/Hoarder_Moarrgl", "t": "Hoarder Moarrgl", "b": 1, "n": "Hoarder Moarrgl", "p": [], "x": ["hooked net", "skewer", "throw junk"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hoarder Moarrgl is a murloc located in Bloodfin Village in Nazjatar.", "fq": ""}
+{"id": "world-of-warcraft|105385", "u": "https://wowpedia.fandom.com/wiki/Historian_Ma%27di", "t": "Historian Ma'di", "b": 1, "n": "Historian Ma'di", "p": [], "x": [], "f": [], "z": "none stated: jungle troll historian, no ability stated", "st": "game", "s": "Historian Ma'di is a jungle troll located in the Caverns of Time.", "fq": ""}
 {"id": "world-of-warcraft|105392", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hired_Scoundrel", "t": "Hired Scoundrel"}
-{"id": "world-of-warcraft|105395", "b": 1, "n": "Historian Kristi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Historian_Kristi", "s": "Historian Kristi is a draenei located in the Caverns of Time.", "t": "Historian Kristi"}
+{"id": "world-of-warcraft|105395", "u": "https://wowpedia.fandom.com/wiki/Historian_Kristi", "t": "Historian Kristi", "b": 1, "n": "Historian Kristi", "p": [], "x": [], "f": [], "z": "none stated: draenei historian, no ability stated", "st": "game", "s": "Historian Kristi is a draenei located in the Caverns of Time.", "fq": ""}
 {"id": "world-of-warcraft|105396", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hivetrap_Broodling", "t": "Hivetrap Broodling"}
 {"id": "world-of-warcraft|105397", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hivetrap_Broodqueen", "t": "Hivetrap Broodqueen"}
-{"id": "world-of-warcraft|105402", "b": 1, "n": "Uldum\nHivemaster Nazzex", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hivemaster_Nazzex", "s": "Hivemaster Nazzex is an aqir located at the Temple of Uldum in Uldum.", "t": "Hivemaster Nazzex"}
+{"id": "world-of-warcraft|105402", "u": "https://wowpedia.fandom.com/wiki/Hivemaster_Nazzex", "t": "Hivemaster Nazzex", "b": 1, "n": "Hivemaster Nazzex", "p": [], "x": ["rend", "void bolt volley", "void burst"], "f": [], "z": "", "st": "game", "s": "Uldum Hivemaster Nazzex is an aqir located at the Temple of Uldum in Uldum.", "fq": ""}
 {"id": "world-of-warcraft|105404", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hippo_%28mob%29", "t": "Hippo (mob)"}
 {"id": "world-of-warcraft|105406", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hissing_Chitterspine", "t": "Hissing Chitterspine"}
-{"id": "world-of-warcraft|105408", "b": 1, "n": "Hjalmar the Undying", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hjalmar_the_Undying", "s": "Hjalmar the Undying is a vrykul ghost located at the Darkmaul Bridge on Exile's Reach.", "t": "Hjalmar the Undying"}
+{"id": "world-of-warcraft|105408", "u": "https://wowpedia.fandom.com/wiki/Hjalmar_the_Undying", "t": "Hjalmar the Undying", "b": 1, "n": "Hjalmar the Undying", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Hjalmar the Undying is a vrykul ghost located at the Darkmaul Bridge on Exile's Reach.", "fq": ""}
 {"id": "world-of-warcraft|105409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hobbyist_Aquarist", "t": "Hobbyist Aquarist"}
-{"id": "world-of-warcraft|105410", "b": 1, "n": "Vale of Eternal Blossoms\n__NOTOC__\nHive-Guard Naz'ruzek", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hive-Guard_Naz%27ruzek", "s": "__NOTOC__ Hive-Guard Naz'ruzek is a mantid located in the Setting Sun Garrison in the Vale of Eternal Blossoms.", "t": "Hive-Guard Naz'ruzek"}
-{"id": "world-of-warcraft|105413", "b": 1, "n": "Hipokos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hipokos", "s": "Hipokos is a steward from the Temple of Courage who was taken captive by the House of Constructs and brought to their stronghold in Maldraxxus—where he was rendered mute by having his tongue torn out—", "t": "Hipokos"}
+{"id": "world-of-warcraft|105410", "u": "https://wowpedia.fandom.com/wiki/Hive-Guard_Naz%27ruzek", "t": "Hive-Guard Naz'ruzek", "b": 1, "n": "Hive-Guard Naz'ruzek", "p": [{"id": "whirlwind", "m": 1, "q": "The caster spins in rapid circles, striking nearby targets for Physical damage for 6 sec.", "c": "h"}], "x": ["cleave", "enrage", "gushing wound", "sharp blade"], "f": [], "z": "", "st": "game", "s": "Vale of Eternal Blossoms __NOTOC__ Hive-Guard Naz'ruzek is a mantid located in the Setting Sun Garrison in the Vale of Eternal Blossoms.", "fq": ""}
+{"id": "world-of-warcraft|105413", "u": "https://wowpedia.fandom.com/wiki/Hipokos", "t": "Hipokos", "b": 1, "n": "Hipokos", "p": [], "x": [], "f": [], "z": "none stated: steward, rendered mute; no ability stated", "st": "game", "s": "Hipokos is a steward from the Temple of Courage who was taken captive by the House of Constructs and brought to their stronghold in Maldraxxus—where he was rendered mute by having his tongue torn out—before being freed by Maw Walkers.", "fq": ""}
 {"id": "world-of-warcraft|105414", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hippogryph_Whistle", "t": "Hippogryph Whistle"}
 {"id": "world-of-warcraft|105417", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hive%27Ashi_Prisoner", "t": "Hive'Ashi Prisoner"}
-{"id": "world-of-warcraft|105418", "b": 1, "n": "Hips", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hips", "s": "Hips is a dredger located in Sinfall in Revendreth.", "t": "Hips"}
+{"id": "world-of-warcraft|105418", "u": "https://wowpedia.fandom.com/wiki/Hips", "t": "Hips", "b": 1, "n": "Hips", "p": [], "x": [], "f": [], "z": "none stated: dredger, no ability stated", "st": "game", "s": "Hips is a dredger located in Sinfall in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|105420", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Historical_Treatise", "t": "Historical Treatise"}
 {"id": "world-of-warcraft|105421", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hocking%27s_Plot", "t": "Hocking's Plot"}
 {"id": "world-of-warcraft|105423", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hillsbrad_Citizen", "t": "Hillsbrad Citizen"}
@@ -27,20 +27,20 @@
 {"id": "world-of-warcraft|105430", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hips%27_Spare_Fedora", "t": "Hips' Spare Fedora"}
 {"id": "world-of-warcraft|105431", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hog%27s_End_Butchery", "t": "Hog's End Butchery"}
 {"id": "world-of-warcraft|105433", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hoarder_of_Torghast", "t": "Hoarder of Torghast"}
-{"id": "world-of-warcraft|105434", "b": 1, "n": "__NOTOC__\nHivax", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hivax", "s": "__NOTOC__ Hivax is a spider located in the southeastern corner of Maldraxxus, along with Boneweave Ambushers.", "t": "Hivax"}
+{"id": "world-of-warcraft|105434", "u": "https://wowpedia.fandom.com/wiki/Hivax", "t": "Hivax", "b": 1, "n": "Hivax", "p": [], "x": ["devour", "devouring ambush", "grim venom", "webspinner song"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hivax is a spider located in the southeastern corner of Maldraxxus, along with Boneweave Ambushers.", "fq": ""}
 {"id": "world-of-warcraft|105436", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hiveswarm_Bracers", "t": "Hiveswarm Bracers"}
 {"id": "world-of-warcraft|105445", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hired_Stealthblade", "t": "Hired Stealthblade"}
 {"id": "world-of-warcraft|105460", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hoard-Keeper%27s_Key", "t": "Hoard-Keeper's Key"}
 {"id": "world-of-warcraft|105463", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hoarfrost_Immunity", "t": "Hoarfrost Immunity"}
 {"id": "world-of-warcraft|105464", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hirukon%27s_Syrupy_Squeezers", "t": "Hirukon's Syrupy Squeezers"}
-{"id": "world-of-warcraft|105465", "b": 1, "n": "Zereth Mortis\n__NOTOC__\nHirukon", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hirukon", "s": "__NOTOC__ Hirukon is an aurelid located in the Dimensional Falls in Zereth Mortis.", "t": "Hirukon"}
+{"id": "world-of-warcraft|105465", "u": "https://wowpedia.fandom.com/wiki/Hirukon", "t": "Hirukon", "b": 1, "n": "Hirukon", "p": [], "x": ["cosmic bolt", "cosmic tides", "torrent"], "f": [], "z": "", "st": "game", "s": "Zereth Mortis __NOTOC__ Hirukon is an aurelid located in the Dimensional Falls in Zereth Mortis.", "fq": ""}
 {"id": "world-of-warcraft|105466", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hirukon%27s_Radiant_Reach", "t": "Hirukon's Radiant Reach"}
-{"id": "world-of-warcraft|105467", "b": 1, "n": "Hipponius", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hipponius", "s": "Hipponius is an Ascended kyrian located in Haven in Zereth Mortis for players in the Kyrian Covenant.", "t": "Hipponius"}
+{"id": "world-of-warcraft|105467", "u": "https://wowpedia.fandom.com/wiki/Hipponius", "t": "Hipponius", "b": 1, "n": "Hipponius", "p": [], "x": [], "f": [], "z": "none stated: Ascended kyrian NPC, no ability stated", "st": "game", "s": "Hipponius is an Ascended kyrian located in Haven in Zereth Mortis for players in the Kyrian Covenant.", "fq": ""}
 {"id": "world-of-warcraft|105468", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hired_Muscle", "t": "Hired Muscle"}
 {"id": "world-of-warcraft|105471", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hissing_Grotto", "t": "Hissing Grotto"}
-{"id": "world-of-warcraft|105472", "b": 1, "n": "Storm Peaks\n__NOTOC__\nHivelord Karixx", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hivelord_Karixx", "s": "__NOTOC__ Hivelord Karixx is a silithid reaver projection that appears at the Inventor's Library in the Storm Peaks during Telemetry Online.", "t": "Hivelord Karixx"}
+{"id": "world-of-warcraft|105472", "u": "https://wowpedia.fandom.com/wiki/Hivelord_Karixx", "t": "Hivelord Karixx", "b": 1, "n": "Hivelord Karixx", "p": [], "x": ["charge", "flurry attack", "fear screech", "projection"], "f": [], "z": "", "st": "game", "s": "Storm Peaks __NOTOC__ Hivelord Karixx is a silithid reaver projection that appears at the Inventor's Library in the Storm Peaks during Telemetry Online.", "fq": ""}
 {"id": "world-of-warcraft|105473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hoard_of_Draconic_Delicacies", "t": "Hoard of Draconic Delicacies"}
-{"id": "world-of-warcraft|105474", "b": 1, "n": "Thaldraszus\nHistorian Jum'Flitmo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Historian_Jum%27Flitmo", "s": "Historian Jum'Flitmo is a Zandalari troll located at the Temporal Conflux in Thaldraszus.", "t": "Historian Jum'Flitmo"}
+{"id": "world-of-warcraft|105474", "u": "https://wowpedia.fandom.com/wiki/Historian_Jum%27Flitmo", "t": "Historian Jum'Flitmo", "b": 1, "n": "Historian Jum'Flitmo", "p": [], "x": [], "f": [], "z": "none stated: NPC lecturer, no ability stated", "st": "game", "s": "Thaldraszus Historian Jum'Flitmo is a Zandalari troll located at the Temporal Conflux in Thaldraszus.", "fq": ""}
 {"id": "world-of-warcraft|105475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hoary_Icicle", "t": "Hoary Icicle"}
 {"id": "world-of-warcraft|105476", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hochenblume", "t": "Hochenblume"}
 {"id": "world-of-warcraft|105479", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hissing_Springsoul", "t": "Hissing Springsoul"}
@@ -58,7 +58,7 @@
 {"id": "world-of-warcraft|105501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Nova", "t": "Holy Nova"}
 {"id": "world-of-warcraft|105502", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Trinity", "t": "Holy Trinity"}
 {"id": "world-of-warcraft|105503", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holiday_Spices", "t": "Holiday Spices"}
-{"id": "world-of-warcraft|105504", "b": 1, "n": "Holia Sunshield", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Holia_Sunshield", "s": "Holia Sunshield has a large statue erected in her honor in the Hall of Champions, located in the Scarlet Monastery in the Tirisfal Glades.", "t": "Holia Sunshield"}
+{"id": "world-of-warcraft|105504", "u": "https://wowpedia.fandom.com/wiki/Holia_Sunshield", "t": "Holia Sunshield", "b": 1, "n": "Holia Sunshield", "p": [], "x": [], "f": [], "z": "none stated: memorialised historical figure, no ability stated", "st": "game", "s": "Holia Sunshield has a large statue erected in her honor in the Hall of Champions, located in the Scarlet Monastery in the Tirisfal Glades.", "fq": ""}
 {"id": "world-of-warcraft|105505", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_kill_farmer", "t": "Honor kill farmer"}
 {"id": "world-of-warcraft|105506", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Protection_Potion", "t": "Holy Protection Potion"}
 {"id": "world-of-warcraft|105508", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Shock", "t": "Holy Shock"}
@@ -71,7 +71,7 @@
 {"id": "world-of-warcraft|105523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_Hold_Tabard", "t": "Honor Hold Tabard"}
 {"id": "world-of-warcraft|105524", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_Hold_Mine", "t": "Honor Hold Mine"}
 {"id": "world-of-warcraft|105525", "b": 2, "k": "weapon", "n": "Honor's Call", "m": 1, "q": "Honor's Call is an epic one-handed sword", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Honor%27s_Call", "s": "Honor's Call is an one-handed sword purchasable by Alliance players with Honor Hold from Logistics Officer Ulrike in Honor Hold on Hellfire Peninsula.", "t": "Honor's Call"}
-{"id": "world-of-warcraft|105526", "b": 1, "n": "Honor Guard Wesilow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Honor_Guard_Wesilow", "s": "Honor Guard Wesilow is a human quest giver located in the tower outside Honor Hold Mine in the Hellfire Peninsula.", "t": "Honor Guard Wesilow"}
+{"id": "world-of-warcraft|105526", "u": "https://wowpedia.fandom.com/wiki/Honor_Guard_Wesilow", "t": "Honor Guard Wesilow", "b": 1, "n": "Honor Guard Wesilow", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Honor Guard Wesilow is a human quest giver located in the tower outside Honor Hold Mine in the Hellfire Peninsula.", "fq": ""}
 {"id": "world-of-warcraft|105530", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowfang_Blade", "t": "Hollowfang Blade"}
 {"id": "world-of-warcraft|105532", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Homunculus_%28Karazhan%29", "t": "Homunculus (Karazhan)"}
 {"id": "world-of-warcraft|105533", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text has no resolvable page"}
@@ -80,7 +80,7 @@
 {"id": "world-of-warcraft|105538", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollow_Vulture_Bone", "t": "Hollow Vulture Bone"}
 {"id": "world-of-warcraft|105542", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Candle", "t": "Holy Candle"}
 {"id": "world-of-warcraft|105544", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text has no resolvable page"}
-{"id": "world-of-warcraft|105547", "b": 1, "n": "Hong Liu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hong_Liu", "s": "Hong Liu was a pandaren and one of the three most revered brewmasters alongside Chou Ling Sing and Xiang, and they had a frequent and friendly rivalry.", "t": "Hong Liu"}
+{"id": "world-of-warcraft|105547", "u": "https://wowpedia.fandom.com/wiki/Hong_Liu", "t": "Hong Liu", "b": 1, "n": "Hong Liu", "p": [], "x": [], "f": [], "z": "none stated: pandaren brewmaster, no ability stated", "st": "game", "s": "Hong Liu was a pandaren and one of the three most revered brewmasters alongside Chou Ling Sing and Xiang, and they had a frequent and friendly rivalry.", "fq": ""}
 {"id": "world-of-warcraft|105548", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_War_Sword", "t": "Holy War Sword"}
 {"id": "world-of-warcraft|105551", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeyed_Holiday_Ham", "t": "Honeyed Holiday Ham"}
 {"id": "world-of-warcraft|105552", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowed_Bone_Decanter", "t": "Hollowed Bone Decanter"}
@@ -90,7 +90,7 @@
 {"id": "world-of-warcraft|105557", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holdout_Warrior", "t": "Holdout Warrior"}
 {"id": "world-of-warcraft|105560", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Coffer", "t": "Holy Coffer"}
 {"id": "world-of-warcraft|105561", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holiday", "t": "Holiday"}
-{"id": "world-of-warcraft|105562", "b": 1, "n": "Hollee", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hollee", "s": "Hollee was one of the NPCs that could spawn by using an Amani Hex Stick on one of the wandering Forest Frogs within the old version of Zul'Aman.", "t": "Hollee"}
+{"id": "world-of-warcraft|105562", "u": "https://wowpedia.fandom.com/wiki/Hollee", "t": "Hollee", "b": 1, "n": "Hollee", "p": [], "x": [], "f": [], "z": "none stated: cheering NPC, no ability stated", "st": "game", "s": "Hollee was one of the NPCs that could spawn by using an Amani Hex Stick on one of the wandering Forest Frogs within the old version of Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|105563", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Homemade_Bread", "t": "Homemade Bread"}
 {"id": "world-of-warcraft|105564", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowed_Out_Tree_%28Azuremyst%29", "t": "Hollowed Out Tree (Azuremyst)"}
 {"id": "world-of-warcraft|105565", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holly_Preserver", "t": "Holly Preserver"}
@@ -109,7 +109,7 @@
 {"id": "world-of-warcraft|105583", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowed_Mandible_Legplates", "t": "Hollowed Mandible Legplates"}
 {"id": "world-of-warcraft|105586", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holiday_Fireworks_Vendor", "t": "Holiday Fireworks Vendor"}
 {"id": "world-of-warcraft|105590", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Home_Of_The_Bear-Men", "t": "Home Of The Bear-Men"}
-{"id": "world-of-warcraft|105591", "b": 1, "n": "Honor Guard Greyn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Honor_Guard_Greyn", "s": "Honor Guard Greyn is located on a bed in the Honor Hold Inn in Hellfire Peninsula.", "t": "Honor Guard Greyn"}
+{"id": "world-of-warcraft|105591", "u": "https://wowpedia.fandom.com/wiki/Honor_Guard_Greyn", "t": "Honor Guard Greyn", "b": 1, "n": "Honor Guard Greyn", "p": [], "x": [], "f": [], "z": "none stated: resting NPC, no ability stated", "st": "game", "s": "Honor Guard Greyn is located on a bed in the Honor Hold Inn in Hellfire Peninsula.", "fq": ""}
 {"id": "world-of-warcraft|105592", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honed_Fang_of_the_Mystics", "t": "Honed Fang of the Mystics"}
 {"id": "world-of-warcraft|105593", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Water", "t": "Holy Water"}
 {"id": "world-of-warcraft|105595", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_of_the_Fallen", "t": "Honor of the Fallen"}
@@ -123,21 +123,21 @@
 {"id": "world-of-warcraft|105632", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Thurible", "t": "Holy Thurible"}
 {"id": "world-of-warcraft|105640", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeykeeper", "t": "Honeykeeper"}
 {"id": "world-of-warcraft|105642", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeydew_Village", "t": "Honeydew Village"}
-{"id": "world-of-warcraft|105643", "b": 1, "n": "Hong the Kindly", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hong_the_Kindly", "s": "Hong the Kindly is a pandaren stable master located a few steps east of The Drunken Hozen, the inn of the town of Dawn's Blossom in the Jade Forest.", "t": "Hong the Kindly"}
+{"id": "world-of-warcraft|105643", "u": "https://wowpedia.fandom.com/wiki/Hong_the_Kindly", "t": "Hong the Kindly", "b": 1, "n": "Hong the Kindly", "p": [], "x": [], "f": [], "z": "none stated: stable master, no ability stated", "st": "game", "s": "Hong the Kindly is a pandaren stable master located a few steps east of The Drunken Hozen, the inn of the town of Dawn's Blossom in the Jade Forest.", "fq": ""}
 {"id": "world-of-warcraft|105644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeydew_Glade", "t": "Honeydew Glade"}
 {"id": "world-of-warcraft|105646", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeydew_Farm", "t": "Honeydew Farm"}
 {"id": "world-of-warcraft|105647", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeydew", "t": "Honeydew"}
 {"id": "world-of-warcraft|105648", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeypaw", "t": "Honeypaw"}
-{"id": "world-of-warcraft|105649", "b": 1, "n": "Honeycatcher Lang", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Honeycatcher_Lang", "s": "Honeycatcher Lang is a pandaren residing in a small house in the southwestern part of the Arboretum in the Jade Forest.", "t": "Honeycatcher Lang"}
+{"id": "world-of-warcraft|105649", "u": "https://wowpedia.fandom.com/wiki/Honeycatcher_Lang", "t": "Honeycatcher Lang", "b": 1, "n": "Honeycatcher Lang", "p": [], "x": [], "f": [], "z": "none stated: resident pandaren, no ability stated", "st": "game", "s": "Honeycatcher Lang is a pandaren residing in a small house in the southwestern part of the Arboretum in the Jade Forest.", "fq": ""}
 {"id": "world-of-warcraft|105654", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Censer", "t": "Holy Censer"}
 {"id": "world-of-warcraft|105655", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeydew_Village_Guard", "t": "Honeydew Village Guard"}
-{"id": "world-of-warcraft|105659", "b": 1, "n": "Hong Airsquat", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hong_Airsquat", "s": "Hong Airsquat is a pandaren located at Warspear Outpost in Ashran.", "t": "Hong Airsquat"}
+{"id": "world-of-warcraft|105659", "u": "https://wowpedia.fandom.com/wiki/Hong_Airsquat", "t": "Hong Airsquat", "b": 1, "n": "Hong Airsquat", "p": [], "x": [], "f": [], "z": "none stated: pandaren NPC, no ability stated", "st": "game", "s": "Hong Airsquat is a pandaren located at Warspear Outpost in Ashran.", "fq": ""}
 {"id": "world-of-warcraft|105664", "b": 2, "k": "armor", "n": "Hollowblood Scarf", "m": 1, "q": "The Hollowblood Scarf is an uncommon level cloak that gives a bonus to Intellect and Stamina", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Hollowblood_Scarf", "s": "The Hollowblood Scarf is an level cloak that gives a bonus to Intellect and Stamina.", "t": "Hollowblood Scarf"}
 {"id": "world-of-warcraft|105666", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowblood_Cloak", "t": "Hollowblood Cloak"}
 {"id": "world-of-warcraft|105668", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowheart_Chain_Leggings", "t": "Hollowheart Chain Leggings"}
 {"id": "world-of-warcraft|105669", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowheart_Legguards", "t": "Hollowheart Legguards"}
 {"id": "world-of-warcraft|105671", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowheart_Pantaloons", "t": "Hollowheart Pantaloons"}
-{"id": "world-of-warcraft|105675", "b": 1, "n": "Holly McTilla", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Holly_McTilla", "s": "Holly McTilla is a dwarf conquest vendor located at the Stormshield in Ashran.", "t": "Holly McTilla"}
+{"id": "world-of-warcraft|105675", "u": "https://wowpedia.fandom.com/wiki/Holly_McTilla", "t": "Holly McTilla", "b": 1, "n": "Holly McTilla", "p": [], "x": [], "f": [], "z": "none stated: conquest vendor, no ability stated", "st": "game", "s": "Holly McTilla is a dwarf conquest vendor located at the Stormshield in Ashran.", "fq": ""}
 {"id": "world-of-warcraft|105680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holyoak", "t": "Holyoak"}
 {"id": "world-of-warcraft|105682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Diadem", "t": "Holy Diadem"}
 {"id": "world-of-warcraft|105691", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Enchantment", "t": "Holy Enchantment"}
@@ -149,7 +149,7 @@
 {"id": "world-of-warcraft|105715", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor%27s_Stand_Sharpshooter", "t": "Honor's Stand Sharpshooter"}
 {"id": "world-of-warcraft|105718", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Lightspawn", "t": "Holy Lightspawn"}
 {"id": "world-of-warcraft|105728", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey_Encased_Farmhand", "t": "Honey Encased Farmhand"}
-{"id": "world-of-warcraft|105729", "b": 1, "n": "Honey Bear", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Honey_Bear", "s": "Honey Bear is a bear located in the camp of Hunter Robin in Stormsong Valley.", "t": "Honey Bear"}
+{"id": "world-of-warcraft|105729", "u": "https://wowpedia.fandom.com/wiki/Honey_Bear", "t": "Honey Bear", "b": 1, "n": "Honey Bear", "p": [], "x": [], "f": [], "z": "none stated: named camp bear, no ability stated", "st": "game", "s": "Honey Bear is a bear located in the camp of Hunter Robin in Stormsong Valley.", "fq": ""}
 {"id": "world-of-warcraft|105730", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey_Vat", "t": "Honey Vat"}
 {"id": "world-of-warcraft|105734", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honed_Jed%27hin_Scimitar", "t": "Honed Jed'hin Scimitar"}
 {"id": "world-of-warcraft|105737", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_level", "t": "Honor level"}
@@ -162,7 +162,7 @@
 {"id": "world-of-warcraft|105752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_of_the_Skyhorn", "t": "Honor of the Skyhorn"}
 {"id": "world-of-warcraft|105754", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey-Crazed_Mauler", "t": "Honey-Crazed Mauler"}
 {"id": "world-of-warcraft|105764", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_Hold_Gryphon_Rider", "t": "Honor Hold Gryphon Rider"}
-{"id": "world-of-warcraft|105767", "b": 1, "n": "Honey Smasher", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Honey_Smasher", "s": "The Honey Smasher is a rare elite ettin who can be found in northern Stormsong Valley.", "t": "Honey Smasher"}
+{"id": "world-of-warcraft|105767", "u": "https://wowpedia.fandom.com/wiki/Honey_Smasher", "t": "Honey Smasher", "b": 1, "n": "Honey Smasher", "p": [], "x": ["bee summoning", "honey mace", "area smack"], "f": [], "z": "", "st": "game", "s": "The Honey Smasher is a rare elite ettin who can be found in northern Stormsong Valley.", "fq": ""}
 {"id": "world-of-warcraft|105772", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey_Seeker", "t": "Honey Seeker"}
 {"id": "world-of-warcraft|105773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey_Seeker_Hivemother", "t": "Honey Seeker Hivemother"}
 {"id": "world-of-warcraft|105774", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey_Seeker_Stinger", "t": "Honey Seeker Stinger"}
@@ -204,7 +204,7 @@
 {"id": "world-of-warcraft|105818", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hole_in_the_Wall", "t": "Hole in the Wall"}
 {"id": "world-of-warcraft|105822", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holographic_Digitalization_Hearthstone", "t": "Holographic Digitalization Hearthstone"}
 {"id": "world-of-warcraft|105824", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollow_Rock", "t": "Hollow Rock"}
-{"id": "world-of-warcraft|105828", "b": 1, "n": "__NOTOC__\nHollowsoul", "p": [], "x": [], "f": [], "z": "none stated: mob abilities are game damage/crowd-control effects, no pool power or SI feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Hollowsoul", "s": "__NOTOC__ Hollowsoul is a Maw subjugator who guards the entrance to the Torment Chambers from Gorgoa, River of Souls in the Sanctum of Domination.", "t": "Hollowsoul"}
+{"id": "world-of-warcraft|105828", "u": "https://wowpedia.fandom.com/wiki/Hollowsoul", "t": "Hollowsoul", "b": 1, "n": "Hollowsoul", "p": [], "x": ["shadow magic", "rooting"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hollowsoul is a Maw subjugator who guards the entrance to the Torment Chambers from Gorgoa, River of Souls in the Sanctum of Domination.", "fq": ""}
 {"id": "world-of-warcraft|105829", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Champion", "t": "Holy Champion"}
 {"id": "world-of-warcraft|105830", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollow_of_the_Insolent", "t": "Hollow of the Insolent"}
 {"id": "world-of-warcraft|105831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollow_Gromit", "t": "Hollow Gromit"}
@@ -214,7 +214,7 @@
 {"id": "world-of-warcraft|105835", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollowblood_Scale_Cloak", "t": "Hollowblood Scale Cloak"}
 {"id": "world-of-warcraft|105839", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeycombed_Lattice", "t": "Honeycombed Lattice"}
 {"id": "world-of-warcraft|105841", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_Steward", "t": "Honor Steward"}
-{"id": "world-of-warcraft|105842", "b": 1, "n": "Holly Longdale", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Holly_Longdale", "s": "Holly Longdale is the executive producer for World of Warcraft.", "t": "Holly Longdale"}
+{"id": "world-of-warcraft|105842", "u": "https://wowpedia.fandom.com/wiki/Holly_Longdale", "t": "Holly Longdale", "b": 1, "n": "Holly Longdale", "p": [], "x": [], "f": [], "z": "none stated: executive producer, no ability stated", "st": "game", "s": "Holly Longdale is the executive producer for World of Warcraft.", "fq": ""}
 {"id": "world-of-warcraft|105845", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Lightstrider", "t": "Holy Lightstrider"}
 {"id": "world-of-warcraft|105847", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey-Glazed_Dough", "t": "Honey-Glazed Dough"}
 {"id": "world-of-warcraft|105848", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holographic_Combat_Entity_Data", "t": "Holographic Combat Entity Data"}
@@ -222,7 +222,7 @@
 {"id": "world-of-warcraft|105852", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey_Plum_Tart", "t": "Honey Plum Tart"}
 {"id": "world-of-warcraft|105853", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honey_Snack", "t": "Honey Snack"}
 {"id": "world-of-warcraft|105854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honor_Our_Ancestors", "t": "Honor Our Ancestors"}
-{"id": "world-of-warcraft|105855", "b": 1, "n": "Holthkastrasz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Holthkastrasz", "s": "Holthkastrasz is a red drake located at the Ruby Life Pools in the Waking Shores.", "t": "Holthkastrasz"}
+{"id": "world-of-warcraft|105855", "u": "https://wowpedia.fandom.com/wiki/Holthkastrasz", "t": "Holthkastrasz", "b": 1, "n": "Holthkastrasz", "p": [], "x": [], "f": [], "z": "none stated: red drake, no ability stated", "st": "game", "s": "Holthkastrasz is a red drake located at the Ruby Life Pools in the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|105860", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Hollow_Reeds", "t": "Hollow Reeds"}
 {"id": "world-of-warcraft|105866", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Holy_Blade", "t": "Holy Blade"}
 {"id": "world-of-warcraft|105870", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Honeyfreeze_Mead", "t": "Honeyfreeze Mead"}

@@ -16,7 +16,7 @@
 {"id": "world-of-warcraft|110462", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_His_House_He_Waits_Dreaming", "t": "In His House He Waits Dreaming"}
 {"id": "world-of-warcraft|110465", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Harpoons", "t": "Incendiary Harpoons"}
 {"id": "world-of-warcraft|110475", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Spark", "t": "Incendiary Spark"}
-{"id": "world-of-warcraft|110481", "b": 1, "n": "__NOTOC__\nIndigos", "p": [], "x": [], "f": [], "z": "none stated: only damage spells (Arcane Breath, Spell Ward), no pool power or scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Indigos", "s": "__NOTOC__ Indigos is a rare mob blue drake found at Dalaran Crater in Hillsbrad Foothills.", "t": "Indigos"}
+{"id": "world-of-warcraft|110481", "u": "https://wowpedia.fandom.com/wiki/Indigos", "t": "Indigos", "b": 1, "n": "Indigos", "p": [], "x": ["arcane breath", "spell ward", "arcane immunity"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Indigos is a rare mob blue drake found at Dalaran Crater in Hillsbrad Foothills.", "fq": ""}
 {"id": "world-of-warcraft|110488", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_a_Thousand_Years_Even_You_Might_be_Worth_Something", "t": "In a Thousand Years Even You Might be Worth Something"}
 {"id": "world-of-warcraft|110492", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inconspicuous_Bear", "t": "Inconspicuous Bear"}
 {"id": "world-of-warcraft|110493", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incessant_Torch", "t": "Incessant Torch"}
@@ -41,7 +41,7 @@
 {"id": "world-of-warcraft|110537", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indalamar%27s_Newer_Holy_Hand_Grenade", "t": "Indalamar's Newer Holy Hand Grenade"}
 {"id": "world-of-warcraft|110538", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indalamar%27s_New_Holy_Hand_Grenade", "t": "Indalamar's New Holy Hand Grenade"}
 {"id": "world-of-warcraft|110544", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indentured_Albino_River_Calf", "t": "Indentured Albino River Calf"}
-{"id": "world-of-warcraft|110548", "b": 1, "n": "Inala Swiftshot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Inala_Swiftshot", "s": "Inala Swiftshot is a draenei running outside Embaari Village at the Plains of Serenity in .", "t": "Inala Swiftshot"}
+{"id": "world-of-warcraft|110548", "u": "https://wowpedia.fandom.com/wiki/Inala_Swiftshot", "t": "Inala Swiftshot", "b": 1, "n": "Inala Swiftshot", "p": [], "x": [], "f": [], "z": "none stated: Draenei NPC, no ability stated", "st": "game", "s": "Inala Swiftshot is a draenei running outside Embaari Village at the Plains of Serenity in Shadowmoon Valley.", "fq": ""}
 {"id": "world-of-warcraft|110551", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indecipherable_Plans", "t": "Indecipherable Plans"}
 {"id": "world-of-warcraft|110554", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incarnadine_Ink", "t": "Incarnadine Ink"}
 {"id": "world-of-warcraft|110556", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incarnation%3A_Guardian_of_Ursoc", "t": "Incarnation: Guardian of Ursoc"}
@@ -52,7 +52,7 @@
 {"id": "world-of-warcraft|110586", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inactive_Shredder", "t": "Inactive Shredder"}
 {"id": "world-of-warcraft|110590", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Income_Optimization_University", "t": "Income Optimization University"}
 {"id": "world-of-warcraft|110591", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inabalith", "t": "Inabalith"}
-{"id": "world-of-warcraft|110593", "b": 1, "n": "Incineranth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Incineranth", "s": "Incineranth is an infernal located in Felsoul Hold in Suramar.", "t": "Incineranth"}
+{"id": "world-of-warcraft|110593", "u": "https://wowpedia.fandom.com/wiki/Incineranth", "t": "Incineranth", "b": 1, "n": "Incineranth", "p": [], "x": [], "f": [], "z": "none stated: Named infernal in Suramar, no ability stated", "st": "game", "s": "Incineranth is an infernal located in Felsoul Hold in Suramar.", "fq": ""}
 {"id": "world-of-warcraft|110594", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incarcerated_Troublemaker", "t": "Incarcerated Troublemaker"}
 {"id": "world-of-warcraft|110600", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_the_Twisting_Nether", "t": "In the Twisting Nether"}
 {"id": "world-of-warcraft|110602", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inactive_Sentry", "t": "Inactive Sentry"}
@@ -68,8 +68,8 @@
 {"id": "world-of-warcraft|110624", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indomitable_Bearskin_Cloak", "t": "Indomitable Bearskin Cloak"}
 {"id": "world-of-warcraft|110633", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incandescent_Azerite_Slivershards", "t": "Incandescent Azerite Slivershards"}
 {"id": "world-of-warcraft|110636", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incubator%27s_Bellcap", "t": "Incubator's Bellcap"}
-{"id": "world-of-warcraft|110639", "b": 1, "n": "Indigo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Indigo", "s": "Indigo is a faerie located in Torghast, Tower of the Damned.", "t": "Indigo"}
-{"id": "world-of-warcraft|110641", "b": 1, "n": "__NOTOC__\nIndri the Treesinger", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Indri_the_Treesinger", "s": "__NOTOC__ Indri the Treesinger is a faerie located in Torghast, Tower of the Damned.", "t": "Indri the Treesinger"}
+{"id": "world-of-warcraft|110639", "u": "https://wowpedia.fandom.com/wiki/Indigo", "t": "Indigo", "b": 1, "n": "Indigo", "p": [], "x": [], "f": [], "z": "none stated: Faerie pet, quest target, no ability stated", "st": "game", "s": "Indigo (pet) Indigo is a faerie located in Torghast, Tower of the Damned.", "fq": ""}
+{"id": "world-of-warcraft|110641", "u": "https://wowpedia.fandom.com/wiki/Indri_the_Treesinger", "t": "Indri the Treesinger", "b": 1, "n": "Indri the Treesinger", "p": [], "x": ["moonfire"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Indri the Treesinger is a faerie located in Torghast, Tower of the Damned.", "fq": ""}
 {"id": "world-of-warcraft|110642", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_The_Rhythm", "t": "In The Rhythm"}
 {"id": "world-of-warcraft|110644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_Plain_Sight", "t": "In Plain Sight"}
 {"id": "world-of-warcraft|110650", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inconceivably_Aged_Vinegar", "t": "Inconceivably Aged Vinegar"}
@@ -77,12 +77,12 @@
 {"id": "world-of-warcraft|110653", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indomitable_Justice", "t": "Indomitable Justice"}
 {"id": "world-of-warcraft|110654", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incursive_Slime", "t": "Incursive Slime"}
 {"id": "world-of-warcraft|110656", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incense_of_Guidance", "t": "Incense of Guidance"}
-{"id": "world-of-warcraft|110658", "b": 1, "n": "Ina'har", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ina%27har", "s": "Ina'har is a sylvar located at the Heart of the Forest in Ardenweald.", "t": "Ina'har"}
+{"id": "world-of-warcraft|110658", "u": "https://wowpedia.fandom.com/wiki/Ina%27har", "t": "Ina'har", "b": 1, "n": "Ina'har", "p": [], "x": [], "f": [], "z": "none stated: Named sylvar, no ability stated", "st": "game", "s": "Ina'har is a sylvar located at the Heart of the Forest in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|110659", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inane_Drabblings", "t": "Inane Drabblings"}
 {"id": "world-of-warcraft|110662", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incantation_of_Swiftness_%28conduit%29", "t": "Incantation of Swiftness (conduit)"}
 {"id": "world-of-warcraft|110663", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incite_the_Pack", "t": "Incite the Pack"}
 {"id": "world-of-warcraft|110665", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incinerated_Arcane_Tome", "t": "Incinerated Arcane Tome"}
-{"id": "world-of-warcraft|110666", "b": 1, "n": "Indomitable Schmitd", "p": [], "x": [], "f": [], "z": "none stated: only physical-damage combat abilities", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Indomitable_Schmitd", "s": "Indomitable Schmitd is an abomination located at the Spearhead in Maldraxxus.", "t": "Indomitable Schmitd"}
+{"id": "world-of-warcraft|110666", "u": "https://wowpedia.fandom.com/wiki/Indomitable_Schmitd", "t": "Indomitable Schmitd", "b": 1, "n": "Indomitable Schmitd", "p": [], "x": ["gash", "ground pound", "hack tendon", "meat hook", "shield"], "f": [], "z": "", "st": "game", "s": "Indomitable Schmitd is an abomination located at the Spearhead in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|110668", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_the_Hot_Seat", "t": "In the Hot Seat"}
 {"id": "world-of-warcraft|110673", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_Need_of_Assistance", "t": "In Need of Assistance"}
 {"id": "world-of-warcraft|110674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_Darkness%2C_Found", "t": "In Darkness, Found"}
@@ -94,7 +94,7 @@
 {"id": "world-of-warcraft|110680", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Boots", "t": "Incendiary Boots"}
 {"id": "world-of-warcraft|110681", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Helm", "t": "Incendiary Helm"}
 {"id": "world-of-warcraft|110682", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incendiary_Belt", "t": "Incendiary Belt"}
-{"id": "world-of-warcraft|110695", "b": 1, "n": "Mythic+\nShadowlands Mythic+ Season 2\nIncinerator Arkolath", "p": [], "x": [], "f": [], "z": "none stated: only fire-damage abilities without pool power or scale", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Incinerator_Arkolath", "s": "Incinerator Arkolath is one of the four Mawsworn servants who appear in Mythic+ dungeons with the Tormented affix.", "t": "Incinerator Arkolath"}
+{"id": "world-of-warcraft|110695", "u": "https://wowpedia.fandom.com/wiki/Incinerator_Arkolath", "t": "Incinerator Arkolath", "b": 1, "n": "Incinerator Arkolath", "p": [], "x": ["soulforge flames", "inferno", "melt soul", "scorching blast", "fire magic"], "f": [], "z": "", "st": "game", "s": "Mythic+ Shadowlands Mythic+ Season 2 Incinerator Arkolath is one of the four Mawsworn servants who appear in Mythic+ dungeons with the Tormented affix.", "fq": ""}
 {"id": "world-of-warcraft|110697", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incense_of_Patience", "t": "Incense of Patience"}
 {"id": "world-of-warcraft|110698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incense_of_Knowledge", "t": "Incense of Knowledge"}
 {"id": "world-of-warcraft|110699", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incense_of_Insight", "t": "Incense of Insight"}
@@ -127,14 +127,14 @@
 {"id": "world-of-warcraft|110753", "b": 2, "k": "armor", "n": "Infernal Headcage", "m": 1, "q": "Infernal Headcage is an epic epic mail helmet appreciated by Shamans for its stats and resistances.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Infernal_Headcage", "s": "__NOTOC__ Infernal Headcage is an mail helmet appreciated by Shamans for its stats and resistances.", "t": "Infernal Headcage"}
 {"id": "world-of-warcraft|110755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inert_Scourgestones", "t": "Inert Scourgestones"}
 {"id": "world-of-warcraft|110756", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indurium_Mineral_Vein", "t": "Indurium Mineral Vein"}
-{"id": "world-of-warcraft|110758", "b": 1, "n": "Infiltrator Hameya", "p": [], "x": [], "f": [], "z": "none stated: only damage-over-time abilities", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Hameya", "s": "Infiltrator Hameya is an undead troll found in Zul'Mashar in the Eastern Plaguelands.", "t": "Infiltrator Hameya"}
+{"id": "world-of-warcraft|110758", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Hameya", "t": "Infiltrator Hameya", "b": 1, "n": "Infiltrator Hameya", "p": [], "x": ["undead", "dark plague", "rend"], "f": [], "z": "", "st": "game", "s": "Infiltrator Hameya is an undead troll found in Zul'Mashar in the Eastern Plaguelands.", "fq": ""}
 {"id": "world-of-warcraft|110759", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infiltrator", "t": "Infiltrator"}
 {"id": "world-of-warcraft|110762", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Hound_%28Dark_Portal_Opens%29", "t": "Infernal Hound (Dark Portal Opens)"}
 {"id": "world-of-warcraft|110765", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infallible_Mind", "t": "Infallible Mind"}
 {"id": "world-of-warcraft|110768", "b": 2, "k": "armor", "n": "Inferno Waist Cord", "m": 1, "q": "Inferno Waist Cord is an epic cloth belt for fire mages and warlocks.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Inferno_Waist_Cord", "s": "Inferno Waist Cord is an epic cloth belt for fire mages and warlocks.", "t": "Inferno Waist Cord"}
 {"id": "world-of-warcraft|110770", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|110771", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indurium_Ore", "t": "Indurium Ore"}
-{"id": "world-of-warcraft|110772", "b": 1, "n": "__NOTOC__\nInfiltrator Marksen", "p": [], "x": [], "f": [], "z": "none stated: only a transformation into a zombie, no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Marksen", "s": "__NOTOC__ Infiltrator Marksen is a human quest ender located in Stonard in the Swamp of Sorrows.", "t": "Infiltrator Marksen"}
+{"id": "world-of-warcraft|110772", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Marksen", "t": "Infiltrator Marksen", "b": 1, "n": "Infiltrator Marksen", "p": [], "x": ["zombie form"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Infiltrator Marksen is a human quest ender located in Stonard in the Swamp of Sorrows.", "fq": ""}
 {"id": "world-of-warcraft|110773", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infiltrator%27s_Cloak", "t": "Infiltrator's Cloak"}
 {"id": "world-of-warcraft|110789", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indurium", "t": "Indurium"}
 {"id": "world-of-warcraft|110790", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indurium_Flake", "t": "Indurium Flake"}
@@ -152,7 +152,7 @@
 {"id": "world-of-warcraft|110828", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Indu%27le_Warrior", "t": "Indu'le Warrior"}
 {"id": "world-of-warcraft|110834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Dust", "t": "Infinite Dust"}
 {"id": "world-of-warcraft|110838", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infantry_Assault_Blade", "t": "Infantry Assault Blade"}
-{"id": "world-of-warcraft|110839", "b": 1, "n": "Infinite Corruptor", "p": [], "x": [], "f": [], "z": "none stated: only damage abilities", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infinite_Corruptor", "s": "Infinite Corruptor is a boss located deep within Stratholme.", "t": "Infinite Corruptor"}
+{"id": "world-of-warcraft|110839", "u": "https://wowpedia.fandom.com/wiki/Infinite_Corruptor", "t": "Infinite Corruptor", "b": 1, "n": "Infinite Corruptor", "p": [], "x": ["corrupting blight", "void strike"], "f": [], "z": "", "st": "game", "s": "Infinite Corruptor is a boss located deep within Stratholme.", "fq": ""}
 {"id": "world-of-warcraft|110840", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Hunter", "t": "Infinite Hunter"}
 {"id": "world-of-warcraft|110841", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Agent", "t": "Infinite Agent"}
 {"id": "world-of-warcraft|110852", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Defiler", "t": "Infinite Defiler"}
@@ -174,8 +174,8 @@
 {"id": "world-of-warcraft|110885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Bear", "t": "Infested Bear"}
 {"id": "world-of-warcraft|110888", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infinite_Loop", "t": "Infinite Loop"}
 {"id": "world-of-warcraft|110890", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infesting_Jormungar", "t": "Infesting Jormungar"}
-{"id": "world-of-warcraft|110892", "b": 1, "n": "Infiltrator Ik'thal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Ik%27thal", "s": "Infiltrator Ik'thal is a mantid located in Briny Muck in the Dread Wastes.", "t": "Infiltrator Ik'thal"}
-{"id": "world-of-warcraft|110893", "b": 1, "n": "__NOTOC__\nInfernus", "p": [], "x": [], "f": [], "z": "none stated: only fire-damage abilities", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infernus", "s": "__NOTOC__ Infernus is an unbound fire elemental, imprisoned at Durnholde Keep in Hillsbrad Foothills.", "t": "Infernus"}
+{"id": "world-of-warcraft|110892", "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Ik%27thal", "t": "Infiltrator Ik'thal", "b": 1, "n": "Infiltrator Ik'thal", "p": [], "x": [], "f": [], "z": "none stated: Named mantid, no ability stated", "st": "game", "s": "Infiltrator Ik'thal is a mantid located in Briny Muck in the Dread Wastes.", "fq": ""}
+{"id": "world-of-warcraft|110893", "u": "https://wowpedia.fandom.com/wiki/Infernus", "t": "Infernus", "b": 1, "n": "Infernus", "p": [{"id": "dash", "m": 1, "q": "The fire elemental rushes forward, leaving a blazing train behind.", "c": "l"}], "x": ["fire magic", "fire aura"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Infernus is an unbound fire elemental, imprisoned at Durnholde Keep in Hillsbrad Foothills.", "fq": ""}
 {"id": "world-of-warcraft|110895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Fawn", "t": "Infected Fawn"}
 {"id": "world-of-warcraft|110896", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Squirrel", "t": "Infected Squirrel"}
 {"id": "world-of-warcraft|110897", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Bear_Cub", "t": "Infested Bear Cub"}
@@ -189,7 +189,7 @@
 {"id": "world-of-warcraft|110913", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Lumberjack", "t": "Infected Lumberjack"}
 {"id": "world-of-warcraft|110914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Bar_Patron", "t": "Infected Bar Patron"}
 {"id": "world-of-warcraft|110915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Bruiser", "t": "Infected Bruiser"}
-{"id": "world-of-warcraft|110917", "b": 1, "n": "Everbloom\nInfested Venomfang", "p": [], "x": [], "f": [], "z": "none stated: only spore damage ability", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infested_Venomfang", "s": "Infested Venomfang is a spider wandering the road towards Xeri'tac's Burrow in the Everbloom.", "t": "Infested Venomfang"}
+{"id": "world-of-warcraft|110917", "u": "https://wowpedia.fandom.com/wiki/Infested_Venomfang", "t": "Infested Venomfang", "b": 1, "n": "Infested Venomfang", "p": [], "x": ["spore attack"], "f": [], "z": "", "st": "game", "s": "Everbloom Infested Venomfang is a spider wandering the road towards Xeri'tac's Burrow in the Everbloom.", "fq": ""}
 {"id": "world-of-warcraft|110918", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infested_Icecaller", "t": "Infested Icecaller"}
 {"id": "world-of-warcraft|110920", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inferno_Breath_Sandals", "t": "Inferno Breath Sandals"}
 {"id": "world-of-warcraft|110921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Direwolf", "t": "Infernal Direwolf"}
@@ -209,7 +209,7 @@
 {"id": "world-of-warcraft|110969", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Furnace", "t": "Infernal Furnace"}
 {"id": "world-of-warcraft|110970", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Fatebringer", "t": "Infernal Fatebringer"}
 {"id": "world-of-warcraft|110972", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infiltrator_Assassin", "t": "Infiltrator Assassin"}
-{"id": "world-of-warcraft|110974", "b": 1, "n": "Infernal Flaskataur", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infernal_Flaskataur%2C_Esq.", "s": "Infernal Flaskataur, Esq.", "t": "Infernal Flaskataur, Esq."}
+{"id": "world-of-warcraft|110974", "u": "https://wowpedia.fandom.com/wiki/Infernal_Flaskataur%2C_Esq.", "t": "Infernal Flaskataur, Esq.", "b": 1, "n": "Infernal Flaskataur, Esq.", "p": [], "x": [], "f": [], "z": "none stated: Tauren NPC in Dalaran, no ability stated", "st": "game", "s": "Infernal Flaskataur, Esq.", "fq": ""}
 {"id": "world-of-warcraft|110975", "b": 0, "u": "", "t": "", "z": "no source page: no source page"}
 {"id": "world-of-warcraft|110976", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Doombringer", "t": "Infernal Doombringer"}
 {"id": "world-of-warcraft|110978", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inexorable_Truth_Serum", "t": "Inexorable Truth Serum"}
@@ -232,7 +232,7 @@
 {"id": "world-of-warcraft|111004", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Saurolisk_Egg", "t": "Infected Saurolisk Egg"}
 {"id": "world-of-warcraft|111005", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Saurolisk", "t": "Infected Saurolisk"}
 {"id": "world-of-warcraft|111008", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Bloodstone_Shard", "t": "Infernal Bloodstone Shard"}
-{"id": "world-of-warcraft|111009", "b": 1, "n": "Infected Direhorn", "p": [], "x": [], "f": [], "z": "none stated: only physical melee abilities", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Infected_Direhorn", "s": "Infected Direhorn is a direhorn located in Antul'Mita Plateau in Nazmir.", "t": "Infected Direhorn"}
+{"id": "world-of-warcraft|111009", "u": "https://wowpedia.fandom.com/wiki/Infected_Direhorn", "t": "Infected Direhorn", "b": 1, "n": "Infected Direhorn", "p": [], "x": ["melee attacks", "charge attack", "cone attack"], "f": [], "z": "", "st": "game", "s": "Infected Direhorn is a direhorn located in Antul'Mita Plateau in Nazmir.", "fq": ""}
 {"id": "world-of-warcraft|111010", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infernal_Device", "t": "Infernal Device"}
 {"id": "world-of-warcraft|111011", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Infected_Gazelle", "t": "Infected Gazelle"}
 {"id": "world-of-warcraft|111012", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Induction_Samophlange", "t": "Induction Samophlange"}

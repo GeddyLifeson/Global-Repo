@@ -2,12 +2,12 @@
 {"id": "world-of-warcraft|90825", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomshade_Howler", "t": "Gloomshade Howler"}
 {"id": "world-of-warcraft|90827", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomshade_Gulper", "t": "Gloomshade Gulper"}
 {"id": "world-of-warcraft|90831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Draenor_Hero", "t": "Glory of the Draenor Hero"}
-{"id": "world-of-warcraft|90832", "b": 1, "n": "Glimmerwing", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glimmerwing", "s": "Glimmerwing spawns at in the woods north of Gul'rok and south of the road to in southwestern Talador.", "t": "Glimmerwing"}
+{"id": "world-of-warcraft|90832", "u": "https://wowpedia.fandom.com/wiki/Glimmerwing", "t": "Glimmerwing", "b": 1, "n": "Glimmerwing", "p": [], "x": [], "f": [], "z": "none stated: rare spawn creature, no ability stated", "st": "game", "s": "Glimmerwing spawns at 32.7 63.2 Talador in the woods north of Gul'rok and south of the road to Nagrand in southwestern Talador.", "fq": ""}
 {"id": "world-of-warcraft|90834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomspire", "t": "Gloomspire"}
 {"id": "world-of-warcraft|90835", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glistening_Ring", "t": "Glistening Ring"}
 {"id": "world-of-warcraft|90836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Hellfire_Raider", "t": "Glory of the Hellfire Raider"}
-{"id": "world-of-warcraft|90840", "b": 1, "n": "Gloomtalon", "p": [], "x": [], "f": [], "z": "none stated: damage and shield abilities only, no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloomtalon", "s": "Gloomtalon is saberon that is located at Fang'rila in Tanaan Jungle.", "t": "Gloomtalon"}
-{"id": "world-of-warcraft|90841", "b": 1, "n": "Glogg the Unclean", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glogg_the_Unclean", "s": "Glogg the Unclean is an orc vendor located at the Rangari Refuge in Tanaan Jungle.", "t": "Glogg the Unclean"}
+{"id": "world-of-warcraft|90840", "u": "https://wowpedia.fandom.com/wiki/Gloomtalon", "t": "Gloomtalon", "b": 1, "n": "Gloomtalon", "p": [], "x": ["earth shield", "earth slash", "rending claws"], "f": [], "z": "", "st": "game", "s": "Gloomtalon is saberon that is located at Fang'rila in Tanaan Jungle.", "fq": ""}
+{"id": "world-of-warcraft|90841", "u": "https://wowpedia.fandom.com/wiki/Glogg_the_Unclean", "t": "Glogg the Unclean", "b": 1, "n": "Glogg the Unclean", "p": [], "x": [], "f": [], "z": "none stated: orc vendor, no ability stated", "st": "game", "s": "Glogg the Unclean is an orc vendor located at the Rangari Refuge in Tanaan Jungle.", "fq": ""}
 {"id": "world-of-warcraft|90844", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomshade_Grotto", "t": "Gloomshade Grotto"}
 {"id": "world-of-warcraft|90845", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomshade_Cove", "t": "Gloomshade Cove"}
 {"id": "world-of-warcraft|90849", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glitterfur_Rabbit", "t": "Glitterfur Rabbit"}
@@ -16,7 +16,7 @@
 {"id": "world-of-warcraft|90856", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glittering_Arcane_Crystal", "t": "Glittering Arcane Crystal"}
 {"id": "world-of-warcraft|90859", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloombound_Barrow", "t": "Gloombound Barrow"}
 {"id": "world-of-warcraft|90863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Artful_Dodging", "t": "Gloves of Artful Dodging"}
-{"id": "world-of-warcraft|90867", "b": 1, "n": "Gloth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloth", "s": "Gloth is a mo'arg brute that appeared at the Legion Invasion locations during the invasion.", "t": "Gloth"}
+{"id": "world-of-warcraft|90867", "u": "https://wowpedia.fandom.com/wiki/Gloth", "t": "Gloth", "b": 1, "n": "Gloth", "p": [], "x": [], "f": [], "z": "none stated: mo'arg brute, no ability stated", "st": "game", "s": "Gloth is a mo'arg brute that appeared at the Legion Invasion locations during the invasion.", "fq": ""}
 {"id": "world-of-warcraft|90869", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomy_Vortex", "t": "Gloomy Vortex"}
 {"id": "world-of-warcraft|90870", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Arcane_Confluence", "t": "Gloves of Arcane Confluence"}
 {"id": "world-of-warcraft|90871", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Issued_Challenge", "t": "Gloves of Issued Challenge"}
@@ -28,12 +28,12 @@
 {"id": "world-of-warcraft|90885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glob_of_Oil", "t": "Glob of Oil"}
 {"id": "world-of-warcraft|90886", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomscale_Coast", "t": "Gloomscale Coast"}
 {"id": "world-of-warcraft|90887", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Tomb_Raider", "t": "Glory of the Tomb Raider"}
-{"id": "world-of-warcraft|90889", "b": 1, "n": "Gloamwing", "p": [], "x": [], "f": [], "z": "none stated: pet battle abilities only, no pool power", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloamwing", "s": "Gloamwing is a mana ray battle pet located at Azurelight Square in Eredath.", "t": "Gloamwing"}
+{"id": "world-of-warcraft|90889", "u": "https://wowpedia.fandom.com/wiki/Gloamwing", "t": "Gloamwing", "b": 1, "n": "Gloamwing", "p": [], "x": [], "f": [], "z": "none stated: mana ray battle pet, no ability stated", "st": "game", "s": "Gloamwing is a mana ray battle pet located at Azurelight Square in Eredath.", "fq": ""}
 {"id": "world-of-warcraft|90892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glorious_Felcrusher", "t": "Glorious Felcrusher"}
 {"id": "world-of-warcraft|90893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Globe_Yeti", "t": "Globe Yeti"}
 {"id": "world-of-warcraft|90897", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glittering_Falls", "t": "Glittering Falls"}
 {"id": "world-of-warcraft|90902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glittering_Gunpowder", "t": "Glittering Gunpowder"}
-{"id": "world-of-warcraft|90904", "b": 1, "n": "Gloomper", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloomper", "s": "Gloomper is a mistlurker located in Darkheart Thicket.", "t": "Gloomper"}
+{"id": "world-of-warcraft|90904", "u": "https://wowpedia.fandom.com/wiki/Gloomper", "t": "Gloomper", "b": 1, "n": "Gloomper", "p": [], "x": [], "f": [], "z": "none stated: mistlurker, no ability stated", "st": "game", "s": "Gloomper is a mistlurker located in Darkheart Thicket.", "fq": ""}
 {"id": "world-of-warcraft|90909", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Globe_of_Frothing_Eddies", "t": "Globe of Frothing Eddies"}
 {"id": "world-of-warcraft|90910", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Uldir_Raider", "t": "Glory of the Uldir Raider"}
 {"id": "world-of-warcraft|90914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glittering_Sapphire", "t": "Glittering Sapphire"}
@@ -45,11 +45,11 @@
 {"id": "world-of-warcraft|90921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomy_Bluefin", "t": "Gloomy Bluefin"}
 {"id": "world-of-warcraft|90922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glittergill_Glitter", "t": "Glittergill Glitter"}
 {"id": "world-of-warcraft|90923", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomtide_Strand", "t": "Gloomtide Strand"}
-{"id": "world-of-warcraft|90925", "b": 1, "n": "Zuldazar\n__NOTOC__\nGloomtail", "p": [], "x": [], "f": [], "z": "none stated: nature damage abilities only", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloomtail", "s": "__NOTOC__ Gloomtail is a wind serpent located in Gloomtail's Cave in Zuldazar.", "t": "Gloomtail"}
+{"id": "world-of-warcraft|90925", "u": "https://wowpedia.fandom.com/wiki/Gloomtail", "t": "Gloomtail", "b": 1, "n": "Gloomtail", "p": [], "x": ["decaying breath", "wind burst"], "f": [], "z": "", "st": "game", "s": "Zuldazar __NOTOC__ Gloomtail is a wind serpent located in Gloomtail's Cave in Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|90926", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glimmering_Treasure_Chest", "t": "Glimmering Treasure Chest"}
 {"id": "world-of-warcraft|90927", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glinting_Shard_of_Sciallax", "t": "Glinting Shard of Sciallax"}
 {"id": "world-of-warcraft|90931", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloom_Hollow", "t": "Gloom Hollow"}
-{"id": "world-of-warcraft|90932", "b": 1, "n": "Island Expedition\nGlint-Eyed Frankie", "p": [], "x": [], "f": [], "z": "none stated: only an Injured state", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glint-Eyed_Frankie", "s": "Glint-Eyed Frankie is a goblin located on the expedition isles.", "t": "Glint-Eyed Frankie"}
+{"id": "world-of-warcraft|90932", "u": "https://wowpedia.fandom.com/wiki/Glint-Eyed_Frankie", "t": "Glint-Eyed Frankie", "b": 1, "n": "Glint-Eyed Frankie", "p": [], "x": ["injured"], "f": [], "z": "", "st": "game", "s": "Island Expedition Glint-Eyed Frankie is a goblin located on the expedition isles.", "fq": ""}
 {"id": "world-of-warcraft|90933", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glimmershell_Hulk", "t": "Glimmershell Hulk"}
 {"id": "world-of-warcraft|90934", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glimmershell_Crab", "t": "Glimmershell Crab"}
 {"id": "world-of-warcraft|90935", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glimmershell_Crawler", "t": "Glimmershell Crawler"}
@@ -58,7 +58,7 @@
 {"id": "world-of-warcraft|90938", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glinting_Bug", "t": "Glinting Bug"}
 {"id": "world-of-warcraft|90939", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomwater_Span", "t": "Gloomwater Span"}
 {"id": "world-of-warcraft|90940", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glorious_Earwax_Candle", "t": "Glorious Earwax Candle"}
-{"id": "world-of-warcraft|90941", "b": 1, "n": "Gloomseeker Yarga", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloomseeker_Yarga", "s": "Gloomseeker Yarga is a tortollan located in an underwater cave in the Hanging Reef just south of Mezzamere in Nazjatar.", "t": "Gloomseeker Yarga"}
+{"id": "world-of-warcraft|90941", "u": "https://wowpedia.fandom.com/wiki/Gloomseeker_Yarga", "t": "Gloomseeker Yarga", "b": 1, "n": "Gloomseeker Yarga", "p": [], "x": [], "f": [], "z": "none stated: tortollan quest NPC, no ability stated", "st": "game", "s": "Gloomseeker Yarga is a tortollan located in an underwater cave in the Hanging Reef just south of Mezzamere in Nazjatar.", "fq": ""}
 {"id": "world-of-warcraft|90944", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glittering_Stinger", "t": "Glittering Stinger"}
 {"id": "world-of-warcraft|90946", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Incomparable_Beauty", "t": "Gloves of Incomparable Beauty"}
 {"id": "world-of-warcraft|90947", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glinting_Battlefield_Memento", "t": "Glinting Battlefield Memento"}
@@ -68,8 +68,8 @@
 {"id": "world-of-warcraft|90952", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Eternal_Raider", "t": "Glory of the Eternal Raider"}
 {"id": "world-of-warcraft|90954", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Wartorn_Hero", "t": "Glory of the Wartorn Hero"}
 {"id": "world-of-warcraft|90955", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Argus_Raider", "t": "Glory of the Argus Raider"}
-{"id": "world-of-warcraft|90956", "b": 1, "n": "Vale of Eternal Twilight\nGloopy Globule", "p": [], "x": [], "f": [], "z": "none stated: shadow damage and summon abilities only", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloopy_Globule", "s": "Gloopy Globule is an oozeling located in the Vale of Eternal Twilight.", "t": "Gloopy Globule"}
-{"id": "world-of-warcraft|90959", "b": 1, "n": "__NOTOC__\nGlobknob", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Globknob", "s": "__NOTOC__ Globknob is a dredger located in Darkhaven in Revendreth.", "t": "Globknob"}
+{"id": "world-of-warcraft|90956", "u": "https://wowpedia.fandom.com/wiki/Gloopy_Globule", "t": "Gloopy Globule", "b": 1, "n": "Gloopy Globule", "p": [], "x": ["entropic slime", "unstable mass", "summoning"], "f": [], "z": "", "st": "game", "s": "Vale of Eternal Twilight Gloopy Globule is an oozeling located in the Vale of Eternal Twilight.", "fq": ""}
+{"id": "world-of-warcraft|90959", "u": "https://wowpedia.fandom.com/wiki/Globknob", "t": "Globknob", "b": 1, "n": "Globknob", "p": [], "x": [], "f": [], "z": "none stated: dredger, no ability stated", "st": "game", "s": "__NOTOC__ Globknob is a dredger located in Darkhaven in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|90961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glimmerpool_Snapjaw", "t": "Glimmerpool Snapjaw"}
 {"id": "world-of-warcraft|90962", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glimmerpool_Razorshell", "t": "Glimmerpool Razorshell"}
 {"id": "world-of-warcraft|90965", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glitterwing_Greatcloak", "t": "Glitterwing Greatcloak"}
@@ -95,7 +95,7 @@
 {"id": "world-of-warcraft|90996", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_Burst", "t": "Glory Burst"}
 {"id": "world-of-warcraft|90997", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Dominant_Raider", "t": "Glory of the Dominant Raider"}
 {"id": "world-of-warcraft|90999", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Advancing_Death", "t": "Gloves of Advancing Death"}
-{"id": "world-of-warcraft|91000", "b": 1, "n": "Glittermint", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glittermint", "s": "Glittermint is a faerie located in Ardenweald during The Battle of Ardenweald.", "t": "Glittermint"}
+{"id": "world-of-warcraft|91000", "u": "https://wowpedia.fandom.com/wiki/Glittermint", "t": "Glittermint", "b": 1, "n": "Glittermint", "p": [], "x": [], "f": [], "z": "none stated: faerie disguised via item, no ability stated", "st": "game", "s": "Glittermint is a faerie located in Ardenweald during The Battle of Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|91001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Phantom_Shadows", "t": "Gloves of Phantom Shadows"}
 {"id": "world-of-warcraft|91002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Forsaken_Purpose", "t": "Gloves of Forsaken Purpose"}
 {"id": "world-of-warcraft|91003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Fervent_Intercession", "t": "Gloves of Fervent Intercession"}
@@ -108,7 +108,7 @@
 {"id": "world-of-warcraft|91013", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Furtive_Oppression", "t": "Gloves of Furtive Oppression"}
 {"id": "world-of-warcraft|91014", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glistening_Seaspray_Legguards", "t": "Glistening Seaspray Legguards"}
 {"id": "world-of-warcraft|91015", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glitchbot_Helm", "t": "Glitchbot Helm"}
-{"id": "world-of-warcraft|91019", "b": 1, "n": "The Glimmerpool Crystalback", "p": [], "x": [], "f": [], "z": "none stated: physical damage ability only", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glimmerpool_Crystalback", "s": "The Glimmerpool Crystalback is an elite terrapin sleeping inside its shell in a small lake in Steward's Rest in Bastion.", "t": "Glimmerpool Crystalback"}
+{"id": "world-of-warcraft|91019", "u": "https://wowpedia.fandom.com/wiki/Glimmerpool_Crystalback", "t": "Glimmerpool Crystalback", "b": 1, "n": "Glimmerpool Crystalback", "p": [{"id": "whirlwind", "m": 1, "q": "Thrashing Whirl — Inflicts Physical damage to all enemies within 5 yards every 1.5 sec for 12 sec.", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "The Glimmerpool Crystalback is an elite terrapin sleeping inside its shell in a small lake in Steward's Rest in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|91022", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomplate_Girdle", "t": "Gloomplate Girdle"}
 {"id": "world-of-warcraft|91023", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glory_of_the_Sepulcher_Raider", "t": "Glory of the Sepulcher Raider"}
 {"id": "world-of-warcraft|91024", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glossy_Fur", "t": "Glossy Fur"}
@@ -144,19 +144,19 @@
 {"id": "world-of-warcraft|91066", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Globe_of_Rebirth", "t": "Globe of Rebirth"}
 {"id": "world-of-warcraft|91067", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomfused_Chemistry_Belt", "t": "Gloomfused Chemistry Belt"}
 {"id": "world-of-warcraft|91070", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloomplate_Gauntlets", "t": "Gloomplate Gauntlets"}
-{"id": "world-of-warcraft|91072", "b": 1, "n": "Zaralek Cavern\nGloowaz Bonesmusher", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gloowaz_Bonesmusher", "s": "Gloowaz Bonesmusher is a drogbar located in Loamm in Zaralek Cavern.", "t": "Gloowaz Bonesmusher"}
+{"id": "world-of-warcraft|91072", "u": "https://wowpedia.fandom.com/wiki/Gloowaz_Bonesmusher", "t": "Gloowaz Bonesmusher", "b": 1, "n": "Gloowaz Bonesmusher", "p": [], "x": [], "f": [], "z": "none stated: named drogbar, wounded and died; no ability stated", "st": "game", "s": "Zaralek Cavern Gloowaz Bonesmusher is a drogbar located in Loamm in Zaralek Cavern.", "fq": ""}
 {"id": "world-of-warcraft|91074", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Lizardscale_Cloak", "t": "Glowing Lizardscale Cloak"}
 {"id": "world-of-warcraft|91075", "b": 2, "k": "armor", "n": "Gloves of the Fang", "m": 1, "q": "Gloves of the Fang are leather gloves, useful for Rogues, Hunters, Shamans or Druids.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Fang", "s": "Gloves of the Fang are leather gloves, useful for Rogues, Hunters, Shamans or Druids.", "t": "Gloves of the Fang"}
 {"id": "world-of-warcraft|91076", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Rapid_Evolution", "t": "Gloves of Rapid Evolution"}
 {"id": "world-of-warcraft|91079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Spell_Mastery", "t": "Gloves of Spell Mastery"}
 {"id": "world-of-warcraft|91080", "b": 2, "k": "armor", "n": "Gloves of the Messiah", "m": 1, "q": "Gloves of the Messiah are cloth hand armor with beneficial stats and bonuses for healers.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Messiah", "s": "Gloves of the Messiah are cloth hand armor with beneficial stats and bonuses for healers.", "t": "Gloves of the Messiah"}
 {"id": "world-of-warcraft|91081", "b": 2, "k": "armor", "n": "Gloves of the Hidden Temple", "m": 1, "q": "Gloves of the Hidden Temple are leather hand armor with shadow resistance.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Hidden_Temple", "s": "Gloves of the Hidden Temple are leather hand armor with shadow resistance.", "t": "Gloves of the Hidden Temple"}
-{"id": "world-of-warcraft|91083", "b": 1, "n": "Gluth", "p": [], "x": ["decimate"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gluth", "s": "Gluth is the third boss of the Construct Quarter in Naxxramas.", "t": "Gluth"}
+{"id": "world-of-warcraft|91083", "u": "https://wowpedia.fandom.com/wiki/Gluth", "t": "Gluth", "b": 1, "n": "Gluth", "p": [{"id": "regeneration", "m": 1, "q": "This will heal him by 5% of maximum HP.", "c": "m"}], "x": ["undead", "mortal wound", "enrage", "decimate", "berserk", "terrifying roar"], "f": [], "z": "", "st": "game", "s": "Gluth is the third boss of the Construct Quarter in Naxxramas.", "fq": ""}
 {"id": "world-of-warcraft|91085", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Prophecy", "t": "Gloves of Prophecy"}
 {"id": "world-of-warcraft|91086", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Hypnotic_Flame", "t": "Gloves of the Hypnotic Flame"}
 {"id": "world-of-warcraft|91088", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Tormented", "t": "Gloves of the Tormented"}
 {"id": "world-of-warcraft|91091", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Cat_Figurine", "t": "Glowing Cat Figurine"}
-{"id": "world-of-warcraft|91093", "b": 1, "n": "Gluggl", "p": [], "x": [], "f": [], "z": "none stated: nature damage ability only", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gluggl", "s": "Gluggl is a rare murloc found near Kal'ai Ruins in Northern Stranglethorn.", "t": "Gluggl"}
+{"id": "world-of-warcraft|91093", "u": "https://wowpedia.fandom.com/wiki/Gluggl", "t": "Gluggl", "b": 1, "n": "Gluggl", "p": [], "x": ["acid splash"], "f": [], "z": "", "st": "game", "s": "Gluggl is a rare murloc found near Kal'ai Ruins in Northern Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|91095", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Fallen_Champion", "t": "Gloves of the Fallen Champion"}
 {"id": "world-of-warcraft|91096", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Fallen_Defender", "t": "Gloves of the Fallen Defender"}
 {"id": "world-of-warcraft|91097", "b": 2, "k": "armor", "n": "Gloves of Saintly Blessings", "m": 1, "q": "Gloves of Saintly Blessings are epic cloth gloves for healing priests.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Saintly_Blessings", "s": "Gloves of Saintly Blessings are epic cloth gloves for healing priests.", "t": "Gloves of Saintly Blessings"}
@@ -190,7 +190,7 @@
 {"id": "world-of-warcraft|91162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Crystal_Prison", "t": "Glowing Crystal Prison"}
 {"id": "world-of-warcraft|91164", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gluttonous_Geist", "t": "Gluttonous Geist"}
 {"id": "world-of-warcraft|91165", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Glowing_Crystal", "t": "Glowing Crystal"}
-{"id": "world-of-warcraft|91167", "b": 1, "n": "__NOTOC__\nGlrggl", "p": [], "x": [], "f": [], "z": "none stated: melee damage ability only", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glrggl", "s": "__NOTOC__ Glrggl is an orca found in the waters northwest of Winterfin Retreat in Glimmer Bay within the Borean Tundra.", "t": "Glrggl"}
+{"id": "world-of-warcraft|91167", "u": "https://wowpedia.fandom.com/wiki/Glrggl", "t": "Glrggl", "b": 1, "n": "Glrggl", "p": [], "x": ["flipper thwack"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Glrggl is an orca found in the waters northwest of Winterfin Retreat in Glimmer Bay within the Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|91169", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glowing_Ivory_Figurine", "t": "Glowing Ivory Figurine"}
 {"id": "world-of-warcraft|91175", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Aspect_of_the_Viper", "t": "Glyph of Aspect of the Viper"}
 {"id": "world-of-warcraft|91176", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Avenging_Wrath", "t": "Glyph of Avenging Wrath"}
@@ -207,7 +207,7 @@
 {"id": "world-of-warcraft|91197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Lost_Conqueror", "t": "Gloves of the Lost Conqueror"}
 {"id": "world-of-warcraft|91203", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Crystal_Gardener", "t": "Gloves of the Crystal Gardener"}
 {"id": "world-of-warcraft|91210", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Arcane_Blast", "t": "Glyph of Arcane Blast"}
-{"id": "world-of-warcraft|91211", "b": 1, "n": "__NOTOC__\nGlrglrglr", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glrglrglr", "s": "__NOTOC__ Glrglrglr is a murloc locked in a cage inside the Winterfin Caverns in the Borean Tundra.", "t": "Glrglrglr"}
+{"id": "world-of-warcraft|91211", "u": "https://wowpedia.fandom.com/wiki/Glrglrglr", "t": "Glrglrglr", "b": 1, "n": "Glrglrglr", "p": [], "x": [], "f": [], "z": "none stated: caged murloc; quest contact, no ability stated", "st": "game", "s": "__NOTOC__ Glrglrglr is a murloc locked in a cage inside the Winterfin Caverns in the Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|91216", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Wayward_Vanquisher", "t": "Gloves of the Wayward Vanquisher"}
 {"id": "world-of-warcraft|91217", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Wayward_Conqueror", "t": "Gloves of the Wayward Conqueror"}
 {"id": "world-of-warcraft|91218", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Wayward_Protector", "t": "Gloves of the Wayward Protector"}
@@ -223,7 +223,7 @@
 {"id": "world-of-warcraft|91255", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Transcription", "t": "Gloves of Transcription"}
 {"id": "world-of-warcraft|91256", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_Strange_Words", "t": "Gloves of Strange Words"}
 {"id": "world-of-warcraft|91257", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gloves_of_the_Helping_Hand", "t": "Gloves of the Helping Hand"}
-{"id": "world-of-warcraft|91259", "b": 1, "n": "Glubtok", "p": [{"id": "blink", "m": 1, "q": "Glubtok will randomly teleport to a location nearby a random player.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Glubtok", "s": "Glubtok, the Foreman, is an ogre mage and the first boss of the Deadmines instance.", "t": "Glubtok"}
+{"id": "world-of-warcraft|91259", "u": "https://wowpedia.fandom.com/wiki/Glubtok", "t": "Glubtok", "b": 1, "n": "Glubtok", "p": [{"id": "blink", "m": 1, "q": "Glubtok will randomly teleport to a location nearby a random player", "c": "h"}, {"id": "levitation", "m": 1, "q": "levitates in place", "c": "h"}], "x": ["fire magic", "frost magic", "fire wall", "arcane power", "deep freeze", "arcane magic"], "f": [], "z": "", "st": "game", "s": "Glubtok, the Foreman, is an ogre mage and the first boss of the Deadmines instance.", "fq": ""}
 {"id": "world-of-warcraft|91261", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Arcane_Intellect", "t": "Glyph of Arcane Intellect"}
 {"id": "world-of-warcraft|91262", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Armors", "t": "Glyph of Armors"}
 {"id": "world-of-warcraft|91263", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Avenger%27s_Shield", "t": "Glyph of Avenger's Shield"}

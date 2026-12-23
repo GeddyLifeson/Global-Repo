@@ -2,8 +2,8 @@
 {"id": "world-of-warcraft|180874", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Fan_Pendant", "t": "Sea Fan Pendant"}
 {"id": "world-of-warcraft|180875", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sculpted_Eaglebone_Ring", "t": "Sculpted Eaglebone Ring"}
 {"id": "world-of-warcraft|180877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seacursed_Soulkeeper", "t": "Seacursed Soulkeeper"}
-{"id": "world-of-warcraft|180879", "b": 1, "n": "Sea King Tidross", "p": [], "x": ["summon water elemental"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sea_King_Tidross", "s": "Sea King Tidross is a sea giant found on the Isle of the Watchers in Azsuna.", "t": "Sea King Tidross"}
-{"id": "world-of-warcraft|180880", "b": 1, "n": "Scythemaster Cil'raman", "p": [], "x": ["summon spiderlings"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scythemaster_Cil%27raman", "s": "Scythemaster Cil'raman is a fal'dorei located in the Falanaar Tunnels in Suramar.", "t": "Scythemaster Cil'raman"}
+{"id": "world-of-warcraft|180879", "u": "https://wowpedia.fandom.com/wiki/Sea_King_Tidross", "t": "Sea King Tidross", "b": 1, "n": "Sea King Tidross", "p": [], "x": ["summoning", "kick knockback", "ground slam"], "f": [], "z": "", "st": "game", "s": "Sea King Tidross is a sea giant found on the Isle of the Watchers in Azsuna.", "fq": ""}
+{"id": "world-of-warcraft|180880", "u": "https://wowpedia.fandom.com/wiki/Scythemaster_Cil%27raman", "t": "Scythemaster Cil'raman", "b": 1, "n": "Scythemaster Cil'raman", "p": [], "x": ["shadow magic", "summoning", "knockback"], "f": [], "z": "", "st": "game", "s": "Scythemaster Cil'raman is a fal'dorei located in the Falanaar Tunnels in Suramar.", "fq": ""}
 {"id": "world-of-warcraft|180884", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Giant_Hunter", "t": "Sea Giant Hunter"}
 {"id": "world-of-warcraft|180885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Turtle_Hatchling", "t": "Sea Turtle Hatchling"}
 {"id": "world-of-warcraft|180886", "b": 2, "k": "vehicle", "n": "Sea Wolf", "m": 1, "q": "was a trader's ship that could carry about 40 passengers", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Sea_Wolf", "s": "The Sea Wolf was a trader's ship that could carry about 40 passengers.", "t": "Sea Wolf"}
@@ -12,19 +12,19 @@
 {"id": "world-of-warcraft|180893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Breeze", "t": "Sea Breeze"}
 {"id": "world-of-warcraft|180907", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_hag", "t": "Sea hag"}
 {"id": "world-of-warcraft|180909", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Stalk", "t": "Sea Stalk"}
-{"id": "world-of-warcraft|180910", "b": 1, "n": "Scruffs", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scruffs", "s": "Scruffs is a wolf ghost located at the Barrowknoll Cemetery in Drustvar.", "t": "Scruffs"}
+{"id": "world-of-warcraft|180910", "u": "https://wowpedia.fandom.com/wiki/Scruffs", "t": "Scruffs", "b": 1, "n": "Scruffs", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Scruffs is a wolf ghost located at the Barrowknoll Cemetery in Drustvar.", "fq": ""}
 {"id": "world-of-warcraft|180912", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Giant_Pillager", "t": "Sea Giant Pillager"}
 {"id": "world-of-warcraft|180913", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scuttlestep_Crab", "t": "Scuttlestep Crab"}
 {"id": "world-of-warcraft|180915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scruffhide_Bear", "t": "Scruffhide Bear"}
 {"id": "world-of-warcraft|180916", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seabottom_Squid", "t": "Seabottom Squid"}
-{"id": "world-of-warcraft|180917", "b": 1, "n": "Scrollsage Nola", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scrollsage_Nola", "s": "Scrollsage Nola is a tortollan located in the Eventide Delta in Stormsong Valley and in Little Tortolla in Dazar'alor, as well as in various other areas of Kul Tiras and Zandalar.", "t": "Scrollsage Nola"}
+{"id": "world-of-warcraft|180917", "u": "https://wowpedia.fandom.com/wiki/Scrollsage_Nola", "t": "Scrollsage Nola", "b": 1, "n": "Scrollsage Nola", "p": [], "x": [], "f": [], "z": "none stated: tortollan quest giver, no ability stated", "st": "game", "s": "Scrollsage Nola is a tortollan located in the Eventide Delta in Stormsong Valley and in Little Tortolla in Dazar'alor, as well as in various other areas of Kul Tiras and Zandalar.", "fq": ""}
 {"id": "world-of-warcraft|180918", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seabreeze_Gull", "t": "Seabreeze Gull"}
 {"id": "world-of-warcraft|180919", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scruffy_Worg_Pup", "t": "Scruffy Worg Pup"}
 {"id": "world-of-warcraft|180920", "b": 2, "k": "weapon", "n": "Scythe of the Unmaker", "m": 2, "q": "It is the personal weapon of the titan.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Scythe_of_the_Unmaker", "s": "The Scythe of the Unmaker can be obtained by defeating Argus the Unmaker in Antorus, the Burning Throne.", "t": "Scythe of the Unmaker"}
 {"id": "world-of-warcraft|180922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Storm_Control", "t": "Scroll of Storm Control"}
 {"id": "world-of-warcraft|180923", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Purify", "t": "Scroll of Purify"}
 {"id": "world-of-warcraft|180924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Safe_Passage", "t": "Scroll of Safe Passage"}
-{"id": "world-of-warcraft|180925", "b": 1, "n": "Scrollmaster Uro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scrollmaster_Uro", "s": "Scrollmaster Uro is a tortollan located at Boralus Harbor in Boralus.", "t": "Scrollmaster Uro"}
+{"id": "world-of-warcraft|180925", "u": "https://wowpedia.fandom.com/wiki/Scrollmaster_Uro", "t": "Scrollmaster Uro", "b": 1, "n": "Scrollmaster Uro", "p": [], "x": [], "f": [], "z": "none stated: tortollan shop vendor, no ability stated", "st": "game", "s": "Scrollmaster Uro is a tortollan located at Boralus Harbor in Boralus.", "fq": ""}
 {"id": "world-of-warcraft|180926", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seabreeze_Villager", "t": "Seabreeze Villager"}
 {"id": "world-of-warcraft|180928", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Subsistence", "t": "Scroll of Subsistence"}
 {"id": "world-of-warcraft|180929", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Torga%27s_Swiftness", "t": "Scroll of Torga's Swiftness"}
@@ -32,11 +32,11 @@
 {"id": "world-of-warcraft|180931", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seacursed_Slaver", "t": "Seacursed Slaver"}
 {"id": "world-of-warcraft|180933", "b": 0, "u": "", "t": "", "z": "no source page: no source page found (NO-SOURCE row)"}
 {"id": "world-of-warcraft|180936", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scuffed_Krokul_Cache", "t": "Scuffed Krokul Cache"}
-{"id": "world-of-warcraft|180938", "b": 1, "n": "Scrollsage Rooka", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scrollsage_Rooka", "s": "Scrollsage Rooka is a tortollan located in Little Tortolla in Dazar'alor.", "t": "Scrollsage Rooka"}
+{"id": "world-of-warcraft|180938", "u": "https://wowpedia.fandom.com/wiki/Scrollsage_Rooka", "t": "Scrollsage Rooka", "b": 1, "n": "Scrollsage Rooka", "p": [], "x": [], "f": [], "z": "none stated: tortollan quest giver, no ability stated", "st": "game", "s": "Scrollsage Rooka is a tortollan located in Little Tortolla in Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|180943", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Priest%27s_Waistcord", "t": "Sea Priest's Waistcord"}
 {"id": "world-of-warcraft|180951", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea-Scourge_Greatblade", "t": "Sea-Scourge Greatblade"}
 {"id": "world-of-warcraft|180953", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scuffed_Boot", "t": "Scuffed Boot"}
-{"id": "world-of-warcraft|180954", "b": 1, "n": "Scrollsage Goji", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scrollsage_Goji", "s": "Scrollsage Goji is a tortollan located in Seekers' Expedition in Zuldazar.", "t": "Scrollsage Goji"}
+{"id": "world-of-warcraft|180954", "u": "https://wowpedia.fandom.com/wiki/Scrollsage_Goji", "t": "Scrollsage Goji", "b": 1, "n": "Scrollsage Goji", "p": [], "x": [], "f": [], "z": "none stated: tortollan quest giver, no ability stated", "st": "game", "s": "Scrollsage Goji is a tortollan located in Seekers' Expedition in Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|180956", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seadragon_Hatchling", "t": "Seadragon Hatchling"}
 {"id": "world-of-warcraft|180958", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafarer%27s_Biscuit", "t": "Seafarer's Biscuit"}
 {"id": "world-of-warcraft|180960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Town_Portal%3A_Kal%27delar", "t": "Scroll of Town Portal: Kal'delar"}
@@ -48,10 +48,10 @@
 {"id": "world-of-warcraft|180966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Belt", "t": "Sea Raider's Belt"}
 {"id": "world-of-warcraft|180967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Vambraces", "t": "Sea Raider's Vambraces"}
 {"id": "world-of-warcraft|180969", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Purification", "t": "Scroll of Purification"}
-{"id": "world-of-warcraft|180972", "b": 1, "n": "__NOTOC__\nSeabreaker Skoloth", "p": [], "x": ["ragged roar slow"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Seabreaker_Skoloth", "s": "__NOTOC__ Seabreaker Skoloth is a sea giant located at the Jeweled Coast in Stormsong Valley.", "t": "Seabreaker Skoloth"}
+{"id": "world-of-warcraft|180972", "u": "https://wowpedia.fandom.com/wiki/Seabreaker_Skoloth", "t": "Seabreaker Skoloth", "b": 1, "n": "Seabreaker Skoloth", "p": [], "x": ["roar attack", "movement slow", "frost magic", "knockback"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Seabreaker Skoloth is a sea giant located at the Jeweled Coast in Stormsong Valley.", "fq": ""}
 {"id": "world-of-warcraft|180973", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Sabatons", "t": "Sea Raider's Sabatons"}
 {"id": "world-of-warcraft|180974", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrollbound_Arachnid_Gloves", "t": "Scrollbound Arachnid Gloves"}
-{"id": "world-of-warcraft|180975", "b": 1, "n": "Seabastian", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Seabastian", "s": "Seabastian is a crab found in a cage at Castaway Point in Tiragarde Sound.", "t": "Seabastian"}
+{"id": "world-of-warcraft|180975", "u": "https://wowpedia.fandom.com/wiki/Seabastian", "t": "Seabastian", "b": 1, "n": "Seabastian", "p": [], "x": [], "f": [], "z": "none stated: caged pet crab, no ability stated", "st": "game", "s": "Seabastian is a crab found in a cage at Castaway Point in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|180976", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrolls_of_the_Stonefather", "t": "Scrolls of the Stonefather"}
 {"id": "world-of-warcraft|180977", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scully%27s_Catch_Of_The_Day", "t": "Scully's Catch Of The Day"}
 {"id": "world-of-warcraft|180978", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seabinder%27s_Leggings", "t": "Seabinder's Leggings"}
@@ -64,7 +64,7 @@
 {"id": "world-of-warcraft|180989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Currant", "t": "Sea Currant"}
 {"id": "world-of-warcraft|180990", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Salt_Java", "t": "Sea Salt Java"}
 {"id": "world-of-warcraft|180996", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Priest_Totem", "t": "Sea Priest Totem"}
-{"id": "world-of-warcraft|180997", "b": 1, "n": "__NOTOC__\nScrollminder Vasi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scrollminder_Vasi", "s": "__NOTOC__ Scrollminder Vasi is a steward located in Aspirant's Crucible in Bastion.", "t": "Scrollminder Vasi"}
+{"id": "world-of-warcraft|180997", "u": "https://wowpedia.fandom.com/wiki/Scrollminder_Vasi", "t": "Scrollminder Vasi", "b": 1, "n": "Scrollminder Vasi", "p": [], "x": [], "f": [], "z": "none stated: steward, no ability stated", "st": "game", "s": "__NOTOC__ Scrollminder Vasi is a steward located in Aspirant's Crucible in Bastion.", "fq": ""}
 {"id": "world-of-warcraft|180998", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Priest%27s_Spellblade", "t": "Sea Priest's Spellblade"}
 {"id": "world-of-warcraft|181000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Seeking", "t": "Scroll of Seeking"}
 {"id": "world-of-warcraft|181001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Raider%27s_Chausses", "t": "Sea Raider's Chausses"}
@@ -82,7 +82,7 @@
 {"id": "world-of-warcraft|181019", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Remembrance", "t": "Scroll of Remembrance"}
 {"id": "world-of-warcraft|181020", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea-Brawler%27s_Greathelm", "t": "Sea-Brawler's Greathelm"}
 {"id": "world-of-warcraft|181021", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Dog%27s_Cuffs", "t": "Sea Dog's Cuffs"}
-{"id": "world-of-warcraft|181026", "b": 1, "n": "Scunner", "p": [], "x": ["stomp flesh"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scunner", "s": "Scunner is soul-rotted flesh located at the House of Plagues in Maldraxxus.", "t": "Scunner"}
+{"id": "world-of-warcraft|181026", "u": "https://wowpedia.fandom.com/wiki/Scunner", "t": "Scunner", "b": 1, "n": "Scunner", "p": [], "x": ["ground stomp", "vile emission"], "f": [], "z": "", "st": "game", "s": "Scunner is soul-rotted flesh located at the House of Plagues in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|181027", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scythe_Bloom_Pollen", "t": "Scythe Bloom Pollen"}
 {"id": "world-of-warcraft|181029", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scurrying_Mawrat", "t": "Scurrying Mawrat"}
 {"id": "world-of-warcraft|181031", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_No_Evil%2C_Hear_No_Evil", "t": "Sea No Evil, Hear No Evil"}
@@ -118,7 +118,7 @@
 {"id": "world-of-warcraft|181087", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scythid", "t": "Scythid"}
 {"id": "world-of-warcraft|181088", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scythid_Steamstalker", "t": "Scythid Steamstalker"}
 {"id": "world-of-warcraft|181089", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Sales", "t": "Scroll of Sales"}
-{"id": "world-of-warcraft|181090", "b": 1, "n": "__NOTOC__\nScytherin", "p": [], "x": ["stomp stun"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scytherin", "s": "__NOTOC__ Scytherin is a scythid located at the Lair of the Scythid in the Forbidden Reach.", "t": "Scytherin"}
+{"id": "world-of-warcraft|181090", "u": "https://wowpedia.fandom.com/wiki/Scytherin", "t": "Scytherin", "b": 1, "n": "Scytherin", "p": [], "x": ["damage over time", "healing reduction", "stun", "ground stomp"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Scytherin is a scythid located at the Lair of the Scythid in the Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|181091", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scytherin%27s_Barbed_Necklace", "t": "Scytherin's Barbed Necklace"}
 {"id": "world-of-warcraft|181092", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrying_Report_on_Felo%27melorn", "t": "Scrying Report on Felo'melorn"}
 {"id": "world-of-warcraft|181093", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scrying_Report_on_Aluneth", "t": "Scrying Report on Aluneth"}
@@ -128,8 +128,8 @@
 {"id": "world-of-warcraft|181097", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scruffy_Ottuk", "t": "Scruffy Ottuk"}
 {"id": "world-of-warcraft|181098", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Timewalker_Knowledge", "t": "Scroll of Timewalker Knowledge"}
 {"id": "world-of-warcraft|181099", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Self_Transformation%3A_Brighten", "t": "Scroll of Self Transformation: Brighten"}
-{"id": "world-of-warcraft|181100", "b": 1, "n": "__NOTOC__\nScrybbil", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scrybbil", "s": "__NOTOC__ Scrybbil is a niffen located in Loamm in Zaralek Cavern.", "t": "Scrybbil"}
-{"id": "world-of-warcraft|181103", "b": 1, "n": "Scruffles", "p": [], "x": [], "f": [], "z": "none stated: pet battle ability names only, no effects", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Scruffles", "s": "Scruffles drops from Vraken the Hunter in an unnnamed cave north of the Old Weyrn Grounds in the Forbidden Reach.", "t": "Scruffles"}
+{"id": "world-of-warcraft|181100", "u": "https://wowpedia.fandom.com/wiki/Scrybbil", "t": "Scrybbil", "b": 1, "n": "Scrybbil", "p": [], "x": [], "f": [], "z": "none stated: named niffen with quotes only, no ability stated", "st": "game", "s": "__NOTOC__ Scrybbil is a niffen located in Loamm in Zaralek Cavern.", "fq": ""}
+{"id": "world-of-warcraft|181103", "u": "https://wowpedia.fandom.com/wiki/Scruffles", "t": "Scruffles", "b": 1, "n": "Scruffles", "p": [], "x": ["rip", "trumpet strike", "lumbering charge", "smash", "headbutt", "stampede"], "f": [], "z": "", "st": "game", "s": "Companion Scruffles drops from Vraken the Hunter in an unnnamed cave north of the Old Weyrn Grounds in the Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|181105", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scroll_of_Past_Deeds", "t": "Scroll of Past Deeds"}
 {"id": "world-of-warcraft|181113", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Giant_Toothpick_Fragment", "t": "Sea Giant Toothpick Fragment"}
 {"id": "world-of-warcraft|181114", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Dog_Boots", "t": "Sea Dog Boots"}
@@ -195,7 +195,7 @@
 {"id": "world-of-warcraft|181235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafletcher_Shoulderpads", "t": "Seafletcher Shoulderpads"}
 {"id": "world-of-warcraft|181237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafarer%27s_Tomb", "t": "Seafarer's Tomb"}
 {"id": "world-of-warcraft|181240", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seals_of_Command", "t": "Seals of Command"}
-{"id": "world-of-warcraft|181241", "b": 1, "n": "__NOTOC__\nSean Dempsey", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sean_Dempsey", "s": "__NOTOC__ Sean Dempsey is a human who got wounded during an attack from the hostile worgen within Stoneward Prison.", "t": "Sean Dempsey"}
+{"id": "world-of-warcraft|181241", "u": "https://wowpedia.fandom.com/wiki/Sean_Dempsey", "t": "Sean Dempsey", "b": 1, "n": "Sean Dempsey", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Sean Dempsey is a human who got wounded during an attack from the hostile worgen within Stoneward Prison.", "fq": ""}
 {"id": "world-of-warcraft|181242", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Truth", "t": "Seal of Truth"}
 {"id": "world-of-warcraft|181246", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seamonster_Harpoon", "t": "Seamonster Harpoon"}
 {"id": "world-of-warcraft|181247", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searching_Wand", "t": "Searching Wand"}
@@ -211,19 +211,19 @@
 {"id": "world-of-warcraft|181279", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Dagger", "t": "Searing Dagger"}
 {"id": "world-of-warcraft|181283", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Fire_Elemental", "t": "Searing Fire Elemental"}
 {"id": "world-of-warcraft|181286", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Karmic_Return", "t": "Seal of Karmic Return"}
-{"id": "world-of-warcraft|181287", "b": 1, "n": "Sean Copeland", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sean_Copeland", "s": "Sean Copeland, also known as Loreology, is the Historian Supervisor of Blizzard's Creative Development team.", "t": "Sean Copeland"}
+{"id": "world-of-warcraft|181287", "u": "https://wowpedia.fandom.com/wiki/Sean_Copeland", "t": "Sean Copeland", "b": 1, "n": "Sean Copeland", "p": [], "x": [], "f": [], "z": "none stated: Blizzard historian, no in-game ability", "st": "game", "s": "Sean Copeland, also known as Loreology, is the Historian Supervisor of Blizzard's Creative Development team.", "fq": ""}
 {"id": "world-of-warcraft|181289", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Faith", "t": "Seal of Faith"}
 {"id": "world-of-warcraft|181291", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_the_Forgotten_Kings", "t": "Seal of the Forgotten Kings"}
 {"id": "world-of-warcraft|181293", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Jug", "t": "Sealed Jug"}
-{"id": "world-of-warcraft|181295", "b": 1, "n": "Sean Gibson", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sean_Gibson", "s": "Sean Gibson was a senior producer on Battle.net, and later the lead producer on an unannounced project at Blizzard.", "t": "Sean Gibson"}
+{"id": "world-of-warcraft|181295", "u": "https://wowpedia.fandom.com/wiki/Sean_Gibson", "t": "Sean Gibson", "b": 1, "n": "Sean Gibson", "p": [], "x": [], "f": [], "z": "none stated: Blizzard producer, no ability stated", "st": "game", "s": "Sean Gibson was a senior producer on Battle.net, and later the lead producer on an unannounced project at Blizzard.", "fq": ""}
 {"id": "world-of-warcraft|181296", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Tempered_Fate", "t": "Seal of Tempered Fate"}
 {"id": "world-of-warcraft|181311", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Unquenchable_Flame", "t": "Seal of Unquenchable Flame"}
 {"id": "world-of-warcraft|181312", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Yen_Ta", "t": "Seal of Yen Ta"}
 {"id": "world-of-warcraft|181313", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Inevitable_Fate", "t": "Seal of Inevitable Fate"}
-{"id": "world-of-warcraft|181322", "b": 1, "n": "Sean Catchpole", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sean_Catchpole", "s": "Sean Catchpole is a gnome engineering vendor found at the Engineering Works in Stormshield.", "t": "Sean Catchpole"}
+{"id": "world-of-warcraft|181322", "u": "https://wowpedia.fandom.com/wiki/Sean_Catchpole", "t": "Sean Catchpole", "b": 1, "n": "Sean Catchpole", "p": [], "x": [], "f": [], "z": "none stated: gnome engineering vendor, no ability stated", "st": "game", "s": "Sean Catchpole is a gnome engineering vendor found at the Engineering Works in Stormshield.", "fq": ""}
 {"id": "world-of-warcraft|181323", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seamless_Breastplate", "t": "Seamless Breastplate"}
 {"id": "world-of-warcraft|181324", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_a_Thousand_Scars", "t": "Seal of a Thousand Scars"}
-{"id": "world-of-warcraft|181325", "b": 1, "n": "Sean Whitesea", "p": [], "x": ["shadowstep", "stealth", "poisoned daggers"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Sean_Whitesea", "s": "Sean Whitesea is a worgen located at the Stonecrag Gorge in .", "t": "Sean Whitesea"}
+{"id": "world-of-warcraft|181325", "u": "https://wowpedia.fandom.com/wiki/Sean_Whitesea", "t": "Sean Whitesea", "b": 1, "n": "Sean Whitesea", "p": [], "x": ["poisoned daggers", "shadowstep", "stealth"], "f": [], "z": "", "st": "game", "s": "Sean Whitesea is a worgen located at the Stonecrag Gorge in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|181326", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seaman", "t": "Seaman"}
 {"id": "world-of-warcraft|181328", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Ysera", "t": "Seal of Ysera"}
 {"id": "world-of-warcraft|181331", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Broken_Fate", "t": "Seal of Broken Fate"}
@@ -233,7 +233,7 @@
 {"id": "world-of-warcraft|181346", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seal_of_Darkshire_Nobility", "t": "Seal of Darkshire Nobility"}
 {"id": "world-of-warcraft|181354", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Overlord", "t": "Searing Overlord"}
 {"id": "world-of-warcraft|181355", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sealed_Missive_%28Pandaria%29", "t": "Sealed Missive (Pandaria)"}
-{"id": "world-of-warcraft|181366", "b": 1, "n": "Waycrest Manor\n__NOTOC__\nSeamstress Johanna", "p": [], "x": ["fan of needles", "soul weave shield"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Seamstress_Johanna", "s": "__NOTOC__ Seamstress Johanna is a human located in Waycrest Manor.", "t": "Seamstress Johanna"}
+{"id": "world-of-warcraft|181366", "u": "https://wowpedia.fandom.com/wiki/Seamstress_Johanna", "t": "Seamstress Johanna", "b": 1, "n": "Seamstress Johanna", "p": [], "x": ["fan of needles", "soul weave", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Waycrest Manor __NOTOC__ Seamstress Johanna is a human located in Waycrest Manor.", "fq": ""}
 {"id": "world-of-warcraft|181368", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seared_Simmerfin", "t": "Seared Simmerfin"}
 {"id": "world-of-warcraft|181369", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Searing_Guardian", "t": "Searing Guardian"}
 {"id": "world-of-warcraft|181370", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seafaring_Hat", "t": "Seafaring Hat"}

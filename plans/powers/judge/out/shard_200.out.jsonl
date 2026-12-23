@@ -1,18 +1,18 @@
 {"id": "world-of-warcraft|104877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Highmountain_Peak", "t": "Highmountain Peak"}
 {"id": "world-of-warcraft|111771", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inner_Sanctum_%28Silvermoon_City%29", "t": "Inner Sanctum (Silvermoon City)"}
-{"id": "world-of-warcraft|114658", "b": 1, "n": "Jaffe Cloudwalker", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Jaffe_Cloudwalker", "s": "Jaffe Cloudwalker is a Highmountain tauren flying kites with Mora Woodheart at a cliff southeast of Skyhorn in Highmountain.", "t": "Jaffe Cloudwalker"}
+{"id": "world-of-warcraft|114658", "u": "https://wowpedia.fandom.com/wiki/Jaffe_Cloudwalker", "t": "Jaffe Cloudwalker", "b": 1, "n": "Jaffe Cloudwalker", "p": [], "x": [], "f": [], "z": "none stated: Highmountain tauren kite flyer, no ability stated", "st": "game", "s": "Jaffe Cloudwalker is a Highmountain tauren flying kites with Mora Woodheart at a cliff southeast of Skyhorn in Highmountain.", "fq": ""}
 {"id": "world-of-warcraft|116225", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Juju", "t": "Juju"}
 {"id": "world-of-warcraft|117896", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Kelani_Magi", "t": "Kelani Magi"}
 {"id": "world-of-warcraft|118640", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Khaz_Modan", "t": "Khaz Modan"}
 {"id": "world-of-warcraft|118924", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Kil%27jaeden%27s_palace", "t": "Kil'jaeden's palace"}
-{"id": "world-of-warcraft|124262", "b": 1, "n": "Lessah Moonwater", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Lessah_Moonwater", "s": "Lessah Moonwater is a tauren archaeologist and adventurer found at Thunder Totem in Highmountain.", "t": "Lessah Moonwater"}
+{"id": "world-of-warcraft|124262", "u": "https://wowpedia.fandom.com/wiki/Lessah_Moonwater", "t": "Lessah Moonwater", "b": 1, "n": "Lessah Moonwater", "p": [], "x": [], "f": [], "z": "none stated: Tauren archaeologist and adventurer, no ability stated", "st": "game", "s": "Lessah Moonwater is a tauren archaeologist and adventurer found at Thunder Totem in Highmountain.", "fq": ""}
 {"id": "world-of-warcraft|127922", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Lordaeron_City_Stash", "t": "Lordaeron City Stash"}
-{"id": "world-of-warcraft|128873", "b": 1, "n": "Lunaclaw", "p": [], "x": [], "f": [], "z": "none stated: Abilities section lists only Thrash (extra attacks), no pool-listed power or stated feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Lunaclaw", "s": "Lunaclaw was a level 12 named moonkin that could be summoned using Cenarion Moondust in either Darkshore or the Barrens.", "t": "Lunaclaw"}
+{"id": "world-of-warcraft|128873", "u": "https://wowpedia.fandom.com/wiki/Lunaclaw", "t": "Lunaclaw", "b": 1, "n": "Lunaclaw", "p": [], "x": ["thrash"], "f": [], "z": "", "st": "game", "s": "Lunaclaw was a level 12 named moonkin that could be summoned using Cenarion Moondust in either Darkshore or the Barrens.", "fq": ""}
 {"id": "world-of-warcraft|129749", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mage", "t": "Mage"}
 {"id": "world-of-warcraft|129762", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mage_abilities", "t": "Mage abilities"}
 {"id": "world-of-warcraft|130491", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Magical_Preservation_Society", "t": "Magical Preservation Society"}
 {"id": "world-of-warcraft|131243", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Maldraxxi", "t": "Maldraxxi"}
-{"id": "world-of-warcraft|131352", "b": 1, "n": ".]]\nMam'toth", "p": [], "x": ["loa spirit"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Mam%27toth", "s": ".]] Mam'toth is a Drakkari mammoth loa.", "t": "Mam'toth"}
+{"id": "world-of-warcraft|131352", "u": "https://wowpedia.fandom.com/wiki/Mam%27toth", "t": "Mam'toth", "b": 1, "n": "Mam'toth", "p": [], "x": ["self-destruction", "spirit survival", "living blood"], "f": [], "z": "", "st": "game", "s": ".]] Mam'toth is a Drakkari mammoth loa.", "fq": ""}
 {"id": "world-of-warcraft|131746", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana_regeneration", "t": "Mana regeneration"}
 {"id": "world-of-warcraft|131787", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Mana_Loom", "t": "Mana Loom"}
 {"id": "world-of-warcraft|135471", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Menethil_Harbor", "t": "Menethil Harbor"}
@@ -39,7 +39,7 @@
 {"id": "world-of-warcraft|140846", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Murder_Row", "t": "Murder Row"}
 {"id": "world-of-warcraft|142130", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Naga_Royal_Guard", "t": "Naga Royal Guard"}
 {"id": "world-of-warcraft|143465", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Neferset_City_Outskirts", "t": "Neferset City Outskirts"}
-{"id": "world-of-warcraft|143480", "b": 1, "n": "Nelara", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Nelara", "s": "Nelara was a Sentinel stationed at Feathermoon Stronghold during the Cataclysm.", "t": "Nelara"}
+{"id": "world-of-warcraft|143480", "u": "https://wowpedia.fandom.com/wiki/Nelara", "t": "Nelara", "b": 1, "n": "Nelara", "p": [], "x": [], "f": [], "z": "none stated: Feathermoon Sentinel, no ability stated", "st": "game", "s": "Nelara was a Sentinel stationed at Feathermoon Stronghold during the Cataclysm.", "fq": ""}
 {"id": "world-of-warcraft|144565", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nightblades", "t": "Nightblades"}
 {"id": "world-of-warcraft|144950", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nighthaven", "t": "Nighthaven"}
 {"id": "world-of-warcraft|145793", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Nordrassil", "t": "Nordrassil", "z": ""}
@@ -86,7 +86,7 @@
 {"id": "world-of-warcraft|178584", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Scalemail_Vest", "t": "Scalemail Vest", "z": ""}
 {"id": "world-of-warcraft|180820", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sea_Pony", "t": "Sea Pony"}
 {"id": "world-of-warcraft|181966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Seeker_%28guard%29", "t": "Seeker (guard)"}
-{"id": "world-of-warcraft|182343", "b": 1, "n": "Selina Dourman", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Selina_Dourman", "s": "Selina Dourman is a Forsaken greeter located in the Darkmoon Faire on Darkmoon Island, which is only available during the monthly Darkmoon Faire event.", "t": "Selina Dourman"}
+{"id": "world-of-warcraft|182343", "u": "https://wowpedia.fandom.com/wiki/Selina_Dourman", "t": "Selina Dourman", "b": 1, "n": "Selina Dourman", "p": [], "x": [], "f": [], "z": "none stated: Darkmoon Faire greeter, no ability stated", "st": "game", "s": "Selina Dourman is a Forsaken greeter located in the Darkmoon Faire on Darkmoon Island, which is only available during the monthly Darkmoon Faire event.", "fq": ""}
 {"id": "world-of-warcraft|184563", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowmoon_Exiles", "t": "Shadowmoon Exiles", "z": ""}
 {"id": "world-of-warcraft|184577", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowmoon_Sacrificial_Dagger", "t": "Shadowmoon Sacrificial Dagger", "z": ""}
 {"id": "world-of-warcraft|184868", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shadowmoon_Valley_quests", "t": "Shadowmoon Valley quests"}
@@ -113,8 +113,8 @@
 {"id": "world-of-warcraft|207613", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Telogrus_Rift", "t": "Telogrus Rift"}
 {"id": "world-of-warcraft|207644", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Teleport%3A_Tol_Barad", "t": "Teleport: Tol Barad"}
 {"id": "world-of-warcraft|208000", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Temple_of_Elune_%28Val%27sharah%29", "t": "Temple of Elune (Val'sharah)"}
-{"id": "world-of-warcraft|214583", "b": 1, "n": ".]]\nThomas Miller", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Thomas_Miller", "s": ".]] Thomas Miller is a human bread vendor located in the Trade District in Stormwind City.", "t": "Thomas Miller"}
-{"id": "world-of-warcraft|215831", "b": 1, "n": "__NOTOC__\nThyssiana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Thyssiana", "s": "__NOTOC__ Thyssiana is a night elf quest giver found in Mudsprocket of Dustwallow Marsh.", "t": "Thyssiana"}
+{"id": "world-of-warcraft|214583", "u": "https://wowpedia.fandom.com/wiki/Thomas_Miller", "t": "Thomas Miller", "b": 1, "n": "Thomas Miller", "p": [], "x": [], "f": [], "z": "none stated: Human bread vendor, no ability stated", "st": "game", "s": ".]] Thomas Miller is a human bread vendor located in the Trade District in Stormwind City.", "fq": ""}
+{"id": "world-of-warcraft|215831", "u": "https://wowpedia.fandom.com/wiki/Thyssiana", "t": "Thyssiana", "b": 1, "n": "Thyssiana", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Thyssiana is a night elf quest giver found in Mudsprocket of Dustwallow Marsh.", "fq": ""}
 {"id": "world-of-warcraft|218282", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Tome_of_Strength", "t": "Tome of Strength"}
 {"id": "world-of-warcraft|219500", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Trade_Quarter", "t": "Trade Quarter"}
 {"id": "world-of-warcraft|223312", "b": 0, "u": "https://wowpedia.fandom.com/wiki/UNIT_POWER_FREQUENT", "t": "UNIT POWER FREQUENT"}
@@ -123,7 +123,7 @@
 {"id": "world-of-warcraft|225761", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Updraft", "t": "Updraft"}
 {"id": "world-of-warcraft|225967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Utility", "t": "Utility"}
 {"id": "world-of-warcraft|229921", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Violet_Citadel", "t": "Violet Citadel"}
-{"id": "world-of-warcraft|230079", "b": 1, "n": "Violet", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Violet", "s": "Violet is a gigantic forest tallstrider and is one of many animals featured in the Darkmoon Faire zoo on Darkmoon Island.", "t": "Violet"}
+{"id": "world-of-warcraft|230079", "u": "https://wowpedia.fandom.com/wiki/Violet", "t": "Violet", "b": 1, "n": "Violet", "p": [{"id": "giant_size", "m": 1, "q": "Violet is a gigantic forest tallstrider", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Violet is a gigantic forest tallstrider and is one of many animals featured in the Darkmoon Faire zoo on Darkmoon Island.", "fq": ""}
 {"id": "world-of-warcraft|231127", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Voodoo", "t": "Voodoo"}
 {"id": "world-of-warcraft|232283", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Waking_Shores", "t": "Waking Shores"}
 {"id": "world-of-warcraft|233319", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Warder%27s_Solace", "t": "Warder's Solace"}
@@ -135,7 +135,7 @@
 {"id": "world-of-warcraft|240677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Worn_Shortbow", "t": "Worn Shortbow"}
 {"id": "world-of-warcraft|243218", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Zandalari_Empire", "t": "Zandalari Empire"}
 {"id": "world-of-warcraft|243450", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Zandalari_troll", "t": "Zandalari troll", "z": ""}
-{"id": "world-of-warcraft|243548", "b": 1, "n": "__NOTOC__\nZazla", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Zazla", "s": "__NOTOC__ Zazla is a deceased troll on Darkmoon Island.", "t": "Zazla"}
+{"id": "world-of-warcraft|243548", "u": "https://wowpedia.fandom.com/wiki/Zazla", "t": "Zazla", "b": 1, "n": "Zazla", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Zazla is a deceased troll on Darkmoon Island.", "fq": ""}
 {"id": "world-of-warcraft|244010", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Zen_Flight", "t": "Zen Flight"}
 {"id": "world-of-warcraft|244707", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Zuldazar", "t": "Zuldazar"}
 {"id": "world-of-warcraft|244964", "b": 0, "u": "https://warcraft.wiki.gg/wiki/%22Eccentro-Magic_Pulse%22_Enhancement", "t": "\"Eccentro-Magic Pulse\" Enhancement"}
@@ -161,7 +161,7 @@
 {"id": "xenoblade|1209", "b": 2, "k": "vehicle", "n": "Ark Ship", "m": 4, "q": "carry entire cities within them", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Ark_Ship", "s": "Ark Ships are massive Vehicles in .", "t": "Ark Ship"}
 {"id": "xenoblade|8945", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hovering_Reef", "t": "Hovering Reef"}
 {"id": "xenoblade|10125", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Khatorl_Seal_Island", "t": "Khatorl Seal Island"}
-{"id": "xenoblade|13190", "b": 1, "n": "North Star Gusion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/North_Star_Gusion", "s": "North Star Gusion (Japanese: , Shichisei no Gushion, lit.", "t": "North Star Gusion"}
+{"id": "xenoblade|13190", "u": "https://xenoblade.fandom.com/wiki/North_Star_Gusion", "t": "North Star Gusion", "b": 1, "n": "North Star Gusion", "p": [{"id": "flight", "m": 1, "q": "can be found at level 50 flying off the west edge of the Url Crevasse", "c": "m"}], "x": ["thunderbolt", "vortex", "aqua wave"], "f": [], "z": "", "st": "game", "s": "North Star Gusion (Japanese: , Shichisei no Gushion, lit.", "fq": ""}
 {"id": "xenoblade|13581", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Path_to_Prison_Island", "t": "Path to Prison Island"}
 {"id": "xenoblade|14566", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Power_Lines", "t": "Power Lines"}
 {"id": "xenoblade|20358", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Valak_Mountain", "t": "Valak Mountain"}
@@ -174,10 +174,10 @@
 {"id": "world-of-warcraft|65304", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Durability", "t": "Durability"}
 {"id": "world-of-warcraft|65473", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwatch", "t": "Duskwatch"}
 {"id": "world-of-warcraft|66609", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthshatter_Diamond", "t": "Earthshatter Diamond"}
-{"id": "world-of-warcraft|66718", "b": 1, "n": "__NOTOC__\nEche'ro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eche%27ro", "s": "__NOTOC__ Eche'ro was a powerful white moose favored by the stag Ancient, Malorne.", "t": "Eche'ro"}
+{"id": "world-of-warcraft|66718", "u": "https://wowpedia.fandom.com/wiki/Eche%27ro", "t": "Eche'ro", "b": 1, "n": "Eche'ro", "p": [], "x": ["spirit"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Eche'ro was a powerful white moose favored by the stag Ancient, Malorne.", "fq": ""}
 {"id": "world-of-warcraft|66889", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ebon_Landing", "t": "Ebon Landing"}
 {"id": "world-of-warcraft|68177", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elixir", "t": "Elixir"}
-{"id": "world-of-warcraft|68392", "b": 1, "n": "__NOTOC__\nElena Flutterfly", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Elena_Flutterfly", "s": "__NOTOC__ Elena Flutterfly is a master Pet Tamer located in Moonglade on the small island in the southwest portion of Lake Elune'ara.", "t": "Elena Flutterfly"}
+{"id": "world-of-warcraft|68392", "u": "https://wowpedia.fandom.com/wiki/Elena_Flutterfly", "t": "Elena Flutterfly", "b": 1, "n": "Elena Flutterfly", "p": [], "x": [], "f": [], "z": "none stated: pet tamer quest NPC, no ability stated", "st": "game", "s": "__NOTOC__ Elena Flutterfly is a master Pet Tamer located in Moonglade on the small island in the southwest portion of Lake Elune'ara.", "fq": ""}
 {"id": "world-of-warcraft|68735", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elven_Destroyer_%28Warcraft_II%29", "t": "Elven Destroyer (Warcraft II)"}
 {"id": "world-of-warcraft|69050", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embroidered_Boots", "t": "Embroidered Boots", "z": ""}
 {"id": "world-of-warcraft|69053", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embroidered_Hat", "t": "Embroidered Hat", "z": ""}
@@ -193,7 +193,7 @@
 {"id": "world-of-warcraft|74582", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Storm_Envoy", "t": "Eye of the Storm Envoy"}
 {"id": "world-of-warcraft|75355", "b": 0, "u": "https://wowpedia.fandom.com/wiki/FB", "t": "FB"}
 {"id": "world-of-warcraft|75472", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fall_of_Shattrath", "t": "Fall of Shattrath"}
-{"id": "world-of-warcraft|75644", "b": 1, "n": "Faenel the Drunkard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Faenel_the_Drunkard", "s": "Faenel the Drunkard is a blood elf sleeping near the entrance to the Silvermoon City Inn in the Murder Row in Silvermoon City.", "t": "Faenel the Drunkard"}
+{"id": "world-of-warcraft|75644", "u": "https://wowpedia.fandom.com/wiki/Faenel_the_Drunkard", "t": "Faenel the Drunkard", "b": 1, "n": "Faenel the Drunkard", "p": [], "x": [], "f": [], "z": "none stated: sleeping blood elf, no ability stated", "st": "game", "s": "Faenel the Drunkard is a blood elf sleeping near the entrance to the Silvermoon City Inn in the Murder Row in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|78915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fey_Landing", "t": "Fey Landing"}
 {"id": "world-of-warcraft|79327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fighting_Style", "t": "Fighting Style"}
 {"id": "world-of-warcraft|80357", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Five_second_rule", "t": "Five second rule"}
@@ -211,11 +211,11 @@
 {"id": "world-of-warcraft|86019", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fruit_of_Fertility", "t": "Fruit of Fertility"}
 {"id": "world-of-warcraft|86378", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fur_Lining_-_Strength", "t": "Fur Lining - Strength"}
 {"id": "world-of-warcraft|86974", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Galhara", "t": "Galhara"}
-{"id": "world-of-warcraft|87075", "b": 1, "n": "__NOTOC__\nGalissa Sundew", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Galissa_Sundew", "s": "__NOTOC__ Galissa Sundew is a blood elf prize vendor located on the Darkmoon Boardwalk on Darkmoon Island.", "t": "Galissa Sundew"}
+{"id": "world-of-warcraft|87075", "u": "https://wowpedia.fandom.com/wiki/Galissa_Sundew", "t": "Galissa Sundew", "b": 1, "n": "Galissa Sundew", "p": [], "x": [], "f": [], "z": "none stated: prize vendor, no ability stated", "st": "game", "s": "__NOTOC__ Galissa Sundew is a blood elf prize vendor located on the Darkmoon Boardwalk on Darkmoon Island.", "fq": ""}
 {"id": "world-of-warcraft|87302", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gargoyle_Leggings", "t": "Gargoyle Leggings"}
 {"id": "world-of-warcraft|88337", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gaze_of_the_Darkmoon", "t": "Gaze of the Darkmoon"}
-{"id": "world-of-warcraft|88374", "b": 1, "n": "Gelmogg", "p": [], "x": [], "f": [], "z": "none stated: Abilities section lists crystal attacks, no pool-listed power or stated feat", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gelmogg", "s": "Gelmogg is a drogbar stonecaster found on the upper level of Lifespring Cavern in Highmountain.", "t": "Gelmogg"}
-{"id": "world-of-warcraft|88648", "b": 1, "n": "__NOTOC__\nGez'li", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gez%27li", "s": "__NOTOC__ Gez'li is a jungle troll shaman trainer located in the Walk of Elders in the blood elf capital of Silvermoon City.", "t": "Gez'li"}
+{"id": "world-of-warcraft|88374", "u": "https://wowpedia.fandom.com/wiki/Gelmogg", "t": "Gelmogg", "b": 1, "n": "Gelmogg", "p": [], "x": ["earth magic", "crystal summoning", "crystal trap"], "f": [], "z": "", "st": "game", "s": "Gelmogg is a drogbar stonecaster found on the upper level of Lifespring Cavern in Highmountain.", "fq": ""}
+{"id": "world-of-warcraft|88648", "u": "https://wowpedia.fandom.com/wiki/Gez%27li", "t": "Gez'li", "b": 1, "n": "Gez'li", "p": [], "x": ["shamanism"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gez'li is a jungle troll shaman trainer located in the Walk of Elders in the blood elf capital of Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|88959", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghastly_Trousers", "t": "Ghastly Trousers"}
 {"id": "world-of-warcraft|90183", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Girdle_of_Chilled_Embers", "t": "Girdle of Chilled Embers"}
 {"id": "world-of-warcraft|91602", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glyph_of_Moonfire", "t": "Glyph of Moonfire"}
@@ -226,9 +226,9 @@
 {"id": "world-of-warcraft|94945", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Graven_one", "t": "Graven one"}
 {"id": "world-of-warcraft|95344", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greater_Magic_Essence", "t": "Greater Magic Essence"}
 {"id": "world-of-warcraft|95359", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Great_Sea", "t": "Great Sea"}
-{"id": "world-of-warcraft|95375", "b": 1, "n": "For the character from an alternate universe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Greatmother_Geyah", "s": ":For the character from an alternate universe, see Greatmother Geyah (alternate universe).", "t": "Greatmother Geyah"}
+{"id": "world-of-warcraft|95375", "u": "https://wowpedia.fandom.com/wiki/Greatmother_Geyah", "t": "Greatmother Geyah", "b": 1, "n": "Greatmother Geyah", "p": [], "x": ["elemental magic"], "f": [], "z": "", "st": "game", "s": "For the character from an alternate universe, see Greatmother Geyah (alternate universe).", "fq": ""}
 {"id": "world-of-warcraft|95729", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Green_dragon", "t": "Green dragon"}
-{"id": "world-of-warcraft|96173", "b": 1, "n": "Drifta\nGriftah", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Griftah", "s": "Griftah is a phony amulet vendor located in the Lower City of Shattrath, along with other appearances at Darkmoon Island, Kun-Lai Summit, Zuldazar and Oribos.", "t": "Griftah"}
+{"id": "world-of-warcraft|96173", "u": "https://wowpedia.fandom.com/wiki/Griftah", "t": "Griftah", "b": 1, "n": "Griftah", "p": [], "x": ["stealth"], "f": [], "z": "", "st": "game", "s": "Drifta Griftah is a phony amulet vendor located in the Lower City of Shattrath, along with other appearances at Darkmoon Island, Kun-Lai Summit, Zuldazar and Oribos.", "fq": ""}
 {"id": "world-of-warcraft|96260", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Greymane_Court", "t": "Greymane Court"}
 {"id": "world-of-warcraft|98327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Guild_vendor", "t": "Guild vendor"}
 {"id": "world-of-warcraft|98903", "b": 0, "u": "https://wowpedia.fandom.com/wiki/HS", "t": "HS"}

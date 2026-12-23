@@ -12,10 +12,10 @@
 {"id": "world-of-warcraft|71186", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Ceremonial_Karabor_Finery", "t": "Ensemble: Ceremonial Karabor Finery"}
 {"id": "world-of-warcraft|71187", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Battlegear_of_the_Frostwolves", "t": "Ensemble: Battlegear of the Frostwolves"}
 {"id": "world-of-warcraft|71188", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Dashing_Buccaneer%27s_Slops", "t": "Ensemble: Dashing Buccaneer's Slops"}
-{"id": "world-of-warcraft|71189", "b": 1, "n": "Enigma Ward", "p": [], "x": ["summons arcane drills"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enigma_Ward", "s": "Enigma Ward is a rare elite stone golem summoned on Jaguero Isle off the Cape of Stranglethorn.", "t": "Enigma Ward"}
-{"id": "world-of-warcraft|71190", "b": 1, "n": "Enigmamental", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enigmamental", "s": "Enigmamental is a water elemental found in Irontree Woods in Felwood.", "t": "Enigmamental"}
+{"id": "world-of-warcraft|71189", "u": "https://wowpedia.fandom.com/wiki/Enigma_Ward", "t": "Enigma Ward", "b": 1, "n": "Enigma Ward", "p": [], "x": ["summoning", "arcane magic", "crushing blow", "ground shatter", "knockback stomp"], "f": [], "z": "", "st": "game", "s": "Enigma Ward is a rare elite stone golem summoned on Jaguero Isle off the Cape of Stranglethorn.", "fq": ""}
+{"id": "world-of-warcraft|71190", "u": "https://wowpedia.fandom.com/wiki/Enigmamental", "t": "Enigmamental", "b": 1, "n": "Enigmamental", "p": [], "x": [], "f": [], "z": "none stated: water elemental guard, no ability stated", "st": "game", "s": "Enigmamental is a water elemental found in Irontree Woods in Felwood.", "fq": ""}
 {"id": "world-of-warcraft|71192", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enraged_Feral_Staff", "t": "Enraged Feral Staff"}
-{"id": "world-of-warcraft|71193", "b": 1, "n": "__NOTOC__\nEnormous Shawn Stooker", "p": [], "x": ["self-buff damage"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enormous_Shawn_Stooker", "s": "__NOTOC__ Enormous Shawn Stooker is a worgen found aboard the The Crimson Veil in the Cape of Stranglethorn.", "t": "Enormous Shawn Stooker"}
+{"id": "world-of-warcraft|71193", "u": "https://wowpedia.fandom.com/wiki/Enormous_Shawn_Stooker", "t": "Enormous Shawn Stooker", "b": 1, "n": "Enormous Shawn Stooker", "p": [{"id": "giant_size", "m": 1, "q": "He gets larger each time he invokes it.", "c": "m"}], "x": ["hulk buff", "damage buff"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Enormous Shawn Stooker is a worgen found aboard the The Crimson Veil in the Cape of Stranglethorn.", "fq": ""}
 {"id": "world-of-warcraft|71195", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Entrenching_Boots", "t": "Entrenching Boots"}
 {"id": "world-of-warcraft|71196", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enthralled_Sphere", "t": "Enthralled Sphere"}
 {"id": "world-of-warcraft|71197", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensign_Cloak", "t": "Ensign Cloak"}
@@ -34,7 +34,7 @@
 {"id": "world-of-warcraft|71231", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Entrail_Disgorger", "t": "Entrail Disgorger"}
 {"id": "world-of-warcraft|71232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enslaved_Villager", "t": "Enslaved Villager"}
 {"id": "world-of-warcraft|71235", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enslaved_Gronn_Brute", "t": "Enslaved Gronn Brute"}
-{"id": "world-of-warcraft|71236", "b": 1, "n": "Ensign Ebbert", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ensign_Ebbert", "s": "Ensign Ebbert is a gnome ensign aboard the Pincer X2 in the Abyssal Depths.", "t": "Ensign Ebbert"}
+{"id": "world-of-warcraft|71236", "u": "https://wowpedia.fandom.com/wiki/Ensign_Ebbert", "t": "Ensign Ebbert", "b": 1, "n": "Ensign Ebbert", "p": [], "x": [], "f": [], "z": "none stated: gnome ensign, no ability stated", "st": "game", "s": "Ensign Ebbert is a gnome ensign aboard the Pincer X2 in the Abyssal Depths.", "fq": ""}
 {"id": "world-of-warcraft|71237", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enthralled_Stone_Giant", "t": "Enthralled Stone Giant"}
 {"id": "world-of-warcraft|71238", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enslaved_Rock_Elemental", "t": "Enslaved Rock Elemental"}
 {"id": "world-of-warcraft|71239", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enslaved_Water_Spirit", "t": "Enslaved Water Spirit"}
@@ -56,7 +56,7 @@
 {"id": "world-of-warcraft|71275", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Mana-Etched_Regalia", "t": "Ensemble: Mana-Etched Regalia"}
 {"id": "world-of-warcraft|71276", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Timewarden%27s_Plate", "t": "Ensemble: Timewarden's Plate"}
 {"id": "world-of-warcraft|71277", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Riftscarred_Vestments", "t": "Ensemble: Riftscarred Vestments"}
-{"id": "world-of-warcraft|71278", "b": 1, "n": "__NOTOC__\nEnstraa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enstraa", "s": "__NOTOC__ Enstraa is a Lightforged draenei located aboard the Vindicaar.", "t": "Enstraa"}
+{"id": "world-of-warcraft|71278", "u": "https://wowpedia.fandom.com/wiki/Enstraa", "t": "Enstraa", "b": 1, "n": "Enstraa", "p": [], "x": [], "f": [], "z": "none stated: Lightforged leatherworker and skinner, no ability stated", "st": "game", "s": "__NOTOC__ Enstraa is a Lightforged draenei located aboard the Vindicaar.", "fq": ""}
 {"id": "world-of-warcraft|71279", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enthralled_Forest_Prowler", "t": "Enthralled Forest Prowler"}
 {"id": "world-of-warcraft|71280", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enthralled_Voidwalker", "t": "Enthralled Voidwalker"}
 {"id": "world-of-warcraft|71281", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enthralled_Voidcaller", "t": "Enthralled Voidcaller"}
@@ -101,7 +101,7 @@
 {"id": "world-of-warcraft|71333", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensorceled_Colossus", "t": "Ensorceled Colossus"}
 {"id": "world-of-warcraft|71334", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Entangling_Tendrils", "t": "Entangling Tendrils"}
 {"id": "world-of-warcraft|71335", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enslaved_Rockfury", "t": "Enslaved Rockfury"}
-{"id": "world-of-warcraft|71337", "b": 1, "n": "__NOTOC__\nEnsign Roberts", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ensign_Roberts", "s": "__NOTOC__ Ensign Roberts is a human located in Battle of Dazar'alor.", "t": "Ensign Roberts"}
+{"id": "world-of-warcraft|71337", "u": "https://wowpedia.fandom.com/wiki/Ensign_Roberts", "t": "Ensign Roberts", "b": 1, "n": "Ensign Roberts", "p": [], "x": [], "f": [], "z": "none stated: human NPC giving war account, no ability stated", "st": "game", "s": "__NOTOC__ Ensign Roberts is a human located in Battle of Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|71338", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensign", "t": "Ensign"}
 {"id": "world-of-warcraft|71339", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enthralled_Mutant", "t": "Enthralled Mutant"}
 {"id": "world-of-warcraft|71340", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enslaved_Helper-Bot", "t": "Enslaved Helper-Bot"}
@@ -131,7 +131,7 @@
 {"id": "world-of-warcraft|71386", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Garb_of_the_Azure_Dusk", "t": "Ensemble: Garb of the Azure Dusk"}
 {"id": "world-of-warcraft|71387", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Garb_of_Fall%27s_Promise", "t": "Ensemble: Garb of Fall's Promise"}
 {"id": "world-of-warcraft|71388", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Entangling_Bark", "t": "Entangling Bark"}
-{"id": "world-of-warcraft|71389", "b": 1, "n": "__NOTOC__\nEnsydius the Defiler", "p": [], "x": ["leap attack"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ensydius_the_Defiler", "s": "__NOTOC__ Ensydius the Defiler is a Mawsworn kyrian located on a small rise overlooking the Seeker's Quorum in southern Korthia.", "t": "Ensydius the Defiler"}
+{"id": "world-of-warcraft|71389", "u": "https://wowpedia.fandom.com/wiki/Ensydius_the_Defiler", "t": "Ensydius the Defiler", "b": 1, "n": "Ensydius the Defiler", "p": [{"id": "dash", "m": 1, "q": "The caster leaps towards an enemy, inflicting 7 Shadow damage to all enemies within 10 yds of the impact and reducing their movement speed.", "c": "m"}], "x": ["shadow magic", "leap attack"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Ensydius the Defiler is a Mawsworn kyrian located on a small rise overlooking the Seeker's Quorum in southern Korthia.", "fq": ""}
 {"id": "world-of-warcraft|71390", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enthusiastic_Trader", "t": "Enthusiastic Trader"}
 {"id": "world-of-warcraft|71391", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Frontline_Necromancer%27s_Vestments", "t": "Ensemble: Frontline Necromancer's Vestments"}
 {"id": "world-of-warcraft|71392", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Renathal%27s_Field_Inquisitor%27s_Vestments", "t": "Ensemble: Renathal's Field Inquisitor's Vestments"}

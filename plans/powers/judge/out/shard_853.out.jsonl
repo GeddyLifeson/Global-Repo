@@ -1,9 +1,9 @@
 {"id": "xenoblade|8238", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grandan_Rock", "t": "Grandan Rock"}
 {"id": "xenoblade|8239", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gun_Snake", "t": "Gun Snake"}
 {"id": "xenoblade|8240", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gyulali", "t": "Gyulali"}
-{"id": "xenoblade|8241", "b": 1, "n": "Gugli", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gugli%2C_the_Relentless", "s": "Gugli, the Relentless (Japanese: , Mōtsui no Gūrī) is a Tyrant in Xenoblade Chronicles X.", "t": "Gugli, the Relentless"}
-{"id": "xenoblade|8242", "b": 1, "n": "Graham", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Graham", "s": "Graham (Japanese: , Gureiamu) is an NPC in Xenoblade Chronicles X.", "t": "Graham"}
-{"id": "xenoblade|8243", "b": 1, "n": "Griffus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Griffus%2C_the_Tartarean", "s": "Griffus, the Tartarean (Japanese: , Kidō no Gurifosu) is a Tyrant in Xenoblade Chronicles X.", "t": "Griffus, the Tartarean"}
+{"id": "xenoblade|8241", "u": "https://xenoblade.fandom.com/wiki/Gugli%2C_the_Relentless", "t": "Gugli, the Relentless", "b": 1, "n": "Gugli, the Relentless", "p": [], "x": [], "f": [], "z": "none stated: named tyrant monster, no ability stated", "st": "game", "s": "Gugli, the Relentless (Japanese: , Mōtsui no Gūrī) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|8242", "u": "https://xenoblade.fandom.com/wiki/Graham", "t": "Graham", "b": 1, "n": "Graham", "p": [], "x": [], "f": [], "z": "none stated: NPC affinity link, no ability stated", "st": "game", "s": "Graham (Japanese: , Gureiamu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|8243", "u": "https://xenoblade.fandom.com/wiki/Griffus%2C_the_Tartarean", "t": "Griffus, the Tartarean", "b": 1, "n": "Griffus, the Tartarean", "p": [], "x": ["tyrant peck", "rock shot", "hyper charge", "drop kick"], "f": [], "z": "", "st": "game", "s": "Griffus, the Tartarean (Japanese: , Kidō no Gurifosu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|8244", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gularth", "t": "Gularth"}
 {"id": "xenoblade|8245", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grex_Wisdom_Tooth", "t": "Grex Wisdom Tooth"}
 {"id": "xenoblade|8246", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Guardian_Pugilith", "t": "Guardian Pugilith"}
@@ -14,9 +14,9 @@
 {"id": "xenoblade|8251", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Green_Blatta", "t": "Green Blatta"}
 {"id": "xenoblade|8252", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Guise_Blatta", "t": "Guise Blatta"}
 {"id": "xenoblade|8253", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grav_Raptor_Seidr", "t": "Grav Raptor Seidr"}
-{"id": "xenoblade|8255", "b": 1, "n": "HH100: Hierana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/HH100%3A_Hierana", "s": "HH100: Hierana (Japanese: , HH100: Hehyanu) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "HH100: Hierana"}
-{"id": "xenoblade|8256", "b": 1, "n": "HP001: Harriess", "p": [], "x": [], "f": [], "z": "none stated: Battle section only gives boss level and stats", "st": "game", "u": "https://xenoblade.fandom.com/wiki/HP001%3A_Harriess", "s": "HP001: Harriess (Japanese: , HP001: Hariesu) is an NPC in Xenoblade Chronicles X.", "t": "HP001: Harriess"}
-{"id": "xenoblade|8257", "b": 1, "n": "Gu Ladha", "p": [], "x": [], "f": [], "z": "none stated: Battle section only gives boss level and stats", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gu_Ladha", "s": "Gu Ladha (Japanese: , Gu Rada) is a NPC in Xenoblade Chronicles X.", "t": "Gu Ladha"}
+{"id": "xenoblade|8255", "u": "https://xenoblade.fandom.com/wiki/HH100%3A_Hierana", "t": "HH100: Hierana", "b": 1, "n": "HH100: Hierana", "p": [{"id": "energy_beam", "m": 1, "q": "Her arts include Collider (electrical), Jam (electrical), and Maximum Energy (beam).", "c": "m"}], "x": ["electrical collider", "electrical jam"], "f": [], "z": "", "st": "game", "s": "HH100: Hierana (Japanese: , HH100: Hehyanu) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|8256", "u": "https://xenoblade.fandom.com/wiki/HP001%3A_Harriess", "t": "HP001: Harriess", "b": 1, "n": "HP001: Harriess", "p": [], "x": [], "f": [], "z": "none stated: boss with stats only, no ability stated", "st": "game", "s": "HP001: Harriess (Japanese: , HP001: Hariesu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|8257", "u": "https://xenoblade.fandom.com/wiki/Gu_Ladha", "t": "Gu Ladha", "b": 1, "n": "Gu Ladha", "p": [], "x": [], "f": [], "z": "none stated: boss with ears described, no ability stated", "st": "game", "s": "Gu Ladha (Japanese: , Gu Rada) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|8258", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Guard_Qmoeva", "t": "Guard Qmoeva"}
 {"id": "xenoblade|8259", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grand_Procession", "t": "Grand Procession"}
 {"id": "xenoblade|8260", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gravity_Guard", "t": "Gravity Guard"}
@@ -27,7 +27,7 @@
 {"id": "xenoblade|8265", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gun_Eagle_Galdr", "t": "Gun Eagle Galdr"}
 {"id": "xenoblade|8266", "b": 2, "k": "vehicle", "n": "Grenade Pizza F", "m": 2, "q": "It is a Human-Made Skell piloted by Powell", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Grenade_Pizza_F", "s": "Grenade Pizza F (Japanese: , Gurenēdo Piza F) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Grenade Pizza F"}
 {"id": "xenoblade|8267", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gravity_Boost", "t": "Gravity Boost"}
-{"id": "xenoblade|8268", "b": 1, "n": "Gu Ludho", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gu_Ludho", "s": "Gu Ludho (Japanese: , Gu Rado) is an NPC in Xenoblade Chronicles X.", "t": "Gu Ludho"}
+{"id": "xenoblade|8268", "u": "https://xenoblade.fandom.com/wiki/Gu_Ludho", "t": "Gu Ludho", "b": 1, "n": "Gu Ludho", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Gu Ludho (Japanese: , Gu Rado) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|8269", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Guardian%27s_Skull", "t": "Guardian's Skull"}
 {"id": "xenoblade|8270", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Guardian%27s_Left_Wing", "t": "Guardian's Left Wing"}
 {"id": "xenoblade|8271", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Guardian%27s_Left_Plume", "t": "Guardian's Left Plume"}
@@ -120,11 +120,11 @@
 {"id": "xenoblade|8367", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grumbird_Rice_Bowl", "t": "Grumbird Rice Bowl"}
 {"id": "xenoblade|8368", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gryff_Butchers", "t": "Gryff Butchers"}
 {"id": "xenoblade|8369", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Griogair%27s_Greens", "t": "Griogair's Greens"}
-{"id": "xenoblade|8370", "b": 1, "n": "Grapheon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Grapheon", "s": "Grapheon is an NPC in .", "t": "Grapheon"}
+{"id": "xenoblade|8370", "u": "https://xenoblade.fandom.com/wiki/Grapheon", "t": "Grapheon", "b": 1, "n": "Grapheon", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper NPC, no ability stated", "st": "game", "s": "Grapheon is an NPC in .", "fq": ""}
 {"id": "xenoblade|8372", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ground_Caterpile", "t": "Ground Caterpile"}
 {"id": "xenoblade|8373", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grass_Kapiba", "t": "Grass Kapiba"}
 {"id": "xenoblade|8374", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gravur_Lizard", "t": "Gravur Lizard"}
-{"id": "xenoblade|8376", "b": 1, "n": "Grievous Clive", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Grievous_Clive", "s": "Grievous Clive (Japanese: , Ansatsu no Gurīvu) is a Unique Monster in .", "t": "Grievous Clive"}
+{"id": "xenoblade|8376", "u": "https://xenoblade.fandom.com/wiki/Grievous_Clive", "t": "Grievous Clive", "b": 1, "n": "Grievous Clive", "p": [], "x": ["auto-attack", "corpse frenzy", "rolling claw", "cursed howl", "ether counter", "guard annulling"], "f": [], "z": "", "st": "game", "s": "Grievous Clive (Japanese: , Ansatsu no Gurīvu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|8377", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gronta_Gyanna", "t": "Gronta Gyanna"}
 {"id": "xenoblade|8378", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Green_Cheese_Salad", "t": "Green Cheese Salad"}
 {"id": "xenoblade|8379", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grash_Pagul", "t": "Grash Pagul"}
@@ -139,28 +139,28 @@
 {"id": "xenoblade|8389", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gravitonic_Clutch_%28XC2%29", "t": "Gravitonic Clutch (XC2)"}
 {"id": "xenoblade|8390", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gyrohook", "t": "Gyrohook"}
 {"id": "xenoblade|8394", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gulnid_Aspid", "t": "Gulnid Aspid"}
-{"id": "xenoblade|8395", "b": 1, "n": "Gryff", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gryff", "s": "Gryff is an NPC in .", "t": "Gryff"}
+{"id": "xenoblade|8395", "u": "https://xenoblade.fandom.com/wiki/Gryff", "t": "Gryff", "b": 1, "n": "Gryff", "p": [], "x": [], "f": [], "z": "none stated: quest giver NPC, no ability stated", "st": "game", "s": "Gryff is an NPC in . Gryff is a Gormotti who can be found at the Torigoth Base Entrance in the Gormott Province.", "fq": ""}
 {"id": "xenoblade|8396", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gunmetal_Bolt", "t": "Gunmetal Bolt"}
 {"id": "xenoblade|8397", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grep_Driver", "t": "Grep Driver"}
 {"id": "xenoblade|8398", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grow%2C_Little_Vegetables%21", "t": "Grow, Little Vegetables!"}
 {"id": "xenoblade|8400", "b": 0, "u": "https://xenoblade.fandom.com/wiki/HP_Attack_Boost", "t": "HP Attack Boost"}
-{"id": "xenoblade|8401", "b": 1, "n": "Gronya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gronya", "s": "Gronya is an NPC in .", "t": "Gronya"}
+{"id": "xenoblade|8401", "u": "https://xenoblade.fandom.com/wiki/Gronya", "t": "Gronya", "b": 1, "n": "Gronya", "p": [], "x": [], "f": [], "z": "none stated: merc NPC, no ability stated", "st": "game", "s": "Gronya is an NPC in .", "fq": ""}
 {"id": "xenoblade|8402", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Greenmarine", "t": "Greenmarine"}
 {"id": "xenoblade|8403", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gromrice_Dumplings", "t": "Gromrice Dumplings"}
 {"id": "xenoblade|8404", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grandum_Sovereign", "t": "Grandum Sovereign"}
 {"id": "xenoblade|8405", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grumbird_Contract", "t": "Grumbird Contract"}
 {"id": "xenoblade|8406", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grizzly_Smash", "t": "Grizzly Smash"}
 {"id": "xenoblade|8407", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grenade_Burst", "t": "Grenade Burst"}
-{"id": "xenoblade|8408", "b": 1, "n": "Guldon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Guldon", "s": "Guldon is an NPC in .", "t": "Guldon"}
+{"id": "xenoblade|8408", "u": "https://xenoblade.fandom.com/wiki/Guldon", "t": "Guldon", "b": 1, "n": "Guldon", "p": [], "x": [], "f": [], "z": "none stated: innkeeper NPC, no ability stated", "st": "game", "s": "Guldon is an NPC in .", "fq": ""}
 {"id": "xenoblade|8409", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grudge_Blow", "t": "Grudge Blow"}
-{"id": "xenoblade|8410", "b": 1, "n": "Guztin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Guztin", "s": "Guztin is an NPC in .", "t": "Guztin"}
+{"id": "xenoblade|8410", "u": "https://xenoblade.fandom.com/wiki/Guztin", "t": "Guztin", "b": 1, "n": "Guztin", "p": [], "x": [], "f": [], "z": "none stated: NPC Urayan researcher, no ability stated", "st": "game", "s": "Guztin is an NPC in .", "fq": ""}
 {"id": "xenoblade|8411", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gyan_Aspid", "t": "Gyan Aspid"}
 {"id": "xenoblade|8412", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gutsy_Cutter", "t": "Gutsy Cutter"}
 {"id": "xenoblade|8413", "b": 0, "u": "https://xenoblade.fandom.com/wiki/HP_MAX_Boost", "t": "HP MAX Boost"}
 {"id": "xenoblade|8414", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Great_Ancient_Tome", "t": "Great Ancient Tome"}
 {"id": "xenoblade|8415", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grand_Ancient_Tome", "t": "Grand Ancient Tome"}
 {"id": "xenoblade|8416", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Green_Pollen_Orb", "t": "Green Pollen Orb"}
-{"id": "xenoblade|8417", "b": 1, "n": "Gvido", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gvido", "s": "Gvido is an NPC in .", "t": "Gvido"}
+{"id": "xenoblade|8417", "u": "https://xenoblade.fandom.com/wiki/Gvido", "t": "Gvido", "b": 1, "n": "Gvido", "p": [], "x": [], "f": [], "z": "none stated: NPC Urayan guard, no ability stated", "st": "game", "s": "Gvido is an NPC in . He is an Urayan who can be found at the Royal Guard Barracks in the Kingdom of Uraya.", "fq": ""}
 {"id": "xenoblade|8418", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Greetz_Antol", "t": "Greetz Antol"}
 {"id": "xenoblade|8419", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grassland_Ardun", "t": "Grassland Ardun"}
 {"id": "xenoblade|8420", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grassland_Armu", "t": "Grassland Armu"}
@@ -178,8 +178,8 @@
 {"id": "xenoblade|8432", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gray_Buloofo", "t": "Gray Buloofo"}
 {"id": "xenoblade|8433", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Great_Tornan_Cook-Off", "t": "Great Tornan Cook-Off"}
 {"id": "xenoblade|8434", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grafton_Feris", "t": "Grafton Feris"}
-{"id": "xenoblade|8435", "b": 1, "n": "Grotesque Deimis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Grotesque_Deimis", "s": "Grotesque Deimis (Japanese: , Shūkaina Dēmisu) is a Unique Monster in .", "t": "Grotesque Deimis"}
-{"id": "xenoblade|8436", "b": 1, "n": "Gwinneath", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gwinneath", "s": "Gwinneath is a High Entia in .", "t": "Gwinneath"}
+{"id": "xenoblade|8435", "u": "https://xenoblade.fandom.com/wiki/Grotesque_Deimis", "t": "Grotesque Deimis", "b": 1, "n": "Grotesque Deimis", "p": [], "x": [], "f": [], "z": "none stated: Unique monster of King family, no ability stated", "st": "game", "s": "Grotesque Deimis (Japanese: , Shūkaina Dēmisu) is a Unique Monster in Xenoblade Chronicles: Future Connected.", "fq": ""}
+{"id": "xenoblade|8436", "u": "https://xenoblade.fandom.com/wiki/Gwinneath", "t": "Gwinneath", "b": 1, "n": "Gwinneath", "p": [], "x": [], "f": [], "z": "none stated: High Entia NPC, no ability stated", "st": "game", "s": "Gwinneath is a High Entia in .", "fq": ""}
 {"id": "xenoblade|8437", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gran_Dell", "t": "Gran Dell"}
 {"id": "xenoblade|8438", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gran_Dell_Ramparts", "t": "Gran Dell Ramparts"}
 {"id": "xenoblade|8439", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gran_Dell_Approach", "t": "Gran Dell Approach"}
@@ -207,7 +207,7 @@
 {"id": "xenoblade|8466", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Great_Sword_Passage", "t": "Great Sword Passage"}
 {"id": "xenoblade|8468", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grand_Tower_Skygarden", "t": "Grand Tower Skygarden"}
 {"id": "xenoblade|8469", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Great_Sword_Furrow", "t": "Great Sword Furrow"}
-{"id": "xenoblade|8470", "b": 1, "n": "Gushing Masquin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gushing_Masquin", "s": "Gushing Masquin (Japanese: , Yūsen no Masukuin) is a Unique Monster in .", "t": "Gushing Masquin"}
+{"id": "xenoblade|8470", "u": "https://xenoblade.fandom.com/wiki/Gushing_Masquin", "t": "Gushing Masquin", "b": 1, "n": "Gushing Masquin", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, enrages at 50% HP, no ability stated", "st": "game", "s": "Gushing Masquin (Japanese: , Yūsen no Masukuin) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|8471", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Grand_Tower_Walkway", "t": "Grand Tower Walkway"}
 {"id": "xenoblade|8472", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Great_Liente_Shelf", "t": "Great Liente Shelf"}
 {"id": "xenoblade|8473", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Guards%27_Training_Yard", "t": "Guards' Training Yard"}

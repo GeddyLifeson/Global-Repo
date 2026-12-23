@@ -4,7 +4,7 @@
 {"id": "world-of-warcraft|292300", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shining_Stormrider%27s_Epaulets", "t": "Shining Stormrider's Epaulets"}
 {"id": "world-of-warcraft|292301", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shipyard_Tools", "t": "Shipyard Tools"}
 {"id": "world-of-warcraft|292302", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shirt_of_the_Chronomancer", "t": "Shirt of the Chronomancer"}
-{"id": "world-of-warcraft|292303", "b": 1, "n": "Shipwright Isaebela", "p": [], "x": [], "f": [], "z": "none stated: only shadow strike and slow game abilities", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shipwright_Isaebela", "s": "Shipwright Isaebela is an Arathi located with Shadowspinner Azarak in the Silkwood Grotto on the Isle of Dorn.", "t": "Shipwright Isaebela"}
+{"id": "world-of-warcraft|292303", "u": "https://warcraft.wiki.gg/wiki/Shipwright_Isaebela", "t": "Shipwright Isaebela", "b": 1, "n": "Shipwright Isaebela", "p": [], "x": ["dark strikes", "lethargic curse", "webbing"], "f": [], "z": "", "st": "game", "s": "Shipwright Isaebela is an Arathi located with Shadowspinner Azarak in the Silkwood Grotto on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|292304", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shipped_Livestock", "t": "Shipped Livestock"}
 {"id": "world-of-warcraft|292307", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shinda%27s_Spare_Greataxe", "t": "Shinda's Spare Greataxe"}
 {"id": "world-of-warcraft|292308", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shining_Warframe", "t": "Shining Warframe"}
@@ -38,7 +38,7 @@
 {"id": "world-of-warcraft|292349", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shinguards_of_the_Monkey_King", "t": "Shinguards of the Monkey King"}
 {"id": "world-of-warcraft|292350", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shining_Sin%27dorei_Hourglass", "t": "Shining Sin'dorei Hourglass"}
 {"id": "world-of-warcraft|292351", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shimmering_Vase", "t": "Shimmering Vase"}
-{"id": "world-of-warcraft|292352", "b": 1, "n": "mob\nShinyfinder Narf", "p": [], "x": [], "f": [], "z": "none stated: only generic fireball and frost armor game spells", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shinyfinder_Narf", "s": "Shinyfinder Narf is a kobold found inside Echo Ridge Mine in .", "t": "Shinyfinder Narf"}
+{"id": "world-of-warcraft|292352", "u": "https://warcraft.wiki.gg/wiki/Shinyfinder_Narf", "t": "Shinyfinder Narf", "b": 1, "n": "Shinyfinder Narf", "p": [{"id": "fireball", "m": 1, "q": "Fireball — Inflicts Fire damage to an enemy.", "c": "h"}], "x": ["frost armor"], "f": [], "z": "", "st": "game", "s": "mob Shinyfinder Narf is a kobold found inside Echo Ridge Mine in Elwynn Forest.", "fq": ""}
 {"id": "world-of-warcraft|292353", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Shoulderguard_of_the_Regal_Lord", "t": "Shoulderguard of the Regal Lord"}
 {"id": "world-of-warcraft|292355", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoreline_Gladehind", "t": "Shoreline Gladehind"}
 {"id": "world-of-warcraft|292356", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoreline_Gladehart", "t": "Shoreline Gladehart"}
@@ -102,7 +102,7 @@
 {"id": "world-of-warcraft|292426", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shockproof_Helm", "t": "Shockproof Helm"}
 {"id": "world-of-warcraft|292427", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoulderguards_of_the_Liberator", "t": "Shoulderguards of the Liberator"}
 {"id": "world-of-warcraft|292428", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shock_and_Awesome", "t": "Shock and Awesome"}
-{"id": "world-of-warcraft|292429", "b": 1, "n": "Shona", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shona", "s": "Shona is an imperial lynx located in Wildcamp Or'lay in Azj-Kahet, curled up sleeping next to the campfire.", "t": "Shona"}
+{"id": "world-of-warcraft|292429", "u": "https://warcraft.wiki.gg/wiki/Shona", "t": "Shona", "b": 1, "n": "Shona", "p": [], "x": [], "f": [], "z": "none stated: named imperial lynx, no ability stated", "st": "game", "s": "Shona is an imperial lynx located in Wildcamp Or'lay in Azj-Kahet, curled up sleeping next to the campfire.", "fq": ""}
 {"id": "world-of-warcraft|292430", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shore_Treasure", "t": "Shore Treasure"}
 {"id": "world-of-warcraft|292431", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shooting_Gallery_%28Undermine%29", "t": "Shooting Gallery (Undermine)"}
 {"id": "world-of-warcraft|292432", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Short_Deep_War_Skirt", "t": "Short Deep War Skirt"}
@@ -139,7 +139,7 @@
 {"id": "world-of-warcraft|292467", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoulderguard_of_Hungering_Flesh", "t": "Shoulderguard of Hungering Flesh"}
 {"id": "world-of-warcraft|292469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoulderguards_of_the_Exiled_Vow", "t": "Shoulderguards of the Exiled Vow"}
 {"id": "world-of-warcraft|292470", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoulderpads_of_the_Exiled_Vow", "t": "Shoulderpads of the Exiled Vow"}
-{"id": "world-of-warcraft|292471", "b": 1, "n": "Shon'ja", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shon%27ja", "s": "Shon'ja is a jungle troll decor vendor located in the Common in Razorwind Shores.", "t": "Shon'ja"}
+{"id": "world-of-warcraft|292471", "u": "https://warcraft.wiki.gg/wiki/Shon%27ja", "t": "Shon'ja", "b": 1, "n": "Shon'ja", "p": [], "x": [], "f": [], "z": "none stated: jungle troll decor vendor, no ability stated", "st": "game", "s": "Shon'ja is a jungle troll decor vendor located in the Common in Razorwind Shores.", "fq": ""}
 {"id": "world-of-warcraft|292472", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Short_Corked_Bottle_of_Liquid_Mystery", "t": "Short Corked Bottle of Liquid Mystery"}
 {"id": "world-of-warcraft|292473", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoulderguards_of_the_Hara%27ti_Seer", "t": "Shoulderguards of the Hara'ti Seer"}
 {"id": "world-of-warcraft|292474", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shoulderguards_of_the_Hara%27ti_Elder", "t": "Shoulderguards of the Hara'ti Elder"}
@@ -156,7 +156,7 @@
 {"id": "world-of-warcraft|292486", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shores_Snake", "t": "Shores Snake"}
 {"id": "world-of-warcraft|292490", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shredder_Autosalvage_Unit", "t": "Shredder Autosalvage Unit"}
 {"id": "world-of-warcraft|292491", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shredder_Turbocharger", "t": "Shredder Turbocharger"}
-{"id": "world-of-warcraft|292494", "b": 1, "n": "Shoutmaster Skully", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shoutmaster_Skully", "s": "Shoutmaster Skully is a goblin.", "t": "Shoutmaster Skully"}
+{"id": "world-of-warcraft|292494", "u": "https://warcraft.wiki.gg/wiki/Shoutmaster_Skully", "t": "Shoutmaster Skully", "b": 1, "n": "Shoutmaster Skully", "p": [], "x": [], "f": [], "z": "none stated: goblin, no ability stated", "st": "game", "s": "Shoutmaster Skully is a goblin.", "fq": ""}
 {"id": "world-of-warcraft|292496", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Shrine of the Beast"}
 {"id": "world-of-warcraft|292497", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Shrine of the Watcher"}
 {"id": "world-of-warcraft|292500", "b": 0, "u": "", "t": "", "z": "no source page: no source page found for Shredder 9000"}
@@ -171,8 +171,8 @@
 {"id": "world-of-warcraft|292512", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shredded_Green_Hills_of_Stranglethorn", "t": "Shredded Green Hills of Stranglethorn"}
 {"id": "world-of-warcraft|292513", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shredder_Teeth", "t": "Shredder Teeth"}
 {"id": "world-of-warcraft|292514", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shrapnel-Ridden_Sabatons", "t": "Shrapnel-Ridden Sabatons"}
-{"id": "world-of-warcraft|292515", "b": 1, "n": "Undermine\nShredz the Scrapper", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shredz_the_Scrapper", "s": "Shredz the Scrapper is a goblin located in the Venture Plaza in the Undermine.", "t": "Shredz the Scrapper"}
-{"id": "world-of-warcraft|292516", "b": 1, "n": "Operation: Floodgate\nShreddinator 3000", "p": [], "x": [], "f": [], "z": "none stated: only game damage numbers from machine attacks", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shreddinator_3000", "s": "Shreddinator 3000 is a goblin shredder located in Operation: Floodgate.", "t": "Shreddinator 3000"}
+{"id": "world-of-warcraft|292515", "u": "https://warcraft.wiki.gg/wiki/Shredz_the_Scrapper", "t": "Shredz the Scrapper", "b": 1, "n": "Shredz the Scrapper", "p": [], "x": [], "f": [], "z": "none stated: goblin in Venture Plaza, no ability stated", "st": "game", "s": "Undermine Shredz the Scrapper is a goblin located in the Venture Plaza in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|292516", "u": "https://warcraft.wiki.gg/wiki/Shreddinator_3000", "t": "Shreddinator 3000", "b": 1, "n": "Shreddinator 3000", "p": [], "x": ["flamethrower", "shreddation", "shreddation sawblade"], "f": [], "z": "", "st": "game", "s": "Operation: Floodgate Shreddinator 3000 is a goblin shredder located in Operation: Floodgate.", "fq": ""}
 {"id": "world-of-warcraft|292519", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shrapnel-Fused_Legguards", "t": "Shrapnel-Fused Legguards"}
 {"id": "world-of-warcraft|292521", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shrieking_Quartz", "t": "Shrieking Quartz"}
 {"id": "world-of-warcraft|292523", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shroud_of_Dragon%27s_Dominance", "t": "Shroud of Dragon's Dominance"}
@@ -224,23 +224,23 @@
 {"id": "world-of-warcraft|292588", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sickly_Grunt", "t": "Sickly Grunt"}
 {"id": "world-of-warcraft|292589", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sickly_Pilferer", "t": "Sickly Pilferer"}
 {"id": "world-of-warcraft|292590", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sickly_Shaman", "t": "Sickly Shaman"}
-{"id": "world-of-warcraft|292593", "b": 1, "n": "Shurrai", "p": [], "x": [], "f": [], "z": "none stated: only game damage numbers, no scale", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Shurrai", "s": "Shurrai is a world boss located at Velhan's Claim in northern Hallowfall.", "t": "Shurrai"}
+{"id": "world-of-warcraft|292593", "u": "https://warcraft.wiki.gg/wiki/Shurrai", "t": "Shurrai", "b": 1, "n": "Shurrai", "p": [], "x": ["necromancy", "brine", "tidal waves", "soul regurgitation", "summoning", "damage absorb"], "f": [], "z": "", "st": "game", "s": "Shurrai is a world boss located at Velhan's Claim in northern Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|292594", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shroud_of_the_Whisperer", "t": "Shroud of the Whisperer"}
 {"id": "world-of-warcraft|292595", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shunned_Devotee%27s_Chainshirt", "t": "Shunned Devotee's Chainshirt"}
 {"id": "world-of-warcraft|292596", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shunned_Devotee%27s_Chainmail", "t": "Shunned Devotee's Chainmail"}
 {"id": "world-of-warcraft|292597", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shunned_Devotee%27s_Legguards", "t": "Shunned Devotee's Legguards"}
 {"id": "world-of-warcraft|292598", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shunned_Devotee%27s_Scale_Boots", "t": "Shunned Devotee's Scale Boots"}
 {"id": "world-of-warcraft|292599", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siesbarg_%28mount%29", "t": "Siesbarg (mount)"}
-{"id": "world-of-warcraft|292600", "b": 1, "n": "Siegelord Xerosh", "p": [], "x": [], "f": [], "z": "none stated: only physical and nature game attacks", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Siegelord_Xerosh", "s": "Siegelord Xerosh is a nerubian spiderlord leading the nerubian attack on Tenir's Ascent in Hallowfall.", "t": "Siegelord Xerosh"}
+{"id": "world-of-warcraft|292600", "u": "https://warcraft.wiki.gg/wiki/Siegelord_Xerosh", "t": "Siegelord Xerosh", "b": 1, "n": "Siegelord Xerosh", "p": [], "x": ["burrowing", "melee strike", "insect swarm"], "f": [], "z": "", "st": "game", "s": "Siegelord Xerosh is a nerubian spiderlord leading the nerubian attack on Tenir's Ascent in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|292602", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siege_of_Hellfire_Citadel", "t": "Siege of Hellfire Citadel"}
 {"id": "world-of-warcraft|292603", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siege_of_Boralus_Bridge", "t": "Siege of Boralus Bridge"}
-{"id": "world-of-warcraft|292604", "b": 1, "n": "Siege Marshal Tekhzok", "p": [], "x": [], "f": [], "z": "none stated: only physical and nature game attacks", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Siege_Marshal_Tekhzok", "s": "Siege Marshal Tekhzok is a nerubian spiderlord located in the Eastern Span in Azj-Kahet.", "t": "Siege Marshal Tekhzok"}
+{"id": "world-of-warcraft|292604", "u": "https://warcraft.wiki.gg/wiki/Siege_Marshal_Tekhzok", "t": "Siege Marshal Tekhzok", "b": 1, "n": "Siege Marshal Tekhzok", "p": [], "x": ["impale", "poison swarm"], "f": [], "z": "", "st": "game", "s": "Siege Marshal Tekhzok is a nerubian spiderlord located in the Eastern Span in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|292608", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siege_Munitions", "t": "Siege Munitions"}
 {"id": "world-of-warcraft|292610", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siegehold_Fortifier", "t": "Siegehold Fortifier"}
 {"id": "world-of-warcraft|292611", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Siegehold_Spinstitch", "t": "Siegehold Spinstitch"}
 {"id": "world-of-warcraft|292612", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Shuffling_Horror", "t": "Shuffling Horror"}
 {"id": "world-of-warcraft|292613", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sigil_of_Algari_Concordance", "t": "Sigil of Algari Concordance"}
-{"id": "world-of-warcraft|292614", "b": 1, "n": "Siben", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Siben", "s": "Siben is a vulpera located at Artisan's Market in Valdrakken.", "t": "Siben"}
+{"id": "world-of-warcraft|292614", "u": "https://warcraft.wiki.gg/wiki/Siben", "t": "Siben", "b": 1, "n": "Siben", "p": [], "x": [], "f": [], "z": "none stated: vulpera profession vendor, no ability stated", "st": "game", "s": "Siben is a vulpera located at Artisan's Market in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|292615", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sidestreet_Sluice_Discoveries", "t": "Sidestreet Sluice Discoveries"}
 {"id": "world-of-warcraft|292616", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sidestreet_Sluice_Stories", "t": "Sidestreet Sluice Stories"}
 {"id": "world-of-warcraft|292617", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sidestreet_Sluice", "t": "Sidestreet Sluice"}

@@ -1,15 +1,15 @@
 {"id": "world-of-warcraft|282086", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ogre_Tome_of_Dark_Magic", "t": "Ogre Tome of Dark Magic"}
 {"id": "world-of-warcraft|282102", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ohn%27iri_Springs", "t": "Ohn'iri Springs"}
-{"id": "world-of-warcraft|282126", "b": 1, "n": "Old Engy Salteye", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Old_Engy_Salteye", "s": "Old Engy Salteye is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Old Engy Salteye"}
+{"id": "world-of-warcraft|282126", "u": "https://warcraft.wiki.gg/wiki/Old_Engy_Salteye", "t": "Old Engy Salteye", "b": 1, "n": "Old Engy Salteye", "p": [], "x": [], "f": [], "z": "none stated: goblin NPC, no ability stated", "st": "game", "s": "Old Engy Salteye is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|282127", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Old-Blood_Hielaman", "t": "Old-Blood Hielaman"}
-{"id": "world-of-warcraft|282128", "b": 1, "n": "Old Lady Greasewheel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Old_Lady_Greasewheel", "s": "Old Lady Greasewheel is a goblin located near the Incontinental Hotel in the Undermine.", "t": "Old Lady Greasewheel"}
-{"id": "world-of-warcraft|282132", "b": 1, "n": "Old Man Lowe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Old_Man_Lowe", "s": "Old Man Lowe is a goblin located in the Vatworks in Undermine.", "t": "Old Man Lowe"}
+{"id": "world-of-warcraft|282128", "u": "https://warcraft.wiki.gg/wiki/Old_Lady_Greasewheel", "t": "Old Lady Greasewheel", "b": 1, "n": "Old Lady Greasewheel", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Old Lady Greasewheel is a goblin located near the Incontinental Hotel in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|282132", "u": "https://warcraft.wiki.gg/wiki/Old_Man_Lowe", "t": "Old Man Lowe", "b": 1, "n": "Old Man Lowe", "p": [], "x": [], "f": [], "z": "none stated: inventor, no ability stated", "st": "game", "s": "Old Man Lowe is a goblin located in the Vatworks in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|282143", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Oil_of_Heartwood", "t": "Oil of Heartwood"}
 {"id": "world-of-warcraft|282166", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ominous_Portal", "t": "Ominous Portal"}
-{"id": "world-of-warcraft|282180", "b": 1, "n": "Old V'k", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Old_V%27k", "s": "Old V'k is a nerubian spiderlord located in the Burrows in the City of Threads.", "t": "Old V'k"}
+{"id": "world-of-warcraft|282180", "u": "https://warcraft.wiki.gg/wiki/Old_V%27k", "t": "Old V'k", "b": 1, "n": "Old V'k", "p": [], "x": [], "f": [], "z": "none stated: nerubian undertaker vendor, no ability stated", "st": "game", "s": "Old V'k is a nerubian spiderlord located in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|282195", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Wind-Up", "t": "Wind-Up"}
-{"id": "world-of-warcraft|282211", "b": 1, "n": "Om'resh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Om%27resh", "s": "Om'resh is a broker who appears in Eco-Dome: Rhovan in K'aresh.", "t": "Om'resh"}
-{"id": "world-of-warcraft|282225", "b": 1, "n": "Om'Dodaf", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Om%27Dodaf", "s": "Om'Dodaf is a broker flight master located in Hosaas' Rest in K'aresh.", "t": "Om'Dodaf"}
+{"id": "world-of-warcraft|282211", "u": "https://warcraft.wiki.gg/wiki/Om%27resh", "t": "Om'resh", "b": 1, "n": "Om'resh", "p": [], "x": [], "f": [], "z": "none stated: broker, no ability stated", "st": "game", "s": "Om'resh is a broker who appears in Eco-Dome: Rhovan in K'aresh.", "fq": ""}
+{"id": "world-of-warcraft|282225", "u": "https://warcraft.wiki.gg/wiki/Om%27Dodaf", "t": "Om'Dodaf", "b": 1, "n": "Om'Dodaf", "p": [], "x": [], "f": [], "z": "none stated: flight master, no ability stated", "st": "game", "s": "Om'Dodaf is a broker flight master located in Hosaas' Rest in K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|282254", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Omnium_Folio", "t": "Omnium Folio"}
 {"id": "world-of-warcraft|282296", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text only, no matching wiki page"}
 {"id": "world-of-warcraft|282301", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Onyx_Wall", "t": "Onyx Wall"}
@@ -20,9 +20,9 @@
 {"id": "world-of-warcraft|282385", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Orb_of_Ascendance", "t": "Orb of Ascendance"}
 {"id": "world-of-warcraft|282409", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Open_Tome_of_Twilight_Nihilism", "t": "Open Tome of Twilight Nihilism"}
 {"id": "world-of-warcraft|282449", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Orecreg", "t": "Orecreg"}
-{"id": "world-of-warcraft|282456", "b": 1, "n": "Orida", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Orida", "s": "Orida is an earthen caretaker found atop the mountainside southwest of Dornogal where she can be seen taking care of the tribute stones and the shutdown earthen found in that place.", "t": "Orida"}
+{"id": "world-of-warcraft|282456", "u": "https://warcraft.wiki.gg/wiki/Orida", "t": "Orida", "b": 1, "n": "Orida", "p": [], "x": [], "f": [], "z": "none stated: earthen caretaker, no ability stated", "st": "game", "s": "Orida is an earthen caretaker found atop the mountainside southwest of Dornogal where she can be seen taking care of the tribute stones and the shutdown earthen found in that place.", "fq": ""}
 {"id": "world-of-warcraft|282469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Order_of_the_Cloud_Serpent_Flight_Log", "t": "Order of the Cloud Serpent Flight Log"}
-{"id": "world-of-warcraft|282517", "b": 1, "n": "__NOTOC__\nOshigol", "p": [], "x": [], "f": [], "z": "none stated: abilities are game damage and knockback with no pool-power or SI figure", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Oshigol", "s": "__NOTOC__ Oshigol is a rare elite mountain giant that patrols outside of Maruukai to the north in the Ohn'ahran Plains.", "t": "Oshigol"}
+{"id": "world-of-warcraft|282517", "u": "https://warcraft.wiki.gg/wiki/Oshigol", "t": "Oshigol", "b": 1, "n": "Oshigol", "p": [{"id": "giant_size", "m": 1, "q": "Oshigol is a rare elite mountain giant that patrols outside of Maruukai", "c": "l"}], "x": ["boulder throwing", "ground slam knockback", "spell interrupt"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Oshigol is a rare elite mountain giant that patrols outside of Maruukai to the north in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|282523", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ossein_Champion", "t": "Ossein Champion"}
 {"id": "world-of-warcraft|282595", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ornate_Silvermoon_Candelabra", "t": "Ornate Silvermoon Candelabra"}
 {"id": "world-of-warcraft|282661", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ott_Breath", "t": "Ott Breath"}
@@ -44,25 +44,25 @@
 {"id": "world-of-warcraft|282796", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Overload_Infused_Herb", "t": "Overload Infused Herb"}
 {"id": "world-of-warcraft|282800", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pa%27chek%27s_Sacrificial_Altar", "t": "Pa'chek's Sacrificial Altar"}
 {"id": "world-of-warcraft|282825", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text only, no matching wiki page"}
-{"id": "world-of-warcraft|282842", "b": 1, "n": "Ozrin the Steelweaver", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ozrin_the_Steelweaver", "s": "Ozrin the Steelweaver is an ascended nerubian located in High Hollows in the City of Threads.", "t": "Ozrin the Steelweaver"}
+{"id": "world-of-warcraft|282842", "u": "https://warcraft.wiki.gg/wiki/Ozrin_the_Steelweaver", "t": "Ozrin the Steelweaver", "b": 1, "n": "Ozrin the Steelweaver", "p": [], "x": [], "f": [], "z": "none stated: blacksmithing supply vendor, no ability stated", "st": "game", "s": "Ozrin the Steelweaver is an ascended nerubian located in High Hollows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|282869", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pact_of_Exhaustion", "t": "Pact of Exhaustion"}
 {"id": "world-of-warcraft|282870", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pact_of_Tongues", "t": "Pact of Tongues"}
 {"id": "world-of-warcraft|282896", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Overwhelm", "t": "Overwhelm"}
 {"id": "world-of-warcraft|282898", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Painkiller", "t": "Painkiller"}
 {"id": "world-of-warcraft|282901", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pale_Baby_Vorquin", "t": "Pale Baby Vorquin"}
 {"id": "world-of-warcraft|282924", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pale_Priest", "t": "Pale Priest"}
-{"id": "world-of-warcraft|282929", "b": 1, "n": "Undermine\n__NOTOC__\nPaks Topskimmer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Paks_Topskimmer", "s": "__NOTOC__ Paks Topskimmer is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Paks Topskimmer"}
+{"id": "world-of-warcraft|282929", "u": "https://warcraft.wiki.gg/wiki/Paks_Topskimmer", "t": "Paks Topskimmer", "b": 1, "n": "Paks Topskimmer", "p": [], "x": [], "f": [], "z": "none stated: goblin food and drink vendor, no ability stated", "st": "game", "s": "Undermine __NOTOC__ Paks Topskimmer is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|282930", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pail_of_Preserved_Obscurity", "t": "Pail of Preserved Obscurity"}
 {"id": "world-of-warcraft|282932", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pale_Huskfish", "t": "Pale Huskfish"}
-{"id": "world-of-warcraft|282948", "b": 1, "n": "Palek'ti", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Palek%27ti%2C_the_Mouth_of_Nothingness", "s": "Palek'ti, the Mouth of Nothingness is a cosmic worm that drops from Malek'ta near a destroyed caravan south-east of Eco-Dome: Primus on K'aresh.", "t": "Palek'ti, the Mouth of Nothingness"}
+{"id": "world-of-warcraft|282948", "u": "https://warcraft.wiki.gg/wiki/Palek%27ti%2C_the_Mouth_of_Nothingness", "t": "Palek'ti, the Mouth of Nothingness", "b": 1, "n": "Palek'ti, the Mouth of Nothingness", "p": [{"id": "barrage", "m": 1, "q": "Crystal Overload Arcane Barrage (pet battle ability)", "c": "m"}], "x": ["tail slap", "crystal prison", "crystal overload", "paralyzing venom", "prismatic barrier"], "f": [], "z": "", "st": "game", "s": "Palek'ti, the Mouth of Nothingness is a cosmic worm that drops from Malek'ta near a destroyed caravan south-east of Eco-Dome: Primus on K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|282954", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pan-Seared_Mycobloom", "t": "Pan-Seared Mycobloom"}
-{"id": "world-of-warcraft|282959", "b": 1, "n": "Pahk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Pahk", "s": "Pahk is the Loa of the Depths worshiped by the forest trolls.", "t": "Pahk"}
+{"id": "world-of-warcraft|282959", "u": "https://warcraft.wiki.gg/wiki/Pahk", "t": "Pahk", "b": 1, "n": "Pahk", "p": [], "x": [], "f": [], "z": "none stated: Loa of the Depths, no ability stated", "st": "game", "s": "Pahk is the Loa of the Depths worshiped by the forest trolls.", "fq": ""}
 {"id": "world-of-warcraft|282965", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pan-GO-lin_Time", "t": "Pan-GO-lin Time"}
 {"id": "world-of-warcraft|282970", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Paingolin", "t": "Paingolin"}
-{"id": "world-of-warcraft|282991", "b": 1, "n": "Pallga", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Pallga", "s": "Pallga is a skitterling located in the Umbral Bazaar in the City of Threads.", "t": "Pallga"}
+{"id": "world-of-warcraft|282991", "u": "https://warcraft.wiki.gg/wiki/Pallga", "t": "Pallga", "b": 1, "n": "Pallga", "p": [], "x": [], "f": [], "z": "none stated: named skitterling, no ability stated", "st": "game", "s": "Pallga is a skitterling located in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|282998", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pantheon_of_Order", "t": "Pantheon of Order"}
 {"id": "world-of-warcraft|283026", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Paranoia_Mantle", "t": "Paranoia Mantle"}
-{"id": "world-of-warcraft|283036", "b": 1, "n": "npc\n__NOTOC__\nPanzor the Convincible", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Panzor_the_Convincible", "s": "__NOTOC__ Panzor the Convincible is a stone golem vendor hammering on the Black Anvil located in Shadowforge City in Blackrock Depths.", "t": "Panzor the Convincible"}
+{"id": "world-of-warcraft|283036", "u": "https://warcraft.wiki.gg/wiki/Panzor_the_Convincible", "t": "Panzor the Convincible", "b": 1, "n": "Panzor the Convincible", "p": [], "x": [], "f": [], "z": "none stated: stone golem vendor, no ability stated", "st": "game", "s": "npc __NOTOC__ Panzor the Convincible is a stone golem vendor hammering on the Black Anvil located in Shadowforge City in Blackrock Depths.", "fq": ""}
 {"id": "world-of-warcraft|283077", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pantheon_of_Life", "t": "Pantheon of Life"}
 {"id": "world-of-warcraft|283083", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Parched_Leecher", "t": "Parched Leecher"}
 {"id": "world-of-warcraft|283085", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pandaria_Milling", "t": "Pandaria Milling"}
@@ -165,16 +165,16 @@
 {"id": "world-of-warcraft|283525", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pattern%3A_Pure_Energizing_Fiber", "t": "Pattern: Pure Energizing Fiber"}
 {"id": "world-of-warcraft|283526", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pattern%3A_Pure_Chronomantic_Fiber", "t": "Pattern: Pure Chronomantic Fiber"}
 {"id": "world-of-warcraft|283527", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pattern%3A_Pure_Precise_Fiber", "t": "Pattern: Pure Precise Fiber"}
-{"id": "world-of-warcraft|283579", "b": 1, "n": "Paula Piranha", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Paula_Piranha", "s": "Paula Piranha is a goblin located in the Incontinental Hotel in the Undermine.", "t": "Paula Piranha"}
+{"id": "world-of-warcraft|283579", "u": "https://warcraft.wiki.gg/wiki/Paula_Piranha", "t": "Paula Piranha", "b": 1, "n": "Paula Piranha", "p": [], "x": [], "f": [], "z": "none stated: goblin renown viewer, no ability stated", "st": "game", "s": "Paula Piranha is a goblin located in the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|283603", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pauldrons_of_the_Gilded_Collapsed_Star", "t": "Pauldrons of the Gilded Collapsed Star"}
 {"id": "world-of-warcraft|283604", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pauldrons_of_the_Darkened_Collapsed_Star", "t": "Pauldrons of the Darkened Collapsed Star"}
 {"id": "world-of-warcraft|283605", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pauldrons_of_the_Nebulous_Collapsed_Star", "t": "Pauldrons of the Nebulous Collapsed Star"}
 {"id": "world-of-warcraft|283633", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pendant_of_the_Mage_City", "t": "Pendant of the Mage City"}
-{"id": "world-of-warcraft|283634", "b": 1, "n": "Peculiar Fish", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Peculiar_Fish", "s": "Peculiar Fish is a grouper located in Sunless Strand in Hallowfall.", "t": "Peculiar Fish"}
+{"id": "world-of-warcraft|283634", "u": "https://warcraft.wiki.gg/wiki/Peculiar_Fish", "t": "Peculiar Fish", "b": 1, "n": "Peculiar Fish", "p": [{"id": "telepathy", "m": 1, "q": "spoke telepathically to its rescuer", "c": "h"}], "x": ["shapeshifting"], "f": [], "z": "", "st": "game", "s": "Peculiar Fish is a grouper located in Sunless Strand in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|283649", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Penumbral_Rimeguards", "t": "Penumbral Rimeguards"}
 {"id": "world-of-warcraft|283676", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pearl_of_Purity", "t": "Pearl of Purity"}
 {"id": "world-of-warcraft|283681", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pep-In-Your-Step", "t": "Pep-In-Your-Step"}
-{"id": "world-of-warcraft|283698", "b": 1, "n": "Pelefien", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Pelefien", "s": "Pelefien is a skitterling vendor located in the Everything on a Stick shop in the Umbral Bazaar in the City of Threads.", "t": "Pelefien"}
+{"id": "world-of-warcraft|283698", "u": "https://warcraft.wiki.gg/wiki/Pelefien", "t": "Pelefien", "b": 1, "n": "Pelefien", "p": [], "x": [], "f": [], "z": "none stated: skitterling vendor, no ability stated", "st": "game", "s": "Pelefien is a skitterling vendor located in the Everything on a Stick shop in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|283701", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Peerless_Guard", "t": "Peerless Guard"}
 {"id": "world-of-warcraft|283726", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Perpetual_Thread_of_Power", "t": "Perpetual Thread of Power"}
 {"id": "world-of-warcraft|283773", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Personal_Inferno", "t": "Personal Inferno"}
@@ -192,13 +192,13 @@
 {"id": "world-of-warcraft|283924", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Petrified_Nightsaber", "t": "Petrified Nightsaber"}
 {"id": "world-of-warcraft|283925", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Petrified_Nightsaber_Cub", "t": "Petrified Nightsaber Cub"}
 {"id": "world-of-warcraft|283954", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pieces_of_Hate", "t": "Pieces of Hate"}
-{"id": "world-of-warcraft|283972", "b": 1, "n": "Phyo'rne", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Phyo%27rne", "s": "Phyo'rne is a nerubian skinning trainer located at Shells & Skins in the Umbral Bazaar in the City of Threads.", "t": "Phyo'rne"}
+{"id": "world-of-warcraft|283972", "u": "https://warcraft.wiki.gg/wiki/Phyo%27rne", "t": "Phyo'rne", "b": 1, "n": "Phyo'rne", "p": [], "x": [], "f": [], "z": "none stated: nerubian skinning trainer, no ability stated", "st": "game", "s": "Phyo'rne is a nerubian skinning trainer located at Shells & Skins in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|283973", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pillaged_Trophy", "t": "Pillaged Trophy"}
 {"id": "world-of-warcraft|283993", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pierce_Ankle", "t": "Pierce Ankle"}
 {"id": "world-of-warcraft|284022", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pierce_the_Veil", "t": "Pierce the Veil"}
 {"id": "world-of-warcraft|284029", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pillaging_Drifter", "t": "Pillaging Drifter"}
 {"id": "world-of-warcraft|284041", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pilfer_Through_Parts", "t": "Pilfer Through Parts"}
-{"id": "world-of-warcraft|284045", "b": 1, "n": "Phylleus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Phylleus", "s": "Phylleus is a skitterling located in the Umbral Bazaar in the City of Threads.", "t": "Phylleus"}
+{"id": "world-of-warcraft|284045", "u": "https://warcraft.wiki.gg/wiki/Phylleus", "t": "Phylleus", "b": 1, "n": "Phylleus", "p": [], "x": [], "f": [], "z": "none stated: skitterling vendor, no ability stated", "st": "game", "s": "Phylleus is a skitterling located in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|284050", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pillaged_Loot_Sack", "t": "Pillaged Loot Sack"}
 {"id": "world-of-warcraft|284053", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pineshrew_Cache", "t": "Pineshrew Cache"}
 {"id": "world-of-warcraft|284054", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pinch_of_Dream_Magic", "t": "Pinch of Dream Magic"}
@@ -216,7 +216,7 @@
 {"id": "world-of-warcraft|284328", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Plump_Dreamseed", "t": "Plump Dreamseed"}
 {"id": "world-of-warcraft|284330", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Plump_Cockroach", "t": "Plump Cockroach"}
 {"id": "world-of-warcraft|284344", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pleasant_Hill", "t": "Pleasant Hill"}
-{"id": "world-of-warcraft|284345", "b": 1, "n": "Plinkni", "p": [], "x": [], "f": [], "z": "none stated: single Web Bolt game ability, no pool power or SI figure", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Plinkni", "s": "Plinkni is a nerubian located in the Umbral Bazaar in the City of Threads.", "t": "Plinkni"}
+{"id": "world-of-warcraft|284345", "u": "https://warcraft.wiki.gg/wiki/Plinkni", "t": "Plinkni", "b": 1, "n": "Plinkni", "p": [], "x": ["web bolt"], "f": [], "z": "", "st": "game", "s": "Plinkni is a nerubian located in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|284353", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Play_Script", "t": "Play Script"}
 {"id": "world-of-warcraft|284382", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Playful_Gust", "t": "Playful Gust"}
 {"id": "world-of-warcraft|284430", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Plunderstorm", "t": "Plunderstorm"}
@@ -232,14 +232,14 @@
 {"id": "world-of-warcraft|284532", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Poisoned_Pace", "t": "Poisoned Pace"}
 {"id": "world-of-warcraft|284537", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Poison_the_Well", "t": "Poison the Well"}
 {"id": "world-of-warcraft|284559", "b": 0, "u": "", "t": "", "z": "no source page: no source page: row text only, no matching wiki page"}
-{"id": "world-of-warcraft|284562", "b": 1, "n": "__NOTOC__\nPonoliak", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ponoliak", "s": "__NOTOC__ Ponoliak was a tuskarr chieftain of Iskaara and the Iskaara Tuskarr in the Azure Span.", "t": "Ponoliak"}
+{"id": "world-of-warcraft|284562", "u": "https://warcraft.wiki.gg/wiki/Ponoliak", "t": "Ponoliak", "b": 1, "n": "Ponoliak", "p": [], "x": [], "f": [], "z": "none stated: former tuskarr chieftain, no ability stated", "st": "game", "s": "__NOTOC__ Ponoliak was a tuskarr chieftain of Iskaara and the Iskaara Tuskarr in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|284574", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Portal%3A_Dornogal", "t": "Portal: Dornogal"}
 {"id": "world-of-warcraft|284576", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Portable_Power_Generator", "t": "Portable Power Generator"}
-{"id": "world-of-warcraft|284580", "b": 1, "n": "Pon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Pon", "s": "Pon is a nerubian spiderling located in the Weaver's Wares shop in Umbral Bazaar in the City of Threads.", "t": "Pon"}
+{"id": "world-of-warcraft|284580", "u": "https://warcraft.wiki.gg/wiki/Pon", "t": "Pon", "b": 1, "n": "Pon", "p": [], "x": [], "f": [], "z": "none stated: nerubian spiderling vendor, no ability stated", "st": "game", "s": "Pon is a nerubian spiderling located in the Weaver's Wares shop in Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|284588", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pondskipper%27s_Cloak", "t": "Pondskipper's Cloak"}
 {"id": "world-of-warcraft|284589", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pondskipper%27s_Draping_Cloak", "t": "Pondskipper's Draping Cloak"}
 {"id": "world-of-warcraft|284593", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Poorly_Set_Trap", "t": "Poorly Set Trap"}
-{"id": "world-of-warcraft|284607", "b": 1, "n": "Polo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Polo", "s": "Polo is a goblin vendor located in the All Things Squeezed shop in the Umbral Bazaar in the City of Threads.", "t": "Polo"}
+{"id": "world-of-warcraft|284607", "u": "https://warcraft.wiki.gg/wiki/Polo", "t": "Polo", "b": 1, "n": "Polo", "p": [], "x": [], "f": [], "z": "none stated: goblin vendor, no ability stated", "st": "game", "s": "Polo is a goblin vendor located in the All Things Squeezed shop in the Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|284612", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Polymorph%3A_Pig_%28Tomb_of_the_Forgotten%29", "t": "Polymorph: Pig (Tomb of the Forgotten)"}
 {"id": "world-of-warcraft|284623", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Portal_of_Summoning", "t": "Portal of Summoning"}
 {"id": "world-of-warcraft|284632", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Potion_of_Truth", "t": "Potion of Truth"}

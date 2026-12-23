@@ -7,7 +7,7 @@
 {"id": "world-of-warcraft|65706", "b": 2, "k": "weapon", "n": "Dwarf Captain's Sword", "m": 1, "q": "The Dwarf Captain's Sword is an one-handed sword wielded by dwarf captains", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Dwarf_Captain%27s_Sword", "s": "The Dwarf Captain's Sword is an one-handed sword wielded by dwarf captains and is probably best used for tanking.", "t": "Dwarf Captain's Sword"}
 {"id": "world-of-warcraft|65713", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustfall_Robes", "t": "Dustfall Robes"}
 {"id": "world-of-warcraft|65714", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Mail_Boots", "t": "Dusty Mail Boots"}
-{"id": "world-of-warcraft|65715", "b": 1, "n": "Dwarfowitz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dwarfowitz", "s": "Dwarfowitz is a dwarf quest giver located at the Sha'tari Base Camp in Terokkar Forest.", "t": "Dwarfowitz"}
+{"id": "world-of-warcraft|65715", "u": "https://wowpedia.fandom.com/wiki/Dwarfowitz", "t": "Dwarfowitz", "b": 1, "n": "Dwarfowitz", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Dwarfowitz is a dwarf quest giver located at the Sha'tari Base Camp in Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|65717", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_relations", "t": "Dwarven relations"}
 {"id": "world-of-warcraft|65718", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Hatchet", "t": "Dwarven Hatchet"}
 {"id": "world-of-warcraft|65724", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwing_Gloves", "t": "Duskwing Gloves"}
@@ -18,7 +18,7 @@
 {"id": "world-of-warcraft|65730", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustwallow_Marsh_quests", "t": "Dustwallow Marsh quests"}
 {"id": "world-of-warcraft|65732", "b": 2, "k": "weapon", "n": "dwarven reciprocator", "m": 1, "q": "The dwarven reciprocator is a brutal and intimidating weapon designed for use against charging opponents at close range.", "c": "h", "p": [], "u": "https://wowpedia.fandom.com/wiki/Dwarven_reciprocator", "s": "At first, this short-barreled rifle appears to be a blunderbuss or long rifle.", "t": "Dwarven reciprocator"}
 {"id": "world-of-warcraft|65733", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarf_Commoner", "t": "Dwarf Commoner"}
-{"id": "world-of-warcraft|65750", "b": 1, "n": "Dweezel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dweezel", "s": "Dweezel is a tothrezim healer.", "t": "Dweezel"}
+{"id": "world-of-warcraft|65750", "u": "https://wowpedia.fandom.com/wiki/Dweezel", "t": "Dweezel", "b": 1, "n": "Dweezel", "p": [], "x": ["healing magic"], "f": [], "z": "", "st": "game", "s": "Dweezel is a tothrezim healer.", "fq": ""}
 {"id": "world-of-warcraft|65751", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarf_Spine", "t": "Dwarf Spine"}
 {"id": "world-of-warcraft|65752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwood_Chest", "t": "Duskwood Chest"}
 {"id": "world-of-warcraft|65755", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Homebrew", "t": "Dwarven Homebrew"}
@@ -35,7 +35,7 @@
 {"id": "world-of-warcraft|65781", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Axeman", "t": "Dwarven Axeman"}
 {"id": "world-of-warcraft|65783", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustwallow_Keys", "t": "Dustwallow Keys"}
 {"id": "world-of-warcraft|65784", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustwind", "t": "Dustwind"}
-{"id": "world-of-warcraft|65785", "b": 1, "n": "Dustin Vail", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dustin_Vail", "s": "Dustin Vail is a grand master tailoring trainer located at the Argent Tournament Grounds in Icecrown.", "t": "Dustin Vail"}
+{"id": "world-of-warcraft|65785", "u": "https://wowpedia.fandom.com/wiki/Dustin_Vail", "t": "Dustin Vail", "b": 1, "n": "Dustin Vail", "p": [], "x": [], "f": [], "z": "none stated: tailoring trainer, no ability stated", "st": "game", "s": "Dustin Vail is a grand master tailoring trainer located at the Argent Tournament Grounds in Icecrown.", "fq": ""}
 {"id": "world-of-warcraft|65788", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustbelcher_Brute", "t": "Dustbelcher Brute"}
 {"id": "world-of-warcraft|65789", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustbelcher_Lord", "t": "Dustbelcher Lord"}
 {"id": "world-of-warcraft|65790", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustbelcher_Mauler", "t": "Dustbelcher Mauler"}
@@ -63,20 +63,20 @@
 {"id": "world-of-warcraft|65824", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwing_Boots", "t": "Duskwing Boots"}
 {"id": "world-of-warcraft|65827", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustbone_Horror", "t": "Dustbone Horror"}
 {"id": "world-of-warcraft|65828", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustbone_Tormentor", "t": "Dustbone Tormentor"}
-{"id": "world-of-warcraft|65829", "b": 1, "n": "Dwendel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dwendel", "s": "Dwendel is a young redheaded gnome who came with Gelbin Mekkatorque to the meeting in Darnassus.", "t": "Dwendel"}
+{"id": "world-of-warcraft|65829", "u": "https://wowpedia.fandom.com/wiki/Dwendel", "t": "Dwendel", "b": 1, "n": "Dwendel", "p": [], "x": [], "f": [], "z": "none stated: young gnome, no ability stated", "st": "game", "s": "Dwendel is a young redheaded gnome who came with Gelbin Mekkatorque to the meeting in Darnassus.", "fq": ""}
 {"id": "world-of-warcraft|65830", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustback_Gorge", "t": "Dustback Gorge"}
-{"id": "world-of-warcraft|65831", "b": 1, "n": "Duumehi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Duumehi", "s": "Duumehi is a Broken that can be found in the Crystal Hall of the Exodar; he appears to be weakened or ill: Nus is caring for him and for Ereuso, who is lying not distant from him.", "t": "Duumehi"}
+{"id": "world-of-warcraft|65831", "u": "https://wowpedia.fandom.com/wiki/Duumehi", "t": "Duumehi", "b": 1, "n": "Duumehi", "p": [], "x": [], "f": [], "z": "none stated: weakened Broken in Exodar, no ability stated", "st": "game", "s": "Duumehi is a Broken that can be found in the Crystal Hall of the Exodar; he appears to be weakened or ill: Nus is caring for him and for Ereuso, who is lying not distant from him.", "fq": ""}
 {"id": "world-of-warcraft|65832", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustback_Mushan", "t": "Dustback Mushan"}
 {"id": "world-of-warcraft|65833", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusky_Lory", "t": "Dusky Lory"}
 {"id": "world-of-warcraft|65834", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Slug", "t": "Dwarven Slug"}
 {"id": "world-of-warcraft|65836", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusky_Tailfeather", "t": "Dusky Tailfeather"}
-{"id": "world-of-warcraft|65837", "b": 1, "n": "Dweller by the Shore", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dweller_by_the_Shore", "s": "__NOTOC__ The \"Dweller by the Shore\", as Maximillian of Northshire calls him, is actually a male blood elf located at Un'Goro Crater.", "t": "Dweller by the Shore"}
+{"id": "world-of-warcraft|65837", "u": "https://wowpedia.fandom.com/wiki/Dweller_by_the_Shore", "t": "Dweller by the Shore", "b": 1, "n": "Dweller by the Shore", "p": [], "x": [], "f": [], "z": "none stated: male blood elf, no ability stated", "st": "game", "s": "__NOTOC__ The \"Dweller by the Shore\", as Maximillian of Northshire calls him, is actually a male blood elf located at Un'Goro Crater.", "fq": ""}
 {"id": "world-of-warcraft|65839", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Clutch_of_Eggs", "t": "Dusty Clutch of Eggs"}
-{"id": "world-of-warcraft|65841", "b": 1, "n": "Duyi Edgewater", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Duyi_Edgewater", "s": "Duyi Edgewater is a level 8 pandaren found on a dock in Krasarang Wilds.", "t": "Duyi Edgewater"}
-{"id": "world-of-warcraft|65842", "b": 1, "n": "Dweller in the Cliffs", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dweller_in_the_Cliffs", "s": "The \"Dweller in the Cliffs\" is a human located at the Golakka Hot Springs in Un'Goro Crater.", "t": "Dweller in the Cliffs"}
-{"id": "world-of-warcraft|65843", "b": 1, "n": "Dweller of the North", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dweller_of_the_North", "s": "The \"Dweller of the North\" is a goblin located at the Screaming Reaches in Un'Goro Crater.", "t": "Dweller of the North"}
+{"id": "world-of-warcraft|65841", "u": "https://wowpedia.fandom.com/wiki/Duyi_Edgewater", "t": "Duyi Edgewater", "b": 1, "n": "Duyi Edgewater", "p": [], "x": ["fish snack"], "f": [], "z": "", "st": "game", "s": "Duyi Edgewater is a level 8 pandaren found on a dock in Krasarang Wilds.", "fq": ""}
+{"id": "world-of-warcraft|65842", "u": "https://wowpedia.fandom.com/wiki/Dweller_in_the_Cliffs", "t": "Dweller in the Cliffs", "b": 1, "n": "Dweller in the Cliffs", "p": [], "x": [], "f": [], "z": "none stated: human stuck on cliff, no ability stated", "st": "game", "s": "The \"Dweller in the Cliffs\" is a human located at the Golakka Hot Springs in Un'Goro Crater.", "fq": ""}
+{"id": "world-of-warcraft|65843", "u": "https://wowpedia.fandom.com/wiki/Dweller_of_the_North", "t": "Dweller of the North", "b": 1, "n": "Dweller of the North", "p": [], "x": [], "f": [], "z": "none stated: goblin attacked by phoenix, no ability stated", "st": "game", "s": "The \"Dweller of the North\" is a goblin located at the Screaming Reaches in Un'Goro Crater.", "fq": ""}
 {"id": "world-of-warcraft|65845", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Old_Robot", "t": "Dusty Old Robot"}
-{"id": "world-of-warcraft|65846", "b": 1, "n": "Dustwing", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dustwing", "s": "Dustwing is a rare moth located on the northside of Purgation Isle in Hillsbrad Foothills.", "t": "Dustwing"}
+{"id": "world-of-warcraft|65846", "u": "https://wowpedia.fandom.com/wiki/Dustwing", "t": "Dustwing", "b": 1, "n": "Dustwing", "p": [], "x": [], "f": [], "z": "none stated: rare moth, no ability stated", "st": "game", "s": "Dustwing is a rare moth located on the northside of Purgation Isle in Hillsbrad Foothills.", "fq": ""}
 {"id": "world-of-warcraft|65847", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusky_Lump", "t": "Dusky Lump"}
 {"id": "world-of-warcraft|65848", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Nolting", "t": "Dusty Nolting"}
 {"id": "world-of-warcraft|65849", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Bunker", "t": "Dwarven Bunker"}
@@ -84,8 +84,8 @@
 {"id": "world-of-warcraft|65854", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Bunker%2C_Level_2", "t": "Dwarven Bunker, Level 2"}
 {"id": "world-of-warcraft|65855", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Bunker%2C_Level_3", "t": "Dwarven Bunker, Level 3"}
 {"id": "world-of-warcraft|65857", "b": 0, "u": "", "t": "", "z": "no source page: no source page: stub, no wiki page found"}
-{"id": "world-of-warcraft|65860", "b": 1, "n": "Duurg", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Duurg", "s": "Duurg is a gronn located at the Gorgorek's Rest in Gorgrond.", "t": "Duurg"}
-{"id": "world-of-warcraft|65861", "b": 1, "n": "Duuhm'boh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Duuhm%27boh", "s": "Duuhm'boh is an elekk located at the Shattrath Port Authority in Talador.", "t": "Duuhm'boh"}
+{"id": "world-of-warcraft|65860", "u": "https://wowpedia.fandom.com/wiki/Duurg", "t": "Duurg", "b": 1, "n": "Duurg", "p": [], "x": [], "f": [], "z": "none stated: gronn NPC, no ability stated", "st": "game", "s": "Duurg is a gronn located at the Gorgorek's Rest in Gorgrond.", "fq": ""}
+{"id": "world-of-warcraft|65861", "u": "https://wowpedia.fandom.com/wiki/Duuhm%27boh", "t": "Duuhm'boh", "b": 1, "n": "Duuhm'boh", "p": [], "x": [], "f": [], "z": "none stated: elekk NPC, no ability stated", "st": "game", "s": "Duuhm'boh is an elekk located at the Shattrath Port Authority in Talador.", "fq": ""}
 {"id": "world-of-warcraft|65863", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwood_Gatewarden", "t": "Duskwood Gatewarden"}
 {"id": "world-of-warcraft|65864", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusky_Howler", "t": "Dusky Howler"}
 {"id": "world-of-warcraft|65871", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Scout", "t": "Dwarven Scout"}
@@ -98,7 +98,7 @@
 {"id": "world-of-warcraft|65881", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustbelcher_Merchant", "t": "Dustbelcher Merchant"}
 {"id": "world-of-warcraft|65882", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustbelcher_Trainee", "t": "Dustbelcher Trainee"}
 {"id": "world-of-warcraft|65883", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwayne_Hill", "t": "Dwayne Hill"}
-{"id": "world-of-warcraft|65886", "b": 1, "n": "Duvall", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Duvall", "s": "Duvall was a paladin of the Tyr's Guard and the brother of Efrina.", "t": "Duvall"}
+{"id": "world-of-warcraft|65886", "u": "https://wowpedia.fandom.com/wiki/Duvall", "t": "Duvall", "b": 1, "n": "Duvall", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Duvall was a paladin of the Tyr's Guard and the brother of Efrina.", "fq": ""}
 {"id": "world-of-warcraft|65887", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dust_Bunny", "t": "Dust Bunny"}
 {"id": "world-of-warcraft|65891", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwatch_Felblade", "t": "Duskwatch Felblade"}
 {"id": "world-of-warcraft|65894", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwatch_Infiltrator", "t": "Duskwatch Infiltrator"}
@@ -134,7 +134,7 @@
 {"id": "world-of-warcraft|65966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustwallow_Reaper", "t": "Dustwallow Reaper"}
 {"id": "world-of-warcraft|65967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustwilt_Mite", "t": "Dustwilt Mite"}
 {"id": "world-of-warcraft|65968", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dustwilt_Scythehorn", "t": "Dustwilt Scythehorn"}
-{"id": "world-of-warcraft|65971", "b": 1, "n": "Duster", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Duster", "s": "Duster is an ardenmoth located at the Heart of the Forest in Ardenweald.", "t": "Duster"}
+{"id": "world-of-warcraft|65971", "u": "https://wowpedia.fandom.com/wiki/Duster", "t": "Duster", "b": 1, "n": "Duster", "p": [], "x": [], "f": [], "z": "none stated: battle pet ardenmoth, no ability stated", "st": "game", "s": "Duster (battle pet) Duster (Island Expedition) Duster is an ardenmoth located at the Heart of the Forest in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|65972", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Book", "t": "Dusty Book"}
 {"id": "world-of-warcraft|65973", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwood_Report", "t": "Duskwood Report"}
 {"id": "world-of-warcraft|65974", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwood_Scroll", "t": "Duskwood Scroll"}
@@ -144,7 +144,7 @@
 {"id": "world-of-warcraft|65982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusky_Grotto", "t": "Dusky Grotto"}
 {"id": "world-of-warcraft|65983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dutiful_Laborer", "t": "Dutiful Laborer"}
 {"id": "world-of-warcraft|65984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Skull", "t": "Dusty Skull"}
-{"id": "world-of-warcraft|65985", "b": 1, "n": "__NOTOC__\nDustbrawl", "p": [], "x": ["dust storm"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dustbrawl", "s": "__NOTOC__ Dustbrawl is a sandstorm elemental located in Gormhive in Ardenweald.", "t": "Dustbrawl"}
+{"id": "world-of-warcraft|65985", "u": "https://wowpedia.fandom.com/wiki/Dustbrawl", "t": "Dustbrawl", "b": 1, "n": "Dustbrawl", "p": [], "x": ["abrasive coating", "dust storm", "sand blast"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Dustbrawl is a sandstorm elemental located in Gormhive in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|65987", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Meditation_Crystal", "t": "Dusty Meditation Crystal"}
 {"id": "world-of-warcraft|65988", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duskwatcher%27s_Legguards", "t": "Duskwatcher's Legguards"}
 {"id": "world-of-warcraft|65989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dutybound_Spellblade", "t": "Dutybound Spellblade"}
@@ -158,8 +158,8 @@
 {"id": "world-of-warcraft|66004", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Widow", "t": "Dusty Widow"}
 {"id": "world-of-warcraft|66039", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Duty%27s_Ascendant_Breastplate", "t": "Duty's Ascendant Breastplate"}
 {"id": "world-of-warcraft|66040", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusky_Dredwing_Pup", "t": "Dusky Dredwing Pup"}
-{"id": "world-of-warcraft|66043", "b": 1, "n": "Valdrakken\nDusty", "p": [], "x": ["arcane dusting"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dusty_%28Valdrakken%29", "s": "Dusty is an arcane elemental located at the Artisan's Market in Valdrakken.", "t": "Dusty (Valdrakken)"}
-{"id": "world-of-warcraft|66053", "b": 1, "n": "Duzalgor", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Duzalgor", "s": "Duzalgor, the Guardian of the Noxious Brood, controls the Support Creche of the Caldera of the Menders in northwestern Forbidden Reach.", "t": "Duzalgor"}
+{"id": "world-of-warcraft|66043", "u": "https://wowpedia.fandom.com/wiki/Dusty_%28Valdrakken%29", "t": "Dusty (Valdrakken)", "b": 1, "n": "Dusty", "p": [], "x": ["arcane dusting"], "f": [], "z": "", "st": "game", "s": "Valdrakken Dusty is an arcane elemental located at the Artisan's Market in Valdrakken.", "fq": ""}
+{"id": "world-of-warcraft|66053", "u": "https://wowpedia.fandom.com/wiki/Duzalgor", "t": "Duzalgor", "b": 1, "n": "Duzalgor", "p": [], "x": [], "f": [], "z": "none stated: guardian of brood, no ability stated", "st": "game", "s": "Duzalgor, the Guardian of the Noxious Brood, controls the Support Creche of the Caldera of the Menders in northwestern Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|66055", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Jeweler%27s_Illustrations", "t": "Dusty Jeweler's Illustrations"}
 {"id": "world-of-warcraft|66056", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Skinner%27s_Notes", "t": "Dusty Skinner's Notes"}
 {"id": "world-of-warcraft|66057", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Alchemist%27s_Research", "t": "Dusty Alchemist's Research"}
@@ -171,7 +171,7 @@
 {"id": "world-of-warcraft|66063", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Engineer%27s_Scribblings", "t": "Dusty Engineer's Scribblings"}
 {"id": "world-of-warcraft|66064", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Tailor%27s_Diagrams", "t": "Dusty Tailor's Diagrams"}
 {"id": "world-of-warcraft|66065", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Herbalist%27s_Notes", "t": "Dusty Herbalist's Notes"}
-{"id": "world-of-warcraft|66066", "b": 1, "n": "Dustmonger Topuiz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dustmonger_Topuiz", "s": "Dustmonger Topuiz is a niffen located in Loamm in Zaralek Cavern.", "t": "Dustmonger Topuiz"}
+{"id": "world-of-warcraft|66066", "u": "https://wowpedia.fandom.com/wiki/Dustmonger_Topuiz", "t": "Dustmonger Topuiz", "b": 1, "n": "Dustmonger Topuiz", "p": [], "x": [], "f": [], "z": "none stated: niffen vendor, no ability stated", "st": "game", "s": "Dustmonger Topuiz is a niffen located in Loamm in Zaralek Cavern.", "fq": ""}
 {"id": "world-of-warcraft|66070", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Projector", "t": "Dusty Projector"}
 {"id": "world-of-warcraft|66071", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dwarven_Artillery_Shell", "t": "Dwarven Artillery Shell"}
 {"id": "world-of-warcraft|66072", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dutiful_Memory", "t": "Dutiful Memory"}
@@ -183,23 +183,23 @@
 {"id": "world-of-warcraft|66086", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dynamite", "t": "Dynamite"}
 {"id": "world-of-warcraft|66087", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen", "t": "Earthen"}
 {"id": "world-of-warcraft|66089", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earth_elemental", "t": "Earth elemental"}
-{"id": "world-of-warcraft|66090", "b": 1, "n": "Ealyshia Dewwhisper", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ealyshia_Dewwhisper", "s": "Ealyshia Dewwhisper is a night elf two handed weapon vendor located in the Tradesmen's Terrace in Darnassus.", "t": "Ealyshia Dewwhisper"}
+{"id": "world-of-warcraft|66090", "u": "https://wowpedia.fandom.com/wiki/Ealyshia_Dewwhisper", "t": "Ealyshia Dewwhisper", "b": 1, "n": "Ealyshia Dewwhisper", "p": [], "x": [], "f": [], "z": "none stated: weapon vendor, no ability stated", "st": "game", "s": "Ealyshia Dewwhisper is a night elf two handed weapon vendor located in the Tradesmen's Terrace in Darnassus.", "fq": ""}
 {"id": "world-of-warcraft|66094", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Guard", "t": "Earthen Guard"}
 {"id": "world-of-warcraft|66095", "b": 0, "u": "https://wowpedia.fandom.com/wiki/E3", "t": "E3"}
-{"id": "world-of-warcraft|66096", "b": 1, "n": "__NOTOC__\nDwukk", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dwukk", "s": "__NOTOC__ Dwukk is an orc blacksmithing trainer located in Razor Hill in Durotar.", "t": "Dwukk"}
+{"id": "world-of-warcraft|66096", "u": "https://wowpedia.fandom.com/wiki/Dwukk", "t": "Dwukk", "b": 1, "n": "Dwukk", "p": [], "x": [], "f": [], "z": "none stated: blacksmithing trainer, no ability stated", "st": "game", "s": "__NOTOC__ Dwukk is an orc blacksmithing trainer located in Razor Hill in Durotar.", "fq": ""}
 {"id": "world-of-warcraft|66097", "b": 0, "u": "https://wowpedia.fandom.com/wiki/EU_English_realms_info", "t": "EU English realms info"}
 {"id": "world-of-warcraft|66102", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthborer", "t": "Earthborer"}
-{"id": "world-of-warcraft|66104", "b": 1, "n": "Earthcaller Halmgar", "p": [], "x": ["lightning bolt", "earthbind totem"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Halmgar", "s": "Earthcaller Halmgar is a rare mob quilboar found in Razorfen Kraul.", "t": "Earthcaller Halmgar"}
-{"id": "world-of-warcraft|66106", "b": 1, "n": "The Dying Archaeologist", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dying_Archaeologist", "s": "The Dying Archaeologist is a dwarf located next to the Altar of Suntara deep in the Slag Pit in the Searing Gorge.", "t": "Dying Archaeologist"}
+{"id": "world-of-warcraft|66104", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Halmgar", "t": "Earthcaller Halmgar", "b": 1, "n": "Earthcaller Halmgar", "p": [], "x": ["lightning bolt", "earthbind totem", "summon earth rumbler"], "f": [], "z": "", "st": "game", "s": "Earthcaller Halmgar is a rare mob quilboar found in Razorfen Kraul.", "fq": ""}
+{"id": "world-of-warcraft|66106", "u": "https://wowpedia.fandom.com/wiki/Dying_Archaeologist", "t": "Dying Archaeologist", "b": 1, "n": "The Dying Archaeologist", "p": [], "x": [], "f": [], "z": "none stated: dwarf quest NPC, no ability stated", "st": "game", "s": "The Dying Archaeologist is a dwarf located next to the Altar of Suntara deep in the Slag Pit in the Searing Gorge.", "fq": ""}
 {"id": "world-of-warcraft|66107", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earth_Shield", "t": "Earth Shield"}
 {"id": "world-of-warcraft|66108", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dye", "t": "Dye"}
-{"id": "world-of-warcraft|66110", "b": 1, "n": "__NOTOC__\nDying Blood Elf", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Dying_Blood_Elf", "s": "__NOTOC__ Dying Blood Elf is a blood elf quest giver located on the road west of Suncrown Village in the Ghostlands.", "t": "Dying Blood Elf"}
+{"id": "world-of-warcraft|66110", "u": "https://wowpedia.fandom.com/wiki/Dying_Blood_Elf", "t": "Dying Blood Elf", "b": 1, "n": "Dying Blood Elf", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Dying Blood Elf is a blood elf quest giver located on the road west of Suncrown Village in the Ghostlands.", "fq": ""}
 {"id": "world-of-warcraft|66114", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Rocksmasher", "t": "Earthen Rocksmasher"}
 {"id": "world-of-warcraft|66115", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Sculptor", "t": "Earthen Sculptor"}
-{"id": "world-of-warcraft|66118", "b": 1, "n": "__NOTOC__\nEarthbinder Galandria Nightbreeze", "p": [], "x": ["entangling roots", "moonfire"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Earthbinder_Galandria_Nightbreeze", "s": "__NOTOC__ Earthbinder Galandria Nightbreeze is a night elf quest giver located at Cenarion Post in the Hellfire Peninsula.", "t": "Earthbinder Galandria Nightbreeze"}
+{"id": "world-of-warcraft|66118", "u": "https://wowpedia.fandom.com/wiki/Earthbinder_Galandria_Nightbreeze", "t": "Earthbinder Galandria Nightbreeze", "b": 1, "n": "Earthbinder Galandria Nightbreeze", "p": [], "x": ["entangling roots", "moonfire", "wrath"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Earthbinder Galandria Nightbreeze is a night elf quest giver located at Cenarion Post in the Hellfire Peninsula.", "fq": ""}
 {"id": "world-of-warcraft|66121", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthblood_Chestguard", "t": "Earthblood Chestguard"}
 {"id": "world-of-warcraft|66123", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earring_of_Soulful_Meditation", "t": "Earring of Soulful Meditation"}
-{"id": "world-of-warcraft|66124", "b": 1, "n": "__NOTOC__\nEar-Biter", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Ear-Biter", "s": "__NOTOC__ Ear-Biter was an ogre arena battlemaster located outside the Ring of Trials in Nagrand.", "t": "Ear-Biter"}
+{"id": "world-of-warcraft|66124", "u": "https://wowpedia.fandom.com/wiki/Ear-Biter", "t": "Ear-Biter", "b": 1, "n": "Ear-Biter", "p": [], "x": [], "f": [], "z": "none stated: ogre arena battlemaster, no ability stated", "st": "game", "s": "__NOTOC__ Ear-Biter was an ogre arena battlemaster located outside the Ring of Trials in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|66126", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Leather_Shoulders", "t": "Earthen Leather Shoulders"}
 {"id": "world-of-warcraft|66129", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthclasp_Barrier", "t": "Earthclasp Barrier"}
 {"id": "world-of-warcraft|66131", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Netherscale_Boots", "t": "Earthen Netherscale Boots"}
@@ -207,12 +207,12 @@
 {"id": "world-of-warcraft|66137", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Elixir", "t": "Earthen Elixir"}
 {"id": "world-of-warcraft|66138", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eaglecrest_Warboots", "t": "Eaglecrest Warboots"}
 {"id": "world-of-warcraft|66139", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthcaller%27s_Mace", "t": "Earthcaller's Mace"}
-{"id": "world-of-warcraft|66143", "b": 1, "n": "Earthcaller Franzahl", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Franzahl", "s": "Earthcaller Franzahl is a high elf studying the known and unknown elements of Azeroth, currently doing so above the Darkwhisper Gorge in Mount Hyjal.", "t": "Earthcaller Franzahl"}
+{"id": "world-of-warcraft|66143", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Franzahl", "t": "Earthcaller Franzahl", "b": 1, "n": "Earthcaller Franzahl", "p": [{"id": "phase", "m": 1, "q": "he inexplicably phases out when the player starts doing the Twilight's Hammer quests in Darkwhisper Gorge.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "Earthcaller Franzahl is a high elf studying the known and unknown elements of Azeroth, currently doing so above the Darkwhisper Gorge in Mount Hyjal.", "fq": ""}
 {"id": "world-of-warcraft|66144", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earning_Your_Wings...", "t": "Earning Your Wings..."}
-{"id": "world-of-warcraft|66145", "b": 1, "n": "__NOTOC__\nEarthcaller Ryga", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Ryga", "s": "__NOTOC__ Earthcaller Ryga is a Mag'har orc located at Mag'har Post in the Hellfire Peninsula.", "t": "Earthcaller Ryga"}
+{"id": "world-of-warcraft|66145", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Ryga", "t": "Earthcaller Ryga", "b": 1, "n": "Earthcaller Ryga", "p": [], "x": [], "f": [], "z": "none stated: Mag'har orc NPC, no ability stated", "st": "game", "s": "__NOTOC__ Earthcaller Ryga is a Mag'har orc located at Mag'har Post in the Hellfire Peninsula.", "fq": ""}
 {"id": "world-of-warcraft|66146", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earth%27s_Grasp", "t": "Earth's Grasp"}
 {"id": "world-of-warcraft|66147", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dying_Kodo", "t": "Dying Kodo"}
-{"id": "world-of-warcraft|66148", "b": 1, "n": "__NOTOC__\nEarthbinder Rayge", "p": [], "x": ["stealth"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Earthbinder_Rayge", "s": "__NOTOC__ Earthbinder Rayge is a night elf found in the Underbog, just past Ghaz'an.", "t": "Earthbinder Rayge"}
+{"id": "world-of-warcraft|66148", "u": "https://wowpedia.fandom.com/wiki/Earthbinder_Rayge", "t": "Earthbinder Rayge", "b": 1, "n": "Earthbinder Rayge", "p": [], "x": ["stealth", "shapeshifting", "druid magic"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Earthbinder Rayge is a night elf found in the Underbog, just past Ghaz'an.", "fq": ""}
 {"id": "world-of-warcraft|66151", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ear_of_Balgaras", "t": "Ear of Balgaras"}
 {"id": "world-of-warcraft|66152", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earth_Crystal", "t": "Earth Crystal"}
 {"id": "world-of-warcraft|66154", "b": 0, "u": "https://wowpedia.fandom.com/wiki/E.C.A.C.", "t": "E.C.A.C."}
@@ -221,9 +221,9 @@
 {"id": "world-of-warcraft|66158", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Magma_Totem", "t": "Earthen Ring Magma Totem"}
 {"id": "world-of-warcraft|66159", "b": 0, "u": "https://wowpedia.fandom.com/wiki/EPGP", "t": "EPGP"}
 {"id": "world-of-warcraft|66161", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eagle_Crested_Pauldrons", "t": "Eagle Crested Pauldrons"}
-{"id": "world-of-warcraft|66162", "b": 1, "n": "Earthen Ring Guide", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Guide", "s": "Earthen Ring Guide is a spirit wolf summoned using the item Totemic Beacon, while on the Zoram Strand in Ashenvale.", "t": "Earthen Ring Guide"}
+{"id": "world-of-warcraft|66162", "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Guide", "t": "Earthen Ring Guide", "b": 1, "n": "Earthen Ring Guide", "p": [], "x": ["spirit"], "f": [], "z": "", "st": "game", "s": "Earthen Ring Guide is a spirit wolf summoned using the item Totemic Beacon, while on the Zoram Strand in Ashenvale.", "fq": ""}
 {"id": "world-of-warcraft|66165", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ears_of_Our_Enemies", "t": "Ears of Our Enemies"}
-{"id": "world-of-warcraft|66166", "b": 1, "n": "ED-210", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/ED-210", "s": "ED-210 can be found at the North Point Station in the Geyser Fields in the Borean Tundra.", "t": "ED-210"}
+{"id": "world-of-warcraft|66166", "u": "https://wowpedia.fandom.com/wiki/ED-210", "t": "ED-210", "b": 1, "n": "ED-210", "p": [], "x": [], "f": [], "z": "none stated: robot lieutenant, no ability stated", "st": "game", "s": "ED-210 can be found at the North Point Station in the Geyser Fields in the Borean Tundra.", "fq": ""}
 {"id": "world-of-warcraft|66174", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eagle%27s_Eye", "t": "Eagle's Eye"}
 {"id": "world-of-warcraft|66175", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Stoneguard", "t": "Earthen Stoneguard"}
 {"id": "world-of-warcraft|66176", "b": 0, "u": "https://wowpedia.fandom.com/wiki/EMP_Generator", "t": "EMP Generator"}
@@ -241,7 +241,7 @@
 {"id": "world-of-warcraft|66207", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Banner", "t": "Earthen Ring Banner"}
 {"id": "world-of-warcraft|66208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Supplies", "t": "Earthen Ring Supplies"}
 {"id": "world-of-warcraft|66211", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Emissary", "t": "Earthen Ring Emissary"}
-{"id": "world-of-warcraft|66223", "b": 1, "n": "Forbidden Reach\nFire can transform stone in exciting ways", "p": [], "x": ["lightning shield"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Yevaa", "s": "Earthcaller Yevaa is a draenei shaman located in Deepholm and the Twilight Highlands.", "t": "Earthcaller Yevaa"}
+{"id": "world-of-warcraft|66223", "u": "https://wowpedia.fandom.com/wiki/Earthcaller_Yevaa", "t": "Earthcaller Yevaa", "b": 1, "n": "Earthcaller Yevaa", "p": [], "x": ["lightning shield", "shaman magic"], "f": [], "z": "", "st": "game", "s": "Forbidden Reach Fire can transform stone in exciting ways, but never let the Stonemother know I said that.", "fq": ""}
 {"id": "world-of-warcraft|66229", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earthen_Ring_Proclamation", "t": "Earthen Ring Proclamation"}
 {"id": "world-of-warcraft|66230", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earring_of_Technological_Prowess", "t": "Earring of Technological Prowess"}
 {"id": "world-of-warcraft|66233", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Earth-Crusted_Breastplate", "t": "Earth-Crusted Breastplate"}

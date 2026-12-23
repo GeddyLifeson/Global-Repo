@@ -42,7 +42,7 @@
 {"id": "world-of-warcraft|166385", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reconstructed_Family_Locket", "t": "Reconstructed Family Locket"}
 {"id": "world-of-warcraft|166386", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reconstructed_Abomination", "t": "Reconstructed Abomination"}
 {"id": "world-of-warcraft|166387", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recruiting_Posters", "t": "Recruiting Posters"}
-{"id": "world-of-warcraft|166388", "b": 1, "n": "The Reconstructed Life", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Reconstructed_Life", "s": "The Reconstructed Life is a slime giant located at the House of Plagues in Maldraxxus.", "t": "Reconstructed Life"}
+{"id": "world-of-warcraft|166388", "u": "https://wowpedia.fandom.com/wiki/Reconstructed_Life", "t": "Reconstructed Life", "b": 1, "n": "Reconstructed Life", "p": [], "x": [], "f": [], "z": "none stated: slime giant at House of Plagues, no ability stated", "st": "game", "s": "The Reconstructed Life is a slime giant located at the House of Plagues in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|166389", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reclaimed_Lumber", "t": "Reclaimed Lumber"}
 {"id": "world-of-warcraft|166394", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reclaimed_Maldraxxi_Choker", "t": "Reclaimed Maldraxxi Choker"}
 {"id": "world-of-warcraft|166396", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recruiter_Lenara", "t": "Recruiter Lenara"}
@@ -108,7 +108,7 @@
 {"id": "world-of-warcraft|166484", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recompense", "t": "Recompense"}
 {"id": "world-of-warcraft|166487", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe_Pages", "t": "Recipe Pages"}
 {"id": "world-of-warcraft|166488", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe_Rat_%28item%29", "t": "Recipe Rat (item)"}
-{"id": "world-of-warcraft|166489", "b": 1, "n": "Ohn'ahran Plains\n__NOTOC__\nReclaimer Makko", "p": [{"id": "energy_beam", "m": 1, "q": "Tear into an enemy with a blast of blue magic", "c": "l"}], "x": ["spellfrost damage"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Reclaimer_Makko", "s": "__NOTOC__ Reclaimer Makko is a dracthyr located in the Ohn'ahran Plains.", "t": "Reclaimer Makko"}
+{"id": "world-of-warcraft|166489", "u": "https://wowpedia.fandom.com/wiki/Reclaimer_Makko", "t": "Reclaimer Makko", "b": 1, "n": "Reclaimer Makko", "p": [], "x": ["disintegrate", "blue magic"], "f": [], "z": "", "st": "game", "s": "Ohn'ahran Plains __NOTOC__ Reclaimer Makko is a dracthyr located in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|166492", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Recipe%3A_Stinky_Bright_Potion", "t": "Recipe: Stinky Bright Potion"}
 {"id": "world-of-warcraft|166493", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reclaimed_Tuskarr_Harpoon", "t": "Reclaimed Tuskarr Harpoon"}
 {"id": "world-of-warcraft|166495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Reclaim_Concoctions", "t": "Reclaim Concoctions"}
@@ -140,7 +140,7 @@
 {"id": "world-of-warcraft|166544", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redemption_Legguards", "t": "Redemption Legguards"}
 {"id": "world-of-warcraft|166545", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redemption_Girdle", "t": "Redemption Girdle"}
 {"id": "world-of-warcraft|166546", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redemption_Boots", "t": "Redemption Boots"}
-{"id": "world-of-warcraft|166551", "b": 1, "n": "Red Jack Flint", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Red_Jack_Flint", "s": "Red Jack Flint is a human quest giver located in Menethil Keep in Menethil Harbor in the Wetlands.", "t": "Red Jack Flint"}
+{"id": "world-of-warcraft|166551", "u": "https://wowpedia.fandom.com/wiki/Red_Jack_Flint", "t": "Red Jack Flint", "b": 1, "n": "Red Jack Flint", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Red Jack Flint is a human quest giver located in Menethil Keep in Menethil Harbor in the Wetlands.", "fq": ""}
 {"id": "world-of-warcraft|166552", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Dragonspawn", "t": "Red Dragonspawn"}
 {"id": "world-of-warcraft|166555", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redpath%27s_Shield", "t": "Redpath's Shield"}
 {"id": "world-of-warcraft|166556", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Skeletal_Warhorse", "t": "Red Skeletal Warhorse"}
@@ -214,14 +214,14 @@
 {"id": "world-of-warcraft|166729", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redbelly_Mandarin", "t": "Redbelly Mandarin"}
 {"id": "world-of-warcraft|166731", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Bean_Bun", "t": "Red Bean Bun"}
 {"id": "world-of-warcraft|166733", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Panda", "t": "Red Panda"}
-{"id": "world-of-warcraft|166735", "b": 1, "n": "Kor Dawnchaser", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Kor_Dawnchaser", "s": "Kor Dawnchaser, weaning name Redhorn, is one of the twin sons of Sunwalker Dezco and Leza Dawnchaser.", "t": "Kor Dawnchaser"}
+{"id": "world-of-warcraft|166735", "u": "https://warcraft.wiki.gg/wiki/Kor_Dawnchaser", "t": "Kor Dawnchaser", "b": 1, "n": "Kor Dawnchaser", "p": [], "x": [], "f": [], "z": "none stated: Horde member raised by Golden Lotus, no ability stated", "st": "game", "s": "Kor Dawnchaser is one of the twin sons of Sunwalker Dezco and Leza Dawnchaser.", "fq": ""}
 {"id": "world-of-warcraft|166737", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Stone_Run", "t": "Red Stone Run"}
-{"id": "world-of-warcraft|166739", "b": 1, "n": "Redclaw the Feral", "p": [], "x": ["enrage", "rending claws"], "f": [], "z": "none stated: Abilities lists only Enrage and Rending Claws with no description", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Redclaw_the_Feral", "s": "Redclaw the Feral is found at in a cave just north of Sabermaw.", "t": "Redclaw the Feral"}
+{"id": "world-of-warcraft|166739", "u": "https://wowpedia.fandom.com/wiki/Redclaw_the_Feral", "t": "Redclaw the Feral", "b": 1, "n": "Redclaw the Feral", "p": [], "x": ["enrage", "rending claws"], "f": [], "z": "", "st": "game", "s": "Redclaw the Feral is found at 73.5 58.1 Nagrand (alternate universe) in a cave just north of Sabermaw.", "fq": ""}
 {"id": "world-of-warcraft|166742", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Drake_Egg", "t": "Red Drake Egg"}
 {"id": "world-of-warcraft|166743", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Goren_Egg", "t": "Red Goren Egg"}
 {"id": "world-of-warcraft|166746", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Redeem_iCoke_Prize_Voucher", "t": "Redeem iCoke Prize Voucher"}
 {"id": "world-of-warcraft|166752", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Walker_clan_%28film_universe%29", "t": "Red Walker clan (film universe)"}
-{"id": "world-of-warcraft|166754", "b": 1, "n": "Red Riding Hood", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Red_Riding_Hood", "s": "Red Riding Hood is a gnome located in Karazhan.", "t": "Red Riding Hood"}
+{"id": "world-of-warcraft|166754", "u": "https://wowpedia.fandom.com/wiki/Red_Riding_Hood", "t": "Red Riding Hood", "b": 1, "n": "Red Riding Hood", "p": [], "x": [], "f": [], "z": "none stated: gnome party guest, no ability stated", "st": "game", "s": "Red Riding Hood is a gnome located in Karazhan.", "fq": ""}
 {"id": "world-of-warcraft|166756", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Blade", "t": "Red Blade"}
 {"id": "world-of-warcraft|166757", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red-Hot_Coal", "t": "Red-Hot Coal"}
 {"id": "world-of-warcraft|166758", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Red_Blade_Rum", "t": "Red Blade Rum"}

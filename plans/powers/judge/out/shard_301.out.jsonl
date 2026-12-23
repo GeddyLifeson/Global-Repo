@@ -22,16 +22,16 @@
 {"id": "world-of-warcraft|295191", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Splintered_Spark_of_Dreams", "t": "Splintered Spark of Dreams"}
 {"id": "world-of-warcraft|295238", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Splice_%27n_Dice", "t": "Splice 'n Dice"}
 {"id": "world-of-warcraft|295258", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spreader_Hatchery", "t": "Spreader Hatchery"}
-{"id": "world-of-warcraft|295317", "b": 1, "n": "companion\nSqually", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Squally", "s": "Squally is a stormrook companion.", "t": "Squally"}
+{"id": "world-of-warcraft|295317", "u": "https://warcraft.wiki.gg/wiki/Squally", "t": "Squally", "b": 1, "n": "Squally", "p": [{"id": "flight", "m": 1, "q": "Though this little one's flight training has yet to be completed, their playfulness and enthusiasm are already fully grown.", "c": "l"}], "x": ["storm breath", "sear magic", "flock", "alpha strike", "lightning shield", "call lightning"], "f": [], "z": "", "st": "game", "s": "companion Squally is a stormrook companion.", "fq": ""}
 {"id": "world-of-warcraft|295372", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring_Butterfly_Polearm", "t": "Spring Butterfly Polearm"}
 {"id": "world-of-warcraft|295373", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring_Butterfly_Mace", "t": "Spring Butterfly Mace"}
 {"id": "world-of-warcraft|295395", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring_Butterfly_Wand", "t": "Spring Butterfly Wand"}
 {"id": "world-of-warcraft|295400", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring_Butterfly_Longbow", "t": "Spring Butterfly Longbow"}
 {"id": "world-of-warcraft|295430", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring-Powered_Undermine_Chair", "t": "Spring-Powered Undermine Chair"}
 {"id": "world-of-warcraft|295436", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spring-Powered_Pointer", "t": "Spring-Powered Pointer"}
-{"id": "world-of-warcraft|295463", "b": 1, "n": "City of Threads\nSrax'run", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Srax%27run", "s": "Srax'run is a nerubian found in the Burrows in the City of Threads.", "t": "Srax'run"}
+{"id": "world-of-warcraft|295463", "u": "https://warcraft.wiki.gg/wiki/Srax%27run", "t": "Srax'run", "b": 1, "n": "Srax'run", "p": [], "x": [], "f": [], "z": "none stated: nerubian NPC quest giver; no ability stated", "st": "game", "s": "City of Threads Srax'run is a nerubian found in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|295485", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stabilized_Derivate", "t": "Stabilized Derivate"}
-{"id": "world-of-warcraft|295486", "b": 1, "n": "Stacks Topskimmer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stacks_Topskimmer", "s": "Stacks Topskimmer is a goblin found at the Incontinental Hotel in Undermine.", "t": "Stacks Topskimmer"}
+{"id": "world-of-warcraft|295486", "u": "https://warcraft.wiki.gg/wiki/Stacks_Topskimmer", "t": "Stacks Topskimmer", "b": 1, "n": "Stacks Topskimmer", "p": [], "x": [], "f": [], "z": "none stated: goblin vendor at Incontinental Hotel; no ability stated", "st": "game", "s": "Stacks Topskimmer is a goblin found at the Incontinental Hotel in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|295490", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sssensational%21", "t": "Sssensational!"}
 {"id": "world-of-warcraft|295492", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stack_of_Bandages", "t": "Stack of Bandages"}
 {"id": "world-of-warcraft|295493", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sszorak%27s_Ferocity", "t": "Sszorak's Ferocity"}
@@ -52,14 +52,14 @@
 {"id": "world-of-warcraft|295647", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steady_Snap", "t": "Steady Snap"}
 {"id": "world-of-warcraft|295660", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Starved_Crawler", "t": "Starved Crawler"}
 {"id": "world-of-warcraft|295703", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamy_Romance_Novels", "t": "Steamy Romance Novels"}
-{"id": "world-of-warcraft|295734", "b": 1, "n": "Stello", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stello", "s": "Stello is a goblin located near the Incontinental Hotel in the Undermine.", "t": "Stello"}
+{"id": "world-of-warcraft|295734", "u": "https://warcraft.wiki.gg/wiki/Stello", "t": "Stello", "b": 1, "n": "Stello", "p": [], "x": [], "f": [], "z": "none stated: goblin located in Undermine; no ability stated", "st": "game", "s": "Stello is a goblin located near the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|295750", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steamwheedle_Runoff", "t": "Steamwheedle Runoff"}
 {"id": "world-of-warcraft|295757", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Steelgaze_Basilisk", "t": "Steelgaze Basilisk"}
 {"id": "world-of-warcraft|295774", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sting_Like_a_Bee", "t": "Sting Like a Bee"}
 {"id": "world-of-warcraft|295820", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sticky_Surge", "t": "Sticky Surge"}
 {"id": "world-of-warcraft|295822", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sticky_Gossamer_Sac", "t": "Sticky Gossamer Sac"}
 {"id": "world-of-warcraft|295837", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sterling_Alloy", "t": "Sterling Alloy"}
-{"id": "world-of-warcraft|295853", "b": 1, "n": "Stoltria", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Stoltria", "s": "Stoltria was the second-in-command of Levarian during the War of the Scaleborn.", "t": "Stoltria"}
+{"id": "world-of-warcraft|295853", "u": "https://warcraft.wiki.gg/wiki/Stoltria", "t": "Stoltria", "b": 1, "n": "Stoltria", "p": [], "x": [], "f": [], "z": "none stated: second-in-command of Levarian; no ability stated", "st": "game", "s": "Stoltria was the second-in-command of Levarian during the War of the Scaleborn.", "fq": ""}
 {"id": "world-of-warcraft|295897", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stolen_Kirin_Tor_Artifacts", "t": "Stolen Kirin Tor Artifacts"}
 {"id": "world-of-warcraft|295898", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stolen_Loader", "t": "Stolen Loader"}
 {"id": "world-of-warcraft|295923", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Stone_Guard%27s_Badge", "t": "Stone Guard's Badge"}
@@ -127,7 +127,7 @@
 {"id": "world-of-warcraft|296439", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strength_of_Purpose", "t": "Strength of Purpose"}
 {"id": "world-of-warcraft|296443", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strength_of_the_Black_Ox", "t": "Strength of the Black Ox"}
 {"id": "world-of-warcraft|296455", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strength_of_the_Warden", "t": "Strength of the Warden"}
-{"id": "world-of-warcraft|296462", "b": 1, "n": "Strength of Beledar", "p": [], "x": [], "f": [], "z": "none stated: abilities are ordinary bear attacks (maul, roar), no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Strength_of_Beledar", "s": "Strength of Beledar is a bear located south of Velhan's Claim in Hallowfall.", "t": "Strength of Beledar"}
+{"id": "world-of-warcraft|296462", "u": "https://warcraft.wiki.gg/wiki/Strength_of_Beledar", "t": "Strength of Beledar", "b": 1, "n": "Strength of Beledar", "p": [], "x": ["vicious maul", "piercing roar", "shadow corruption", "grasping maul", "haunting roar", "shadow magic"], "f": [], "z": "", "st": "game", "s": "Strength of Beledar is a bear located south of Velhan's Claim in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|296465", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strategist%3A_The_War_Within_Season_1", "t": "Strategist: The War Within Season 1"}
 {"id": "world-of-warcraft|296476", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strategist%3A_The_War_Within_Season_2", "t": "Strategist: The War Within Season 2"}
 {"id": "world-of-warcraft|296477", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Strategist%3A_The_War_Within_Season_3", "t": "Strategist: The War Within Season 3"}
@@ -170,13 +170,13 @@
 {"id": "world-of-warcraft|297478", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoned_Visage", "t": "Summoned Visage"}
 {"id": "world-of-warcraft|297483", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Successfully_Stress_Test_CN_Realms", "t": "Successfully Stress Test CN Realms"}
 {"id": "world-of-warcraft|297485", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sul%27lithuz_Warder", "t": "Sul'lithuz Warder"}
-{"id": "world-of-warcraft|297487", "b": 1, "n": "Suds", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Suds", "s": "Suds is a goblin located in front of the Incontinental Hotel in the Undermine.", "t": "Suds"}
+{"id": "world-of-warcraft|297487", "u": "https://warcraft.wiki.gg/wiki/Suds", "t": "Suds", "b": 1, "n": "Suds", "p": [], "x": [], "f": [], "z": "none stated: janitor NPC in Undermine; no ability stated", "st": "game", "s": "Suds is a goblin located in front of the Incontinental Hotel in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|297495", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summon_Elemental_Familiar", "t": "Summon Elemental Familiar"}
 {"id": "world-of-warcraft|297503", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summon_Archincubus", "t": "Summon Archincubus"}
 {"id": "world-of-warcraft|297504", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summit_Sprite", "t": "Summit Sprite"}
 {"id": "world-of-warcraft|297513", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sullen_Cloudstrider", "t": "Sullen Cloudstrider"}
 {"id": "world-of-warcraft|297521", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sufaadi", "t": "Sufaadi"}
-{"id": "world-of-warcraft|297555", "b": 1, "n": "Isle of Dorn\nSundraskeld", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sundraskeld", "s": "Sundraskeld is a mountain giant located on the Isle of Dorn.", "t": "Sundraskeld"}
+{"id": "world-of-warcraft|297555", "u": "https://warcraft.wiki.gg/wiki/Sundraskeld", "t": "Sundraskeld", "b": 1, "n": "Sundraskeld", "p": [], "x": [], "f": [], "z": "none stated: mountain giant on Isle of Dorn; no ability stated", "st": "game", "s": "Isle of Dorn Sundraskeld is a mountain giant located on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|297591", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sundered_Destroyer", "t": "Sundered Destroyer"}
 {"id": "world-of-warcraft|297609", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoning_101", "t": "Summoning 101"}
 {"id": "world-of-warcraft|297610", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Summoning_404", "t": "Summoning 404"}
@@ -225,9 +225,9 @@
 {"id": "world-of-warcraft|298151", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Swing_and_a_Miss", "t": "Swing and a Miss"}
 {"id": "world-of-warcraft|298167", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sweet_and_Sour_Meatballs", "t": "Sweet and Sour Meatballs"}
 {"id": "world-of-warcraft|298168", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sweet_and_Spicy_Soup", "t": "Sweet and Spicy Soup"}
-{"id": "world-of-warcraft|298190", "b": 1, "n": "Sweety", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Sweety", "s": "Sweety is a stagshell located in Umbral Bazaar in the City of Threads.", "t": "Sweety"}
-{"id": "world-of-warcraft|298211", "b": 1, "n": "Ta'resarra", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ta%27resarra", "s": "Ta'resarra is a broker flight master located at the docks of Tazavesh, the Veiled Market.", "t": "Ta'resarra"}
-{"id": "world-of-warcraft|298252", "b": 1, "n": "Ta'xor", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ta%27xor", "s": "Ta'xor is a broker located in Tazavesh's Bazaar of Tangible Delights on K'aresh.", "t": "Ta'xor"}
+{"id": "world-of-warcraft|298190", "u": "https://warcraft.wiki.gg/wiki/Sweety", "t": "Sweety", "b": 1, "n": "Sweety", "p": [], "x": [], "f": [], "z": "none stated: stagshell creature; no ability stated", "st": "game", "s": "Sweety is a stagshell located in Umbral Bazaar in the City of Threads.", "fq": ""}
+{"id": "world-of-warcraft|298211", "u": "https://warcraft.wiki.gg/wiki/Ta%27resarra", "t": "Ta'resarra", "b": 1, "n": "Ta'resarra", "p": [], "x": [], "f": [], "z": "none stated: broker flight master NPC; flight master is a title", "st": "game", "s": "Ta'resarra is a broker flight master located at the docks of Tazavesh, the Veiled Market.", "fq": ""}
+{"id": "world-of-warcraft|298252", "u": "https://warcraft.wiki.gg/wiki/Ta%27xor", "t": "Ta'xor", "b": 1, "n": "Ta'xor", "p": [], "x": [], "f": [], "z": "none stated: broker NPC in Tazavesh; no ability stated", "st": "game", "s": "Ta'xor is a broker located in Tazavesh's Bazaar of Tangible Delights on K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|298258", "b": 0, "u": "https://warcraft.wiki.gg/wiki/T%27uure%2C_Remnant_of_the_Naaru", "t": "T'uure, Remnant of the Naaru"}
 {"id": "world-of-warcraft|298261", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ta%27readon%27s_Mount_Voucher", "t": "Ta'readon's Mount Voucher"}
 {"id": "world-of-warcraft|298274", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tabard_of_the_Gilded_Collapsed_Star", "t": "Tabard of the Gilded Collapsed Star"}
@@ -238,7 +238,7 @@
 {"id": "world-of-warcraft|298337", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tail_Smash_X", "t": "Tail Smash X"}
 {"id": "world-of-warcraft|298362", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tabard_of_the_Nebulous_Collapsed_Star", "t": "Tabard of the Nebulous Collapsed Star"}
 {"id": "world-of-warcraft|298373", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tag%21", "t": "Tag!"}
-{"id": "world-of-warcraft|298383", "b": 1, "n": "Tallegosa", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tallegosa", "s": "Tallegosa was one of the drakes that Talinstrasz believed had been stolen from primal nests as an egg and infused with Order magic.", "t": "Tallegosa"}
+{"id": "world-of-warcraft|298383", "u": "https://warcraft.wiki.gg/wiki/Tallegosa", "t": "Tallegosa", "b": 1, "n": "Tallegosa", "p": [], "x": ["order magic"], "f": [], "z": "", "st": "game", "s": "Tallegosa was one of the drakes that Talinstrasz believed had been stolen from primal nests as an egg and infused with Order magic.", "fq": ""}
 {"id": "world-of-warcraft|298395", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Talents_%26_Spellbook", "t": "Talents & Spellbook"}
 {"id": "world-of-warcraft|298412", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Talebound", "t": "Talebound"}
 {"id": "world-of-warcraft|298450", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tanaris_Sandworm", "t": "Tanaris Sandworm"}

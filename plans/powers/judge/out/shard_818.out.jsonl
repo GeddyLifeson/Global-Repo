@@ -4,7 +4,7 @@
 {"id": "world-of-warcraft|303951", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venture_Co._Sawblade", "t": "Venture Co. Sawblade"}
 {"id": "world-of-warcraft|303952", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venting_Vambraces", "t": "Venting Vambraces"}
 {"id": "world-of-warcraft|303954", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venture_Co._Trove", "t": "Venture Co. Trove"}
-{"id": "world-of-warcraft|303956", "b": 1, "n": "Hallowfall\nVenox", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Venox", "s": "Venox is the worldsoul memory of an eye stalk located in Whispering Pool in Hallowfall during Worldsoul Memory: Reign of the Old Gods event.", "t": "Venox"}
+{"id": "world-of-warcraft|303956", "u": "https://warcraft.wiki.gg/wiki/Venox", "t": "Venox", "b": 1, "n": "Venox", "p": [{"id": "energy_beam", "m": 1, "q": "Caster fires a beam of shadow energy at their target", "c": "h"}], "x": ["shadow magic", "spine eruption"], "f": [], "z": "", "st": "game", "s": "Hallowfall Venox is the worldsoul memory of an eye stalk located in Whispering Pool in Hallowfall during Worldsoul Memory: Reign of the Old Gods event.", "fq": ""}
 {"id": "world-of-warcraft|303962", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venomscale_Scorpling", "t": "Venomscale Scorpling"}
 {"id": "world-of-warcraft|303963", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venthyr_Brawler", "t": "Venthyr Brawler"}
 {"id": "world-of-warcraft|303967", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venomous_Vestments", "t": "Venomous Vestments"}
@@ -23,7 +23,7 @@
 {"id": "world-of-warcraft|303983", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venomwing", "t": "Venomwing"}
 {"id": "world-of-warcraft|303984", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venomous_Mournbat", "t": "Venomous Mournbat"}
 {"id": "world-of-warcraft|303985", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venture_Labor", "t": "Venture Labor"}
-{"id": "world-of-warcraft|303987", "b": 1, "n": "NPC\nVentaari Brightwish", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ventaari_Brightwish", "s": "Ventaari Brightwish is a Skyborne located in Thendal Village on Zephras Isle.", "t": "Ventaari Brightwish"}
+{"id": "world-of-warcraft|303987", "u": "https://warcraft.wiki.gg/wiki/Ventaari_Brightwish", "t": "Ventaari Brightwish", "b": 1, "n": "Ventaari Brightwish", "p": [], "x": ["skysight"], "f": [], "z": "", "st": "game", "s": "NPC Ventaari Brightwish is a Skyborne located in Thendal Village on Zephras Isle.", "fq": ""}
 {"id": "world-of-warcraft|303988", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venture_Company_Legguards", "t": "Venture Company Legguards"}
 {"id": "world-of-warcraft|303990", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Venture_Co._Clearclutter", "t": "Venture Co. Clearclutter"}
 {"id": "world-of-warcraft|303991", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Dreamscribed_Cuffs", "t": "Verdant Dreamscribed Cuffs"}
@@ -83,7 +83,7 @@
 {"id": "world-of-warcraft|304052", "b": 2, "k": "weapon", "n": "Verdant Gladiator's Sickle", "m": 1, "q": "Verdant Gladiator's Sickle is sold by Calderax in Valdrakken", "c": "m", "p": [], "u": "https://warcraft.wiki.gg/wiki/Verdant_Gladiator%27s_Sickle", "s": "Verdant Gladiator's Sickle is sold by Calderax in Valdrakken for .", "t": "Verdant Gladiator's Sickle"}
 {"id": "world-of-warcraft|304053", "b": 2, "k": "weapon", "n": "Verdant Gladiator's Dagger", "m": 1, "q": "Verdant Gladiator's Dagger is sold by Calderax in Valdrakken", "c": "m", "p": [], "u": "https://warcraft.wiki.gg/wiki/Verdant_Gladiator%27s_Dagger", "s": "Verdant Gladiator's Dagger is sold by Calderax in Valdrakken for .", "t": "Verdant Gladiator's Dagger"}
 {"id": "world-of-warcraft|304054", "b": 2, "k": "weapon", "n": "Verdant Gladiator's Axe", "m": 1, "q": "Verdant Gladiator's Axe is sold by Calderax in Valdrakken", "c": "m", "p": [], "u": "https://warcraft.wiki.gg/wiki/Verdant_Gladiator%27s_Axe", "s": "Verdant Gladiator's Axe is sold by Calderax in Valdrakken for .", "t": "Verdant Gladiator's Axe"}
-{"id": "world-of-warcraft|304056", "b": 1, "n": "Vernon Whitlock", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vernon_Whitlock", "s": "Vernon Whitlock is a worgen located in the Steam Pools in Feralas during Love is in the Air.", "t": "Vernon Whitlock"}
+{"id": "world-of-warcraft|304056", "u": "https://warcraft.wiki.gg/wiki/Vernon_Whitlock", "t": "Vernon Whitlock", "b": 1, "n": "Vernon Whitlock", "p": [], "x": [], "f": [], "z": "none stated: worgen duelist, no ability stated", "st": "game", "s": "Vernon Whitlock is a worgen located in the Steam Pools in Feralas during Love is in the Air.", "fq": ""}
 {"id": "world-of-warcraft|304058", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Versatile_Diamond", "t": "Versatile Diamond"}
 {"id": "world-of-warcraft|304059", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Versatile_Peddler%27s_Trinkets", "t": "Versatile Peddler's Trinkets"}
 {"id": "world-of-warcraft|304060", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vermillion_Imperial_Lynx", "t": "Vermillion Imperial Lynx"}
@@ -97,9 +97,9 @@
 {"id": "world-of-warcraft|304068", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vermillion_Patron%27s_Boots", "t": "Vermillion Patron's Boots"}
 {"id": "world-of-warcraft|304071", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Terrace", "t": "Verdant Terrace"}
 {"id": "world-of-warcraft|304072", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Dreambreaker", "t": "Verdant Dreambreaker"}
-{"id": "world-of-warcraft|304074", "b": 1, "n": "Vesper Stormiron", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vesper_Stormiron", "s": "Vesper Stormiron is an Arathi located in Torchlight Mine in Hallowfall.", "t": "Vesper Stormiron"}
-{"id": "world-of-warcraft|304075", "b": 1, "n": "Verdant Hulk", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Verdant_Hulk", "s": "Verdant Hulk is a genesaur located in the Living Grotto in the Ringing Deeps.", "t": "Verdant Hulk"}
-{"id": "world-of-warcraft|304076", "b": 1, "n": "Veridia", "p": [], "x": [], "f": [], "z": "none stated: pet battle abilities only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Veridia", "s": "Veridia is a green whelp located in Thorium Point in the Searing Gorge.", "t": "Veridia"}
+{"id": "world-of-warcraft|304074", "u": "https://warcraft.wiki.gg/wiki/Vesper_Stormiron", "t": "Vesper Stormiron", "b": 1, "n": "Vesper Stormiron", "p": [], "x": ["sentry flare"], "f": [], "z": "", "st": "game", "s": "Vesper Stormiron is an Arathi located in Torchlight Mine in Hallowfall.", "fq": ""}
+{"id": "world-of-warcraft|304075", "u": "https://warcraft.wiki.gg/wiki/Verdant_Hulk", "t": "Verdant Hulk", "b": 1, "n": "Verdant Hulk", "p": [], "x": ["domineering gore", "bleeding"], "f": [], "z": "", "st": "game", "s": "Verdant Hulk is a genesaur located in the Living Grotto in the Ringing Deeps.", "fq": ""}
+{"id": "world-of-warcraft|304076", "u": "https://warcraft.wiki.gg/wiki/Veridia", "t": "Veridia", "b": 1, "n": "Veridia", "p": [], "x": ["emerald bite", "emerald dream", "emerald presence"], "f": [], "z": "", "st": "game", "s": "Veridia is a green whelp located in Thorium Point in the Searing Gorge.", "fq": ""}
 {"id": "world-of-warcraft|304077", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_patron%27s_Elegance", "t": "Verdant patron's Elegance"}
 {"id": "world-of-warcraft|304078", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Patron%27s_Blazer", "t": "Verdant Patron's Blazer"}
 {"id": "world-of-warcraft|304079", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Patron%27s_Boots", "t": "Verdant Patron's Boots"}
@@ -114,7 +114,7 @@
 {"id": "world-of-warcraft|304088", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Versatile_Peddler%27s_Pauldrons", "t": "Versatile Peddler's Pauldrons"}
 {"id": "world-of-warcraft|304089", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Versatile_Peddler%27s_Tunic", "t": "Versatile Peddler's Tunic"}
 {"id": "world-of-warcraft|304090", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Versatile_Peddler%27s_Turban", "t": "Versatile Peddler's Turban"}
-{"id": "world-of-warcraft|304092", "b": 1, "n": "Vesper Churnmoat", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vesper_Churnmoat", "s": "Vesper Churnmoat is the corrupted armor rummager of the Flame's Radiance, located at Morgaen's Tears in Hallowfall as part of the Flame's Radiance and the Nightfall scenario.", "t": "Vesper Churnmoat"}
+{"id": "world-of-warcraft|304092", "u": "https://warcraft.wiki.gg/wiki/Vesper_Churnmoat", "t": "Vesper Churnmoat", "b": 1, "n": "Vesper Churnmoat", "p": [], "x": ["corrupted"], "f": [], "z": "", "st": "game", "s": "Vesper Churnmoat is the corrupted armor rummager of the Flame's Radiance, located at Morgaen's Tears in Hallowfall as part of the Flame's Radiance and the Nightfall scenario.", "fq": ""}
 {"id": "world-of-warcraft|304094", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Seed", "t": "Verdant Seed"}
 {"id": "world-of-warcraft|304095", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Mallard", "t": "Verdant Mallard"}
 {"id": "world-of-warcraft|304096", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Versatile_Emerald", "t": "Versatile Emerald"}
@@ -128,7 +128,7 @@
 {"id": "world-of-warcraft|304108", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Stalker_Sludge", "t": "Verdant Stalker Sludge"}
 {"id": "world-of-warcraft|304116", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Rutaani_Seed", "t": "Verdant Rutaani Seed"}
 {"id": "world-of-warcraft|304117", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vereesa%27s_Journal", "t": "Vereesa's Journal"}
-{"id": "world-of-warcraft|304118", "b": 1, "n": "Verna", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Verna", "s": "Verna is a frog found on Gus' hand in the Vatworks in Undermine.", "t": "Verna"}
+{"id": "world-of-warcraft|304118", "u": "https://warcraft.wiki.gg/wiki/Verna", "t": "Verna", "b": 1, "n": "Verna", "p": [], "x": [], "f": [], "z": "none stated: frog found on Gus' hand, no ability stated", "st": "game", "s": "Verna is a frog found on Gus' hand in the Vatworks in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|304119", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Very_Rude_Ruffian", "t": "Very Rude Ruffian"}
 {"id": "world-of-warcraft|304121", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Valdrakken_Vase", "t": "Verdant Valdrakken Vase"}
 {"id": "world-of-warcraft|304128", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Verdant_Gladiator%27s_Silk_Tunic", "t": "Verdant Gladiator's Silk Tunic"}
@@ -218,10 +218,10 @@
 {"id": "world-of-warcraft|304219", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vestment_of_the_Chromatic_Hydra", "t": "Vestment of the Chromatic Hydra"}
 {"id": "world-of-warcraft|304220", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vestment_of_the_Burning_Scroll", "t": "Vestment of the Burning Scroll"}
 {"id": "world-of-warcraft|304222", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vest_of_the_River", "t": "Vest of the River"}
-{"id": "world-of-warcraft|304224", "b": 1, "n": "Vexie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vexie", "s": "Vexie is a house cat found sleeping on a shelf in Like Clockwork in Dalaran.", "t": "Vexie"}
-{"id": "world-of-warcraft|304226", "b": 1, "n": "Veytar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Veytar", "s": "Veytar is Stormrider Gurnot's stormrook found on the Isle of Dorn.", "t": "Veytar"}
+{"id": "world-of-warcraft|304224", "u": "https://warcraft.wiki.gg/wiki/Vexie", "t": "Vexie", "b": 1, "n": "Vexie", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "Vexie is a house cat found sleeping on a shelf in Like Clockwork in Dalaran.", "fq": ""}
+{"id": "world-of-warcraft|304226", "u": "https://warcraft.wiki.gg/wiki/Veytar", "t": "Veytar", "b": 1, "n": "Veytar", "p": [], "x": [], "f": [], "z": "none stated: Gurnot's stormrook, no ability stated", "st": "game", "s": "Veytar is Stormrider Gurnot's stormrook found on the Isle of Dorn.", "fq": ""}
 {"id": "world-of-warcraft|304231", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vexie_and_the_Geargrinders", "t": "Vexie and the Geargrinders"}
-{"id": "world-of-warcraft|304232", "b": 1, "n": "__NOTOC__\nVexie Fullthrottle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vexie_Fullthrottle", "s": "__NOTOC__ Vexie Fullthrottle is a goblin located in the Liberation of Undermine.", "t": "Vexie Fullthrottle"}
+{"id": "world-of-warcraft|304232", "u": "https://warcraft.wiki.gg/wiki/Vexie_Fullthrottle", "t": "Vexie Fullthrottle", "b": 1, "n": "Vexie Fullthrottle", "p": [], "x": [], "f": [], "z": "none stated: goblin, no ability stated", "st": "game", "s": "__NOTOC__ Vexie Fullthrottle is a goblin located in the Liberation of Undermine.", "fq": ""}
 {"id": "world-of-warcraft|304233", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vexie%27s_Pit_Whistle", "t": "Vexie's Pit Whistle"}
 {"id": "world-of-warcraft|304234", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vessel_of_the_Beverage", "t": "Vessel of the Beverage"}
 {"id": "world-of-warcraft|304235", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Veteran_Sparkcaster", "t": "Veteran Sparkcaster"}
@@ -234,7 +234,7 @@
 {"id": "world-of-warcraft|304243", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vestments_of_Night_Eternal", "t": "Vestments of Night Eternal"}
 {"id": "world-of-warcraft|304246", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vessel_of_Tortured_Souls", "t": "Vessel of Tortured Souls"}
 {"id": "world-of-warcraft|304247", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vest_of_the_Howling_Gale", "t": "Vest of the Howling Gale"}
-{"id": "world-of-warcraft|304248", "b": 1, "n": "Vexaroth", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Vexaroth", "s": "Vexaroth is an arcane elemental in the Voidscar Arena.", "t": "Vexaroth"}
+{"id": "world-of-warcraft|304248", "u": "https://warcraft.wiki.gg/wiki/Vexaroth", "t": "Vexaroth", "b": 1, "n": "Vexaroth", "p": [{"id": "gravity_repulse", "m": 1, "q": "Knocks all enemies within 60 yards of the caster back.", "c": "l"}], "x": ["arcane magic", "arcane missiles", "arcane nova", "explosive spheres", "gatekeeper"], "f": [], "z": "", "st": "game", "s": "Vexaroth is an arcane elemental in the Voidscar Arena.", "fq": ""}
 {"id": "world-of-warcraft|304250", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vest_of_Darkened_Deceit", "t": "Vest of Darkened Deceit"}
 {"id": "world-of-warcraft|304251", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Vest_of_Infinite_Gravity", "t": "Vest of Infinite Gravity"}
 {"id": "world-of-warcraft|304255", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Veteran_Supporter", "t": "Veteran Supporter"}

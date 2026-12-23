@@ -8,11 +8,11 @@
 {"id": "xenoblade|14810", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purger_Queen_Qmoeva", "t": "Purger Queen Qmoeva"}
 {"id": "xenoblade|14811", "b": 2, "k": "weapon", "n": "Proto Assault Rifle", "m": 1, "q": "The Proto Assault Rifle is a ranged weapon in Xenoblade Chronicles X.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Proto_Assault_Rifle", "s": "The Proto Assault Rifle is a ranged weapon in Xenoblade Chronicles X.", "t": "Proto Assault Rifle"}
 {"id": "xenoblade|14812", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Scout", "t": "Prone Scout"}
-{"id": "xenoblade|14813", "b": 1, "n": "Quincy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quincy", "s": "Quincy (Japanese: , Kuinshī) is an NPC in Xenoblade Chronicles X.", "t": "Quincy"}
+{"id": "xenoblade|14813", "u": "https://xenoblade.fandom.com/wiki/Quincy", "t": "Quincy", "b": 1, "n": "Quincy", "p": [], "x": [], "f": [], "z": "none stated: NPC team leader, no ability stated", "st": "game", "s": "Quincy (Japanese: , Kuinshī) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14814", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Eagle", "t": "Prone Eagle"}
 {"id": "xenoblade|14815", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Judge", "t": "Prone Judge"}
 {"id": "xenoblade|14816", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prospective_Partners", "t": "Prospective Partners"}
-{"id": "xenoblade|14817", "b": 1, "n": "Pulala", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pulala", "s": "Pulala (English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Pulala"}
+{"id": "xenoblade|14817", "u": "https://xenoblade.fandom.com/wiki/Pulala", "t": "Pulala", "b": 1, "n": "Pulala", "p": [], "x": [], "f": [], "z": "none stated: NPC found at night, no ability stated", "st": "game", "s": "Pulala (English dub: /ˌpuːˈlɑːˌlɑː/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14818", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Fury", "t": "Prone Fury"}
 {"id": "xenoblade|14819", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Vix_Owl", "t": "Prone Vix Owl"}
 {"id": "xenoblade|14820", "b": 2, "k": "armor", "n": "Prototype Headset", "m": 1, "q": "It is part of Cross's initial equipment and is not obtainable by any other means.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Prototype_Headset", "s": "The Prototype Headset is BLADE Wear head armor in and .", "t": "Prototype Headset"}
@@ -21,8 +21,8 @@
 {"id": "xenoblade|14823", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Queen%27s_Rapture", "t": "Queen's Rapture"}
 {"id": "xenoblade|14824", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rabbit_Research", "t": "Rabbit Research"}
 {"id": "xenoblade|14825", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Eater", "t": "Prone Eater"}
-{"id": "xenoblade|14826", "b": 1, "n": "Quince", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quince", "s": "Quince (Japanese: , Kuinsu) is an NPC in Xenoblade Chronicles X.", "t": "Quince"}
-{"id": "xenoblade|14827", "b": 1, "n": "Pyotr, the Shepherd", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pyotr%2C_the_Shepherd", "s": "Pyotr, the Shepherd (Japanese: , Hitsujikai no Pyōtoru) is a Tyrant in Xenoblade Chronicles X.", "t": "Pyotr, the Shepherd"}
+{"id": "xenoblade|14826", "u": "https://xenoblade.fandom.com/wiki/Quince", "t": "Quince", "b": 1, "n": "Quince", "p": [], "x": [], "f": [], "z": "none stated: NPC found on North Founders Street, no ability stated", "st": "game", "s": "Quince (Japanese: , Kuinsu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|14827", "u": "https://xenoblade.fandom.com/wiki/Pyotr%2C_the_Shepherd", "t": "Pyotr, the Shepherd", "b": 1, "n": "Pyotr, the Shepherd", "p": [], "x": ["tyrant punch", "ether shot", "rock toss", "roar", "sledgehammer", "ether explosion", "flying body press", "guard", "enraged state", "damage resistance"], "f": [], "z": "", "st": "game", "s": "Pyotr, the Shepherd (Japanese: , Hitsujikai no Pyōtoru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14829", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pursuit_Satellis_Alpha", "t": "Pursuit Satellis Alpha"}
 {"id": "xenoblade|14830", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pursuit_Satellis_Beta", "t": "Pursuit Satellis Beta"}
 {"id": "xenoblade|14831", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pursuit_Satellis_Gamma", "t": "Pursuit Satellis Gamma"}
@@ -56,16 +56,16 @@
 {"id": "xenoblade|14863", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purgovent_Jaw_Meat", "t": "Purgovent Jaw Meat"}
 {"id": "xenoblade|14864", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Sweet_Prone", "t": "Prone Sweet Prone"}
 {"id": "xenoblade|14865", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purge_Purgovent", "t": "Purge Purgovent"}
-{"id": "xenoblade|14866", "b": 1, "n": "Quiquat", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quiquat", "s": "Quiquat (Japanese: , Kikwatto) is an NPC in and .", "t": "Quiquat"}
+{"id": "xenoblade|14866", "u": "https://xenoblade.fandom.com/wiki/Quiquat", "t": "Quiquat", "b": 1, "n": "Quiquat", "p": [], "x": [], "f": [], "z": "none stated: NPC Ma-non, no ability stated", "st": "game", "s": "Quiquat (Japanese: , Kikwatto) is an NPC in and .", "fq": ""}
 {"id": "xenoblade|14867", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Qmoevan_Capacitor", "t": "Qmoevan Capacitor"}
 {"id": "xenoblade|14868", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Keeper", "t": "Prone Keeper"}
 {"id": "xenoblade|14869", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Fighter_%28Oblivia%29", "t": "Prone Fighter (Oblivia)"}
-{"id": "xenoblade|14870", "b": 1, "n": "Quegga Zeblaga", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quegga_Zeblaga", "s": "Quegga Zeblaga (Japanese: , Kuega Zebugara) is an NPC in Xenoblade Chronicles X.", "t": "Quegga Zeblaga"}
+{"id": "xenoblade|14870", "u": "https://xenoblade.fandom.com/wiki/Quegga_Zeblaga", "t": "Quegga Zeblaga", "b": 1, "n": "Quegga Zeblaga", "p": [], "x": [], "f": [], "z": "none stated: dead NPC Tree Clan Prone, no ability stated", "st": "game", "s": "Quegga Zeblaga (Japanese: , Kuega Zebugara) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14871", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Queen_Jacul", "t": "Queen Jacul"}
 {"id": "xenoblade|14872", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Hunting_Prowess", "t": "Prone Hunting Prowess"}
 {"id": "xenoblade|14874", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quegga%27s_Note", "t": "Quegga's Note"}
 {"id": "xenoblade|14875", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quegga%27s_Gift", "t": "Quegga's Gift"}
-{"id": "xenoblade|14876", "b": 1, "n": "Rada Valdileo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rada_Valdileo", "s": "Rada Valdileo is a NPC in Xenoblade Chronicles X.", "t": "Rada Valdileo"}
+{"id": "xenoblade|14876", "u": "https://xenoblade.fandom.com/wiki/Rada_Valdileo", "t": "Rada Valdileo", "b": 1, "n": "Rada Valdileo", "p": [], "x": [], "f": [], "z": "none stated: NPC on Ma-non Ship, no ability stated", "st": "game", "s": "Rada Valdileo is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14877", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pugilith_Pounder", "t": "Pugilith Pounder"}
 {"id": "xenoblade|14878", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purgovent_Purge", "t": "Purgovent Purge"}
 {"id": "xenoblade|14879", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Hearthkeeper", "t": "Prone Hearthkeeper"}
@@ -128,7 +128,7 @@
 {"id": "xenoblade|14941", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quality_Skin_%28XC1%29", "t": "Quality Skin (XC1)"}
 {"id": "xenoblade|14942", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quirky_Liver_%28XC1%29", "t": "Quirky Liver (XC1)"}
 {"id": "xenoblade|14943", "b": 2, "k": "armor", "n": "Prototype Boots", "m": 1, "q": "Prototype Boots are Light Wear leg armor in Xenoblade Chronicles X.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Prototype_Boots", "s": "Prototype Boots are Light Wear leg armor in Xenoblade Chronicles X.", "t": "Prototype Boots"}
-{"id": "xenoblade|14944", "b": 1, "n": "Pupunin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pupunin", "s": "Pupunin is an NPC in .", "t": "Pupunin"}
+{"id": "xenoblade|14944", "u": "https://xenoblade.fandom.com/wiki/Pupunin", "t": "Pupunin", "b": 1, "n": "Pupunin", "p": [], "x": [], "f": [], "z": "none stated: Nopon salvager NPC, no ability stated", "st": "game", "s": "Pupunin is an NPC in .", "fq": ""}
 {"id": "xenoblade|14945", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quoteletta", "t": "Quoteletta"}
 {"id": "xenoblade|14946", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quake_Rhinon", "t": "Quake Rhinon"}
 {"id": "xenoblade|14947", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Puffoundation", "t": "Puffoundation"}
@@ -153,16 +153,16 @@
 {"id": "xenoblade|14967", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pulverizing_Dunk", "t": "Pulverizing Dunk"}
 {"id": "xenoblade|14970", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Raflas_Blant_%28XC2%29", "t": "Raflas Blant (XC2)"}
 {"id": "xenoblade|14971", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radclyffe_Sovereign", "t": "Radclyffe Sovereign"}
-{"id": "xenoblade|14972", "b": 1, "n": "Ragi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ragi", "s": "Ragi is an NPC in .", "t": "Ragi"}
+{"id": "xenoblade|14972", "u": "https://xenoblade.fandom.com/wiki/Ragi", "t": "Ragi", "b": 1, "n": "Ragi", "p": [], "x": [], "f": [], "z": "none stated: Urayan quest giver NPC, no ability stated", "st": "game", "s": "Ragi is an NPC in . Ragi is an Urayan who can be found at the Farlaine Central Pools in the Kingdom of Uraya.", "fq": ""}
 {"id": "xenoblade|14973", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quietus_Aspid", "t": "Quietus Aspid"}
-{"id": "xenoblade|14974", "b": 1, "n": "Quiqui", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quiqui", "s": "Quiqui is an NPC in .", "t": "Quiqui"}
+{"id": "xenoblade|14974", "u": "https://xenoblade.fandom.com/wiki/Quiqui", "t": "Quiqui", "b": 1, "n": "Quiqui", "p": [], "x": [], "f": [], "z": "none stated: Nopon teacher NPC, no ability stated", "st": "game", "s": "Quiqui is an NPC in .", "fq": ""}
 {"id": "xenoblade|14975", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radys_Driver", "t": "Radys Driver"}
 {"id": "xenoblade|14976", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Proplater_Blacksmiths", "t": "Proplater Blacksmiths"}
 {"id": "xenoblade|14977", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quality_Control_Tower", "t": "Quality Control Tower"}
 {"id": "xenoblade|14978", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rabres_Aspid", "t": "Rabres Aspid"}
 {"id": "xenoblade|14979", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Puri_Leaf_Dumplings", "t": "Puri Leaf Dumplings"}
 {"id": "xenoblade|14980", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pucklip_Drink", "t": "Pucklip Drink"}
-{"id": "xenoblade|14981", "b": 1, "n": "Quisantro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quisantro", "s": "Quisantro is an NPC in .", "t": "Quisantro"}
+{"id": "xenoblade|14981", "u": "https://xenoblade.fandom.com/wiki/Quisantro", "t": "Quisantro", "b": 1, "n": "Quisantro", "p": [], "x": [], "f": [], "z": "none stated: Indoline Merc Mission giver, no ability stated", "st": "game", "s": "Quisantro is an NPC in .", "fq": ""}
 {"id": "xenoblade|14982", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Proof_of_Akatsuki%27s_Fall", "t": "Proof of Akatsuki's Fall"}
 {"id": "xenoblade|14983", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Raging_Screw", "t": "Raging Screw"}
 {"id": "xenoblade|14984", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pyra%27s_Baked_Redfish", "t": "Pyra's Baked Redfish"}
@@ -180,16 +180,16 @@
 {"id": "xenoblade|14998", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pur%C3%A9ed_Sculpin_Parfait", "t": "Puréed Sculpin Parfait"}
 {"id": "xenoblade|14999", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purestone", "t": "Purestone"}
 {"id": "xenoblade|15002", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Proof_of_Love", "t": "Proof of Love"}
-{"id": "xenoblade|15003", "b": 1, "n": "Punpun", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Punpun", "s": "Punpun is an NPC in .", "t": "Punpun"}
+{"id": "xenoblade|15003", "u": "https://xenoblade.fandom.com/wiki/Punpun", "t": "Punpun", "b": 1, "n": "Punpun", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC quest giver, no ability stated", "st": "game", "s": "Punpun is an NPC in full.", "fq": ""}
 {"id": "xenoblade|15004", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radiance_Bomb", "t": "Radiance Bomb"}
 {"id": "xenoblade|15005", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quicksilver", "t": "Quicksilver"}
 {"id": "xenoblade|15006", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Raging_Volff", "t": "Raging Volff"}
 {"id": "xenoblade|15007", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purifying_Falls", "t": "Purifying Falls"}
 {"id": "xenoblade|15009", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quarry_Colonnade", "t": "Quarry Colonnade"}
-{"id": "xenoblade|15010", "b": 1, "n": "Prosecutor Davrum", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Prosecutor_Davrum", "s": "Prosecutor Davrum (Japanese: , Ōhō no Doravurumu) is a Quest Exclusive Unique Monster in .", "t": "Prosecutor Davrum"}
-{"id": "xenoblade|15011", "b": 1, "n": "Quondam Grimbellum", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quondam_Grimbellum", "s": "Quondam Grimbellum (Japanese: , Bōshitsu no Gurimuberumu, Forgotten Grimbellum) is a Unique Monster in .", "t": "Quondam Grimbellum"}
-{"id": "xenoblade|15012", "b": 1, "n": "Ardred", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ardred", "s": "Qarz is a NPC in .", "t": "Ardred"}
-{"id": "xenoblade|15013", "b": 1, "n": "Raghman", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Raghman", "s": "Raghman is a NPC in .", "t": "Raghman"}
+{"id": "xenoblade|15010", "u": "https://xenoblade.fandom.com/wiki/Prosecutor_Davrum", "t": "Prosecutor Davrum", "b": 1, "n": "Prosecutor Davrum", "p": [], "x": ["fire breath", "counter attack", "physical attack"], "f": [], "z": "", "st": "game", "s": "Prosecutor Davrum (Japanese: , Ōhō no Doravurumu) is a Quest Exclusive Unique Monster in .", "fq": ""}
+{"id": "xenoblade|15011", "u": "https://xenoblade.fandom.com/wiki/Quondam_Grimbellum", "t": "Quondam Grimbellum", "b": 1, "n": "Quondam Grimbellum", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Quondam Grimbellum (Japanese: , Bōshitsu no Gurimuberumu, Forgotten Grimbellum) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|15012", "u": "https://xenoblade.fandom.com/wiki/Ardred", "t": "Ardred", "b": 1, "n": "Ardred", "p": [], "x": [], "f": [], "z": "none stated: NPC quest giver, no ability stated", "st": "game", "s": "Ardred is a High Entia NPC in .", "fq": ""}
+{"id": "xenoblade|15013", "u": "https://xenoblade.fandom.com/wiki/Raghman", "t": "Raghman", "b": 1, "n": "Raghman", "p": [], "x": [], "f": [], "z": "none stated: NPC watchman at Titan Weapon site, no ability stated", "st": "game", "s": "Raghman is a NPC in .", "fq": ""}
 {"id": "xenoblade|15014", "b": 2, "k": "armor", "n": "Quadrille Boosters", "m": 1, "q": "Quadrille Boosters are Mechonis leg armour in", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Quadrille_Boosters", "s": "Quadrille Boosters are Mechonis leg armour in .", "t": "Quadrille Boosters"}
 {"id": "xenoblade|15015", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quadrille_Drones", "t": "Quadrille Drones"}
 {"id": "xenoblade|15016", "b": 2, "k": "armor", "n": "REX Wristbands", "m": 1, "q": "REX Wristbands are light arms armour in Xenoblade Chronicles: Future Connected.", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/REX_Wristband", "s": "REX Wristbands are light arms armour in Xenoblade Chronicles: Future Connected.", "t": "REX Wristband"}
@@ -208,19 +208,19 @@
 {"id": "xenoblade|15030", "b": 0, "u": "", "t": "", "z": "no source page: no source page (NO-SOURCE row)"}
 {"id": "xenoblade|15032", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Racine%27s_Platter", "t": "Racine's Platter"}
 {"id": "xenoblade|15033", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rae-Bel_Tableland", "t": "Rae-Bel Tableland"}
-{"id": "xenoblade|15034", "b": 1, "n": "Queen of Agnus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Queen_of_Agnus", "s": "The Queen of Agnus (Japanese: , Agunusu no Joō) is a character in .", "t": "Queen of Agnus"}
-{"id": "xenoblade|15035", "b": 1, "n": "Queen of Keves", "p": [], "x": ["elemental ether magic"], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Queen_of_Keves", "s": "The Queen of Keves () is a character in .", "t": "Queen of Keves"}
+{"id": "xenoblade|15034", "u": "https://xenoblade.fandom.com/wiki/Queen_of_Agnus", "t": "Queen of Agnus", "b": 1, "n": "Queen of Agnus", "p": [], "x": [], "f": [], "z": "none stated: Mechanical double of Nia, boss; no ability stated", "st": "game", "s": "The Queen of Agnus (Japanese: , Agunusu no Joō) is a character in .", "fq": ""}
+{"id": "xenoblade|15035", "u": "https://xenoblade.fandom.com/wiki/Queen_of_Keves", "t": "Queen of Keves", "b": 1, "n": "Queen of Keves", "p": [{"id": "fireball", "m": 1, "q": "uses Elemental Flare to charge up a massive fireball", "c": "h"}], "x": ["ether magic", "ether barrier", "reincarnation control"], "f": [], "z": "", "st": "game", "s": "The Queen of Keves () is a character in .", "fq": ""}
 {"id": "xenoblade|15036", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quarmu", "t": "Quarmu"}
 {"id": "xenoblade|15038", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quarry_Road", "t": "Quarry Road"}
-{"id": "xenoblade|15039", "b": 1, "n": "Pulipuli", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pulipuli", "s": "Pulipuli (Japanese: , Burebure) is a Nopon NPC in .", "t": "Pulipuli"}
+{"id": "xenoblade|15039", "u": "https://xenoblade.fandom.com/wiki/Pulipuli", "t": "Pulipuli", "b": 1, "n": "Pulipuli", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC schemer, no ability stated", "st": "game", "s": "Pulipuli (Japanese: , Burebure) is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|15040", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quardun", "t": "Quardun"}
 {"id": "xenoblade|15041", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quicksand_Basin", "t": "Quicksand Basin"}
 {"id": "xenoblade|15042", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purus_Palecolumn", "t": "Purus Palecolumn"}
 {"id": "xenoblade|15044", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radial_Outlook", "t": "Radial Outlook"}
 {"id": "xenoblade|15045", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Queen%27s_Chambers", "t": "Queen's Chambers"}
-{"id": "xenoblade|15046", "b": 1, "n": "Puzzled Raquinu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Puzzled_Raquinu", "s": "Puzzled Raquinu (Japanese: , Kegen no Rakīnu) is a Unique Monster in .", "t": "Puzzled Raquinu"}
-{"id": "xenoblade|15047", "b": 1, "n": "Protector Revelta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Protector_Revelta", "s": "Protector Revelta (Japanese: , Shueigata Riveruta) is a Unique Monster in .", "t": "Protector Revelta"}
-{"id": "xenoblade|15048", "b": 1, "n": "Ragemaw Tempeldo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ragemaw_Tempeldo", "s": "Ragemaw Tempeldo (Japanese: , Mōshi no Tenparudo) is a Unique Monster in .", "t": "Ragemaw Tempeldo"}
+{"id": "xenoblade|15046", "u": "https://xenoblade.fandom.com/wiki/Puzzled_Raquinu", "t": "Puzzled Raquinu", "b": 1, "n": "Puzzled Raquinu", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Puzzled Raquinu (Japanese: , Kegen no Rakīnu) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|15047", "u": "https://xenoblade.fandom.com/wiki/Protector_Revelta", "t": "Protector Revelta", "b": 1, "n": "Protector Revelta", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, only a type stated, no ability", "st": "game", "s": "Protector Revelta (Japanese: , Shueigata Riveruta) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|15048", "u": "https://xenoblade.fandom.com/wiki/Ragemaw_Tempeldo", "t": "Ragemaw Tempeldo", "b": 1, "n": "Ragemaw Tempeldo", "p": [], "x": [], "f": [], "z": "none stated: Unique monster, no ability stated", "st": "game", "s": "Ragemaw Tempeldo (Japanese: , Mōshi no Tenparudo) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|15049", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Propatheon_Cathedral", "t": "Propatheon Cathedral"}
 {"id": "xenoblade|15050", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radiant_Cascade", "t": "Radiant Cascade"}
 {"id": "xenoblade|15051", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purple_Pepper", "t": "Purple Pepper"}
@@ -241,7 +241,7 @@
 {"id": "xenoblade|15070", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Puzzling_Special_Unit", "t": "Puzzling Special Unit"}
 {"id": "xenoblade|15071", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Warriod_Darbus", "t": "Warriod Darbus"}
 {"id": "xenoblade|15072", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purumii_Crustip", "t": "Purumii Crustip"}
-{"id": "xenoblade|15073", "b": 1, "n": "Puckish Lycconen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Puckish_Lycconen", "s": "Puckish Lycconen is a Quest Exclusive Boss who is part of the Keves Forces and is fought at level 68 and 69 in Keves Castle during Fate.", "t": "Puckish Lycconen"}
+{"id": "xenoblade|15073", "u": "https://xenoblade.fandom.com/wiki/Puckish_Lycconen", "t": "Puckish Lycconen", "b": 1, "n": "Puckish Lycconen", "p": [], "x": ["trap tactics"], "f": [], "z": "", "st": "game", "s": "Puckish Lycconen is a Quest Exclusive Boss who is part of the Keves Forces and is fought at level 68 and 69 in Keves Castle during Fate.", "fq": ""}
 {"id": "xenoblade|15074", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radiant_Ring", "t": "Radiant Ring"}
 {"id": "xenoblade|15075", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quickdraw", "t": "Quickdraw"}
 {"id": "xenoblade|15076", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Queen%27s_Guard_Captain", "t": "Queen's Guard Captain"}

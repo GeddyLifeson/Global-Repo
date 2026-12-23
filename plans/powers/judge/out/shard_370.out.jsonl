@@ -10,7 +10,7 @@
 {"id": "world-of-warcraft|93123", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold-Tasseled_Epaulets", "t": "Gold-Tasseled Epaulets"}
 {"id": "world-of-warcraft|93124", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Test_Subject", "t": "Goblin Test Subject"}
 {"id": "world-of-warcraft|93129", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Ogron_Earring", "t": "Gold Ogron Earring"}
-{"id": "world-of-warcraft|93131", "b": 1, "n": "__NOTOC__\nGoji", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goji", "s": "__NOTOC__ Goji is a wolf ghost located at the Heart of the Forest in Ardenweald.", "t": "Goji"}
+{"id": "world-of-warcraft|93131", "u": "https://wowpedia.fandom.com/wiki/Goji", "t": "Goji", "b": 1, "n": "Goji", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Goji is a wolf ghost located at the Heart of the Forest in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|93135", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold%27s_No_Object", "t": "Gold's No Object"}
 {"id": "world-of-warcraft|93136", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Filled_Paint_Brush_Cup", "t": "Gold Filled Paint Brush Cup"}
 {"id": "world-of-warcraft|93137", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Filled_Wheelbarrow", "t": "Gold Filled Wheelbarrow"}
@@ -27,9 +27,9 @@
 {"id": "world-of-warcraft|93156", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Mesh_Collar", "t": "Gold Mesh Collar", "z": ""}
 {"id": "world-of-warcraft|93162", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Pirate_Earring", "t": "Gold Pirate Earring"}
 {"id": "world-of-warcraft|93175", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goblin_Rocketeer", "t": "Goblin Rocketeer"}
-{"id": "world-of-warcraft|93177", "b": 1, "n": "__NOTOC__\nGohfyrr", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gohfyrr", "s": "__NOTOC__ Gohfyrr is a red drakonid located at the Artisan's Market in Valdrakken.", "t": "Gohfyrr"}
+{"id": "world-of-warcraft|93177", "u": "https://wowpedia.fandom.com/wiki/Gohfyrr", "t": "Gohfyrr", "b": 1, "n": "Gohfyrr", "p": [], "x": [], "f": [], "z": "none stated: Vendor drakonid, no ability stated", "st": "game", "s": "__NOTOC__ Gohfyrr is a red drakonid located at the Artisan's Market in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|93178", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Coin_of_the_Isles", "t": "Gold Coin of the Isles"}
-{"id": "world-of-warcraft|93179", "b": 1, "n": "__NOTOC__\nGodoloto", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Godoloto", "s": "__NOTOC__ Godoloto is an ohuna located in Ohn'iri Springs in the Ohn'ahran Plains.", "t": "Godoloto"}
+{"id": "world-of-warcraft|93179", "u": "https://wowpedia.fandom.com/wiki/Godoloto", "t": "Godoloto", "b": 1, "n": "Godoloto", "p": [], "x": [], "f": [], "z": "none stated: Quest-related ohuna NPC, no ability stated", "st": "game", "s": "__NOTOC__ Godoloto is an ohuna located in Ohn'iri Springs in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|93184", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold-Toed_Albatross", "t": "Gold-Toed Albatross"}
 {"id": "world-of-warcraft|93185", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Ingot", "t": "Gold Ingot"}
 {"id": "world-of-warcraft|93186", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold-Alloy_Blade", "t": "Gold-Alloy Blade"}
@@ -48,12 +48,12 @@
 {"id": "world-of-warcraft|93208", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Rod", "t": "Golden Rod"}
 {"id": "world-of-warcraft|93209", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldcrease_Mine", "t": "Goldcrease Mine"}
 {"id": "world-of-warcraft|93212", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Skeleton_Key", "t": "Golden Skeleton Key"}
-{"id": "world-of-warcraft|93213", "b": 1, "n": "__NOTOC__\nGoldtooth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goldtooth", "s": "__NOTOC__ Goldtooth is a big, gold-toothed kobold who can be found at Goldtooth's Den in Elwynn Forest, just east of the Fargodeep Mine.", "t": "Goldtooth"}
+{"id": "world-of-warcraft|93213", "u": "https://wowpedia.fandom.com/wiki/Goldtooth", "t": "Goldtooth", "b": 1, "n": "Goldtooth", "p": [], "x": [], "f": [], "z": "none stated: Kobold thief, no ability stated", "st": "game", "s": "__NOTOC__ Goldtooth is a big, gold-toothed kobold who can be found at Goldtooth's Den in Elwynn Forest, just east of the Fargodeep Mine.", "fq": ""}
 {"id": "world-of-warcraft|93218", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Draenite", "t": "Golden Draenite"}
 {"id": "world-of-warcraft|93220", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Fish_Sticks", "t": "Golden Fish Sticks"}
 {"id": "world-of-warcraft|93221", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Dragonhawk_Hatchling", "t": "Golden Dragonhawk Hatchling"}
-{"id": "world-of-warcraft|93222", "b": 1, "n": "Golhine the Hooded", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golhine_the_Hooded", "s": "Golhine the Hooded is a night elf druid trainer located at Talonbranch Glade in Felwood.", "t": "Golhine the Hooded"}
-{"id": "world-of-warcraft|93223", "b": 1, "n": "__NOTOC__\nGoli Krumn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goli_Krumn", "s": "__NOTOC__ Goli Krumn is a dwarf quest giver located in the Commons in Ironforge during the Feast of Winter Veil event.", "t": "Goli Krumn"}
+{"id": "world-of-warcraft|93222", "u": "https://wowpedia.fandom.com/wiki/Golhine_the_Hooded", "t": "Golhine the Hooded", "b": 1, "n": "Golhine the Hooded", "p": [], "x": ["druid"], "f": [], "z": "", "st": "game", "s": "Golhine the Hooded is a night elf druid trainer located at Talonbranch Glade in Felwood.", "fq": ""}
+{"id": "world-of-warcraft|93223", "u": "https://wowpedia.fandom.com/wiki/Goli_Krumn", "t": "Goli Krumn", "b": 1, "n": "Goli Krumn", "p": [], "x": [], "f": [], "z": "none stated: Quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Goli Krumn is a dwarf quest giver located in the Commons in Ironforge during the Feast of Winter Veil event.", "fq": ""}
 {"id": "world-of-warcraft|93224", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Strand", "t": "Golden Strand"}
 {"id": "world-of-warcraft|93226", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldenmist_Village", "t": "Goldenmist Village"}
 {"id": "world-of-warcraft|93230", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golem_Shard_Leggings", "t": "Golem Shard Leggings"}
@@ -65,16 +65,16 @@
 {"id": "world-of-warcraft|93243", "b": 2, "k": "weapon", "n": "Blade of Infamy", "m": 1, "q": "Blade of Infamy is an epic one-handed sword.", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Blade_of_Infamy", "s": "This item drops from Anetheron during the Battle of Mount Hyjal.", "t": "Blade of Infamy"}
 {"id": "world-of-warcraft|93244", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldenbark_Apple", "t": "Goldenbark Apple"}
 {"id": "world-of-warcraft|93245", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gong_of_Zul%27Farrak", "t": "Gong of Zul'Farrak"}
-{"id": "world-of-warcraft|93246", "b": 1, "n": "__NOTOC__\nGoliathon", "p": [], "x": ["colossus: Crystal Strike, Trample"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goliathon", "s": "__NOTOC__ Goliathon is a colossus summoned by Pathaleon the Calculator in Fallen Sky Ridge in the Hellfire Peninsula during Natural Remedies.", "t": "Goliathon"}
+{"id": "world-of-warcraft|93246", "u": "https://wowpedia.fandom.com/wiki/Goliathon", "t": "Goliathon", "b": 1, "n": "Goliathon", "p": [], "x": ["arcane strike", "knockback", "demon summoning", "trample", "shardling summoning"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Goliathon is a colossus summoned by Pathaleon the Calculator in Fallen Sky Ridge in the Hellfire Peninsula during Natural Remedies.", "fq": ""}
 {"id": "world-of-warcraft|93249", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golem_Oil", "t": "Golem Oil", "z": ""}
 {"id": "world-of-warcraft|93250", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golm_Fragment", "t": "Golm Fragment"}
-{"id": "world-of-warcraft|93251", "b": 1, "n": "Goldark Snipehunter", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goldark_Snipehunter", "s": "Goldark Snipehunter is a dwarf quest giver available in Dun Morogh during Brewfest.", "t": "Goldark Snipehunter"}
+{"id": "world-of-warcraft|93251", "u": "https://wowpedia.fandom.com/wiki/Goldark_Snipehunter", "t": "Goldark Snipehunter", "b": 1, "n": "Goldark Snipehunter", "p": [], "x": [], "f": [], "z": "none stated: Quest giver, no ability stated", "st": "game", "s": "Goldark Snipehunter is a dwarf quest giver available in Dun Morogh during Brewfest.", "fq": ""}
 {"id": "world-of-warcraft|93253", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldshire_Gift_Voucher", "t": "Goldshire Gift Voucher"}
 {"id": "world-of-warcraft|93255", "b": 2, "k": "weapon", "n": "Golden Bow of Quel'Thalas", "m": 1, "q": "Golden Bow of Quel'Thalas is an epic bow", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Golden_Bow_of_Quel%27Thalas", "s": "Golden Bow of Quel'Thalas is an epic bow that drops from Eredar Twins in Sunwell Plateau.", "t": "Golden Bow of Quel'Thalas"}
 {"id": "world-of-warcraft|93257", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_buyer", "t": "Gold buyer"}
 {"id": "world-of-warcraft|93258", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gong_of_Bethekk", "t": "Gong of Bethekk"}
 {"id": "world-of-warcraft|93261", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_whistle", "t": "Golden whistle"}
-{"id": "world-of-warcraft|93262", "b": 1, "n": "__NOTOC__\nGolluck Rockfist", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golluck_Rockfist", "s": "__NOTOC__ Golluck Rockfist is the Horde ambassador to the Wyrmrest Accord in Dragonblight.", "t": "Golluck Rockfist"}
+{"id": "world-of-warcraft|93262", "u": "https://wowpedia.fandom.com/wiki/Golluck_Rockfist", "t": "Golluck Rockfist", "b": 1, "n": "Golluck Rockfist", "p": [], "x": [], "f": [], "z": "none stated: Horde ambassador, no ability stated", "st": "game", "s": "__NOTOC__ Golluck Rockfist is the Horde ambassador to the Wyrmrest Accord in Dragonblight.", "fq": ""}
 {"id": "world-of-warcraft|93263", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldclover", "t": "Goldclover"}
 {"id": "world-of-warcraft|93264", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Pigment", "t": "Golden Pigment"}
 {"id": "world-of-warcraft|93266", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golem_Control_Unit_%28charged%29", "t": "Golem Control Unit (charged)"}
@@ -90,21 +90,21 @@
 {"id": "world-of-warcraft|93288", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Sunshine_Cloak", "t": "Golden Sunshine Cloak"}
 {"id": "world-of-warcraft|93289", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldrinn%27s_Locket", "t": "Goldrinn's Locket"}
 {"id": "world-of-warcraft|93298", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golemblood_Potion", "t": "Golemblood Potion"}
-{"id": "world-of-warcraft|93299", "b": 1, "n": "Gon\nGonk", "p": [], "x": ["loa of shapes"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gonk", "s": "Gonk, the Great Hunter, is the ancient raptor loa of shapes and master of the hunt.", "t": "Gonk"}
+{"id": "world-of-warcraft|93299", "u": "https://wowpedia.fandom.com/wiki/Gonk", "t": "Gonk", "b": 1, "n": "Gonk", "p": [], "x": ["shapeshifting"], "f": [], "z": "", "st": "game", "s": "Gon Gonk, the Great Hunter, is the ancient raptor loa of shapes and master of the hunt.", "fq": ""}
 {"id": "world-of-warcraft|93301", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldmine%27s_Fire_Totem", "t": "Goldmine's Fire Totem"}
 {"id": "world-of-warcraft|93302", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldrinn%27s_Purifier", "t": "Goldrinn's Purifier"}
 {"id": "world-of-warcraft|93304", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Stonefish", "t": "Golden Stonefish"}
 {"id": "world-of-warcraft|93306", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gone_Fishin%27", "t": "Gone Fishin'"}
-{"id": "world-of-warcraft|93308", "b": 1, "n": "Gomegaz", "p": [], "x": ["Felbreath cone fire"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gomegaz", "s": "Gomegaz is an enormous fel beast that patrols a path northwest of Blasted Lands' Dark Portal.", "t": "Gomegaz"}
-{"id": "world-of-warcraft|93311", "b": 1, "n": "Gombana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gombana", "s": "Gombana is an apprentice hexxer located at Stonemaul Hold in Feralas.", "t": "Gombana"}
-{"id": "world-of-warcraft|93312", "b": 1, "n": "__NOTOC__\nGolgarok", "p": [], "x": ["Earthquake, Shockwave"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golgarok", "s": "__NOTOC__ Golgarok is a rare gemstone colossus found in southern Deepholm at Quaking Fields.", "t": "Golgarok"}
+{"id": "world-of-warcraft|93308", "u": "https://wowpedia.fandom.com/wiki/Gomegaz", "t": "Gomegaz", "b": 1, "n": "Gomegaz", "p": [], "x": ["enrage", "fire breath", "taunt", "lava breath"], "f": [], "z": "", "st": "game", "s": "Gomegaz is an enormous fel beast that patrols a path northwest of Blasted Lands' Dark Portal.", "fq": ""}
+{"id": "world-of-warcraft|93311", "u": "https://wowpedia.fandom.com/wiki/Gombana", "t": "Gombana", "b": 1, "n": "Gombana", "p": [], "x": ["hex magic", "wild magic"], "f": [], "z": "", "st": "game", "s": "Gombana is an apprentice hexxer located at Stonemaul Hold in Feralas.", "fq": ""}
+{"id": "world-of-warcraft|93312", "u": "https://wowpedia.fandom.com/wiki/Golgarok", "t": "Golgarok", "b": 1, "n": "Golgarok", "p": [], "x": ["earth spike", "earthquake", "shockwave", "uppercut"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Golgarok is a rare gemstone colossus found in southern Deepholm at Quaking Fields.", "fq": ""}
 {"id": "world-of-warcraft|93316", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Eagle", "t": "Golden Eagle"}
 {"id": "world-of-warcraft|93318", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gontier", "t": "Gontier"}
 {"id": "world-of-warcraft|93319", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Lotus", "t": "Golden Lotus"}
 {"id": "world-of-warcraft|93320", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gong_of_Hope", "t": "Gong of Hope"}
 {"id": "world-of-warcraft|93321", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Sink", "t": "Golden Sink"}
-{"id": "world-of-warcraft|93322", "b": 1, "n": "__NOTOC__\nGong Da", "p": [], "x": ["Thundering Stomp"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gong_Da", "s": "__NOTOC__ Gong Da is a yaungol located in Shado-Li Basin in Kun-Lai Summit.", "t": "Gong Da"}
-{"id": "world-of-warcraft|93323", "b": 1, "n": "Golden Snow", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golden_Snow", "s": "Golden Snow is a grummle located in front of Shado-Pan Monastery in Kun-Lai Summit.", "t": "Golden Snow"}
+{"id": "world-of-warcraft|93322", "u": "https://wowpedia.fandom.com/wiki/Gong_Da", "t": "Gong Da", "b": 1, "n": "Gong Da", "p": [], "x": ["backhand", "thundering stomp"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gong Da is a yaungol located in Shado-Li Basin in Kun-Lai Summit.", "fq": ""}
+{"id": "world-of-warcraft|93323", "u": "https://wowpedia.fandom.com/wiki/Golden_Snow", "t": "Golden Snow", "b": 1, "n": "Golden Snow", "p": [], "x": [], "f": [], "z": "none stated: grummle NPC with gossip quote, no ability stated", "st": "game", "s": "Golden Snow is a grummle located in front of Shado-Pan Monastery in Kun-Lai Summit.", "fq": ""}
 {"id": "world-of-warcraft|93327", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Lotus_Archer", "t": "Golden Lotus Archer"}
 {"id": "world-of-warcraft|93330", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Stair", "t": "Golden Stair", "z": ""}
 {"id": "world-of-warcraft|93331", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Lotus_Guard", "t": "Golden Lotus Guard"}
@@ -119,33 +119,33 @@
 {"id": "world-of-warcraft|93352", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldfish", "t": "Goldfish"}
 {"id": "world-of-warcraft|93357", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Treasure_Chest", "t": "Golden Treasure Chest"}
 {"id": "world-of-warcraft|93364", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldenfire_Orchid", "t": "Goldenfire Orchid"}
-{"id": "world-of-warcraft|93366", "b": 1, "n": "Goob", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goob", "s": "Goob is a hobgoblin located in Quickchop's Lumber Farm in Krasarang Wilds.", "t": "Goob"}
+{"id": "world-of-warcraft|93366", "u": "https://wowpedia.fandom.com/wiki/Goob", "t": "Goob", "b": 1, "n": "Goob", "p": [], "x": [], "f": [], "z": "none stated: hobgoblin, no ability stated", "st": "game", "s": "Goob is a hobgoblin located in Quickchop's Lumber Farm in Krasarang Wilds.", "fq": ""}
 {"id": "world-of-warcraft|93367", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gold_Warrior", "t": "Gold Warrior"}
-{"id": "world-of-warcraft|93369", "b": 1, "n": "Golganarr", "p": [], "x": ["Boulder, Stomp"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golganarr", "s": "Golganarr is a rare colossus found in the Red Stone Run of Timeless Isle.", "t": "Golganarr"}
+{"id": "world-of-warcraft|93369", "u": "https://wowpedia.fandom.com/wiki/Golganarr", "t": "Golganarr", "b": 1, "n": "Golganarr", "p": [], "x": ["boulder", "frenzy", "stomp", "exhaustion"], "f": [], "z": "", "st": "game", "s": "Golganarr is a rare colossus found in the Red Stone Run of Timeless Isle.", "fq": ""}
 {"id": "world-of-warcraft|93372", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Filigreed_Doublet", "t": "Golden Filigreed Doublet"}
 {"id": "world-of-warcraft|93373", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Filigreed_Shirt", "t": "Golden Filigreed Shirt"}
 {"id": "world-of-warcraft|93377", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldmane%27s_Cage_Key", "t": "Goldmane's Cage Key"}
 {"id": "world-of-warcraft|93380", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Hatchling", "t": "Golden Hatchling"}
 {"id": "world-of-warcraft|93381", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Tiger", "t": "Golden Tiger"}
 {"id": "world-of-warcraft|93382", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Pollinator", "t": "Golden Pollinator"}
-{"id": "world-of-warcraft|93383", "b": 1, "n": "__NOTOC__\nGomora the Bloodletter", "p": [], "x": ["Bloodworm summon"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gomora_the_Bloodletter", "s": "__NOTOC__ Gomora the Bloodletter is a troll located at the Sunken Temple in Swamp of Sorrows.", "t": "Gomora the Bloodletter"}
-{"id": "world-of-warcraft|93385", "b": 1, "n": "Golka", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golka", "s": "Golka was the mate of Grommash Hellscream.", "t": "Golka"}
-{"id": "world-of-warcraft|93399", "b": 1, "n": "Goldmane the Skinner", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goldmane_the_Skinner", "s": "Goldmane the Skinner is a saberon caged up on top of a tower in Ironfist Harbor of .", "t": "Goldmane the Skinner"}
+{"id": "world-of-warcraft|93383", "u": "https://wowpedia.fandom.com/wiki/Gomora_the_Bloodletter", "t": "Gomora the Bloodletter", "b": 1, "n": "Gomora the Bloodletter", "p": [], "x": ["bloodworm summoning", "cauterizing strike"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Gomora the Bloodletter is a troll located at the Sunken Temple in Swamp of Sorrows.", "fq": ""}
+{"id": "world-of-warcraft|93385", "u": "https://wowpedia.fandom.com/wiki/Golka", "t": "Golka", "b": 1, "n": "Golka", "p": [], "x": [], "f": [], "z": "none stated: Grommash's mate, no ability stated", "st": "game", "s": "Golka was the mate of Grommash Hellscream.", "fq": ""}
+{"id": "world-of-warcraft|93399", "u": "https://wowpedia.fandom.com/wiki/Goldmane_the_Skinner", "t": "Goldmane the Skinner", "b": 1, "n": "Goldmane the Skinner", "p": [], "x": [], "f": [], "z": "none stated: caged saberon recruit, no ability stated", "st": "game", "s": "Goldmane the Skinner is a saberon caged up on top of a tower in Ironfist Harbor of Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|93401", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Potion", "t": "Golden Potion"}
 {"id": "world-of-warcraft|93402", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Fruit_Bowl", "t": "Golden Fruit Bowl"}
-{"id": "world-of-warcraft|93407", "b": 1, "n": "Gom", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gom", "s": "Gom is a magnaron located at The Cracking Plains in Frostfire Ridge.", "t": "Gom"}
+{"id": "world-of-warcraft|93407", "u": "https://wowpedia.fandom.com/wiki/Gom", "t": "Gom", "b": 1, "n": "Gom", "p": [], "x": [], "f": [], "z": "none stated: named magnaron, no ability stated", "st": "game", "s": "Gom is a magnaron located at The Cracking Plains in Frostfire Ridge.", "fq": ""}
 {"id": "world-of-warcraft|93408", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Defender", "t": "Golden Defender"}
 {"id": "world-of-warcraft|93409", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goliaths_of_Gorgrond_Guild_Run", "t": "Goliaths of Gorgrond Guild Run"}
 {"id": "world-of-warcraft|93411", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goliaths_of_Gorgrond", "t": "Goliaths of Gorgrond"}
 {"id": "world-of-warcraft|93415", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldrune_Legplates", "t": "Goldrune Legplates"}
-{"id": "world-of-warcraft|93417", "b": 1, "n": "__NOTOC__\nGolk the Rumble", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golk_the_Rumble", "s": "__NOTOC__ Golk the Rumble is a sea giant located in Hatecoil Slave Pen in Azsuna.", "t": "Golk the Rumble"}
-{"id": "world-of-warcraft|93418", "b": 1, "n": "Golza the Iron Fin", "p": [], "x": ["Iron Scale defensive stance"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golza_the_Iron_Fin", "s": "Golza the Iron Fin is a naga brute located in Azsuna.", "t": "Golza the Iron Fin"}
+{"id": "world-of-warcraft|93417", "u": "https://wowpedia.fandom.com/wiki/Golk_the_Rumble", "t": "Golk the Rumble", "b": 1, "n": "Golk the Rumble", "p": [], "x": [], "f": [], "z": "none stated: chained sea giant, no ability stated", "st": "game", "s": "__NOTOC__ Golk the Rumble is a sea giant located in Hatecoil Slave Pen in Azsuna.", "fq": ""}
+{"id": "world-of-warcraft|93418", "u": "https://wowpedia.fandom.com/wiki/Golza_the_Iron_Fin", "t": "Golza the Iron Fin", "b": 1, "n": "Golza the Iron Fin", "p": [{"id": "iron_shirt", "m": 1, "q": "Focuses into a defensive stance, reducing damage taken by 0% for 6 sec.", "c": "l"}], "x": ["quaking sands"], "f": [], "z": "", "st": "game", "s": "Golza the Iron Fin is a naga brute located in Azsuna.", "fq": ""}
 {"id": "world-of-warcraft|93419", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Hearthstone_Card%3A_Lord_Jaraxxus", "t": "Golden Hearthstone Card: Lord Jaraxxus"}
-{"id": "world-of-warcraft|93420", "b": 1, "n": "Gom Crabbar", "p": [], "x": ["Massive Whomp"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gom_Crabbar", "s": "Gom Crabbar is a crab located at the Shipwreck Shoals in Eye of Azshara.", "t": "Gom Crabbar"}
+{"id": "world-of-warcraft|93420", "u": "https://wowpedia.fandom.com/wiki/Gom_Crabbar", "t": "Gom Crabbar", "b": 1, "n": "Gom Crabbar", "p": [], "x": ["grievous wound", "massive whomp"], "f": [], "z": "", "st": "game", "s": "Gom Crabbar is a crab located at the Shipwreck Shoals in Eye of Azshara.", "fq": ""}
 {"id": "world-of-warcraft|93421", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldleaf_Arcwine_Phial", "t": "Goldleaf Arcwine Phial"}
-{"id": "world-of-warcraft|93422", "b": 1, "n": "Gonk\nGon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gon", "s": "Gon is a raptor spirit beast that can be found in the Valley of Spirits in Orgrimmar.", "t": "Gon"}
+{"id": "world-of-warcraft|93422", "u": "https://wowpedia.fandom.com/wiki/Gon", "t": "Gon", "b": 1, "n": "Gon", "p": [], "x": ["spirit"], "f": [], "z": "", "st": "game", "s": "Gonk Gon is a raptor spirit beast that can be found in the Valley of Spirits in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|93423", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Highguard", "t": "Golden Highguard"}
-{"id": "world-of-warcraft|93424", "b": 1, "n": "Golgranoth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golgranoth", "s": "Golgranoth is an annihilan located at Wrynnfall on the Broken Shore.", "t": "Golgranoth"}
+{"id": "world-of-warcraft|93424", "u": "https://wowpedia.fandom.com/wiki/Golgranoth", "t": "Golgranoth", "b": 1, "n": "Golgranoth", "p": [], "x": [], "f": [], "z": "none stated: annihilan, no ability stated", "st": "game", "s": "Golgranoth is an annihilan located at Wrynnfall on the Broken Shore.", "fq": ""}
 {"id": "world-of-warcraft|93426", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Circle", "t": "Golden Circle"}
 {"id": "world-of-warcraft|93430", "b": 2, "k": "vehicle", "n": "Golin's Bane", "m": 2, "q": "Golin's Bane is a submarine located at the Lunarfall Shipyard in Shadowmoon Valley", "c": "m", "p": [], "u": "https://wowpedia.fandom.com/wiki/Golin%27s_Bane", "s": "Golin's Bane is a submarine located at the Lunarfall Shipyard in or at the Frostwall Shipyard in Frostfire Ridge.", "t": "Golin's Bane"}
 {"id": "world-of-warcraft|93431", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Dawnfeather", "t": "Golden Dawnfeather"}
@@ -159,7 +159,7 @@
 {"id": "world-of-warcraft|93443", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldspine_Belt", "t": "Goldspine Belt"}
 {"id": "world-of-warcraft|93444", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldspine_Belt", "t": "Goldspine Belt"}
 {"id": "world-of-warcraft|93445", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldspine_Belt", "t": "Goldspine Belt"}
-{"id": "world-of-warcraft|93446", "b": 1, "n": "Goldie", "p": [], "x": ["Rearing Charge"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goldie", "s": "Goldie is a horse located at Norwington Estate in Tiragarde Sound.", "t": "Goldie"}
+{"id": "world-of-warcraft|93446", "u": "https://wowpedia.fandom.com/wiki/Goldie", "t": "Goldie", "b": 1, "n": "Goldie", "p": [], "x": ["charge attack"], "f": [], "z": "", "st": "game", "s": "Goldie is a horse located at Norwington Estate in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|93447", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldcoat_Stinger", "t": "Goldcoat Stinger"}
 {"id": "world-of-warcraft|93448", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Lotus_Defender", "t": "Golden Lotus Defender"}
 {"id": "world-of-warcraft|93450", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Ravasaur_Egg", "t": "Golden Ravasaur Egg"}
@@ -190,14 +190,14 @@
 {"id": "world-of-warcraft|93493", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldenscale_Girdle", "t": "Goldenscale Girdle"}
 {"id": "world-of-warcraft|93494", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldtusk_Inn_Breakfast_Buffet", "t": "Goldtusk Inn Breakfast Buffet"}
 {"id": "world-of-warcraft|93495", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gonk%27s_Scale_Robes", "t": "Gonk's Scale Robes"}
-{"id": "world-of-warcraft|93497", "b": 1, "n": "Golkada", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golkada", "s": "Golkada is a tortollan located at Scaletrader Post in Zuldazar.", "t": "Golkada"}
+{"id": "world-of-warcraft|93497", "u": "https://wowpedia.fandom.com/wiki/Golkada", "t": "Golkada", "b": 1, "n": "Golkada", "p": [], "x": [], "f": [], "z": "none stated: tortollan, no ability stated", "st": "game", "s": "Golkada is a tortollan located at Scaletrader Post in Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|93498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goliath_Prototype_Instruction_Manual", "t": "Goliath Prototype Instruction Manual"}
-{"id": "world-of-warcraft|93500", "b": 1, "n": "Goldtoe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Goldtoe", "s": "Goldtoe was a pirate who died in .", "t": "Goldtoe"}
+{"id": "world-of-warcraft|93500", "u": "https://wowpedia.fandom.com/wiki/Goldtoe", "t": "Goldtoe", "b": 1, "n": "Goldtoe", "p": [], "x": [], "f": [], "z": "none stated: dead pirate, no ability stated", "st": "game", "s": "Goldtoe was a pirate who died in Nagrand.", "fq": ""}
 {"id": "world-of-warcraft|93501", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldtoe%27s_Journal", "t": "Goldtoe's Journal"}
 {"id": "world-of-warcraft|93503", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Skipper_Sailor", "t": "Golden Skipper Sailor"}
-{"id": "world-of-warcraft|93504", "b": 1, "n": "Battle of Dazar'alor\nGonk's Aspect", "p": [], "x": ["transforms into a raptor"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gonk%27s_Aspect", "s": "Gonk's Aspect is a Zandalari troll located in the Battle of Dazar'alor.", "t": "Gonk's Aspect"}
+{"id": "world-of-warcraft|93504", "u": "https://wowpedia.fandom.com/wiki/Gonk%27s_Aspect", "t": "Gonk's Aspect", "b": 1, "n": "Gonk's Aspect", "p": [], "x": ["shapeshifting"], "f": [], "z": "", "st": "game", "s": "Battle of Dazar'alor Gonk's Aspect is a Zandalari troll located in the Battle of Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|93505", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Tomb_Defender", "t": "Golden Tomb Defender"}
-{"id": "world-of-warcraft|93506", "b": 1, "n": "__NOTOC__\nGolrakahn", "p": [], "x": ["Thundercrash"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golrakahn", "s": "__NOTOC__ Golrakahn is a terracotta warrior located in the Temple of Rezan in Zuldazar.", "t": "Golrakahn"}
+{"id": "world-of-warcraft|93506", "u": "https://wowpedia.fandom.com/wiki/Golrakahn", "t": "Golrakahn", "b": 1, "n": "Golrakahn", "p": [], "x": ["charged glaive", "cut down", "thundercrash"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Golrakahn is a terracotta warrior located in the Temple of Rezan in Zuldazar.", "fq": ""}
 {"id": "world-of-warcraft|93507", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Empire_Broadsword", "t": "Golden Empire Broadsword"}
 {"id": "world-of-warcraft|93508", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Empire_Buckler", "t": "Golden Empire Buckler"}
 {"id": "world-of-warcraft|93509", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Empire_Hexer", "t": "Golden Empire Hexer"}
@@ -206,7 +206,7 @@
 {"id": "world-of-warcraft|93516", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Dragon_Noodles", "t": "Golden Dragon Noodles"}
 {"id": "world-of-warcraft|93517", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Insect_Wings", "t": "Golden Insect Wings"}
 {"id": "world-of-warcraft|93518", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Fleet_Buckler", "t": "Golden Fleet Buckler"}
-{"id": "world-of-warcraft|93527", "b": 1, "n": "Golma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golma", "s": "Golma is a tortollan found in the Sliver in Dazar'alor.", "t": "Golma"}
+{"id": "world-of-warcraft|93527", "u": "https://wowpedia.fandom.com/wiki/Golma", "t": "Golma", "b": 1, "n": "Golma", "p": [], "x": [], "f": [], "z": "none stated: tortollan, no ability stated", "st": "game", "s": "Golma is a tortollan found in the Sliver in Dazar'alor.", "fq": ""}
 {"id": "world-of-warcraft|93530", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Flagon", "t": "Golden Flagon"}
 {"id": "world-of-warcraft|93533", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gonk_Outrunner_Striders", "t": "Gonk Outrunner Striders"}
 {"id": "world-of-warcraft|93534", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gonk_Outrunner_Mask", "t": "Gonk Outrunner Mask"}
@@ -225,11 +225,11 @@
 {"id": "world-of-warcraft|93557", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Orb_of_Energy", "t": "Golden Orb of Energy"}
 {"id": "world-of-warcraft|93559", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Death_Mask", "t": "Golden Death Mask"}
 {"id": "world-of-warcraft|93562", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Goldenback_Stag", "t": "Goldenback Stag"}
-{"id": "world-of-warcraft|93564", "b": 1, "n": "Gooby", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gooby", "s": "Gooby is a house cat located in the Mystic Ward in Ironforge.", "t": "Gooby"}
-{"id": "world-of-warcraft|93567", "b": 1, "n": "wod\nGomtar the Agile", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Gomtar_the_Agile", "s": "Gomtar the Agile is a magnaron who was to appear in Magnarok in Frostfire Ridge.", "t": "Gomtar the Agile"}
+{"id": "world-of-warcraft|93564", "u": "https://wowpedia.fandom.com/wiki/Gooby", "t": "Gooby", "b": 1, "n": "Gooby", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "Gooby is a house cat located in the Mystic Ward in Ironforge.", "fq": ""}
+{"id": "world-of-warcraft|93567", "u": "https://wowpedia.fandom.com/wiki/Gomtar_the_Agile", "t": "Gomtar the Agile", "b": 1, "n": "Gomtar the Agile", "p": [], "x": [], "f": [], "z": "none stated: magnaron, no ability stated", "st": "game", "s": "wod Gomtar the Agile is a magnaron who was to appear in Magnarok in Frostfire Ridge.", "fq": ""}
 {"id": "world-of-warcraft|93568", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gong_of_Command", "t": "Gong of Command"}
 {"id": "world-of-warcraft|93571", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Sax", "t": "Golden Sax"}
-{"id": "world-of-warcraft|93572", "b": 1, "n": "Golmak The Monstrosity", "p": [], "x": ["Magma Bomb, Zovaal's Hellfire"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Golmak_The_Monstrosity", "s": "Golmak The Monstrosity is an elite magma giant giant serving as a boss of a Tormentors of Torghast event in the Maw.", "t": "Golmak The Monstrosity"}
+{"id": "world-of-warcraft|93572", "u": "https://wowpedia.fandom.com/wiki/Golmak_The_Monstrosity", "t": "Golmak The Monstrosity", "b": 1, "n": "Golmak The Monstrosity", "p": [{"id": "fireball", "m": 1, "q": "The caster creates a volatile orb of fire exploding on contact", "c": "m"}], "x": ["molten ground", "molten punch", "rumbling stomp", "touch of flame", "hellfire"], "f": [], "z": "", "st": "game", "s": "Golmak The Monstrosity is an elite magma giant giant serving as a boss of a Tormentors of Torghast event in the Maw.", "fq": ""}
 {"id": "world-of-warcraft|93573", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Filigree_Brush", "t": "Golden Filigree Brush"}
 {"id": "world-of-warcraft|93574", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Eye", "t": "Golden Eye"}
 {"id": "world-of-warcraft|93575", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Golden_Wren", "t": "Golden Wren"}

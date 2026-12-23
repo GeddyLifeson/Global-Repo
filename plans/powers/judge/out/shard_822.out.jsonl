@@ -17,7 +17,7 @@
 {"id": "world-of-warcraft|305421", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waistguard_of_The_Five_Thunders", "t": "Waistguard of The Five Thunders"}
 {"id": "world-of-warcraft|305422", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wand_of_the_Bright_Shadow", "t": "Wand of the Bright Shadow"}
 {"id": "world-of-warcraft|305424", "b": 2, "k": "armor", "n": "Waistguard of Ten Storms", "m": 1, "q": "Tier 2 armor set for tanking Enhancement Shamans", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Waistguard_of_Ten_Storms", "s": "Waistguard of Ten Storms is part of the Resolve of the Ten Storms set, the Tier 2 armor set for tanking Enhancement Shamans.", "t": "Waistguard of Ten Storms"}
-{"id": "world-of-warcraft|305425", "b": 1, "n": "Ringing Deeps\nWalkmay", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Walkmay", "s": "Walkmay is a kobold located in Campalot in the Ringing Deeps.", "t": "Walkmay"}
+{"id": "world-of-warcraft|305425", "u": "https://warcraft.wiki.gg/wiki/Walkmay", "t": "Walkmay", "b": 1, "n": "Walkmay", "p": [], "x": [], "f": [], "z": "none stated: kobold NPC with quests, no ability stated", "st": "game", "s": "Ringing Deeps Walkmay is a kobold located in Campalot in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|305426", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waistguard_of_the_Insatiable_Vision", "t": "Waistguard of the Insatiable Vision"}
 {"id": "world-of-warcraft|305429", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wailing_Banshee%27s_Epaulets", "t": "Wailing Banshee's Epaulets"}
 {"id": "world-of-warcraft|305430", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wailing_Banshee%27s_Grip", "t": "Wailing Banshee's Grip"}
@@ -42,10 +42,10 @@
 {"id": "world-of-warcraft|305455", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waltzing_Venthyr", "t": "Waltzing Venthyr"}
 {"id": "world-of-warcraft|305456", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wand_of_Jan%27alai%27s_Chosen", "t": "Wand of Jan'alai's Chosen"}
 {"id": "world-of-warcraft|305457", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Waking_Shadow", "t": "Waking Shadow"}
-{"id": "world-of-warcraft|305459", "b": 1, "n": "NPC\nWalter Mason", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Walter_Mason", "s": "Walter Mason is a Forsaken mining trainer located in Deathknell in .", "t": "Walter Mason"}
+{"id": "world-of-warcraft|305459", "u": "https://warcraft.wiki.gg/wiki/Walter_Mason", "t": "Walter Mason", "b": 1, "n": "Walter Mason", "p": [], "x": [], "f": [], "z": "none stated: mining trainer, no ability stated", "st": "game", "s": "NPC Walter Mason is a Forsaken mining trainer located in a building in Deathknell in Tirisfal Glades.", "fq": ""}
 {"id": "world-of-warcraft|305460", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wake_of_Fire", "t": "Wake of Fire"}
-{"id": "world-of-warcraft|305462", "b": 1, "n": "Khiragg", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Khiragg", "s": "The War Khan was a centaur khan who led his warband to attack the tauren of Mulgore during the invasion of Durotar.", "t": "Khiragg"}
-{"id": "world-of-warcraft|305463", "b": 1, "n": "Wandering Swordsman", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Wandering_Swordsman", "s": "The Wandering Swordsman is a rare human found in various zones.", "t": "Wandering Swordsman"}
+{"id": "world-of-warcraft|305462", "u": "https://wowpedia.fandom.com/wiki/Khiragg", "t": "Khiragg", "b": 1, "n": "Khiragg", "p": [], "x": [], "f": [], "z": "none stated: centaur khan, no ability stated", "st": "game", "s": "Khiragg was a centaur khan who led his warband to attack the tauren of Mulgore during the invasion of Durotar.", "fq": ""}
+{"id": "world-of-warcraft|305463", "u": "https://warcraft.wiki.gg/wiki/Wandering_Swordsman", "t": "Wandering Swordsman", "b": 1, "n": "Wandering Swordsman", "p": [], "x": ["swordsmanship"], "f": [], "z": "", "st": "game", "s": "Badlands discovery The Wandering Swordsman is a rare human found in various zones.", "fq": ""}
 {"id": "world-of-warcraft|305464", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wandering_Baby_Murloc", "t": "Wandering Baby Murloc"}
 {"id": "world-of-warcraft|305465", "b": 0, "u": "https://warcraft.wiki.gg/wiki/War_Within_Epic", "t": "War Within Epic"}
 {"id": "world-of-warcraft|305466", "b": 0, "u": "https://warcraft.wiki.gg/wiki/War_Within_Superior", "t": "War Within Superior"}
@@ -73,7 +73,7 @@
 {"id": "world-of-warcraft|305504", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wandering_Isle_Travel_Belt", "t": "Wandering Isle Travel Belt"}
 {"id": "world-of-warcraft|305505", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Wandering_Isle_Shoulderguards", "t": "Wandering Isle Shoulderguards"}
 {"id": "world-of-warcraft|305506", "b": 0, "u": "https://warcraft.wiki.gg/wiki/War_Within_Dungeon_Hero", "t": "War Within Dungeon Hero"}
-{"id": "world-of-warcraft|305508", "b": 1, "n": "War Chaplain Senn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/War_Chaplain_Senn", "s": "War Chaplain Senn is a Lightforged draenei and one of Turalyon's loyal lieutenants.", "t": "War Chaplain Senn"}
+{"id": "world-of-warcraft|305508", "u": "https://warcraft.wiki.gg/wiki/War_Chaplain_Senn", "t": "War Chaplain Senn", "b": 1, "n": "War Chaplain Senn", "p": [], "x": ["holy magic"], "f": [], "z": "", "st": "game", "s": "War Chaplain Senn is a Lightforged draenei and one of Turalyon's loyal lieutenants.", "fq": ""}
 {"id": "world-of-warcraft|305509", "b": 0, "u": "https://warcraft.wiki.gg/wiki/War_Reaver_Parts", "t": "War Reaver Parts"}
 {"id": "world-of-warcraft|305511", "b": 0, "u": "https://warcraft.wiki.gg/wiki/War_Chaplain%27s_Grips", "t": "War Chaplain's Grips"}
 {"id": "world-of-warcraft|305512", "b": 0, "u": "https://warcraft.wiki.gg/wiki/War_Trial_Vestments", "t": "War Trial Vestments"}
@@ -157,7 +157,7 @@
 {"id": "world-of-warcraft|305615", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warcraft_Rumble_Minis%2C_Tauren%27s_Newer_Look", "t": "Warcraft Rumble Minis, Tauren's Newer Look"}
 {"id": "world-of-warcraft|305616", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warcraft_Rumble_Minis%2C_Whelp_Egg%27s_New_Look", "t": "Warcraft Rumble Minis, Whelp Egg's New Look"}
 {"id": "world-of-warcraft|305617", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warcraft_Rumble_Toy%3A_Stonehoof_Tauren", "t": "Warcraft Rumble Toy: Stonehoof Tauren"}
-{"id": "world-of-warcraft|305618", "b": 1, "n": "Warkeeper Gresh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warkeeper_Gresh", "s": "Warkeeper Gresh is a worgen located in the Gladiator's Refuge in Valdrakken.", "t": "Warkeeper Gresh"}
+{"id": "world-of-warcraft|305618", "u": "https://warcraft.wiki.gg/wiki/Warkeeper_Gresh", "t": "Warkeeper Gresh", "b": 1, "n": "Warkeeper Gresh", "p": [], "x": [], "f": [], "z": "none stated: worgen vendor, no ability stated", "st": "game", "s": "Warkeeper Gresh is a worgen located in the Gladiator's Refuge in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|305619", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warding_Firestone", "t": "Warding Firestone"}
 {"id": "world-of-warcraft|305621", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Calamity%27s_Herald", "t": "Calamity's Herald"}
 {"id": "world-of-warcraft|305623", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warcraft_Rumble_Toy%3A_Maiev", "t": "Warcraft Rumble Toy: Maiev"}
@@ -207,7 +207,7 @@
 {"id": "world-of-warcraft|305674", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warcrawler_Burrow", "t": "Warcrawler Burrow"}
 {"id": "world-of-warcraft|305675", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ward_of_the_Forest", "t": "Ward of the Forest"}
 {"id": "world-of-warcraft|305677", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warden_Guard", "t": "Warden Guard"}
-{"id": "world-of-warcraft|305678", "b": 1, "n": "Warden of Weeds", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warden_of_Weeds", "s": "Warden of Weeds is an ancient located in the Sanctum of the Sun in Eversong Woods.", "t": "Warden of Weeds"}
+{"id": "world-of-warcraft|305678", "u": "https://warcraft.wiki.gg/wiki/Warden_of_Weeds", "t": "Warden of Weeds", "b": 1, "n": "Warden of Weeds", "p": [], "x": [], "f": [], "z": "none stated: named ancient, no ability stated", "st": "game", "s": "Warden of Weeds is an ancient located in the Sanctum of the Sun in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|305679", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ward_of_the_Spellbreaker", "t": "Ward of the Spellbreaker"}
 {"id": "world-of-warcraft|305680", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warcraft_Rumble_Toy", "t": "Warcraft Rumble Toy"}
 {"id": "world-of-warcraft|305682", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warglaive_of_Desolation", "t": "Warglaive of Desolation"}
@@ -225,7 +225,7 @@
 {"id": "world-of-warcraft|305698", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warming_Chestguard_of_the_Golden_Lotus", "t": "Warming Chestguard of the Golden Lotus"}
 {"id": "world-of-warcraft|305700", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warm_Woolen_Cap", "t": "Warm Woolen Cap"}
 {"id": "world-of-warcraft|305701", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warmed_Rumsey_Rum_with_Cream", "t": "Warmed Rumsey Rum with Cream"}
-{"id": "world-of-warcraft|305702", "b": 1, "n": "Warlord Kagni", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Warlord_Kagni", "s": "Warlord Kagni was a djaradin warlord who led a Zaqali warband into launching an all-out assault against Aberrus, the Shadowed Crucible in search of their missing Elder, Rashok.", "t": "Warlord Kagni"}
+{"id": "world-of-warcraft|305702", "u": "https://warcraft.wiki.gg/wiki/Warlord_Kagni", "t": "Warlord Kagni", "b": 1, "n": "Warlord Kagni", "p": [], "x": ["leaping", "hammer combat", "shockwave", "life drain"], "f": [], "z": "", "st": "game", "s": "Warlord Kagni was a djaradin warlord who led a Zaqali warband into launching an all-out assault against Aberrus, the Shadowed Crucible in search of their missing Elder, Rashok.", "fq": ""}
 {"id": "world-of-warcraft|305703", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warm_Fur", "t": "Warm Fur"}
 {"id": "world-of-warcraft|305705", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlord%27s_Wildhide", "t": "Warlord's Wildhide"}
 {"id": "world-of-warcraft|305706", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Warlord%27s_Refuge", "t": "Warlord's Refuge"}

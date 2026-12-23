@@ -6,7 +6,7 @@
 {"id": "xenoblade|1700", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bana_the_Schemer", "t": "Bana the Schemer"}
 {"id": "xenoblade|1701", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basics_of_Tiger%21_Tiger%21", "t": "Basics of Tiger! Tiger!"}
 {"id": "xenoblade|1702", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barrels%27_Destination", "t": "Barrels' Destination"}
-{"id": "xenoblade|1703", "b": 1, "n": "Azgall", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Azgall", "s": "Azgall is an NPC in .", "t": "Azgall"}
+{"id": "xenoblade|1703", "u": "https://xenoblade.fandom.com/wiki/Azgall", "t": "Azgall", "b": 1, "n": "Azgall", "p": [], "x": [], "f": [], "z": "none stated: dead Tantalese quest body, no ability stated", "st": "game", "s": "Azgall is an NPC in .", "fq": ""}
 {"id": "xenoblade|1704", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beatific_Medal", "t": "Beatific Medal"}
 {"id": "xenoblade|1705", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Azzale_Blant", "t": "Azzale Blant"}
 {"id": "xenoblade|1706", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baythe_Eluca", "t": "Baythe Eluca"}
@@ -16,12 +16,12 @@
 {"id": "xenoblade|1711", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battle_Observer", "t": "Battle Observer"}
 {"id": "xenoblade|1712", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beam_Thrust", "t": "Beam Thrust"}
 {"id": "xenoblade|1713", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Avian_Spin", "t": "Avian Spin"}
-{"id": "xenoblade|1714", "b": 1, "n": "Barhanen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Barhanen", "s": "Barhanen is an NPC in .", "t": "Barhanen"}
+{"id": "xenoblade|1714", "u": "https://xenoblade.fandom.com/wiki/Barhanen", "t": "Barhanen", "b": 1, "n": "Barhanen", "p": [], "x": [], "f": [], "z": "none stated: shop runner and quest giver, no ability stated", "st": "game", "s": "Barhanen is an NPC in .", "fq": ""}
 {"id": "xenoblade|1715", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beach_Date_Pandoria", "t": "Beach Date Pandoria"}
 {"id": "xenoblade|1716", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bat_Tango", "t": "Bat Tango"}
 {"id": "xenoblade|1717", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barmy_Tale_of_Barney", "t": "Barmy Tale of Barney"}
-{"id": "xenoblade|1718", "b": 1, "n": "Bathein", "p": [], "x": [], "f": [], "z": "none stated: Battle section only gives level and drops, no powers", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bathein", "s": "Bathein (Japanese: , Bazuain) is an NPC in .", "t": "Bathein"}
-{"id": "xenoblade|1719", "b": 1, "n": "Azzarn", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Azzarn", "s": "Azzarn is an NPC in .", "t": "Azzarn"}
+{"id": "xenoblade|1718", "u": "https://xenoblade.fandom.com/wiki/Bathein", "t": "Bathein", "b": 1, "n": "Bathein", "p": [], "x": ["sniping"], "f": [], "z": "", "st": "game", "s": "Bathein (Japanese: , Bazuain) is an NPC in full.", "fq": ""}
+{"id": "xenoblade|1719", "u": "https://xenoblade.fandom.com/wiki/Azzarn", "t": "Azzarn", "b": 1, "n": "Azzarn", "p": [], "x": [], "f": [], "z": "none stated: traveling performer, no ability stated", "st": "game", "s": "Azzarn is an NPC in full.", "fq": ""}
 {"id": "xenoblade|1720", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bat_Hinge", "t": "Bat Hinge"}
 {"id": "xenoblade|1722", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Balaur%2C_Dark_Zone", "t": "Balaur, Dark Zone"}
 {"id": "xenoblade|1723", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Banishment", "t": "Banishment"}
@@ -75,7 +75,7 @@
 {"id": "xenoblade|1785", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baccura_Eluca", "t": "Baccura Eluca"}
 {"id": "xenoblade|1786", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bard_Merigna", "t": "Bard Merigna"}
 {"id": "xenoblade|1787", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basreek_Feris", "t": "Basreek Feris"}
-{"id": "xenoblade|1789", "b": 1, "n": "Ayase", "p": [], "x": [], "f": [], "z": "none stated: Battle section only gives level and class, no powers", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ayase", "s": "Ayase (Japanese: ) is a NPC in .", "t": "Ayase"}
+{"id": "xenoblade|1789", "u": "https://xenoblade.fandom.com/wiki/Ayase", "t": "Ayase", "b": 1, "n": "Ayase", "p": [], "x": [], "f": [], "z": "none stated: Agnian soldier boss, no ability stated", "st": "game", "s": "Ayase (Japanese: ) is a NPC in .", "fq": ""}
 {"id": "xenoblade|1790", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battlescar_Caravan", "t": "Battlescar Caravan"}
 {"id": "xenoblade|1791", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beat-Up_Shoe", "t": "Beat-Up Shoe"}
 {"id": "xenoblade|1795", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baruka_Skeeter", "t": "Baruka Skeeter"}
@@ -113,7 +113,7 @@
 {"id": "xenoblade|1828", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battle_Manual%2C_vol._18", "t": "Battle Manual, vol. 18"}
 {"id": "xenoblade|1829", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battle_Manual%2C_vol._19", "t": "Battle Manual, vol. 19"}
 {"id": "xenoblade|1830", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battle_Manual%2C_vol._20", "t": "Battle Manual, vol. 20"}
-{"id": "xenoblade|1831", "b": 1, "n": "Babalulu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Babalulu", "s": "Babalulu is a Nopon NPC in .", "t": "Babalulu"}
+{"id": "xenoblade|1831", "u": "https://xenoblade.fandom.com/wiki/Babalulu", "t": "Babalulu", "b": 1, "n": "Babalulu", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Babalulu is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|1833", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baby_Rhogul", "t": "Baby Rhogul"}
 {"id": "xenoblade|1834", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baby_Aspar", "t": "Baby Aspar"}
 {"id": "xenoblade|1835", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battle_in_the_Skies_Above", "t": "Battle in the Skies Above"}
@@ -122,21 +122,21 @@
 {"id": "xenoblade|1838", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battlefield_-_The_Scramble_for_Life", "t": "Battlefield - The Scramble for Life"}
 {"id": "xenoblade|1840", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bahamut_Wave", "t": "Bahamut Wave"}
 {"id": "xenoblade|1841", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barking_Simius", "t": "Barking Simius"}
-{"id": "xenoblade|1842", "b": 1, "n": "Barulu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Barulu", "s": "Barulu is an NPC in .", "t": "Barulu"}
+{"id": "xenoblade|1842", "u": "https://xenoblade.fandom.com/wiki/Barulu", "t": "Barulu", "b": 1, "n": "Barulu", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Barulu is an NPC in .", "fq": ""}
 {"id": "xenoblade|1843", "b": 0, "u": "", "t": "", "z": "no source page: no source page for The Bandits"}
 {"id": "xenoblade|1844", "b": 0, "u": "", "t": "", "z": "no source page: no source page for The Bandit Chief"}
 {"id": "xenoblade|1846", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battle_Probe", "t": "Battle Probe"}
 {"id": "xenoblade|1847", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Balance_Rock_BC", "t": "Balance Rock BC"}
-{"id": "xenoblade|1849", "b": 1, "n": "Bastion Glennar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bastion_Glennar", "s": "Bastion Glennar (Japanese: , Fōto Gurennā) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Bastion Glennar"}
+{"id": "xenoblade|1849", "u": "https://xenoblade.fandom.com/wiki/Bastion_Glennar", "t": "Bastion Glennar", "b": 1, "n": "Bastion Glennar", "p": [], "x": [], "f": [], "z": "none stated: Prone Ganglion mission enemy leader, no ability stated", "st": "game", "s": "Bastion Glennar (Japanese: , Fōto Gurennā) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1850", "b": 2, "k": "weapon", "n": "Beam-Shields", "m": 1, "q": "Beam-Shields are arm weapons for Skells", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Beam-Shield", "s": "Beam-Shields are arm weapons for Skells in Xenoblade Chronicles X.", "t": "Beam-Shield"}
-{"id": "xenoblade|1851", "b": 1, "n": "Bionis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bionis", "s": "Bionis (Japanese: , Kyoshin, lit.", "t": "Bionis"}
+{"id": "xenoblade|1851", "u": "https://xenoblade.fandom.com/wiki/Bionis", "t": "Bionis", "b": 1, "n": "Bionis", "p": [{"id": "giant_size", "m": 1, "q": "Bionis is a white, almost grey, titan that resembles a gigantic warrior", "c": "h"}], "x": ["swordsmanship"], "f": [], "z": "", "st": "game", "s": "Bionis (Japanese: , Kyoshin, lit.", "fq": ""}
 {"id": "xenoblade|1852", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bind_%28debuff%29", "t": "Bind (debuff)"}
 {"id": "xenoblade|1855", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bionis%27_Leg", "t": "Bionis' Leg"}
 {"id": "xenoblade|1856", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bionis%27_Interior", "t": "Bionis' Interior"}
 {"id": "xenoblade|1858", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Biscuits_for_a_Grandson", "t": "Biscuits for a Grandson"}
-{"id": "xenoblade|1859", "b": 1, "n": "Berryjammy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Berryjammy", "s": "Berryjammy (Japanese: , Sutorojamu, Strawjam) is a Nopon in .", "t": "Berryjammy"}
+{"id": "xenoblade|1859", "u": "https://xenoblade.fandom.com/wiki/Berryjammy", "t": "Berryjammy", "b": 1, "n": "Berryjammy", "p": [], "x": [], "f": [], "z": "none stated: Nopon trader and quest giver, no ability stated", "st": "game", "s": "Berryjammy (Japanese: , Sutorojamu, Strawjam) is a Nopon in .", "fq": ""}
 {"id": "xenoblade|1860", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bitter_Kiwi", "t": "Bitter Kiwi"}
-{"id": "xenoblade|1861", "b": 1, "n": "Betty", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Betty", "s": "Betty (Japanese: , Betti) is a Homs in .", "t": "Betty"}
+{"id": "xenoblade|1861", "u": "https://xenoblade.fandom.com/wiki/Betty", "t": "Betty", "b": 1, "n": "Betty", "p": [], "x": [], "f": [], "z": "none stated: Homs NPC with affinity and trade, no ability stated", "st": "game", "s": "Betty (Japanese: , Betti) is a Homs in .", "fq": ""}
 {"id": "xenoblade|1862", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Styrene", "t": "Black Styrene"}
 {"id": "xenoblade|1863", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bionis%27_Shoulder", "t": "Bionis' Shoulder"}
 {"id": "xenoblade|1864", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bionis%27_Leg_Collection", "t": "Bionis' Leg Collection"}
@@ -167,7 +167,7 @@
 {"id": "xenoblade|1897", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Wreckage", "t": "Black Wreckage"}
 {"id": "xenoblade|1898", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Birthday_Shoes", "t": "Birthday Shoes"}
 {"id": "xenoblade|1899", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Believing_Again", "t": "Believing Again"}
-{"id": "xenoblade|1900", "b": 1, "n": "Bizarre Ragoel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bizarre_Ragoel", "s": "Bizarre Ragoel (Japanese: , Ryōki no Ragoeru) is a Unique Monster in Xenoblade Chronicles.", "t": "Bizarre Ragoel"}
+{"id": "xenoblade|1900", "u": "https://xenoblade.fandom.com/wiki/Bizarre_Ragoel", "t": "Bizarre Ragoel", "b": 1, "n": "Bizarre Ragoel", "p": [], "x": ["electric tongue", "devour", "dive attack", "smash"], "f": [], "z": "", "st": "game", "s": "Bizarre Ragoel (Japanese: , Ryōki no Ragoeru) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|1901", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Best_Boots", "t": "Best Boots"}
 {"id": "xenoblade|1902", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bitter_Wisp_Fluid", "t": "Bitter Wisp Fluid"}
 {"id": "xenoblade|1906", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bind_Resist", "t": "Bind Resist"}
@@ -179,9 +179,9 @@
 {"id": "xenoblade|1912", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beautiful_Portrait", "t": "Beautiful Portrait"}
 {"id": "xenoblade|1913", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Behave", "t": "Behave"}
 {"id": "xenoblade|1915", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bedtime", "t": "Bedtime"}
-{"id": "xenoblade|1916", "b": 1, "n": "Benevolent Aim", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Benevolent_Aim", "s": "Benevolent Aim (Japanese: , Hakuai no Aimu) is a Unique Monster in Xenoblade Chronicles.", "t": "Benevolent Aim"}
+{"id": "xenoblade|1916", "u": "https://xenoblade.fandom.com/wiki/Benevolent_Aim", "t": "Benevolent Aim", "b": 1, "n": "Benevolent Aim", "p": [], "x": ["gala chainsaw", "deadly chainsaw"], "f": [], "z": "", "st": "game", "s": "Benevolent Aim (Japanese: , Hakuai no Aimu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|1917", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Smoke_Hox", "t": "Black Smoke Hox"}
-{"id": "xenoblade|1920", "b": 1, "n": "Beautiful Vagul", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Beautiful_Vagul", "s": "Beautiful Vagul (Japanese: , Baika no Vagūru, Plum Flower Vagul) is a Unique Monster in Xenoblade Chronicles.", "t": "Beautiful Vagul"}
+{"id": "xenoblade|1920", "u": "https://xenoblade.fandom.com/wiki/Beautiful_Vagul", "t": "Beautiful Vagul", "b": 1, "n": "Beautiful Vagul", "p": [], "x": ["reconstruct", "cross claw", "cut attack", "dead slash", "thunder flash"], "f": [], "z": "", "st": "game", "s": "Beautiful Vagul (Japanese: , Baika no Vagūru, Plum Flower Vagul) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|1921", "b": 0, "u": "https://xenoblade.fandom.com/wiki/High_Entia_Tomb_Unique_Monsters", "t": "High Entia Tomb Unique Monsters"}
 {"id": "xenoblade|1923", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Betty%27s_Gift", "t": "Betty's Gift"}
 {"id": "xenoblade|1924", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Betrothal_Test_%28En_Argentis%29", "t": "Betrothal Test (En Argentis)"}
@@ -203,17 +203,17 @@
 {"id": "xenoblade|1945", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bismuth_Xe-dom", "t": "Bismuth Xe-dom"}
 {"id": "xenoblade|1946", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Blazing_Lophid", "t": "Blazing Lophid"}
 {"id": "xenoblade|1947", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Blast_Lophid", "t": "Blast Lophid"}
-{"id": "xenoblade|1948", "b": 1, "n": "Bernat", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bernat", "s": "Bernat is a NPC in Xenoblade Chronicles X.", "t": "Bernat"}
+{"id": "xenoblade|1948", "u": "https://xenoblade.fandom.com/wiki/Bernat", "t": "Bernat", "b": 1, "n": "Bernat", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Bernat is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1950", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bizarre_Insidia", "t": "Bizarre Insidia"}
 {"id": "xenoblade|1951", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Berserk_Vigent", "t": "Berserk Vigent"}
-{"id": "xenoblade|1952", "b": 1, "n": "Belenguer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Belenguer%2C_the_Gunhammer", "s": "Belenguer, the Gunhammer (Japanese: , Gekitetsu no Berengeru) is a Tyrant in Xenoblade Chronicles X.", "t": "Belenguer, the Gunhammer"}
+{"id": "xenoblade|1952", "u": "https://xenoblade.fandom.com/wiki/Belenguer%2C_the_Gunhammer", "t": "Belenguer, the Gunhammer", "b": 1, "n": "Belenguer, the Gunhammer", "p": [], "x": ["strike", "flying stomp", "roar", "ether shot", "acid breath"], "f": [], "z": "", "st": "game", "s": "Belenguer, the Gunhammer (Japanese: , Gekitetsu no Berengeru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1953", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bident_Crossing", "t": "Bident Crossing"}
-{"id": "xenoblade|1955", "b": 1, "n": "Berry", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Berry", "s": "Berry is an NPC in Xenoblade Chronicles X.", "t": "Berry"}
-{"id": "xenoblade|1956", "b": 1, "n": "Bihabba", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bihabba", "s": "Bihabba (Japanese: , Bihaba) is a NPC in Xenoblade Chronicles X.", "t": "Bihabba"}
+{"id": "xenoblade|1955", "u": "https://xenoblade.fandom.com/wiki/Berry", "t": "Berry", "b": 1, "n": "Berry", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Berry is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1956", "u": "https://xenoblade.fandom.com/wiki/Bihabba", "t": "Bihabba", "b": 1, "n": "Bihabba", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Bihabba (Japanese: , Bihaba) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1957", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bismuth_Oc-serv", "t": "Bismuth Oc-serv"}
 {"id": "xenoblade|1958", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Blackback_Bridge", "t": "Blackback Bridge"}
 {"id": "xenoblade|1960", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Blast_Chard", "t": "Blast Chard"}
-{"id": "xenoblade|1961", "b": 1, "n": "Beats", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Beats", "s": "Beats is an NPC in and .", "t": "Beats"}
+{"id": "xenoblade|1961", "u": "https://xenoblade.fandom.com/wiki/Beats", "t": "Beats", "b": 1, "n": "Beats", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Beats is an NPC in and .", "fq": ""}
 {"id": "xenoblade|1962", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Berzerker_Unit", "t": "Berzerker Unit"}
 {"id": "xenoblade|1963", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Belzadozebu_Scallions", "t": "Belzadozebu Scallions"}
 {"id": "xenoblade|1964", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Blatta_Wing", "t": "Black Blatta Wing"}
@@ -223,11 +223,11 @@
 {"id": "xenoblade|1968", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Steel_Heavy_Armor", "t": "Black Steel Heavy Armor"}
 {"id": "xenoblade|1971", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bedrock_Hold_Approach", "t": "Bedrock Hold Approach"}
 {"id": "xenoblade|1972", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bestial_Utopia", "t": "Bestial Utopia"}
-{"id": "xenoblade|1973", "b": 1, "n": "Behemoth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Behemoth%2C_the_Netherdweller", "s": "Behemoth, the Netherdweller (Japanese: , Shin'en no Behemotto) is a Tyrant in Xenoblade Chronicles X.", "t": "Behemoth, the Netherdweller"}
-{"id": "xenoblade|1974", "b": 1, "n": "Blaudolch", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Blaudolch%2C_the_Chalcedony", "s": "Blaudolch, the Chalcedony (Japanese: , Ōzui no Buraodoruhi) is a Tyrant in Xenoblade Chronicles X.", "t": "Blaudolch, the Chalcedony"}
-{"id": "xenoblade|1975", "b": 1, "n": "Bertrand", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bertrand%2C_the_Gorge_Scourge", "s": "Bertrand, the Gorge Scourge (Japanese: , Yūkoku no Berutoran) is a Tyrant in Xenoblade Chronicles X.", "t": "Bertrand, the Gorge Scourge"}
-{"id": "xenoblade|1976", "b": 1, "n": "Berthold", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Berthold%2C_the_Blue-Eyed", "s": "Berthold, the Blue-Eyed (Japanese: , Hekigan no Berutohoruto) is a Tyrant in Xenoblade Chronicles X.", "t": "Berthold, the Blue-Eyed"}
-{"id": "xenoblade|1977", "b": 1, "n": "The Berserker Marnuck", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Berserker_Marnuck", "s": "The Berserker Marnuck (Japanese: , Kyōsenshi Marunāku) is a Tyrant in Xenoblade Chronicles X.", "t": "Berserker Marnuck"}
+{"id": "xenoblade|1973", "u": "https://xenoblade.fandom.com/wiki/Behemoth%2C_the_Netherdweller", "t": "Behemoth, the Netherdweller", "b": 1, "n": "Behemoth, the Netherdweller", "p": [{"id": "fireball", "m": 1, "q": "Lava Missile Thermal Ranged Single Topple (air)", "c": "l"}], "x": ["slash", "flying claw", "left claw", "right claw", "guard", "self defending", "poison breath"], "f": [], "z": "", "st": "game", "s": "Behemoth, the Netherdweller (Japanese: , Shin'en no Behemotto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1974", "u": "https://xenoblade.fandom.com/wiki/Blaudolch%2C_the_Chalcedony", "t": "Blaudolch, the Chalcedony", "b": 1, "n": "Blaudolch, the Chalcedony", "p": [], "x": [], "f": [], "z": "none stated: tyrant monster, no ability stated", "st": "game", "s": "Blaudolch, the Chalcedony (Japanese: , Ōzui no Buraodoruhi) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1975", "u": "https://xenoblade.fandom.com/wiki/Bertrand%2C_the_Gorge_Scourge", "t": "Bertrand, the Gorge Scourge", "b": 1, "n": "Bertrand, the Gorge Scourge", "p": [], "x": ["tackle", "acid bolt", "mouth bolt strike", "flash"], "f": [], "z": "", "st": "game", "s": "Bertrand, the Gorge Scourge (Japanese: , Yūkoku no Berutoran) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1976", "u": "https://xenoblade.fandom.com/wiki/Berthold%2C_the_Blue-Eyed", "t": "Berthold, the Blue-Eyed", "b": 1, "n": "Berthold, the Blue-Eyed", "p": [{"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged 4 Single", "c": "m"}], "x": ["ether shot", "ether velocity ray", "roar", "flying stomp", "ether storm", "energy drain"], "f": [], "z": "", "st": "game", "s": "Berthold, the Blue-Eyed (Japanese: , Hekigan no Berutohoruto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1977", "u": "https://xenoblade.fandom.com/wiki/Berserker_Marnuck", "t": "Berserker Marnuck", "b": 1, "n": "Berserker Marnuck", "p": [], "x": [], "f": [], "z": "none stated: named Tyrant enemy variant, no ability stated", "st": "game", "s": "The Berserker Marnuck (Japanese: , Kyōsenshi Marunāku) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1978", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Blast_Auravis", "t": "Blast Auravis"}
 {"id": "xenoblade|1979", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Black_Blatta", "t": "Black Blatta"}
 {"id": "xenoblade|1980", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Blazing_Auto", "t": "Blazing Auto"}

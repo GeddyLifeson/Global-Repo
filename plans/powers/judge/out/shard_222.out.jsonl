@@ -3,7 +3,7 @@
 {"id": "world-of-warcraft|251617", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bracers_of_the_Black_Talon", "t": "Bracers of the Black Talon"}
 {"id": "world-of-warcraft|251626", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Braised_Blood_Hunter", "t": "Braised Blood Hunter"}
 {"id": "world-of-warcraft|251667", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Breaking_the_Fourth_Wall", "t": "Breaking the Fourth Wall"}
-{"id": "world-of-warcraft|251803", "b": 1, "n": "Brewfu Staggerfall", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Brewfu_Staggerfall", "s": "Brewfu Staggerfall is a pandaren located in Wayfarer's Rest in Silvermoon City.", "t": "Brewfu Staggerfall"}
+{"id": "world-of-warcraft|251803", "u": "https://warcraft.wiki.gg/wiki/Brewfu_Staggerfall", "t": "Brewfu Staggerfall", "b": 1, "n": "Brewfu Staggerfall", "p": [], "x": [], "f": [], "z": "none stated: pandaren resident, no ability stated", "st": "game", "s": "Brewfu Staggerfall is a pandaren located in Wayfarer's Rest in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|251897", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Brilliant_Phoenix_Harp", "t": "Brilliant Phoenix Harp"}
 {"id": "world-of-warcraft|252086", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bruin_Strength_Legplates", "t": "Bruin Strength Legplates"}
 {"id": "world-of-warcraft|252125", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Bronze_Corpsefly_Harness", "t": "Bronze Corpsefly Harness"}
@@ -44,7 +44,7 @@
 {"id": "world-of-warcraft|252570", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cache_of_Void-Touched_Armaments%3A_Shoulder", "t": "Cache of Void-Touched Armaments: Shoulder"}
 {"id": "world-of-warcraft|252571", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cache_of_Void-Touched_Armaments%3A_Weapons", "t": "Cache of Void-Touched Armaments: Weapons"}
 {"id": "world-of-warcraft|252574", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cafe_Caretaker", "t": "Cafe Caretaker"}
-{"id": "world-of-warcraft|252586", "b": 1, "n": "Season of Discovery\ndiscovery\nCaius Blackwood", "p": [], "x": ["warlock_shadow_fire_magic"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Caius_Blackwood", "s": "Caius Blackwood, most often simply referred to as C, is a powerful magic user.", "t": "Caius Blackwood"}
+{"id": "world-of-warcraft|252586", "u": "https://warcraft.wiki.gg/wiki/Caius_Blackwood", "t": "Caius Blackwood", "b": 1, "n": "Caius Blackwood", "p": [{"id": "regeneration", "m": 1, "q": "Protects the caster, increasing armor by 210, Shadow resistance by 3, and health regeneration for 30 min.", "c": "m"}], "x": ["demon armor", "fire magic", "shadow magic", "mage"], "f": [], "z": "", "st": "game", "s": "Season of Discovery discovery Caius Blackwood, most often simply referred to as C, is a powerful magic user.", "fq": ""}
 {"id": "world-of-warcraft|252601", "b": 0, "u": "", "t": "", "z": "no source page: no source page resolved"}
 {"id": "world-of-warcraft|252617", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Calamitous_Echo%27s_Sundered_Peaks", "t": "Calamitous Echo's Sundered Peaks"}
 {"id": "world-of-warcraft|252623", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Calamitous_Echo%27s_Ebon_Greathorns", "t": "Calamitous Echo's Ebon Greathorns"}
@@ -53,13 +53,13 @@
 {"id": "world-of-warcraft|252681", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Candleflyer_Captain", "t": "Candleflyer Captain"}
 {"id": "world-of-warcraft|252710", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Campaign%3A_Highmountain", "t": "Campaign: Highmountain"}
 {"id": "world-of-warcraft|252736", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Camberon%27s_Cauldron", "t": "Camberon's Cauldron"}
-{"id": "world-of-warcraft|252743", "b": 1, "n": "Camikins", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Camikins", "s": "Camikins is a Zandalari troll located in the Bazaar in Silvermoon City.", "t": "Camikins"}
+{"id": "world-of-warcraft|252743", "u": "https://warcraft.wiki.gg/wiki/Camikins", "t": "Camikins", "b": 1, "n": "Camikins", "p": [], "x": [], "f": [], "z": "none stated: Zandalari troll, no ability stated", "st": "game", "s": "Camikins is a Zandalari troll located in the Bazaar in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|252765", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cape_of_the_Destroyer", "t": "Cape of the Destroyer"}
-{"id": "world-of-warcraft|252783", "b": 1, "n": "Captain Rugsworth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Captain_Rugsworth", "s": "Captain Rugsworth is a house cat located in Shara Sunwing's shop in Dawning Lane in Silvermoon City.", "t": "Captain Rugsworth"}
-{"id": "world-of-warcraft|252788", "b": 1, "n": "Companion\nCappy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Cappy", "s": "Cappy is a kapara companion sold by Sergeant Vornin in Silvermoon City for 1,800 Voidlight Marl after completing the Cosmic Exterminator achievement.", "t": "Cappy"}
+{"id": "world-of-warcraft|252783", "u": "https://warcraft.wiki.gg/wiki/Captain_Rugsworth", "t": "Captain Rugsworth", "b": 1, "n": "Captain Rugsworth", "p": [], "x": [], "f": [], "z": "none stated: named house cat, no ability stated", "st": "game", "s": "Captain Rugsworth is a house cat located in Shara Sunwing's shop in Dawning Lane in Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|252788", "u": "https://warcraft.wiki.gg/wiki/Cappy", "t": "Cappy", "b": 1, "n": "Cappy", "p": [], "x": ["creepy chomp", "sniff out", "burrow", "face bite", "void slap", "void crash"], "f": [], "z": "", "st": "game", "s": "Companion Cappy is a kapara companion sold by Sergeant Vornin in Silvermoon City for 1,800 Voidlight Marl after completing the Cosmic Exterminator achievement.", "fq": ""}
 {"id": "world-of-warcraft|252794", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Capital_City%2C_Lordaeron", "t": "Capital City, Lordaeron"}
 {"id": "world-of-warcraft|252868", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Casket_of_the_Risen_Nightmare", "t": "Casket of the Risen Nightmare"}
-{"id": "world-of-warcraft|252967", "b": 1, "n": "Carrot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Carrot", "s": "Carrot is a house cat being chased by Madeline Cowle in the Royal Exchange in Silvermoon City.", "t": "Carrot"}
+{"id": "world-of-warcraft|252967", "u": "https://warcraft.wiki.gg/wiki/Carrot", "t": "Carrot", "b": 1, "n": "Carrot", "p": [], "x": [], "f": [], "z": "none stated: named house cat, no ability stated", "st": "game", "s": "Carrot is a house cat being chased by Madeline Cowle in the Royal Exchange in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|253017", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cataclysm_Crushing", "t": "Cataclysm Crushing"}
 {"id": "world-of-warcraft|253094", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ceinture_of_the_Primal_Core", "t": "Ceinture of the Primal Core"}
 {"id": "world-of-warcraft|253099", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cauldron_of_Sin%27dorei_Flasks", "t": "Cauldron of Sin'dorei Flasks"}
@@ -68,7 +68,7 @@
 {"id": "world-of-warcraft|253349", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Champion%27s_Insignia", "t": "Champion's Insignia"}
 {"id": "world-of-warcraft|253368", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Champion%27s_Bento", "t": "Champion's Bento"}
 {"id": "world-of-warcraft|253425", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chaotic_Empowerment", "t": "Chaotic Empowerment"}
-{"id": "world-of-warcraft|253539", "b": 1, "n": "none\nCharles Brewton", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Charles_Brewton", "s": "Charles Brewton was a Forsaken located in the Magic Quarter of the Undercity.", "t": "Charles Brewton"}
+{"id": "world-of-warcraft|253539", "u": "https://warcraft.wiki.gg/wiki/Charles_Brewton", "t": "Charles Brewton", "b": 1, "n": "Charles Brewton", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "none Charles Brewton was a Forsaken located in the Magic Quarter of the Undercity.", "fq": ""}
 {"id": "world-of-warcraft|253565", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chestguard_of_the_Hypogeal_Nemesis", "t": "Chestguard of the Hypogeal Nemesis"}
 {"id": "world-of-warcraft|253586", "b": 0, "u": "", "t": "", "z": "no source page: no source page resolved"}
 {"id": "world-of-warcraft|253654", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Chimeric", "t": "Chimeric"}
@@ -84,7 +84,7 @@
 {"id": "world-of-warcraft|253932", "b": 0, "u": "https://warcraft.wiki.gg/wiki/City_of_Threads_%28instance%29", "t": "City of Threads (instance)"}
 {"id": "world-of-warcraft|253998", "b": 0, "u": "https://warcraft.wiki.gg/wiki/City_Wanderer%27s_Candleholder", "t": "City Wanderer's Candleholder"}
 {"id": "world-of-warcraft|254013", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Clark_%28disambiguation%29", "t": "Clark (disambiguation)"}
-{"id": "world-of-warcraft|254015", "b": 1, "n": "mob\nThe Cirrusfly Queen", "p": [], "x": ["poison_spit"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Cirrusfly_Queen", "s": "The Cirrusfly Queen is a firefly found at Thendal Grove on Zephras Isle.", "t": "Cirrusfly Queen"}
+{"id": "world-of-warcraft|254015", "u": "https://warcraft.wiki.gg/wiki/Cirrusfly_Queen", "t": "Cirrusfly Queen", "b": 1, "n": "The Cirrusfly Queen", "p": [], "x": ["venom spit"], "f": [], "z": "", "st": "game", "s": "mob The Cirrusfly Queen is a firefly found at Thendal Grove on Zephras Isle.", "fq": ""}
 {"id": "world-of-warcraft|254036", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Claws_of_the_Hypogeal_Nemesis", "t": "Claws of the Hypogeal Nemesis"}
 {"id": "world-of-warcraft|254066", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cleansing_Salts", "t": "Cleansing Salts"}
 {"id": "world-of-warcraft|254082", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Clerk%27s_Ring", "t": "Clerk's Ring"}
@@ -101,15 +101,15 @@
 {"id": "world-of-warcraft|254715", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Conjured_Defense", "t": "Conjured Defense"}
 {"id": "world-of-warcraft|254716", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Conjured_Tea", "t": "Conjured Tea"}
 {"id": "world-of-warcraft|254717", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Conjured_Souffle", "t": "Conjured Souffle"}
-{"id": "world-of-warcraft|254736", "b": 1, "n": "Silvermoon City\nConfectioner Jyllian", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Confectioner_Jyllian", "s": "Confectioner Jyllian is a blood elf located in Augurs' Terrace in Silvermoon City.", "t": "Confectioner Jyllian"}
+{"id": "world-of-warcraft|254736", "u": "https://warcraft.wiki.gg/wiki/Confectioner_Jyllian", "t": "Confectioner Jyllian", "b": 1, "n": "Confectioner Jyllian", "p": [], "x": [], "f": [], "z": "none stated: blood elf confectioner, no ability stated", "st": "game", "s": "Silvermoon City Confectioner Jyllian is a blood elf located in Augurs' Terrace in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|254739", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Concentrated_Silvermoon_Health_Potion", "t": "Concentrated Silvermoon Health Potion"}
 {"id": "world-of-warcraft|254823", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Consistent_Cogwheel", "t": "Consistent Cogwheel"}
-{"id": "world-of-warcraft|254860", "b": 1, "n": "Consultant Wrexxle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Consultant_Wrexxle", "s": "Consultant Wrexxle serves as the Puzzling Cartel Chip vendor during the Turbo Boost event of The War Within Season 2, located outside the Great Vault in the Council's Treasury of Dornogal.", "t": "Consultant Wrexxle"}
-{"id": "world-of-warcraft|254878", "b": 1, "n": "Construct Ali'a", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Construct_Ali%27a", "s": "Construct Ali'a is an arcane golem located at Astalor's Sanctum in Silvermoon City.", "t": "Construct Ali'a"}
-{"id": "world-of-warcraft|254879", "b": 1, "n": "Construct V'anore", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Construct_V%27anore", "s": "Construct V'anore is an arcane golem located at Astalor's Sanctum in Silvermoon City.", "t": "Construct V'anore"}
+{"id": "world-of-warcraft|254860", "u": "https://warcraft.wiki.gg/wiki/Consultant_Wrexxle", "t": "Consultant Wrexxle", "b": 1, "n": "Consultant Wrexxle", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "tww 2 Consultant Wrexxle serves as the Puzzling Cartel Chip vendor during the Turbo Boost event of The War Within Season 2, located outside the Great Vault in the Council's Treasury of Dornogal.", "fq": ""}
+{"id": "world-of-warcraft|254878", "u": "https://warcraft.wiki.gg/wiki/Construct_Ali%27a", "t": "Construct Ali'a", "b": 1, "n": "Construct Ali'a", "p": [], "x": [], "f": [], "z": "none stated: arcane golem vendor, no ability stated", "st": "game", "s": "Construct Ali'a is an arcane golem located at Astalor's Sanctum in Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|254879", "u": "https://warcraft.wiki.gg/wiki/Construct_V%27anore", "t": "Construct V'anore", "b": 1, "n": "Construct V'anore", "p": [], "x": [], "f": [], "z": "none stated: arcane golem vendor, no ability stated", "st": "game", "s": "Construct V'anore is an arcane golem located at Astalor's Sanctum in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|254889", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Contract%3A_The_Silvermoon_Court", "t": "Contract: The Silvermoon Court"}
-{"id": "world-of-warcraft|254893", "b": 1, "n": "Construct E'nui", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Construct_E%27nui", "s": "Construct E'nui is an arcane golem located at Astalor's Sanctum in Silvermoon City.", "t": "Construct E'nui"}
-{"id": "world-of-warcraft|254996", "b": 1, "n": "Coralfang", "p": [], "x": ["frost_slam", "terrifying_roar"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Coralfang", "s": "Coralfang is a naga brute located on the shore southeast of Silvermoon City in Eversong Woods.", "t": "Coralfang"}
+{"id": "world-of-warcraft|254893", "u": "https://warcraft.wiki.gg/wiki/Construct_E%27nui", "t": "Construct E'nui", "b": 1, "n": "Construct E'nui", "p": [], "x": [], "f": [], "z": "none stated: vendor golem, no ability stated", "st": "game", "s": "Construct E'nui is an arcane golem located at Astalor's Sanctum in Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|254996", "u": "https://warcraft.wiki.gg/wiki/Coralfang", "t": "Coralfang", "b": 1, "n": "Coralfang", "p": [], "x": ["enrage", "frost slam", "terrifying roar"], "f": [], "z": "", "st": "game", "s": "Coralfang is a naga brute located on the shore southeast of Silvermoon City in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|255029", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Core_of_the_Destroyer", "t": "Core of the Destroyer"}
 {"id": "world-of-warcraft|255043", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Coreway_Catalyst", "t": "Coreway Catalyst"}
 {"id": "world-of-warcraft|255072", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Corewarden%27s_Hearthstone", "t": "Corewarden's Hearthstone"}
@@ -139,15 +139,15 @@
 {"id": "world-of-warcraft|256206", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Crown_of_the_Violet_Rose", "t": "Crown of the Violet Rose"}
 {"id": "world-of-warcraft|256249", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Crown_of_the_Primal_Leywarden", "t": "Crown of the Primal Leywarden"}
 {"id": "world-of-warcraft|256398", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Crying_Child", "t": "Crying Child"}
-{"id": "world-of-warcraft|256428", "b": 1, "n": "Crystalsmith Laharu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Crystalsmith_Laharu", "s": "Crystalsmith Laharu is a draenei located in Lower City in Shattrath City and in the Trader's Tier in the Exodar during the Tishamaat.", "t": "Crystalsmith Laharu"}
+{"id": "world-of-warcraft|256428", "u": "https://warcraft.wiki.gg/wiki/Crystalsmith_Laharu", "t": "Crystalsmith Laharu", "b": 1, "n": "Crystalsmith Laharu", "p": [], "x": [], "f": [], "z": "none stated: crystal-handling draenei, quotes only, no ability stated", "st": "game", "s": "Crystalsmith Laharu is a draenei located in Lower City in Shattrath City and in the Trader's Tier in the Exodar during the Tishamaat.", "fq": ""}
 {"id": "world-of-warcraft|256475", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cuffs_of_the_Primal_Core", "t": "Cuffs of the Primal Core"}
 {"id": "world-of-warcraft|256533", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cuirass_of_the_Jade_Warlord", "t": "Cuirass of the Jade Warlord"}
 {"id": "world-of-warcraft|256545", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Curiosity_Pendant", "t": "Curiosity Pendant"}
 {"id": "world-of-warcraft|256549", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Curiosity_Cowl", "t": "Curiosity Cowl"}
-{"id": "world-of-warcraft|256706", "b": 1, "n": "Cyn'drel the Patient", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Cyn%27drel_the_Patient", "s": "Cyn'drel the Patient is a blood elf located in Falconwing Square in Silvermoon City.", "t": "Cyn'drel the Patient"}
+{"id": "world-of-warcraft|256706", "u": "https://warcraft.wiki.gg/wiki/Cyn%27drel_the_Patient", "t": "Cyn'drel the Patient", "b": 1, "n": "Cyn'drel the Patient", "p": [], "x": [], "f": [], "z": "none stated: gossip NPC, no ability stated", "st": "game", "s": "Cyn'drel the Patient is a blood elf located in Falconwing Square in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|256724", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Cut_Moonstone", "t": "Cut Moonstone"}
-{"id": "world-of-warcraft|256757", "b": 1, "n": "tww 3 Delves\nD'rude", "p": [], "x": ["arcane_bolt", "sandstorm"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/D%27rude", "s": "D'rude is a sandstorm elemental located in delves as a Strange Disturbance during The War Within Season 3.", "t": "D'rude"}
-{"id": "world-of-warcraft|256773", "b": 1, "n": "Silvermoon City\nDaboaties", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Daboaties", "s": "Daboaties is a house cat located in the Missing Lynx in Silvermoon City.", "t": "Daboaties"}
+{"id": "world-of-warcraft|256757", "u": "https://warcraft.wiki.gg/wiki/D%27rude", "t": "D'rude", "b": 1, "n": "D'rude", "p": [], "x": ["arcane bolt", "sandstorm"], "f": [], "z": "", "st": "game", "s": "tww 3 Delves D'rude is a sandstorm elemental located in delves as a Strange Disturbance during The War Within Season 3.", "fq": ""}
+{"id": "world-of-warcraft|256773", "u": "https://warcraft.wiki.gg/wiki/Daboaties", "t": "Daboaties", "b": 1, "n": "Daboaties", "p": [], "x": [], "f": [], "z": "none stated: pet house cat, no ability stated", "st": "game", "s": "Silvermoon City Daboaties is a house cat located in the Missing Lynx in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|257021", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dark_Iron_Flameguard", "t": "Dark Iron Flameguard"}
 {"id": "world-of-warcraft|257049", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dark_Particle", "t": "Dark Particle"}
 {"id": "world-of-warcraft|257050", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dark_Obelisk_%28housing_decor%29", "t": "Dark Obelisk (housing decor)"}
@@ -159,7 +159,7 @@
 {"id": "world-of-warcraft|257247", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Darnassian_Tabard", "t": "Darnassian Tabard"}
 {"id": "world-of-warcraft|257248", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Darnassian_Cloak", "t": "Darnassian Cloak"}
 {"id": "world-of-warcraft|257312", "b": 2, "k": "vehicle", "n": "Dawnchaser", "m": 1, "q": "The Dawnchaser is one of the three blood elven destroyers located in the waters of Sun's Reach Harbor, north of the Isle of Quel'Danas.", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Dawnchaser", "s": "The Dawnchaser is one of the three blood elven destroyers located in the waters of Sun's Reach Harbor, north of the Isle of Quel'Danas.", "t": "Dawnchaser"}
-{"id": "world-of-warcraft|257409", "b": 1, "n": "Data", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Data", "s": "Data is a lynx cub located in the Royal Exchange in Silvermoon City.", "t": "Data"}
+{"id": "world-of-warcraft|257409", "u": "https://warcraft.wiki.gg/wiki/Data", "t": "Data", "b": 1, "n": "Data", "p": [], "x": [], "f": [], "z": "none stated: pet lynx cub, no ability stated", "st": "game", "s": "Data is a lynx cub located in the Royal Exchange in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|257414", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dawnstar_Scholar", "t": "Dawnstar Scholar"}
 {"id": "world-of-warcraft|257419", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dawnforged_Edge", "t": "Dawnforged Edge"}
 {"id": "world-of-warcraft|257421", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dawnforged_Ritual_Knife", "t": "Dawnforged Ritual Knife"}
@@ -169,7 +169,7 @@
 {"id": "world-of-warcraft|257501", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deadly_Amethyst", "t": "Deadly Amethyst"}
 {"id": "world-of-warcraft|257561", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deadly_Peridot", "t": "Deadly Peridot"}
 {"id": "world-of-warcraft|257562", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deadly_Lapis", "t": "Deadly Lapis"}
-{"id": "world-of-warcraft|257609", "b": 1, "n": "Decatriarch Wratheye", "p": [], "x": ["decay_magic"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Decatriarch_Wratheye", "s": "Decatriarch Wratheye is the final boss in Brackenhide Hollow.", "t": "Decatriarch Wratheye"}
+{"id": "world-of-warcraft|257609", "u": "https://warcraft.wiki.gg/wiki/Decatriarch_Wratheye", "t": "Decatriarch Wratheye", "b": 1, "n": "Decatriarch Wratheye", "p": [], "x": ["decaying strength", "withered eruption", "rotburst totem", "rotting burst", "withering rot", "choking rotcloud", "decaystrike", "decay magic"], "f": [], "z": "", "st": "game", "s": "Decatriarch Wratheye is the final boss in Brackenhide Hollow.", "fq": ""}
 {"id": "world-of-warcraft|257771", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deed_to_the_Umbral_Atrium", "t": "Deed to the Umbral Atrium"}
 {"id": "world-of-warcraft|257773", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Decorative_Dornogal_Opal", "t": "Decorative Dornogal Opal"}
 {"id": "world-of-warcraft|257964", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Deluging_Water_Stone", "t": "Deluging Water Stone"}
@@ -178,14 +178,14 @@
 {"id": "world-of-warcraft|258051", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Delver%27s_Cosmetic_Surprise_Bag", "t": "Delver's Cosmetic Surprise Bag"}
 {"id": "world-of-warcraft|258061", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Delve_power", "t": "Delve power"}
 {"id": "world-of-warcraft|258065", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Demon_Leap", "t": "Demon Leap"}
-{"id": "world-of-warcraft|258095", "b": 1, "n": "The Delivery Yak", "p": [], "x": ["speed_boost"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Delivery_Yak", "s": "The Delivery Yak is a yak located in any neighborhood where Friend of the Grummles is the active endeavor.", "t": "Delivery Yak"}
+{"id": "world-of-warcraft|258095", "u": "https://warcraft.wiki.gg/wiki/Delivery_Yak", "t": "Delivery Yak", "b": 2, "k": "vehicle", "n": "Delivery Yak", "m": 1, "q": "At 100 stacks, the Delivery Yak can be ridden to the grummles' southern base camp.", "c": "m", "p": [], "s": "The Delivery Yak is a yak located in any neighborhood where Friend of the Grummles is the active endeavor."}
 {"id": "world-of-warcraft|258104", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Delver%27s_Delight", "t": "Delver's Delight"}
 {"id": "world-of-warcraft|258118", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Delver%27s_Bountiful_Coffer", "t": "Delver's Bountiful Coffer"}
 {"id": "world-of-warcraft|258119", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Delver%27s_Pouch_of_Voidlight_Marl", "t": "Delver's Pouch of Voidlight Marl"}
 {"id": "world-of-warcraft|258165", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Den_of_Indulgence", "t": "Den of Indulgence"}
-{"id": "world-of-warcraft|258190", "b": 1, "n": "Season of Discovery\ndiscovery\nDenton Bleakway", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Denton_Bleakway", "s": "Denton Bleakway is a Forsaken warlock found in the Magic Quarter of the Undercity.", "t": "Denton Bleakway"}
+{"id": "world-of-warcraft|258190", "u": "https://warcraft.wiki.gg/wiki/Denton_Bleakway", "t": "Denton Bleakway", "b": 1, "n": "Denton Bleakway", "p": [], "x": ["warlock magic"], "f": [], "z": "", "st": "game", "s": "Season of Discovery discovery Denton Bleakway is a Forsaken warlock found in the Magic Quarter of the Undercity.", "fq": ""}
 {"id": "world-of-warcraft|258270", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Depleted_Ruby_Flightstone", "t": "Depleted Ruby Flightstone"}
-{"id": "world-of-warcraft|258346", "b": 1, "n": "discovery\nThe Desert Mirage", "p": [], "x": ["teleport_blink", "illusion"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Desert_Mirage", "s": "The Desert Mirage is a wraith found near Ratchet in the .", "t": "Desert Mirage"}
+{"id": "world-of-warcraft|258346", "u": "https://warcraft.wiki.gg/wiki/Desert_Mirage", "t": "Desert Mirage", "b": 1, "n": "Desert Mirage", "p": [{"id": "blink", "m": 1, "q": "Teleports the caster 20 yd. backward unless something is in the way.", "c": "h"}, {"id": "immortal_body", "m": 1, "q": "It can only be killed by casting Dispel Magic or Purge, which will cause it to instantly die.", "c": "m"}, {"id": "regeneration", "m": 1, "q": "When defeated in combat it will simply teleport a short distance away and restore itself to full health.", "c": "l"}], "x": ["illusion", "suicide", "wraith"], "f": [], "z": "", "st": "game", "s": "discovery The Desert Mirage is a wraith found near Ratchet in the Barrens.", "fq": ""}
 {"id": "world-of-warcraft|258380", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Design%3A_Attuned_Thalassian_Rune-Prism", "t": "Design: Attuned Thalassian Rune-Prism"}
 {"id": "world-of-warcraft|258381", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Design%3A_Flawless_Text_Scrutinizers", "t": "Design: Flawless Text Scrutinizers"}
 {"id": "world-of-warcraft|258382", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Design%3A_Cognitive_Heliotrope", "t": "Design: Cognitive Heliotrope"}
@@ -205,7 +205,7 @@
 {"id": "world-of-warcraft|258493", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Despair_Defier", "t": "Despair Defier"}
 {"id": "world-of-warcraft|258520", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dhar_Oztan", "t": "Dhar Oztan"}
 {"id": "world-of-warcraft|258558", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devouring_War", "t": "Devouring War"}
-{"id": "world-of-warcraft|258577", "b": 1, "n": "Dhalia Droll", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dhalia_Droll", "s": "Dhalia Droll is a Forsaken walking around Thalassian University in Silvermoon City.", "t": "Dhalia Droll"}
+{"id": "world-of-warcraft|258577", "u": "https://warcraft.wiki.gg/wiki/Dhalia_Droll", "t": "Dhalia Droll", "b": 1, "n": "Dhalia Droll", "p": [], "x": [], "f": [], "z": "none stated: Forsaken NPC walking in Silvermoon, no ability stated", "st": "game", "s": "Dhalia Droll is a Forsaken walking around Thalassian University in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|258585", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devouring_Reaver%27s_Engine", "t": "Devouring Reaver's Engine"}
 {"id": "world-of-warcraft|258586", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devouring_Reaver%27s_Essence_Grips", "t": "Devouring Reaver's Essence Grips"}
 {"id": "world-of-warcraft|258587", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devouring_Reaver%27s_Intake", "t": "Devouring Reaver's Intake"}
@@ -217,10 +217,10 @@
 {"id": "world-of-warcraft|258593", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Devouring_Reaver%27s_Soul_Flatteners", "t": "Devouring Reaver's Soul Flatteners"}
 {"id": "world-of-warcraft|258609", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dewy_Vinepouch", "t": "Dewy Vinepouch"}
 {"id": "world-of-warcraft|258644", "b": 0, "u": "", "t": "", "z": "no source page: no source page resolved"}
-{"id": "world-of-warcraft|258653", "b": 1, "n": "Dip Stickshift", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Dip_Stickshift", "s": "Dip Stickshift is a goblin located at the Delver's Headquarters in Dornogal and in the headqarters in the Bazaar of Silvermoon City.", "t": "Dip Stickshift"}
+{"id": "world-of-warcraft|258653", "u": "https://warcraft.wiki.gg/wiki/Dip_Stickshift", "t": "Dip Stickshift", "b": 1, "n": "Dip Stickshift", "p": [], "x": [], "f": [], "z": "none stated: goblin vendor, no ability stated", "st": "game", "s": "Dip Stickshift is a goblin located at the Delver's Headquarters in Dornogal and in the headqarters in the Bazaar of Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|258654", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Diligent_Notetaker", "t": "Diligent Notetaker"}
 {"id": "world-of-warcraft|258715", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Disappearing_Cloth_of_the_Grim_Jest", "t": "Disappearing Cloth of the Grim Jest"}
-{"id": "world-of-warcraft|258719", "b": 1, "n": "npc\nDisguised Decor Duel Vendor", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Disguised_Decor_Duel_Vendor", "s": "Disguised Decor Duel Vendor is a disguised chair located in Silvermoon City.", "t": "Disguised Decor Duel Vendor"}
+{"id": "world-of-warcraft|258719", "u": "https://warcraft.wiki.gg/wiki/Disguised_Decor_Duel_Vendor", "t": "Disguised Decor Duel Vendor", "b": 1, "n": "Disguised Decor Duel Vendor", "p": [], "x": [], "f": [], "z": "none stated: disguised chair vendor, no ability stated", "st": "game", "s": "npc Disguised Decor Duel Vendor is a disguised chair located in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|258832", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Dispelling_Leap", "t": "Dispelling Leap"}
 {"id": "world-of-warcraft|258902", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Docile_Mana_Wyrm", "t": "Docile Mana Wyrm"}
 {"id": "world-of-warcraft|258956", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Doomguard_Pillager", "t": "Doomguard Pillager"}

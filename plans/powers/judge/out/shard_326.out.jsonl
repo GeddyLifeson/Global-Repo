@@ -69,8 +69,8 @@
 {"id": "world-of-warcraft|70892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enhanced_Sweeping_Strikes", "t": "Enhanced Sweeping Strikes"}
 {"id": "world-of-warcraft|70893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enhanced_Whirlwind", "t": "Enhanced Whirlwind"}
 {"id": "world-of-warcraft|70895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enormous_Savage_Piranha", "t": "Enormous Savage Piranha"}
-{"id": "world-of-warcraft|70897", "b": 1, "n": "Enoch Fuller", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enoch_Fuller", "s": "Enoch Fuller is a forsaken follower located at Frostwall in Frostfire Ridge.", "t": "Enoch Fuller"}
-{"id": "world-of-warcraft|70898", "b": 1, "n": "Frostfire Ridge\nEnola", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enola", "s": "Enola is a tauren follower located at Frostwall in Frostfire Ridge.", "t": "Enola"}
+{"id": "world-of-warcraft|70897", "u": "https://wowpedia.fandom.com/wiki/Enoch_Fuller", "t": "Enoch Fuller", "b": 1, "n": "Enoch Fuller", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Enoch Fuller is a forsaken follower located at Frostwall in Frostfire Ridge.", "fq": ""}
+{"id": "world-of-warcraft|70898", "u": "https://wowpedia.fandom.com/wiki/Enola", "t": "Enola", "b": 1, "n": "Enola", "p": [], "x": [], "f": [], "z": "none stated: Recruitable tauren follower, no ability stated", "st": "game", "s": "Frostfire Ridge Enola is a tauren follower located at Frostwall in Frostfire Ridge.", "fq": ""}
 {"id": "world-of-warcraft|70900", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enlarged_Stomper_Spore_Pod", "t": "Enlarged Stomper Spore Pod"}
 {"id": "world-of-warcraft|70901", "b": 2, "k": "weapon", "n": "Ennadee's Twirling Longbow", "m": 1, "q": "Ennadee's Twirling Longbow is a world drop from Pandaria mobs.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Ennadee%27s_Twirling_Longbow", "s": "Ennadee's Twirling Longbow is a world drop from Pandaria mobs.", "t": "Ennadee's Twirling Longbow"}
 {"id": "world-of-warcraft|70902", "b": 2, "k": "armor", "n": "Enokian Growth Shoulderguards", "m": 1, "q": "Enokian Growth Shoulderguards are a world drop from Pandaria mobs.", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Enokian_Growth_Shoulderguards", "s": "Enokian Growth Shoulderguards are a world drop from Pandaria mobs.", "t": "Enokian Growth Shoulderguards"}
@@ -116,7 +116,7 @@
 {"id": "world-of-warcraft|70958", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Brawler%27s_Garb", "t": "Ensemble: Brawler's Garb"}
 {"id": "world-of-warcraft|70960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enraged_Water_Elemental", "t": "Enraged Water Elemental"}
 {"id": "world-of-warcraft|70964", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enraged_Azerite_Elemental", "t": "Enraged Azerite Elemental"}
-{"id": "world-of-warcraft|70965", "b": 1, "n": "__NOTOC__\nEnizo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enizo", "s": "__NOTOC__ Enizo is an ankoan located in Mezzamere in Nazjatar.", "t": "Enizo"}
+{"id": "world-of-warcraft|70965", "u": "https://wowpedia.fandom.com/wiki/Enizo", "t": "Enizo", "b": 1, "n": "Enizo", "p": [], "x": [], "f": [], "z": "none stated: Innkeeper quest giver, no ability stated", "st": "game", "s": "__NOTOC__ Enizo is an ankoan located in Mezzamere in Nazjatar.", "fq": ""}
 {"id": "world-of-warcraft|70967", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enraged_Specter", "t": "Enraged Specter"}
 {"id": "world-of-warcraft|70970", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enraged_Guardian", "t": "Enraged Guardian"}
 {"id": "world-of-warcraft|70972", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enlarging_Totem", "t": "Enlarging Totem"}
@@ -129,7 +129,7 @@
 {"id": "world-of-warcraft|70995", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enraged_Pterrordax", "t": "Enraged Pterrordax"}
 {"id": "world-of-warcraft|70996", "b": 2, "k": "vehicle", "n": "Enlarged Miniaturized Submarine", "m": 2, "q": "Enlarged Miniaturized Submarine is a submarine located in the Isle of Fangs in Zuldazar", "c": "l", "p": [], "u": "https://wowpedia.fandom.com/wiki/Enlarged_Miniaturized_Submarine", "s": "Enlarged Miniaturized Submarine is a submarine located in the Isle of Fangs in Zuldazar during The Enlarged Miniaturized Submarine.", "t": "Enlarged Miniaturized Submarine"}
 {"id": "world-of-warcraft|70997", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Chain_of_the_Discordant", "t": "Ensemble: Chain of the Discordant"}
-{"id": "world-of-warcraft|70998", "b": 1, "n": "Blisswing", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Blisswing", "s": "Blisswing is a faerie located in Torghast, Tower of the Damned.", "t": "Blisswing"}
+{"id": "world-of-warcraft|70998", "u": "https://wowpedia.fandom.com/wiki/Blisswing", "t": "Blisswing", "b": 1, "n": "Blisswing", "p": [], "x": [], "f": [], "z": "none stated: Faerie quest subject, no ability stated", "st": "game", "s": "Blisswing is a faerie located in Torghast, Tower of the Damned.", "fq": ""}
 {"id": "world-of-warcraft|71001", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Forsworn_Aspirant%27s_Regalia", "t": "Ensemble: Forsworn Aspirant's Regalia"}
 {"id": "world-of-warcraft|71002", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Battlefield_Messenger%27s_Regalia", "t": "Ensemble: Battlefield Messenger's Regalia"}
 {"id": "world-of-warcraft|71003", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enraged_Forgeshard", "t": "Enraged Forgeshard"}
@@ -194,7 +194,7 @@
 {"id": "world-of-warcraft|71077", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enlightened_Incense_Burner", "t": "Enlightened Incense Burner"}
 {"id": "world-of-warcraft|71078", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Dark_Ranger%27s_Attire", "t": "Ensemble: Dark Ranger's Attire"}
 {"id": "world-of-warcraft|71079", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Blood_Knight%27s_Dedication", "t": "Ensemble: Blood Knight's Dedication"}
-{"id": "world-of-warcraft|71080", "b": 1, "n": "Enkida", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Enkida", "s": "Enkida is a blue drakonid located at the Artisan's Market in Valdrakken.", "t": "Enkida"}
+{"id": "world-of-warcraft|71080", "u": "https://wowpedia.fandom.com/wiki/Enkida", "t": "Enkida", "b": 1, "n": "Enkida", "p": [], "x": [], "f": [], "z": "none stated: Blue drakonid speaking in Valdrakken, no ability stated", "st": "game", "s": "Enkida is a blue drakonid located at the Artisan's Market in Valdrakken.", "fq": ""}
 {"id": "world-of-warcraft|71081", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enhanced_Holy_Fire", "t": "Enhanced Holy Fire"}
 {"id": "world-of-warcraft|71083", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Enhanced_Slam", "t": "Enhanced Slam"}
 {"id": "world-of-warcraft|71087", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ensemble%3A_Burden_of_Unrelenting_Justice", "t": "Ensemble: Burden of Unrelenting Justice"}

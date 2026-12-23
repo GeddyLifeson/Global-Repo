@@ -15,7 +15,7 @@
 {"id": "world-of-warcraft|294800", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spell_Notes%3A_Frozen_Orb", "t": "Spell Notes: Frozen Orb"}
 {"id": "world-of-warcraft|294807", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Special_Assignment%3A_Lynx_Rescue", "t": "Special Assignment: Lynx Rescue"}
 {"id": "world-of-warcraft|294808", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Special_Assignment", "t": "Special Assignment"}
-{"id": "world-of-warcraft|294809", "b": 1, "n": "Speaker Xanventh", "p": [], "x": ["shadow damage", "damage reduction buff"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Speaker_Xanventh", "s": "Speaker Xanventh is an Arathi located in the Skittering Breach.", "t": "Speaker Xanventh"}
+{"id": "world-of-warcraft|294809", "u": "https://warcraft.wiki.gg/wiki/Speaker_Xanventh", "t": "Speaker Xanventh", "b": 1, "n": "Speaker Xanventh", "p": [], "x": ["shadow magic", "self buff"], "f": [], "z": "", "st": "game", "s": "Speaker Xanventh is an Arathi located in the Skittering Breach.", "fq": ""}
 {"id": "world-of-warcraft|294815", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Special_Assignment%3A_Titanic_Resurgence", "t": "Special Assignment: Titanic Resurgence"}
 {"id": "world-of-warcraft|294817", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Special_Assignment%3A_Storm%27s_a_Brewin", "t": "Special Assignment: Storm's a Brewin"}
 {"id": "world-of-warcraft|294818", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Speedstone", "t": "Speedstone"}
@@ -60,13 +60,13 @@
 {"id": "world-of-warcraft|294880", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spectral_Bear_Cub", "t": "Spectral Bear Cub"}
 {"id": "world-of-warcraft|294881", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spectral_Bear_Tabard", "t": "Spectral Bear Tabard"}
 {"id": "world-of-warcraft|294882", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spectral_Wolf_Pack", "t": "Spectral Wolf Pack"}
-{"id": "world-of-warcraft|294884", "b": 1, "n": "__NOTOC__\nSpellwrought Snowman", "p": [], "x": ["transform target into snowman", "frost damage"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spellwrought_Snowman", "s": "__NOTOC__ Spellwrought Snowman is a rare elite ice elemental located in the Azure Span.", "t": "Spellwrought Snowman"}
+{"id": "world-of-warcraft|294884", "u": "https://warcraft.wiki.gg/wiki/Spellwrought_Snowman", "t": "Spellwrought Snowman", "b": 1, "n": "Spellwrought Snowman", "p": [], "x": ["frost magic", "transformation", "elemental"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Spellwrought Snowman is a rare elite ice elemental located in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|294885", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiderlings_%28Rumble%29", "t": "Spiderlings (Rumble)"}
 {"id": "world-of-warcraft|294886", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spike_of_the_Dreamfused_Skull", "t": "Spike of the Dreamfused Skull"}
 {"id": "world-of-warcraft|294888", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spellforged_Brute", "t": "Spellforged Brute"}
 {"id": "world-of-warcraft|294897", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spellfrost_Bolt", "t": "Spellfrost Bolt"}
 {"id": "world-of-warcraft|294898", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spent_Voidcore", "t": "Spent Voidcore"}
-{"id": "world-of-warcraft|294901", "b": 1, "n": "Spicy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spicy", "s": "Spicy is an oozeling located in Chip Off the Block in the Forgegrounds in Dornogal.", "t": "Spicy"}
+{"id": "world-of-warcraft|294901", "u": "https://warcraft.wiki.gg/wiki/Spicy", "t": "Spicy", "b": 1, "n": "Spicy", "p": [], "x": [], "f": [], "z": "none stated: oozeling, no ability stated", "st": "game", "s": "Spicy is an oozeling located in Chip Off the Block in the Forgegrounds in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|294904", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spice_Up_Your_Life", "t": "Spice Up Your Life"}
 {"id": "world-of-warcraft|294905", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spicy_Rubies", "t": "Spicy Rubies"}
 {"id": "world-of-warcraft|294906", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spider-Touched_Bag", "t": "Spider-Touched Bag"}
@@ -127,11 +127,11 @@
 {"id": "world-of-warcraft|294981", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spellcloak_of_the_Primal_Leywarden", "t": "Spellcloak of the Primal Leywarden"}
 {"id": "world-of-warcraft|294984", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spellbreaker_Terrace-Guard", "t": "Spellbreaker Terrace-Guard"}
 {"id": "world-of-warcraft|294985", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spellcasting_Scribble_Journal", "t": "Spellcasting Scribble Journal"}
-{"id": "world-of-warcraft|294986", "b": 1, "n": "Zul'Aman\nSpicy Min'jaz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spicy_Min%27jaz", "s": "Spicy Min'jaz is a forest troll located in the Witherbark Bluffs in Zul'Aman.", "t": "Spicy Min'jaz"}
-{"id": "world-of-warcraft|294987", "b": 1, "n": "NPC\nSpellweaver Thaldris", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spellweaver_Thaldris", "s": "Spellweaver Thaldris is a night elf located in Talismanic Textiles in Dalaran in the .", "t": "Spellweaver Thaldris"}
+{"id": "world-of-warcraft|294986", "u": "https://warcraft.wiki.gg/wiki/Spicy_Min%27jaz", "t": "Spicy Min'jaz", "b": 1, "n": "Spicy Min'jaz", "p": [], "x": [], "f": [], "z": "none stated: forest troll vendor, no ability stated", "st": "game", "s": "Zul'Aman Spicy Min'jaz is a forest troll located in the Witherbark Bluffs in Zul'Aman.", "fq": ""}
+{"id": "world-of-warcraft|294987", "u": "https://warcraft.wiki.gg/wiki/Spellweaver_Thaldris", "t": "Spellweaver Thaldris", "b": 1, "n": "Spellweaver Thaldris", "p": [], "x": [], "f": [], "z": "none stated: night elf NPC, no ability stated", "st": "game", "s": "NPC Spellweaver Thaldris is a night elf located in Talismanic Textiles in Dalaran in the Alterac Mountains.", "fq": ""}
 {"id": "world-of-warcraft|295002", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spire_of_Hakkari_Worship", "t": "Spire of Hakkari Worship"}
 {"id": "world-of-warcraft|295003", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit-Waker%27s_Cord", "t": "Spirit-Waker's Cord"}
-{"id": "world-of-warcraft|295005", "b": 1, "n": "Spindle", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spindle", "s": "Spindle is a nerubian spiderling located in the Weaver's Lair in Azj-Kahet.", "t": "Spindle"}
+{"id": "world-of-warcraft|295005", "u": "https://warcraft.wiki.gg/wiki/Spindle", "t": "Spindle", "b": 1, "n": "Spindle", "p": [], "x": [], "f": [], "z": "none stated: nerubian spiderling quest figure, no ability stated", "st": "game", "s": "Spindle is a nerubian spiderling located in the Weaver's Lair in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|295006", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit-Waker_Robe", "t": "Spirit-Waker Robe"}
 {"id": "world-of-warcraft|295007", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spire_of_Transfused_Horrors", "t": "Spire of Transfused Horrors"}
 {"id": "world-of-warcraft|295010", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit-Waker%27s_Bracers", "t": "Spirit-Waker's Bracers"}
@@ -175,14 +175,14 @@
 {"id": "world-of-warcraft|295062", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiny_Shallow_Eel", "t": "Spiny Shallow Eel"}
 {"id": "world-of-warcraft|295065", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spindleweb_Hatchling", "t": "Spindleweb Hatchling"}
 {"id": "world-of-warcraft|295066", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spineshield_Beetle", "t": "Spineshield Beetle"}
-{"id": "world-of-warcraft|295067", "b": 1, "n": "Spinefrill", "p": [], "x": ["poison", "nature damage"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spinefrill", "s": "Spinefrill is a frillfish located in a small lake north of Atal'Aman in Zul'Aman.", "t": "Spinefrill"}
+{"id": "world-of-warcraft|295067", "u": "https://warcraft.wiki.gg/wiki/Spinefrill", "t": "Spinefrill", "b": 1, "n": "Spinefrill", "p": [], "x": ["poison", "nature magic"], "f": [], "z": "", "st": "game", "s": "Spinefrill is a frillfish located in a small lake north of Atal'Aman in Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|295068", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiky_Banded_Barrel", "t": "Spiky Banded Barrel"}
 {"id": "world-of-warcraft|295069", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spine_of_the_Hissing_Abyss", "t": "Spine of the Hissing Abyss"}
 {"id": "world-of-warcraft|295070", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit_Corrosion", "t": "Spirit Corrosion"}
 {"id": "world-of-warcraft|295072", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiral_Wooden_Stairs", "t": "Spiral Wooden Stairs"}
 {"id": "world-of-warcraft|295073", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit-Touched_Amani_Mask", "t": "Spirit-Touched Amani Mask"}
 {"id": "world-of-warcraft|295074", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit_Marksman%27s_Quiver", "t": "Spirit Marksman's Quiver"}
-{"id": "world-of-warcraft|295076", "b": 1, "n": "Spiked Matriarch", "p": [], "x": ["leap", "nature damage"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spiked_Matriarch", "s": "The Spiked Matriarch is a hornswog found at the back of the Hornspike Nest on the Waking Shores.", "t": "Spiked Matriarch"}
+{"id": "world-of-warcraft|295076", "u": "https://warcraft.wiki.gg/wiki/Spiked_Matriarch", "t": "Spiked Matriarch", "b": 1, "n": "The Spiked Matriarch", "p": [], "x": ["leap attack", "slowing lash", "saliva salvo"], "f": [], "z": "", "st": "game", "s": "The Spiked Matriarch is a hornswog found at the back of the Hornspike Nest on the Waking Shores.", "fq": ""}
 {"id": "world-of-warcraft|295077", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit_Sprouts", "t": "Spirit Sprouts"}
 {"id": "world-of-warcraft|295082", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Handaxe", "t": "Spirited Stag's Handaxe"}
 {"id": "world-of-warcraft|295083", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Chopper", "t": "Spirited Stag's Chopper"}
@@ -191,7 +191,7 @@
 {"id": "world-of-warcraft|295088", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Waistguard", "t": "Spirited Stag's Waistguard"}
 {"id": "world-of-warcraft|295089", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Epaulets", "t": "Spirited Stag's Epaulets"}
 {"id": "world-of-warcraft|295090", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirited_Stag%27s_Legguards", "t": "Spirited Stag's Legguards"}
-{"id": "world-of-warcraft|295094", "b": 1, "n": "Spirit of Devlin Agamand", "p": [], "x": ["shadow transformation"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spirit_of_Devlin_Agamand", "s": "The Spirit of Devlin Agamand appears on the second floor of a building in Brill in Tirisfal Glades during The Grasp Weakens.", "t": "Spirit of Devlin Agamand"}
+{"id": "world-of-warcraft|295094", "u": "https://warcraft.wiki.gg/wiki/Spirit_of_Devlin_Agamand", "t": "Spirit of Devlin Agamand", "b": 1, "n": "Spirit of Devlin Agamand", "p": [], "x": ["ghost", "transformation"], "f": [], "z": "", "st": "game", "s": "The Spirit of Devlin Agamand appears on the second floor of a building in Brill in Tirisfal Glades during The Grasp Weakens.", "fq": ""}
 {"id": "world-of-warcraft|295098", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritsage%27s_Protector", "t": "Spiritsage's Protector"}
 {"id": "world-of-warcraft|295099", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiteful_Storm", "t": "Spiteful Storm"}
 {"id": "world-of-warcraft|295100", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritguard_Belt", "t": "Spiritguard Belt"}
@@ -214,7 +214,7 @@
 {"id": "world-of-warcraft|295119", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritguard%27s_Breastplate", "t": "Spiritguard's Breastplate"}
 {"id": "world-of-warcraft|295120", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritguard%27s_Bracers", "t": "Spiritguard's Bracers"}
 {"id": "world-of-warcraft|295121", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritual_Incense", "t": "Spiritual Incense"}
-{"id": "world-of-warcraft|295122", "b": 1, "n": "Forbidden Reach\nSpirit of Blessing", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Spirit_of_Blessing", "s": "Spirit of Blessing is a ghostly ohuna located in the Forbidden Reach.", "t": "Spirit of Blessing"}
+{"id": "world-of-warcraft|295122", "u": "https://warcraft.wiki.gg/wiki/Spirit_of_Blessing", "t": "Spirit of Blessing", "b": 1, "n": "Spirit of Blessing", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Forbidden Reach Spirit of Blessing is a ghostly ohuna located in the Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|295124", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spitelash_Runestone", "t": "Spitelash Runestone"}
 {"id": "world-of-warcraft|295125", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spirit_of_Cooperation", "t": "Spirit of Cooperation"}
 {"id": "world-of-warcraft|295126", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Spiritbringer_Crest", "t": "Spiritbringer Crest"}

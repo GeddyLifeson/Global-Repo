@@ -46,7 +46,7 @@
 {"id": "xenoblade|14542", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pow-Pow_Cannon", "t": "Pow-Pow Cannon"}
 {"id": "xenoblade|14543", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Praximo_Cosmetics", "t": "Praximo Cosmetics"}
 {"id": "xenoblade|14544", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Profaned_Place", "t": "Profaned Place"}
-{"id": "xenoblade|14547", "b": 1, "n": "Praetorian Medea", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Praetorian_Medea", "s": "Praetorian Medea (Japanese: , Hōō Chokuzoku no Meigasu) is a Unique Monster in .", "t": "Praetorian Medea"}
+{"id": "xenoblade|14547", "u": "https://xenoblade.fandom.com/wiki/Praetorian_Medea", "t": "Praetorian Medea", "b": 1, "n": "Praetorian Medea", "p": [], "x": ["advance", "round volley", "warcry", "left charge", "right charge"], "f": [], "z": "", "st": "game", "s": "Praetorian Medea (Japanese: , Hōō Chokuzoku no Meigasu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14548", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prom_Piranhax", "t": "Prom Piranhax"}
 {"id": "xenoblade|14549", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Poppi%27s_Remodel%3F", "t": "Poppi's Remodel?"}
 {"id": "xenoblade|14550", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prismatic_Headband", "t": "Prismatic Headband"}
@@ -67,15 +67,15 @@
 {"id": "xenoblade|14568", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Promotional_Leaflet", "t": "Promotional Leaflet"}
 {"id": "xenoblade|14569", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Production_Admin_Office", "t": "Production Admin Office"}
 {"id": "xenoblade|14570", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prevarr_Trading", "t": "Prevarr Trading"}
-{"id": "xenoblade|14571", "b": 1, "n": "Poyopoyo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Poyopoyo", "s": "Poyopoyo is an NPC in .", "t": "Poyopoyo"}
+{"id": "xenoblade|14571", "u": "https://xenoblade.fandom.com/wiki/Poyopoyo", "t": "Poyopoyo", "b": 1, "n": "Poyopoyo", "p": [], "x": [], "f": [], "z": "none stated: NPC quest informant, no ability stated", "st": "game", "s": "Poyopoyo is an NPC in .", "fq": ""}
 {"id": "xenoblade|14572", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Port_Deck", "t": "Port Deck"}
 {"id": "xenoblade|14573", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Port_Balcony", "t": "Port Balcony"}
 {"id": "xenoblade|14574", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Profiteering_Contract", "t": "Profiteering Contract"}
 {"id": "xenoblade|14575", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prismatic_Contract", "t": "Prismatic Contract"}
 {"id": "xenoblade|14577", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Porcupine_Blow", "t": "Porcupine Blow"}
-{"id": "xenoblade|14578", "b": 1, "n": "Popono", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Popono", "s": "Popono is an NPC in .", "t": "Popono"}
-{"id": "xenoblade|14579", "b": 1, "n": "Profligate Sjell", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Profligate_Sjell", "s": "Profligate Sjell (Japanese: , Hōtō no Shanku) is a quest-exclusive enemy in .", "t": "Profligate Sjell"}
-{"id": "xenoblade|14580", "b": 1, "n": "Popoh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Popoh", "s": "Popoh is an NPC in .", "t": "Popoh"}
+{"id": "xenoblade|14578", "u": "https://xenoblade.fandom.com/wiki/Popono", "t": "Popono", "b": 1, "n": "Popono", "p": [], "x": [], "f": [], "z": "none stated: NPC merc mission giver, claims to be spy", "st": "game", "s": "Popono is an NPC in .", "fq": ""}
+{"id": "xenoblade|14579", "u": "https://xenoblade.fandom.com/wiki/Profligate_Sjell", "t": "Profligate Sjell", "b": 1, "n": "Profligate Sjell", "p": [], "x": ["charge", "spinning attack", "fly bash"], "f": [], "z": "", "st": "game", "s": "Profligate Sjell (Japanese: , Hōtō no Shanku) is a quest-exclusive enemy in .", "fq": ""}
+{"id": "xenoblade|14580", "u": "https://xenoblade.fandom.com/wiki/Popoh", "t": "Popoh", "b": 1, "n": "Popoh", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon admin candidate, no ability stated", "st": "game", "s": "Popoh is an NPC in . She is a Nopon who can be found on a cliff above the Garfont Training Ground in the Kingdom of Uraya, if hired.", "fq": ""}
 {"id": "xenoblade|14582", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Presser_Lizard", "t": "Presser Lizard"}
 {"id": "xenoblade|14584", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Posystone", "t": "Posystone"}
 {"id": "xenoblade|14585", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pro_Swimmer_Pyra", "t": "Pro Swimmer Pyra"}
@@ -86,10 +86,10 @@
 {"id": "xenoblade|14592", "b": 2, "k": "armor", "n": "Prime Glasses", "m": 1, "q": "Prime Glasses are Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Prime_Glasses", "s": "Prime Glasses are Casual Wear head armor in Xenoblade Chronicles X.", "t": "Prime Glasses"}
 {"id": "xenoblade|14593", "b": 2, "k": "armor", "n": "Prime Sunglasses", "m": 1, "q": "Prime Sunglasses are Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Prime_Sunglasses", "s": "Prime Sunglasses are Casual Wear head armor in Xenoblade Chronicles X.", "t": "Prime Sunglasses"}
 {"id": "xenoblade|14594", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prologue%3A_Awakening", "t": "Prologue: Awakening"}
-{"id": "xenoblade|14595", "b": 1, "n": "Popolo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Popolo", "s": "Popolo is an NPC in .", "t": "Popolo"}
+{"id": "xenoblade|14595", "u": "https://xenoblade.fandom.com/wiki/Popolo", "t": "Popolo", "b": 1, "n": "Popolo", "p": [], "x": [], "f": [], "z": "none stated: NPC aide to Morumo, no ability stated", "st": "game", "s": "Popolo is an NPC in full.", "fq": ""}
 {"id": "xenoblade|14596", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prado_Caterpile", "t": "Prado Caterpile"}
 {"id": "xenoblade|14597", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ponspector", "t": "Ponspector"}
-{"id": "xenoblade|14598", "b": 1, "n": "Pororo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pororo", "s": "Pororo is a Nopon in .", "t": "Pororo"}
+{"id": "xenoblade|14598", "u": "https://xenoblade.fandom.com/wiki/Pororo", "t": "Pororo", "b": 1, "n": "Pororo", "p": [], "x": [], "f": [], "z": "none stated: Nopon quest giver, no ability stated", "st": "game", "s": "Pororo is a Nopon in .", "fq": ""}
 {"id": "xenoblade|14599", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pororo%27s_Favourite", "t": "Pororo's Favourite"}
 {"id": "xenoblade|14600", "b": 2, "k": "armor", "n": "Princess Dresses D", "m": 1, "q": "Princess Dresses D are Unique light torso armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Princess_Dress_D", "s": "Princess Dresses D are Unique light torso armour in Xenoblade Chronicles: Future Connected.", "t": "Princess Dress D"}
 {"id": "xenoblade|14601", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Praying_Caterpile_Control", "t": "Praying Caterpile Control"}
@@ -121,8 +121,8 @@
 {"id": "xenoblade|14644", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Predator%27s_Paw", "t": "Predator's Paw"}
 {"id": "xenoblade|14645", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prison_Camp%2C_Freight_Gate", "t": "Prison Camp, Freight Gate"}
 {"id": "xenoblade|14646", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prison_Precipice", "t": "Prison Precipice"}
-{"id": "xenoblade|14647", "b": 1, "n": "Profound Hodzuki", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Profound_Hodzuki", "s": "Profound Hodzuki (Japanese: , Gaihaki no Hoodzuki) is a Unique Monster in .", "t": "Profound Hodzuki"}
-{"id": "xenoblade|14648", "b": 1, "n": "Pressing Rafeel", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Pressing_Rafeel", "s": "Pressing Rafeel (Japanese: , Semarikuru Radorieru) is a Unique Monster in .", "t": "Pressing Rafeel"}
+{"id": "xenoblade|14647", "u": "https://xenoblade.fandom.com/wiki/Profound_Hodzuki", "t": "Profound Hodzuki", "b": 1, "n": "Profound Hodzuki", "p": [], "x": ["hypnotism"], "f": [], "z": "", "st": "game", "s": "Profound Hodzuki (Japanese: , Gaihaki no Hoodzuki) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|14648", "u": "https://xenoblade.fandom.com/wiki/Pressing_Rafeel", "t": "Pressing Rafeel", "b": 1, "n": "Pressing Rafeel", "p": [], "x": [], "f": [], "z": "none stated: unique monster, no ability stated", "st": "game", "s": "Pressing Rafeel (Japanese: , Semarikuru Radorieru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14651", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Promise_to_the_Future", "t": "Promise to the Future"}
 {"id": "xenoblade|14652", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Potatwo", "t": "Potatwo"}
 {"id": "xenoblade|14653", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Project-a-Blade", "t": "Project-a-Blade"}
@@ -139,7 +139,7 @@
 {"id": "xenoblade|14669", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Princess_Brog", "t": "Princess Brog"}
 {"id": "xenoblade|14670", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prithee_Pippito", "t": "Prithee Pippito"}
 {"id": "xenoblade|14671", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pon-Fried_Croquettes", "t": "Pon-Fried Croquettes"}
-{"id": "xenoblade|14672", "b": 1, "n": "Princess Arachno", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Princess_Arachno", "s": "Princess Arachno (Japanese: , Purinsesu Supaido) is a Quest Exclusive Boss in .", "t": "Princess Arachno"}
+{"id": "xenoblade|14672", "u": "https://xenoblade.fandom.com/wiki/Princess_Arachno", "t": "Princess Arachno", "b": 1, "n": "Princess Arachno", "p": [{"id": "regeneration", "m": 1, "q": "Regenerates 2% of max HP every 3 seconds", "c": "h"}], "x": ["queen bite", "queen bomb", "summoning"], "f": [], "z": "", "st": "game", "s": "Princess Arachno (Japanese: , Purinsesu Supaido) is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|14673", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prize_X-change_Red", "t": "Prize X-change Red"}
 {"id": "xenoblade|14674", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pretty_Fierce", "t": "Pretty Fierce"}
 {"id": "xenoblade|14675", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Primate_Triumvirate", "t": "Primate Triumvirate"}
@@ -150,17 +150,17 @@
 {"id": "xenoblade|14681", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Predator_Mask", "t": "Predator Mask"}
 {"id": "xenoblade|14684", "b": 2, "k": "armor", "n": "Prime Round Sunglasses", "m": 1, "q": "Prime Round Sunglasses are Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Prime_Round_Sunglasses", "s": "Prime Round Sunglasses are Casual Wear head armor in .", "t": "Prime Round Sunglasses"}
 {"id": "xenoblade|14685", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Private_Igna", "t": "Private Igna"}
-{"id": "xenoblade|14686", "b": 1, "n": "Prohibitor Giuseppe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Prohibitor_Giuseppe", "s": "Prohibitor Giuseppe (Japanese: , Heisoku no Geroruto) is a Unique Monster in .", "t": "Prohibitor Giuseppe"}
+{"id": "xenoblade|14686", "u": "https://xenoblade.fandom.com/wiki/Prohibitor_Giuseppe", "t": "Prohibitor Giuseppe", "b": 1, "n": "Prohibitor Giuseppe", "p": [], "x": ["aquaball", "sumo press", "lifesteal"], "f": [], "z": "", "st": "game", "s": "Prohibitor Giuseppe (Japanese: , Heisoku no Geroruto) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|14687", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Praetor_Amalthus_-_The_Acting_God_-", "t": "Praetor Amalthus - The Acting God -"}
 {"id": "xenoblade|14688", "b": 0, "u": "", "t": "", "z": "no source page: no source page (title NO-SOURCE, Pretty Core Crystal)"}
 {"id": "xenoblade|14690", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Potential", "t": "Potential"}
 {"id": "xenoblade|14691", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Potential_Down", "t": "Potential Down"}
 {"id": "xenoblade|14692", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quest_%28XC1%29", "t": "Quest (XC1)"}
-{"id": "xenoblade|14693", "b": 1, "n": "Puko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Puko", "s": "Puko (Japanese: ) is a Nopon in .", "t": "Puko"}
+{"id": "xenoblade|14693", "u": "https://xenoblade.fandom.com/wiki/Puko", "t": "Puko", "b": 1, "n": "Puko", "p": [], "x": [], "f": [], "z": "none stated: Nopon medicine supplier, no ability stated", "st": "game", "s": "Puko (Japanese: ) is a Nopon in .", "fq": ""}
 {"id": "xenoblade|14694", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Puera_Telethia", "t": "Puera Telethia"}
 {"id": "xenoblade|14695", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quadwing_Bag", "t": "Quadwing Bag"}
 {"id": "xenoblade|14696", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rabbit_Diode_%28XC1%29", "t": "Rabbit Diode (XC1)"}
-{"id": "xenoblade|14697", "b": 1, "n": "Qofaria", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Qofaria", "s": "Qofaria (Japanese: , Yūforia, Euphoria) is a Machina in .", "t": "Qofaria"}
+{"id": "xenoblade|14697", "u": "https://xenoblade.fandom.com/wiki/Qofaria", "t": "Qofaria", "b": 1, "n": "Qofaria", "p": [], "x": [], "f": [], "z": "none stated: Named Machina NPC, mother and trader; no ability stated", "st": "game", "s": "Qofaria (Japanese: , Yūforia, Euphoria) is a Machina in .", "fq": ""}
 {"id": "xenoblade|14699", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pyro_Lizard", "t": "Pyro Lizard"}
 {"id": "xenoblade|14700", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Purple_Lamp_%28XC1%29", "t": "Purple Lamp (XC1)"}
 {"id": "xenoblade|14701", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Proof_of_Status", "t": "Proof of Status"}
@@ -168,7 +168,7 @@
 {"id": "xenoblade|14703", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pure_Cherry", "t": "Pure Cherry"}
 {"id": "xenoblade|14704", "b": 2, "k": "weapon", "n": "Rag Bone Hammers", "m": 1, "q": "They are gunlances wielded by Reyn", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Rag_Bone_Hammer", "s": "Rag Bone Hammers (Japanese: , Ragubōnhanmā) are weapons in .", "t": "Rag Bone Hammer"}
 {"id": "xenoblade|14705", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ragrinar_Canyon_Path", "t": "Ragrinar Canyon Path"}
-{"id": "xenoblade|14707", "b": 1, "n": "Prox", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Prox", "s": "Prox (Japanese: , Purimo) is a Machina in .", "t": "Prox"}
+{"id": "xenoblade|14707", "u": "https://xenoblade.fandom.com/wiki/Prox", "t": "Prox", "b": 1, "n": "Prox", "p": [], "x": [], "f": [], "z": "none stated: Named Machina NPC, Eleqa admirer; no ability stated", "st": "game", "s": "Prox (Japanese: , Purimo) is a Machina in .", "fq": ""}
 {"id": "xenoblade|14709", "b": 2, "k": "armor", "n": "Prototype Helms", "m": 1, "q": "are heavy head armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Prototype_Helm", "s": "Prototype Helms (Japanese: , Shisaku-gata Jūsō Herumu) are heavy head armour in .", "t": "Prototype Helm"}
 {"id": "xenoblade|14710", "b": 2, "k": "armor", "n": "Protector Amulets", "m": 1, "q": "are light arms armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Protector_Amulet", "s": "Protector Amulets are light arms armour in .", "t": "Protector Amulet"}
 {"id": "xenoblade|14711", "b": 2, "k": "armor", "n": "Quark Gear", "m": 1, "q": "is medium head armour", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Quark_Gear", "s": "Quark Gear (Japanese: , Kuōku Gia) is medium head armour in .", "t": "Quark Gear"}
@@ -181,7 +181,7 @@
 {"id": "xenoblade|14720", "b": 2, "k": "weapon", "n": "Queen Frogs", "m": 1, "q": "They are biters that can be wielded by Riki", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Queen_Frog", "s": "Queen Frogs (Japanese: , Kuīnfuroggu) are weapons in .", "t": "Queen Frog"}
 {"id": "xenoblade|14721", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radio_Tower", "t": "Radio Tower"}
 {"id": "xenoblade|14723", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Protect_the_Village", "t": "Protect the Village"}
-{"id": "xenoblade|14724", "b": 1, "n": "Prudent Purson", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Prudent_Purson", "s": "Prudent Purson (Japanese: , Shiryo no Puruson) is a Unique Monster in Xenoblade Chronicles.", "t": "Prudent Purson"}
+{"id": "xenoblade|14724", "u": "https://xenoblade.fandom.com/wiki/Prudent_Purson", "t": "Prudent Purson", "b": 1, "n": "Prudent Purson", "p": [], "x": ["dead shot", "break screw", "hard attack", "side swing"], "f": [], "z": "", "st": "game", "s": "Prudent Purson (Japanese: , Shiryo no Puruson) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|14725", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Punish_the_Hodes", "t": "Punish the Hodes"}
 {"id": "xenoblade|14726", "b": 2, "k": "weapon", "n": "Quitters", "m": 1, "q": "They are swords wielded by Dunban", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Quitter", "s": "Quitters (Japanese: , Mikkabōzu) are weapons in Xenoblade Chronicles.", "t": "Quitter"}
 {"id": "xenoblade|14727", "b": 2, "k": "weapon", "n": "Purity Strikers", "m": 1, "q": "They are swords wielded by Dunban", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Purity_Striker", "s": "Purity Strikers (Japanese: , Junsei no Tachi, Pure Tachi) are weapons in .", "t": "Purity Striker"}
@@ -199,13 +199,13 @@
 {"id": "xenoblade|14745", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quality_Plunger", "t": "Quality Plunger"}
 {"id": "xenoblade|14746", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quality_Plate", "t": "Quality Plate"}
 {"id": "xenoblade|14747", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quality_Selua_Cell", "t": "Quality Selua Cell"}
-{"id": "xenoblade|14748", "b": 1, "n": "Protective Torquidon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Protective_Torquidon", "s": "Protective Torquidon (Japanese: , Chian no Tōkidon) is a Unique Monster in Xenoblade Chronicles.", "t": "Protective Torquidon"}
+{"id": "xenoblade|14748", "u": "https://xenoblade.fandom.com/wiki/Protective_Torquidon", "t": "Protective Torquidon", "b": 1, "n": "Protective Torquidon", "p": [{"id": "freeze_breath", "m": 1, "q": "Ice Breath Ether 1.8 - 2.0 Frontal Arc Chill", "c": "l"}, {"id": "whirlwind", "m": 1, "q": "Kururusu Wind VIII Talent (Ether) 2.5 - 2.75 Frontal Arc", "c": "l"}], "x": ["gore", "winged fury", "self craze"], "f": [], "z": "", "st": "game", "s": "Protective Torquidon (Japanese: , Chian no Tōkidon) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|14749", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Queen%27s_Gut_Fluid", "t": "Queen's Gut Fluid"}
-{"id": "xenoblade|14750", "b": 1, "n": "Radiant Pterix", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Radiant_Pterix", "s": "The Radiant Pterix (Japanese: , Gokō no Puterusu) is a quest exclusive enemy in Xenoblade Chronicles.", "t": "Radiant Pterix"}
+{"id": "xenoblade|14750", "u": "https://xenoblade.fandom.com/wiki/Radiant_Pterix", "t": "Radiant Pterix", "b": 1, "n": "Radiant Pterix", "p": [{"id": "fireball", "m": 1, "q": "Blazing Flare Ether 1.3 – 1.5 Frontal Arc Blaze", "c": "l"}], "x": ["big gore", "gore", "roar", "circle around caster slow", "counter"], "f": [], "z": "", "st": "game", "s": "The Radiant Pterix (Japanese: , Gokō no Puterusu) is a quest exclusive enemy in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|14751", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pterix_Energy_Egg", "t": "Pterix Energy Egg"}
 {"id": "xenoblade|14753", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rage", "t": "Rage"}
 {"id": "xenoblade|14754", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Radiocarpea_Coast", "t": "Radiocarpea Coast"}
-{"id": "xenoblade|14755", "b": 1, "n": "Prosperous Zepar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Prosperous_Zepar", "s": "Prosperous Zepar (Japanese: , Seiei no Zeparu) is a Unique Monster in Xenoblade Chronicles.", "t": "Prosperous Zepar"}
+{"id": "xenoblade|14755", "u": "https://xenoblade.fandom.com/wiki/Prosperous_Zepar", "t": "Prosperous Zepar", "b": 1, "n": "Prosperous Zepar", "p": [], "x": ["binding screech", "kick rush", "water shot"], "f": [], "z": "", "st": "game", "s": "Prosperous Zepar (Japanese: , Seiei no Zeparu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|14756", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Quadrupedal_Enemies", "t": "Quadrupedal Enemies"}
 {"id": "xenoblade|14757", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pure_Water", "t": "Pure Water"}
 {"id": "xenoblade|14758", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pulse_Orluga", "t": "Pulse Orluga"}
@@ -245,6 +245,6 @@
 {"id": "xenoblade|14796", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Purger", "t": "Prone Purger"}
 {"id": "xenoblade|14797", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prone_Warrior_%28normal%29", "t": "Prone Warrior (normal)"}
 {"id": "xenoblade|14798", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Prowler_Mephite", "t": "Prowler Mephite"}
-{"id": "xenoblade|14799", "b": 1, "n": "Quentin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Quentin", "s": "Quentin (Japanese: , Kuentin, English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Quentin"}
+{"id": "xenoblade|14799", "u": "https://xenoblade.fandom.com/wiki/Quentin", "t": "Quentin", "b": 1, "n": "Quentin", "p": [], "x": [], "f": [], "z": "none stated: NPC with affinity links only, no ability stated", "st": "game", "s": "Quentin (Japanese: , Kuentin, English dub: /ˈkwɛn.tᵻn/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|14800", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Pure_Cinicula", "t": "Pure Cinicula"}
 {"id": "xenoblade|14801", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Raging_Forfex", "t": "Raging Forfex"}

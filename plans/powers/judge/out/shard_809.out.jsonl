@@ -7,7 +7,7 @@
 {"id": "world-of-warcraft|300704", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thundering_Rager", "t": "Thundering Rager"}
 {"id": "world-of-warcraft|300707", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Thunderpetal", "t": "Thunderpetal"}
 {"id": "world-of-warcraft|300710", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tides_of_Vengeance_trailer", "t": "Tides of Vengeance trailer"}
-{"id": "world-of-warcraft|300712", "b": 1, "n": "Forbidden Reach\nTidesmith Zarviss", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power or physical feat", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tidesmith_Zarviss", "s": "Tidesmith Zarviss is a rare naga summoned by placing a Ancient Ceremonial Trident on the Farscale Shrine in Darksand Hollow in the Forbidden Reach.", "t": "Tidesmith Zarviss"}
+{"id": "world-of-warcraft|300712", "u": "https://warcraft.wiki.gg/wiki/Tidesmith_Zarviss", "t": "Tidesmith Zarviss", "b": 1, "n": "Tidesmith Zarviss", "p": [{"id": "whirlwind", "m": 1, "q": "Tide Whirl — Stuns all enemies within 8 yards, rendering them unable to move or attack for 3 sec.", "c": "m"}], "x": ["demoralizing shout"], "f": [], "z": "", "st": "game", "s": "Forbidden Reach Tidesmith Zarviss is a rare naga summoned by placing a Ancient Ceremonial Trident on the Farscale Shrine in Darksand Hollow in the Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|300713", "b": 2, "k": "weapon", "n": "Tian Monastery Scimitar", "m": 1, "q": "Tian Monastery Scimitar drops from mobs in Pandaria during Remix: Pandaria.", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Tian_Monastery_Scimitar", "s": "Tian Monastery Scimitar drops from mobs in Pandaria during Remix: Pandaria.", "t": "Tian Monastery Scimitar"}
 {"id": "world-of-warcraft|300714", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidecaller%27s_Bindings", "t": "Tidecaller's Bindings"}
 {"id": "world-of-warcraft|300716", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tian_Monastery_Pants", "t": "Tian Monastery Pants"}
@@ -30,17 +30,17 @@
 {"id": "world-of-warcraft|300733", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tian_Monastery_Bracers", "t": "Tian Monastery Bracers"}
 {"id": "world-of-warcraft|300736", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Hydrocore", "t": "Tidal Hydrocore"}
 {"id": "world-of-warcraft|300737", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Sandsnapper", "t": "Tidal Sandsnapper"}
-{"id": "world-of-warcraft|300739", "b": 1, "n": "Tidelord Teethwretch", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power or physical feat", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tidelord_Teethwretch", "s": "Tidelord Teethwretch is a kobyss located at the Sina's Yearning in Hallowfall.", "t": "Tidelord Teethwretch"}
+{"id": "world-of-warcraft|300739", "u": "https://warcraft.wiki.gg/wiki/Tidelord_Teethwretch", "t": "Tidelord Teethwretch", "b": 1, "n": "Tidelord Teethwretch", "p": [], "x": ["feeding frenzy", "tidal smash"], "f": [], "z": "", "st": "game", "s": "Tidelord Teethwretch is a kobyss located at the Sina's Yearning in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|300740", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidehunter_Gull", "t": "Tidehunter Gull"}
 {"id": "world-of-warcraft|300741", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Sandskitter", "t": "Tidal Sandskitter"}
 {"id": "world-of-warcraft|300742", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Kroling", "t": "Tidal Kroling"}
-{"id": "world-of-warcraft|300744", "b": 1, "n": "Tide-Champion Korval", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power or physical feat", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tide-Champion_Korval", "s": "Tide-Champion Korval is a kvaldir located in the Forgotten Vault on the Siren Isle during storms.", "t": "Tide-Champion Korval"}
+{"id": "world-of-warcraft|300744", "u": "https://warcraft.wiki.gg/wiki/Tide-Champion_Korval", "t": "Tide-Champion Korval", "b": 1, "n": "Tide-Champion Korval", "p": [], "x": ["necromancy", "corpsefire", "deathfire burst"], "f": [], "z": "", "st": "game", "s": "Tide-Champion Korval is a kvaldir located in the Forgotten Vault on the Siren Isle during storms.", "fq": ""}
 {"id": "world-of-warcraft|300745", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Pendant", "t": "Tidal Pendant"}
-{"id": "world-of-warcraft|300746", "b": 1, "n": "Undermine\n__NOTOC__\nThwack", "p": [], "x": [], "f": [], "z": "none stated: game combat abilities only, no pool power or physical feat", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Thwack", "s": "__NOTOC__ Thwack is a hobgoblin located at Pleasant Heights in the Undermine.", "t": "Thwack"}
-{"id": "world-of-warcraft|300749", "b": 1, "n": "Tiberius", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tiberius", "s": "Tiberius is an imperial lynx cub companion sold by Auralia Steelstrike at Mereldar in Hallowfall for 6,500 Resonance Crystals.", "t": "Tiberius"}
+{"id": "world-of-warcraft|300746", "u": "https://warcraft.wiki.gg/wiki/Thwack", "t": "Thwack", "b": 1, "n": "Thwack", "p": [], "x": ["riled up", "thwack", "thwacked", "trample"], "f": [], "z": "", "st": "game", "s": "Undermine __NOTOC__ Thwack is a hobgoblin located at Pleasant Heights in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|300749", "u": "https://warcraft.wiki.gg/wiki/Tiberius", "t": "Tiberius", "b": 1, "n": "Tiberius", "p": [], "x": ["claw", "rake", "leap", "pounce", "feed", "prowl"], "f": [], "z": "", "st": "game", "s": "Tiberius is an imperial lynx cub companion sold by Auralia Steelstrike at Mereldar in Hallowfall for 6,500 Resonance Crystals.", "fq": ""}
 {"id": "world-of-warcraft|300751", "b": 2, "k": "weapon", "n": "Tideguard's Blessed Gavel", "m": 1, "q": "Tideguard's Blessed Gavel can be purchased from Churbro in Boralus and Zuldazar", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Tideguard%27s_Blessed_Gavel", "s": "Tideguard's Blessed Gavel can be purchased from Churbro in Boralus and Zuldazar for .", "t": "Tideguard's Blessed Gavel"}
 {"id": "world-of-warcraft|300752", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidecaller%27s_Ritual_Cape", "t": "Tidecaller's Ritual Cape"}
-{"id": "world-of-warcraft|300754", "b": 1, "n": "item\nTidbit", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tidbit", "s": "Tidbit is a felstalker companion.", "t": "Tidbit"}
+{"id": "world-of-warcraft|300754", "u": "https://warcraft.wiki.gg/wiki/Tidbit", "t": "Tidbit", "b": 1, "n": "Tidbit", "p": [], "x": ["bite", "howl", "counterspell", "bone bite", "phase shift", "blast of hatred"], "f": [], "z": "", "st": "game", "s": "item Tidbit is a felstalker companion.", "fq": ""}
 {"id": "world-of-warcraft|300755", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidesoaked_Champion%27s_Jackboots", "t": "Tidesoaked Champion's Jackboots"}
 {"id": "world-of-warcraft|300756", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidesoaked_Champion%27s_Breastplate", "t": "Tidesoaked Champion's Breastplate"}
 {"id": "world-of-warcraft|300757", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidesoaked_Champion%27s_Waistguard", "t": "Tidesoaked Champion's Waistguard"}
@@ -83,7 +83,7 @@
 {"id": "world-of-warcraft|300798", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tideborne_Smuggler", "t": "Tideborne Smuggler"}
 {"id": "world-of-warcraft|300799", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Spark_Dust", "t": "Tidal Spark Dust"}
 {"id": "world-of-warcraft|300801", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidal_Elemental", "t": "Tidal Elemental"}
-{"id": "world-of-warcraft|300803", "b": 1, "n": "Tihkan Soultotem", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tihkan_Soultotem", "s": "Tihkan Soultotem is a tauren warlock located in the Elder Rise in Thunder Bluff.", "t": "Tihkan Soultotem"}
+{"id": "world-of-warcraft|300803", "u": "https://warcraft.wiki.gg/wiki/Tihkan_Soultotem", "t": "Tihkan Soultotem", "b": 1, "n": "Tihkan Soultotem", "p": [], "x": ["warlock"], "f": [], "z": "", "st": "game", "s": "Tihkan Soultotem is a tauren warlock located in the Elder Rise in Thunder Bluff.", "fq": ""}
 {"id": "world-of-warcraft|300805", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tights_of_Twisting_Winds", "t": "Tights of Twisting Winds"}
 {"id": "world-of-warcraft|300807", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Time-Breaching_Talon", "t": "Time-Breaching Talon"}
 {"id": "world-of-warcraft|300808", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidesplitter_Bindings", "t": "Tidesplitter Bindings"}
@@ -113,7 +113,7 @@
 {"id": "world-of-warcraft|300836", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tier_31", "t": "Tier 31"}
 {"id": "world-of-warcraft|300837", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tier_32", "t": "Tier 32"}
 {"id": "world-of-warcraft|300838", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tier_28", "t": "Tier 28"}
-{"id": "world-of-warcraft|300841", "b": 1, "n": "Tij'allet", "p": [{"id": "blink", "m": 1, "q": "Steps through the shadows, teleporting to another location.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tij%27allet", "s": "Tij'allet is an Ascended nerubian located in Siegehold in Azj-Kahet.", "t": "Tij'allet"}
+{"id": "world-of-warcraft|300841", "u": "https://warcraft.wiki.gg/wiki/Tij%27allet", "t": "Tij'allet", "b": 1, "n": "Tij'allet", "p": [{"id": "blink", "m": 1, "q": "Shadow Blink — Steps through the shadows, teleporting to another location.", "c": "h"}], "x": ["life siphon", "toxic flourish", "mind-dulling toxin"], "f": [], "z": "", "st": "game", "s": "Tij'allet is an Ascended nerubian located in Siegehold in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|300844", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timbered_Sky_Snakelet", "t": "Timbered Sky Snakelet"}
 {"id": "world-of-warcraft|300845", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timbered_Sky_Snake", "t": "Timbered Sky Snake"}
 {"id": "world-of-warcraft|300846", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timbered_Air_Snakelet", "t": "Timbered Air Snakelet"}
@@ -123,7 +123,7 @@
 {"id": "world-of-warcraft|300851", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Time-Lost_Battlefield", "t": "Time-Lost Battlefield"}
 {"id": "world-of-warcraft|300852", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tier_34", "t": "Tier 34"}
 {"id": "world-of-warcraft|300853", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Time-Compressed_Wristguards", "t": "Time-Compressed Wristguards"}
-{"id": "world-of-warcraft|300854", "b": 1, "n": "Tigerclaw", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tigerclaw", "s": "Tigerclaw is a house cat located at Nokhudon Hold in the Ohn'ahran Plains.", "t": "Tigerclaw"}
+{"id": "world-of-warcraft|300854", "u": "https://warcraft.wiki.gg/wiki/Tigerclaw", "t": "Tigerclaw", "b": 1, "n": "Tigerclaw", "p": [], "x": [], "f": [], "z": "none stated: named house cat, no ability stated", "st": "game", "s": "Tigerclaw is a house cat located at Nokhudon Hold in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|300857", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE row"}
 {"id": "world-of-warcraft|300858", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidestalker%27s_Gutter", "t": "Tidestalker's Gutter"}
 {"id": "world-of-warcraft|300860", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tiger_Fang", "t": "Tiger Fang"}
@@ -136,12 +136,12 @@
 {"id": "world-of-warcraft|300868", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tilu_Plainstalker", "t": "Tilu Plainstalker"}
 {"id": "world-of-warcraft|300869", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tied-Open_Leather_Curtains", "t": "Tied-Open Leather Curtains"}
 {"id": "world-of-warcraft|300870", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tied-Right_Leather_Curtains", "t": "Tied-Right Leather Curtains"}
-{"id": "world-of-warcraft|300871", "b": 1, "n": "Stormheim\nTillo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tillo", "s": "Tillo is a crow circling in Aegira's Meadery in Stormheim or in a cave in Emerald Bay in Val'sharah with Gathenak the Subjugator.", "t": "Tillo"}
+{"id": "world-of-warcraft|300871", "u": "https://warcraft.wiki.gg/wiki/Tillo", "t": "Tillo", "b": 1, "n": "Tillo", "p": [], "x": [], "f": [], "z": "none stated: named crow, no ability stated", "st": "game", "s": "Stormheim Tillo is a crow circling in Aegira's Meadery in Stormheim or in a cave in Emerald Bay in Val'sharah with Gathenak the Subjugator.", "fq": ""}
 {"id": "world-of-warcraft|300872", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tier_36", "t": "Tier 36"}
 {"id": "world-of-warcraft|300873", "b": 2, "k": "weapon", "n": "Tiki-Bearer's Ritual Staff", "m": 1, "q": "Tiki-Bearer's Ritual Staff is looted from Bulging Amani", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Tiki-Bearer%27s_Ritual_Staff", "s": "Tiki-Bearer's Ritual Staff is looted from Bulging Amani Field Pouch, Bulging Field Pouch and Bulging Recruit's Field Pouch.", "t": "Tiki-Bearer's Ritual Staff"}
 {"id": "world-of-warcraft|300874", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tied-Open_Folk_Curtains", "t": "Tied-Open Folk Curtains"}
 {"id": "world-of-warcraft|300875", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tied-Left_Leather_Curtains", "t": "Tied-Left Leather Curtains"}
-{"id": "world-of-warcraft|300876", "b": 1, "n": "Tiki Pepe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tiki_Pepe", "s": "Tiki Pepe is a Pepe bird wearing a tiki mask located at Zo'bal Ruins in Nazmir.", "t": "Tiki Pepe"}
+{"id": "world-of-warcraft|300876", "u": "https://warcraft.wiki.gg/wiki/Tiki_Pepe", "t": "Tiki Pepe", "b": 1, "n": "Tiki Pepe", "p": [], "x": [], "f": [], "z": "none stated: named Pepe bird, no ability stated", "st": "game", "s": "Tiki Pepe is a Pepe bird wearing a tiki mask located at Zo'bal Ruins in Nazmir.", "fq": ""}
 {"id": "world-of-warcraft|300877", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Timbertooth", "t": "Timbertooth"}
 {"id": "world-of-warcraft|300879", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidesworn_Augment_Rune", "t": "Tidesworn Augment Rune"}
 {"id": "world-of-warcraft|300881", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tidus_the_Relentless", "t": "Tidus the Relentless"}

@@ -17,7 +17,7 @@
 {"id": "world-of-warcraft|283607", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pauldrons_of_the_Consecrated_Flame", "t": "Pauldrons of the Consecrated Flame"}
 {"id": "world-of-warcraft|283637", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pelt_of_Beledar%27s_Strength", "t": "Pelt of Beledar's Strength"}
 {"id": "world-of-warcraft|283653", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pearlescent_Butterfly", "t": "Pearlescent Butterfly"}
-{"id": "world-of-warcraft|283700", "b": 1, "n": "Silvermoon City\nPembrookie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Pembrookie", "s": "Pembrookie is a vulpera located in the Missing Lynx in Silvermoon City.", "t": "Pembrookie"}
+{"id": "world-of-warcraft|283700", "u": "https://warcraft.wiki.gg/wiki/Pembrookie", "t": "Pembrookie", "b": 1, "n": "Pembrookie", "p": [], "x": [], "f": [], "z": "none stated: vulpera NPC, no ability stated", "st": "game", "s": "Silvermoon City Pembrookie is a vulpera located in the Missing Lynx in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|283770", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Petal_Powder", "t": "Petal Powder"}
 {"id": "world-of-warcraft|283807", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Perfected_Cogwheel", "t": "Perfected Cogwheel"}
 {"id": "world-of-warcraft|283897", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Petrified_Branch_of_Janaa", "t": "Petrified Branch of Janaa"}
@@ -64,13 +64,13 @@
 {"id": "world-of-warcraft|284523", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pocket_Sand_Sample", "t": "Pocket Sand Sample"}
 {"id": "world-of-warcraft|284524", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pocket_Sand_Sample", "t": "Pocket Sand Sample"}
 {"id": "world-of-warcraft|284526", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Plush_Silvermoon_Bed", "t": "Plush Silvermoon Bed"}
-{"id": "world-of-warcraft|284551", "b": 1, "n": "Popoak", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Popoak", "s": "Popoak is a dead tuskarr located in Brackenhide Brambles in the Azure Span.", "t": "Popoak"}
+{"id": "world-of-warcraft|284551", "u": "https://warcraft.wiki.gg/wiki/Popoak", "t": "Popoak", "b": 1, "n": "Popoak", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Popoak is a dead tuskarr located in Brackenhide Brambles in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|284595", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Polymorphed_Student", "t": "Polymorphed Student"}
 {"id": "world-of-warcraft|284603", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Portable_Snack", "t": "Portable Snack"}
 {"id": "world-of-warcraft|284645", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Portal_to_Shadowmoon_Valley", "t": "Portal to Shadowmoon Valley"}
 {"id": "world-of-warcraft|284648", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Portal_to_the_Black_Temple", "t": "Portal to the Black Temple"}
 {"id": "world-of-warcraft|284653", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Potion_Cauldron_of_Ultimate_Power", "t": "Potion Cauldron of Ultimate Power"}
-{"id": "world-of-warcraft|284677", "b": 1, "n": "Potato", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Potato", "s": "Potato is a hornswog located in the Bazaar in Silvermoon City.", "t": "Potato"}
+{"id": "world-of-warcraft|284677", "u": "https://warcraft.wiki.gg/wiki/Potato", "t": "Potato", "b": 1, "n": "Potato", "p": [], "x": [], "f": [], "z": "none stated: pettable hornswog, no ability stated", "st": "game", "s": "Potato is a hornswog located in the Bazaar in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|284689", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pouch_of_Veteran_Dawncrests", "t": "Pouch of Veteran Dawncrests"}
 {"id": "world-of-warcraft|284690", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Potion_of_Devoured_Dreams", "t": "Potion of Devoured Dreams"}
 {"id": "world-of-warcraft|284696", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pouch_of_Veteran_Mistcrests", "t": "Pouch of Veteran Mistcrests"}
@@ -125,7 +125,7 @@
 {"id": "world-of-warcraft|285089", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Preyseeker%27s_Wretched_Bust", "t": "Preyseeker's Wretched Bust"}
 {"id": "world-of-warcraft|285091", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Preyseeker%27s_Vindicator_Effigy", "t": "Preyseeker's Vindicator Effigy"}
 {"id": "world-of-warcraft|285092", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Preyseeker%27s_Wretched_Effigy", "t": "Preyseeker's Wretched Effigy"}
-{"id": "world-of-warcraft|285093", "b": 1, "n": "Prideful Gladiataur", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Prideful_Gladiataur", "s": "The Prideful Gladiataur is a tauren located at the Shrine of Seven Stars and Shrine of Two Moons.", "t": "Prideful Gladiataur"}
+{"id": "world-of-warcraft|285093", "u": "https://warcraft.wiki.gg/wiki/Prideful_Gladiataur", "t": "Prideful Gladiataur", "b": 1, "n": "Prideful Gladiataur", "p": [], "x": [], "f": [], "z": "none stated: gladiator gear vendor, no ability stated", "st": "game", "s": "The Prideful Gladiataur is a tauren located at the Shrine of Seven Stars and Shrine of Two Moons.", "fq": ""}
 {"id": "world-of-warcraft|285105", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Preyhunter%27s_Scaled_Effigy", "t": "Preyhunter's Scaled Effigy"}
 {"id": "world-of-warcraft|285106", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Preyhunter%27s_Fanged_Effigy", "t": "Preyhunter's Fanged Effigy"}
 {"id": "world-of-warcraft|285107", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Preyhunter%27s_Terror_Effigy", "t": "Preyhunter's Terror Effigy"}
@@ -148,7 +148,7 @@
 {"id": "world-of-warcraft|285259", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Primal_Leywarden%27s_Manashapers", "t": "Primal Leywarden's Manashapers"}
 {"id": "world-of-warcraft|285260", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Primal_Leywarden%27s_Tailored_Legwraps", "t": "Primal Leywarden's Tailored Legwraps"}
 {"id": "world-of-warcraft|285261", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Primal_Leywarden%27s_Manaflux", "t": "Primal Leywarden's Manaflux"}
-{"id": "world-of-warcraft|285303", "b": 1, "n": "Hallowfall\nPrioress Haelsey Murrpray", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Prioress_Haelsey_Murrpray", "s": "Prioress Haelsey Murrpray is an Arathi located in Hallowfall.", "t": "Prioress Haelsey Murrpray"}
+{"id": "world-of-warcraft|285303", "u": "https://warcraft.wiki.gg/wiki/Prioress_Haelsey_Murrpray", "t": "Prioress Haelsey Murrpray", "b": 1, "n": "Prioress Haelsey Murrpray", "p": [], "x": ["necromancy"], "f": [], "z": "", "st": "game", "s": "Hallowfall Prioress Haelsey Murrpray is an Arathi located in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|285306", "b": 0, "u": "", "t": "", "z": "no source page: no source page (NO-SOURCE row)"}
 {"id": "world-of-warcraft|285580", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Prophecy_of_a_City_Enthralled", "t": "Prophecy of a City Enthralled"}
 {"id": "world-of-warcraft|285711", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Promenade", "t": "Promenade"}
@@ -157,7 +157,7 @@
 {"id": "world-of-warcraft|285905", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Psychometry", "t": "Psychometry"}
 {"id": "world-of-warcraft|285919", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Provocation", "t": "Provocation"}
 {"id": "world-of-warcraft|285946", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pulsing_Void_Magicule", "t": "Pulsing Void Magicule"}
-{"id": "world-of-warcraft|286207", "b": 1, "n": "Queensguard Zirix", "p": [], "x": ["carapace_damage_reduction", "shriek"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Queensguard_Zirix", "s": "Queensguard Zirix is a nerubian spiderlord commanding the nerubian forces on the Isle of Dorn, and the main antagonist of the Isle of Dorn storyline.", "t": "Queensguard Zirix"}
+{"id": "world-of-warcraft|286207", "u": "https://warcraft.wiki.gg/wiki/Queensguard_Zirix", "t": "Queensguard Zirix", "b": 1, "n": "Queensguard Zirix", "p": [{"id": "hard_body", "m": 1, "q": "Queensguard Zirix hardens his carapace, reducing all damage taken by 99%.", "c": "m"}], "x": ["sonic shriek", "earth spikes", "shockwave stomp", "insect swarm"], "f": [], "z": "", "st": "game", "s": "Queensguard Zirix is a nerubian spiderlord commanding the nerubian forces on the Isle of Dorn, and the main antagonist of the Isle of Dorn storyline.", "fq": ""}
 {"id": "world-of-warcraft|286270", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Quel%27dorei_Medley", "t": "Quel'dorei Medley"}
 {"id": "world-of-warcraft|286331", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Quick_Sandwich", "t": "Quick Sandwich"}
 {"id": "world-of-warcraft|286334", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Quick_Peridot", "t": "Quick Peridot"}
@@ -196,16 +196,16 @@
 {"id": "world-of-warcraft|287744", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Remnants_of_Conquest", "t": "Remnants of Conquest"}
 {"id": "world-of-warcraft|287745", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Remnants_of_Entropy", "t": "Remnants of Entropy"}
 {"id": "world-of-warcraft|287748", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Remix_Time", "t": "Remix Time"}
-{"id": "world-of-warcraft|287763", "b": 1, "n": "Relley Cogwhacker", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Relley_Cogwhacker", "s": "Relley Cogwhacker is a gnome located in Delver's Headquarters in the Bazaar in Silvermoon City.", "t": "Relley Cogwhacker"}
+{"id": "world-of-warcraft|287763", "u": "https://warcraft.wiki.gg/wiki/Relley_Cogwhacker", "t": "Relley Cogwhacker", "b": 1, "n": "Relley Cogwhacker", "p": [], "x": [], "f": [], "z": "none stated: gnome expert on qiraji, no ability stated", "st": "game", "s": "Relley Cogwhacker is a gnome located in Delver's Headquarters in the Bazaar in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|287772", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Reliquary_Expedition_Bag", "t": "Reliquary Expedition Bag"}
 {"id": "world-of-warcraft|287773", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Reliquary_Expedition_Notes", "t": "Reliquary Expedition Notes"}
 {"id": "world-of-warcraft|287834", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Reorigination_Drive", "t": "Reorigination Drive"}
 {"id": "world-of-warcraft|287861", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Renowned_with_the_Silvermoon_Court", "t": "Renowned with the Silvermoon Court"}
-{"id": "world-of-warcraft|287871", "b": 1, "n": "Renfreid", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Renfreid", "s": "Renfreid is an arcane golem vendor located in the Court of Blood in Silvermoon City.", "t": "Renfreid"}
+{"id": "world-of-warcraft|287871", "u": "https://warcraft.wiki.gg/wiki/Renfreid", "t": "Renfreid", "b": 1, "n": "Renfreid", "p": [], "x": [], "f": [], "z": "none stated: golem vendor, no ability stated", "st": "game", "s": "Renfreid is an arcane golem vendor located in the Court of Blood in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|288132", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Request_of_the_Arcantina", "t": "Request of the Arcantina"}
 {"id": "world-of-warcraft|288381", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Revantusk_Sedge", "t": "Revantusk Sedge"}
-{"id": "world-of-warcraft|288389", "b": 1, "n": "Silvermoon City\nRhea", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Rhea_%28elfhound%29", "s": "Rhea is an elfhound located in the Missing Lynx in Silvermoon City.", "t": "Rhea (elfhound)"}
-{"id": "world-of-warcraft|288390", "b": 1, "n": "Silvermoon City\nRez", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Rez_%28cat%29", "s": "Rez is a house cat located in the Missing Lynx in Silvermoon City.", "t": "Rez (cat)"}
+{"id": "world-of-warcraft|288389", "u": "https://warcraft.wiki.gg/wiki/Rhea_%28elfhound%29", "t": "Rhea (elfhound)", "b": 1, "n": "Rhea", "p": [], "x": [], "f": [], "z": "none stated: elfhound pet, no ability stated", "st": "game", "s": "Silvermoon City Rhea is an elfhound located in the Missing Lynx in Silvermoon City.", "fq": ""}
+{"id": "world-of-warcraft|288390", "u": "https://warcraft.wiki.gg/wiki/Rez_%28cat%29", "t": "Rez (cat)", "b": 1, "n": "Rez", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "Silvermoon City Rez is a house cat located in the Missing Lynx in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|288391", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Revoke", "t": "Revoke"}
 {"id": "world-of-warcraft|288472", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Riftwalk", "t": "Riftwalk"}
 {"id": "world-of-warcraft|288488", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ring_of_Arms", "t": "Ring of Arms"}
@@ -221,14 +221,14 @@
 {"id": "world-of-warcraft|289042", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Root-Wrapped_Reliquary", "t": "Root-Wrapped Reliquary"}
 {"id": "world-of-warcraft|289044", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rootwarden%27s_Lamp", "t": "Rootwarden's Lamp"}
 {"id": "world-of-warcraft|289045", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rookery_Cache", "t": "Rookery Cache"}
-{"id": "world-of-warcraft|289046", "b": 1, "n": "Silvermoon City\nRothas the Steadfast", "p": [], "x": [], "f": [], "z": "none stated: only a plate armor weight penalty", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Rothas_the_Steadfast", "s": "Rothas the Steadfast is a blood elf located in Falconwing Square in Silvermoon City.", "t": "Rothas the Steadfast"}
+{"id": "world-of-warcraft|289046", "u": "https://warcraft.wiki.gg/wiki/Rothas_the_Steadfast", "t": "Rothas the Steadfast", "b": 1, "n": "Rothas the Steadfast", "p": [], "x": ["resilient load"], "f": [], "z": "", "st": "game", "s": "Silvermoon City Rothas the Steadfast is a blood elf located in Falconwing Square in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|289101", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Row_Bruiser", "t": "Row Bruiser"}
 {"id": "world-of-warcraft|289102", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Row_Rat", "t": "Row Rat"}
 {"id": "world-of-warcraft|289107", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rowdy_Spark", "t": "Rowdy Spark"}
 {"id": "world-of-warcraft|289121", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Royal_Roast", "t": "Royal Roast"}
 {"id": "world-of-warcraft|289182", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ruby_Butterfly", "t": "Ruby Butterfly"}
 {"id": "world-of-warcraft|289206", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rugged_Stablehand", "t": "Rugged Stablehand"}
-{"id": "world-of-warcraft|289227", "b": 1, "n": "NPC\nRugbul Boomfirst", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Rugbul_Boomfirst", "s": "Rugbul Boomfirst is a jungle troll located in the Royal Quarter in the Undercity.", "t": "Rugbul Boomfirst"}
+{"id": "world-of-warcraft|289227", "u": "https://warcraft.wiki.gg/wiki/Rugbul_Boomfirst", "t": "Rugbul Boomfirst", "b": 1, "n": "Rugbul Boomfirst", "p": [], "x": [], "f": [], "z": "none stated: battlemaster NPC, no ability stated", "st": "game", "s": "NPC Rugbul Boomfirst is a jungle troll located in the Royal Quarter in the Undercity.", "fq": ""}
 {"id": "world-of-warcraft|289229", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rumble_Gamer", "t": "Rumble Gamer"}
 {"id": "world-of-warcraft|289271", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rune_of_Devastate", "t": "Rune of Devastate"}
 {"id": "world-of-warcraft|289374", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Rumor_Map_Bundle", "t": "Rumor Map Bundle"}
@@ -239,7 +239,7 @@
 {"id": "world-of-warcraft|289629", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Runner%27s_Empowerment", "t": "Runner's Empowerment"}
 {"id": "world-of-warcraft|289638", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ruvaraad", "t": "Ruvaraad"}
 {"id": "world-of-warcraft|289677", "b": 2, "k": "weapon", "n": "Rusty Axe", "m": 1, "q": "Rusty Axes drop from Shattered Hand Grunts and Shattered Hand Captains on the Path of Glory in Hellfire Peninsula.", "c": "l", "p": [], "u": "https://warcraft.wiki.gg/wiki/Rusty_Axe", "s": "Rusty Axes drop from Shattered Hand Grunts and Shattered Hand Captains on the Path of Glory in Hellfire Peninsula.", "t": "Rusty Axe"}
-{"id": "world-of-warcraft|289764", "b": 1, "n": "Silvermoon City\nRysha Berryblossom", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Rysha_Berryblossom", "s": "Rysha Berryblossom is a blood elf located in Augurs' Terrace in Silvermoon City.", "t": "Rysha Berryblossom"}
+{"id": "world-of-warcraft|289764", "u": "https://warcraft.wiki.gg/wiki/Rysha_Berryblossom", "t": "Rysha Berryblossom", "b": 1, "n": "Rysha Berryblossom", "p": [], "x": [], "f": [], "z": "none stated: blood elf NPC in Silvermoon City, no ability stated", "st": "game", "s": "Silvermoon City Rysha Berryblossom is a blood elf located in Augurs' Terrace in Silvermoon City.", "fq": ""}
 {"id": "world-of-warcraft|289840", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Safety_Inspection_Bot", "t": "Safety Inspection Bot"}
 {"id": "world-of-warcraft|289890", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Salvaged_Goblin_Gazillionaire%27s_Flying_Machine", "t": "Salvaged Goblin Gazillionaire's Flying Machine"}
 {"id": "world-of-warcraft|289984", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Sanctum_Bloodguard", "t": "Sanctum Bloodguard"}

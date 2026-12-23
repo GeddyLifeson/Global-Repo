@@ -1,10 +1,10 @@
-{"id": "xenoblade|12382", "b": 1, "n": "Miramis's Galdr", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Miramis%27s_Galdr", "s": "Miramis's Galdr (Japanese: , Miramisu Sen'yō Garudora) is a Tyrant in .", "t": "Miramis's Galdr"}
+{"id": "xenoblade|12382", "u": "https://xenoblade.fandom.com/wiki/Miramis%27s_Galdr", "t": "Miramis's Galdr", "b": 1, "n": "Miramis's Galdr", "p": [], "x": [], "f": [], "z": "none stated: enemy Galdr machine, no ability stated", "st": "game", "s": "Miramis's Galdr (Japanese: , Miramisu Sen'yō Garudora) is a Tyrant in .", "fq": ""}
 {"id": "xenoblade|12383", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Milsaadi_Spellslinger", "t": "Milsaadi Spellslinger"}
 {"id": "xenoblade|12384", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Midnight_Forest", "t": "Midnight Forest"}
 {"id": "xenoblade|12385", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Missing_Drive", "t": "Missing Drive"}
-{"id": "xenoblade|12386", "b": 1, "n": "Mika Kobayashi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mika_Kobayashi", "s": "Mika Kobayashi (Japanese: , Kobayashi Mika) is a Japanese vocalist and pianist.", "t": "Mika Kobayashi"}
+{"id": "xenoblade|12386", "u": "https://xenoblade.fandom.com/wiki/Mika_Kobayashi", "t": "Mika Kobayashi", "b": 1, "n": "Mika Kobayashi", "p": [], "x": [], "f": [], "z": "none stated: vocalist and pianist, no ability stated", "st": "game", "s": "Mika Kobayashi (Japanese: , Kobayashi Mika) is a Japanese vocalist and pianist.", "fq": ""}
 {"id": "xenoblade|12387", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Minor_Chimera", "t": "Minor Chimera"}
-{"id": "xenoblade|12390", "b": 1, "n": "Moritz", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Moritz", "s": "Moritz (Japanese: , Furittsu) is a Homs in .", "t": "Moritz"}
+{"id": "xenoblade|12390", "u": "https://xenoblade.fandom.com/wiki/Moritz", "t": "Moritz", "b": 1, "n": "Moritz", "p": [], "x": [], "f": [], "z": "none stated: Homs NPC, trade and affinity only, no ability stated", "st": "game", "s": "Moritz (Japanese: , Furittsu) is a Homs in .", "fq": ""}
 {"id": "xenoblade|12391", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mossy_Panel_%28XC1%29", "t": "Mossy Panel (XC1)"}
 {"id": "xenoblade|12392", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mount_Torta", "t": "Mount Torta"}
 {"id": "xenoblade|12394", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mystery_Firefly_%28XC1%29", "t": "Mystery Firefly (XC1)"}
@@ -37,7 +37,7 @@
 {"id": "xenoblade|12426", "b": 2, "k": "weapon", "n": "Monado Rudra", "m": 1, "q": "It is one of the Replica Monados, and is only usable by Shulk", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Monado_Rudra", "s": "The Monado Rudra (Japanese: , Monado R Rudora) is a weapon in Xenoblade Chronicles.", "t": "Monado Rudra"}
 {"id": "xenoblade|12427", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mystery_of_Makna_Ruins_1", "t": "Mystery of Makna Ruins 1"}
 {"id": "xenoblade|12428", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muscle_Up", "t": "Muscle Up"}
-{"id": "xenoblade|12429", "b": 1, "n": "Mysterious Barnaby", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mysterious_Barnaby", "s": "Mysterious Barnaby (Japanese: , Men'yōna Bānabī) is a Unique Monster in .", "t": "Mysterious Barnaby"}
+{"id": "xenoblade|12429", "u": "https://xenoblade.fandom.com/wiki/Mysterious_Barnaby", "t": "Mysterious Barnaby", "b": 1, "n": "Mysterious Barnaby", "p": [], "x": ["pheromone enhance", "strength up", "slow-footed net", "frontal arc slow", "ankle bite", "topple", "crushing blow", "double damage if toppled"], "f": [], "z": "", "st": "game", "s": "Mysterious Barnaby (Japanese: , Men'yōna Bānabī) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|12430", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mysterious_Noises", "t": "Mysterious Noises"}
 {"id": "xenoblade|12431", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monado_Wound", "t": "Monado Wound"}
 {"id": "xenoblade|12432", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Murakmor", "t": "Murakmor"}
@@ -56,26 +56,26 @@
 {"id": "xenoblade|12447", "b": 2, "k": "weapon", "n": "Monado Saga", "m": 1, "q": "It is one of the Replica Monados, and is only usable by Shulk", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Monado_Saga", "s": "The Monado Saga (Japanese: , Monado R Sāga) is a weapon in Xenoblade Chronicles.", "t": "Monado Saga"}
 {"id": "xenoblade|12448", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monado_Armour", "t": "Monado Armour"}
 {"id": "xenoblade|12449", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moving_Lizard_Tail", "t": "Moving Lizard Tail"}
-{"id": "xenoblade|12450", "b": 1, "n": "Musical Vanflare", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Musical_Vanflare", "s": "Musical Vanflare (Japanese: , Sangen no Vanfurea) is a Unique Monster in .", "t": "Musical Vanflare"}
+{"id": "xenoblade|12450", "u": "https://xenoblade.fandom.com/wiki/Musical_Vanflare", "t": "Musical Vanflare", "b": 1, "n": "Musical Vanflare", "p": [], "x": ["comet dive", "binding noise", "noise of despair", "winged awakening", "double peck", "bleed"], "f": [], "z": "", "st": "game", "s": "Musical Vanflare (Japanese: , Sangen no Vanfurea) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|12452", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monster_Quest", "t": "Monster Quest"}
 {"id": "xenoblade|12454", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Murky_Eluca_Water", "t": "Murky Eluca Water"}
 {"id": "xenoblade|12457", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mysterious_Droplet", "t": "Mysterious Droplet"}
 {"id": "xenoblade|12459", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mushroom_Cap", "t": "Mushroom Cap"}
 {"id": "xenoblade|12460", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morule_Hox", "t": "Morule Hox"}
-{"id": "xenoblade|12461", "b": 1, "n": "The Mysterious Telethia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mysterious_Telethia", "s": "The Mysterious Telethia (Japanese: , Nazo no Tereshia) is a quest exclusive Boss in .", "t": "Mysterious Telethia"}
+{"id": "xenoblade|12461", "u": "https://xenoblade.fandom.com/wiki/Mysterious_Telethia", "t": "Mysterious Telethia", "b": 1, "n": "Mysterious Telethia", "p": [], "x": ["super nova", "ultimate cannon", "soul read", "talent absorb", "spin", "sleep bullet"], "f": [], "z": "", "st": "game", "s": "The Mysterious Telethia (Japanese: , Nazo no Tereshia) is a quest exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|12463", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monolith_Soft", "t": "Monolith Soft"}
 {"id": "xenoblade|12464", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Music_Box", "t": "Music Box"}
 {"id": "xenoblade|12465", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mysterious_Sanctuary", "t": "Mysterious Sanctuary"}
 {"id": "xenoblade|12466", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mollusc_Mucus", "t": "Mollusc Mucus"}
-{"id": "xenoblade|12468", "b": 1, "n": "Muimui", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Muimui_%28XCX%29", "s": "Muimui (Japanese: , Muimui) is a Nopon in .", "t": "Muimui (XCX)"}
-{"id": "xenoblade|12469", "b": 1, "n": "Moimoi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Moimoi", "s": "Moimoi (Japanese: , Moimoi) is a Nopon in Xenoblade Chronicles X.", "t": "Moimoi"}
-{"id": "xenoblade|12470", "b": 1, "n": "Myles", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Myles", "s": "Myles is an NPC in Xenoblade Chronicles X.", "t": "Myles"}
+{"id": "xenoblade|12468", "u": "https://xenoblade.fandom.com/wiki/Muimui_%28XCX%29", "t": "Muimui (XCX)", "b": 1, "n": "Muimui", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Muimui (Japanese: , Muimui) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|12469", "u": "https://xenoblade.fandom.com/wiki/Moimoi", "t": "Moimoi", "b": 1, "n": "Moimoi", "p": [], "x": [], "f": [], "z": "none stated: Nopon inventor NPC, no ability stated", "st": "game", "s": "Moimoi (Japanese: , Moimoi) is a Nopon in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|12470", "u": "https://xenoblade.fandom.com/wiki/Myles", "t": "Myles", "b": 1, "n": "Myles", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Myles is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12471", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mutually_Exclusive_Quest", "t": "Mutually Exclusive Quest"}
 {"id": "xenoblade|12472", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mumkhar%27s_Claws", "t": "Mumkhar's Claws"}
-{"id": "xenoblade|12473", "b": 1, "n": "If only everyone", "p": [], "x": [], "f": [], "z": "none stated: only game class/arts lists, no stated powers", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Murderess", "s": "Murderess (Japanese: , Mādoresu; English dub: or ), originally Sharon Effinger (Japanese: , Sharon B Efinjā; English dub: or ), is a recruitable playable character in .", "t": "Murderess"}
+{"id": "xenoblade|12473", "u": "https://xenoblade.fandom.com/wiki/Murderess", "t": "Murderess", "b": 1, "n": "Murderess", "p": [], "x": ["dual swords", "psycho launchers", "seventh edge", "gravity lunge", "side slash", "jetstream", "back slash", "stellar ray", "lightning cloak", "shadow runner", "shooting star", "thirsty edge", "killing machine", "electric surge", "astral protection", "hundred shells", "mechanoid slayer", "trigger happy", "aura assault", "lifeline", "hellhound", "agile gunslinger", "boosted bullets", "high tension"], "f": [], "z": "", "st": "game", "s": "If only everyone were so trusting, life would be so peaceful...and so totally boring.", "fq": ""}
 {"id": "xenoblade|12474", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Multigun", "t": "Multigun"}
 {"id": "xenoblade|12476", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Molten_Hollow", "t": "Molten Hollow"}
-{"id": "xenoblade|12477", "b": 1, "n": "Moorehouse", "p": [], "x": [], "f": [], "z": "none stated: only game stats and Skell mention", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Moorehouse", "s": "Moorehouse (Japanese: , Moahausu) is a Human in Xenoblade Chronicles X.", "t": "Moorehouse"}
+{"id": "xenoblade|12477", "u": "https://xenoblade.fandom.com/wiki/Moorehouse", "t": "Moorehouse", "b": 1, "n": "Moorehouse", "p": [], "x": [], "f": [], "z": "none stated: Human boss piloting a Skell; no ability stated", "st": "game", "s": "Moorehouse (Japanese: , Moahausu) is a Human in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12478", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morale_Level", "t": "Morale Level"}
 {"id": "xenoblade|12479", "b": 0, "u": "https://xenoblade.fandom.com/wiki/My_Dream", "t": "My Dream"}
 {"id": "xenoblade|12480", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Myles_to_Go", "t": "Myles to Go"}
@@ -101,36 +101,36 @@
 {"id": "xenoblade|12505", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muranadium", "t": "Muranadium"}
 {"id": "xenoblade|12507", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muscled_Suid_Bulge", "t": "Muscled Suid Bulge"}
 {"id": "xenoblade|12508", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Murky_Potamus_Water", "t": "Murky Potamus Water"}
-{"id": "xenoblade|12509", "b": 1, "n": "Mumun", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mumun", "s": "Mumun (Japanese: , Mumun) is an NPC in Xenoblade Chronicles X.", "t": "Mumun"}
+{"id": "xenoblade|12509", "u": "https://xenoblade.fandom.com/wiki/Mumun", "t": "Mumun", "b": 1, "n": "Mumun", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC met on a mission; no ability stated", "st": "game", "s": "Mumun (Japanese: , Mumun) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12510", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mother_Forfex", "t": "Mother Forfex"}
 {"id": "xenoblade|12511", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mortifole_Mulching_%28Lake%29", "t": "Mortifole Mulching (Lake)"}
 {"id": "xenoblade|12513", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monoceros_%28XCX%29", "t": "Monoceros (XCX)"}
 {"id": "xenoblade|12514", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monoceros_Colt", "t": "Monoceros Colt"}
-{"id": "xenoblade|12515", "b": 1, "n": "Muruse", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Muruse%2C_the_Opulent", "s": "Muruse, the Opulent (Japanese: , Kohaku no Miritsu) is a Tyrant in Xenoblade Chronicles X.", "t": "Muruse, the Opulent"}
+{"id": "xenoblade|12515", "u": "https://xenoblade.fandom.com/wiki/Muruse%2C_the_Opulent", "t": "Muruse, the Opulent", "b": 1, "n": "Muruse, the Opulent", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster with stats and drops; no ability stated", "st": "game", "s": "Muruse, the Opulent (Japanese: , Kohaku no Miritsu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12516", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mystic_Saltat", "t": "Mystic Saltat"}
 {"id": "xenoblade|12518", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mold_Caro", "t": "Mold Caro"}
-{"id": "xenoblade|12519", "b": 1, "n": "Mujiba Falgo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mujiba_Falgo", "s": "Mujiba Falgo (Japanese: , Mujiba Farugo) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Mujiba Falgo"}
+{"id": "xenoblade|12519", "u": "https://xenoblade.fandom.com/wiki/Mujiba_Falgo", "t": "Mujiba Falgo", "b": 1, "n": "Mujiba Falgo", "p": [], "x": [], "f": [], "z": "none stated: secondary boss, no ability stated", "st": "game", "s": "Mujiba Falgo (Japanese: , Mujiba Farugo) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12520", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Multi-Wire", "t": "Multi-Wire"}
 {"id": "xenoblade|12521", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moving_Thallus_Tail", "t": "Moving Thallus Tail"}
 {"id": "xenoblade|12522", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mortifole_Pollen", "t": "Mortifole Pollen"}
 {"id": "xenoblade|12523", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mystery_Man", "t": "Mystery Man"}
-{"id": "xenoblade|12524", "b": 1, "n": "Mujiji", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mujiji", "s": "Mujiji (English dub: ) is an NPC in .", "t": "Mujiji"}
-{"id": "xenoblade|12525", "b": 1, "n": "Mogugu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mogugu", "s": "Mogugu is an NPC in Xenoblade Chronicles X.", "t": "Mogugu"}
-{"id": "xenoblade|12526", "b": 1, "n": "Mondo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mondo", "s": "Mondo (English dub: ) is a NPC in .", "t": "Mondo"}
+{"id": "xenoblade|12524", "u": "https://xenoblade.fandom.com/wiki/Mujiji", "t": "Mujiji", "b": 1, "n": "Mujiji", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon, no ability stated", "st": "game", "s": "Mujiji (English dub: /ˌmuːˈdʒiːˌdʒiː/) is an NPC in .", "fq": ""}
+{"id": "xenoblade|12525", "u": "https://xenoblade.fandom.com/wiki/Mogugu", "t": "Mogugu", "b": 1, "n": "Mogugu", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon, no ability stated", "st": "game", "s": "Mogugu is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|12526", "u": "https://xenoblade.fandom.com/wiki/Mondo", "t": "Mondo", "b": 1, "n": "Mondo", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Mondo (English dub: /ˈmɒnˌdoʊ/) is a NPC in .", "fq": ""}
 {"id": "xenoblade|12527", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mortar_Gunner_Zig", "t": "Mortar Gunner Zig"}
 {"id": "xenoblade|12528", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mortar_Sniper_Zig", "t": "Mortar Sniper Zig"}
 {"id": "xenoblade|12529", "b": 0, "u": "https://xenoblade.fandom.com/wiki/My_Angel%2C_My_Lana", "t": "My Angel, My Lana"}
 {"id": "xenoblade|12530", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monoceros_Wing", "t": "Monoceros Wing"}
 {"id": "xenoblade|12531", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monoceros_Hoof_Hook", "t": "Monoceros Hoof Hook"}
-{"id": "xenoblade|12532", "b": 1, "n": "Mun'luarb", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mun%27luarb", "s": "Mun'luarb is an NPC in Xenoblade Chronicles X.", "t": "Mun'luarb"}
-{"id": "xenoblade|12533", "b": 1, "n": "Mon'barac", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mon%27barac", "s": "Mon'barac is an NPC in Xenoblade Chronicles X.", "t": "Mon'barac"}
+{"id": "xenoblade|12532", "u": "https://xenoblade.fandom.com/wiki/Mun%27luarb", "t": "Mun'luarb", "b": 1, "n": "Mun'luarb", "p": [], "x": [], "f": [], "z": "none stated: NPC Orphean, no ability stated", "st": "game", "s": "Mun'luarb is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|12533", "u": "https://xenoblade.fandom.com/wiki/Mon%27barac", "t": "Mon'barac", "b": 1, "n": "Mon'barac", "p": [], "x": [], "f": [], "z": "none stated: NPC Orphean, no ability stated", "st": "game", "s": "Mon'barac is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12534", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mortal_Jacul", "t": "Mortal Jacul"}
 {"id": "xenoblade|12535", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mujiba%27s_Key", "t": "Mujiba's Key"}
 {"id": "xenoblade|12536", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moorehouse%27s_Key", "t": "Moorehouse's Key"}
 {"id": "xenoblade|12537", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muimui%27s_Meltdown", "t": "Muimui's Meltdown"}
 {"id": "xenoblade|12538", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Murder_Most_Foul", "t": "Murder Most Foul"}
 {"id": "xenoblade|12539", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mollusk_Mucus", "t": "Mollusk Mucus"}
-{"id": "xenoblade|12540", "b": 1, "n": "Moore", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Moore", "s": "Moore is an NPC in Xenoblade Chronicles X.", "t": "Moore"}
+{"id": "xenoblade|12540", "u": "https://xenoblade.fandom.com/wiki/Moore", "t": "Moore", "b": 1, "n": "Moore", "p": [], "x": [], "f": [], "z": "none stated: NPC Human, no ability stated", "st": "game", "s": "Moore is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|12541", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mount_M%27gando_Mineralogy", "t": "Mount M'gando Mineralogy"}
 {"id": "xenoblade|12542", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Murra_Master", "t": "Murra Master"}
 {"id": "xenoblade|12543", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Must-Have_Blobs", "t": "Must-Have Blobs"}
@@ -152,12 +152,12 @@
 {"id": "xenoblade|12559", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mystery_Bird_Herd", "t": "Mystery Bird Herd"}
 {"id": "xenoblade|12560", "b": 2, "k": "armor", "n": "Murderess's Bodywear", "m": 1, "q": "Murderess's Bodywear is Casual Wear upper body armor", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Murderess%27s_Bodywear", "s": "Murderess's Bodywear is Casual Wear upper body armor in and .", "t": "Murderess's Bodywear"}
 {"id": "xenoblade|12562", "b": 2, "k": "armor", "n": "Murderess's Legwear", "m": 1, "q": "Murderess's Legwear is Light Wear leg armor", "c": "l", "p": [], "u": "https://xenoblade.fandom.com/wiki/Murderess%27s_Legwear", "s": "Murderess's Legwear is Light Wear leg armor in and .", "t": "Murderess's Legwear"}
-{"id": "xenoblade|12572", "b": 1, "n": "Monica", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Monica_%28XC1%29", "s": "Monica (Japanese: , Monika) is a Homs in .", "t": "Monica (XC1)"}
+{"id": "xenoblade|12572", "u": "https://xenoblade.fandom.com/wiki/Monica_%28XC1%29", "t": "Monica (XC1)", "b": 1, "n": "Monica", "p": [], "x": [], "f": [], "z": "none stated: NPC Homs, no ability stated", "st": "game", "s": "Monica (Japanese: , Monika) is a Homs in .", "fq": ""}
 {"id": "xenoblade|12573", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muddy_Pelt_%28XC1%29", "t": "Muddy Pelt (XC1)"}
 {"id": "xenoblade|12574", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Musky_Nectar_%28XC1%29", "t": "Musky Nectar (XC1)"}
-{"id": "xenoblade|12577", "b": 1, "n": "Mor Ardain", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mor_Ardain", "s": "Mor Ardain (Japanese: , Superubia, Superbia) is a Titan in .", "t": "Mor Ardain"}
-{"id": "xenoblade|12578", "b": 1, "n": "Motata", "p": [], "x": [], "f": [], "z": "none stated: only challenge battle stats", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Motata", "s": "Motata is a Nopon in .", "t": "Motata"}
-{"id": "xenoblade|12579", "b": 1, "n": "Monell", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Monell", "s": "Monell is an NPC in .", "t": "Monell"}
+{"id": "xenoblade|12577", "u": "https://xenoblade.fandom.com/wiki/Mor_Ardain", "t": "Mor Ardain", "b": 1, "n": "Mor Ardain", "p": [{"id": "giant_size", "m": 1, "q": "It looks like a giant, metallic humanoid.", "c": "h"}], "x": [], "f": [], "z": "", "st": "game", "s": "Mor Ardain (Japanese: , Superubia, Superbia) is a Titan in .", "fq": ""}
+{"id": "xenoblade|12578", "u": "https://xenoblade.fandom.com/wiki/Motata", "t": "Motata", "b": 1, "n": "Motata", "p": [], "x": [], "f": [], "z": "none stated: Nopon shopkeeper, no ability stated", "st": "game", "s": "Motata is a Nopon in .", "fq": ""}
+{"id": "xenoblade|12579", "u": "https://xenoblade.fandom.com/wiki/Monell", "t": "Monell", "b": 1, "n": "Monell", "p": [], "x": [], "f": [], "z": "none stated: salvager NPC, no ability stated", "st": "game", "s": "Monell is an NPC in .", "fq": ""}
 {"id": "xenoblade|12580", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morg_Krabble_%28XC2%29", "t": "Morg Krabble (XC2)"}
 {"id": "xenoblade|12581", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mymoma_Playhouse", "t": "Mymoma Playhouse"}
 {"id": "xenoblade|12583", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Money-Bye-Bye", "t": "Money-Bye-Bye"}
@@ -168,7 +168,7 @@
 {"id": "xenoblade|12589", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mustard_Kordeth", "t": "Mustard Kordeth"}
 {"id": "xenoblade|12591", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Musical_Hair_Clasp", "t": "Musical Hair Clasp"}
 {"id": "xenoblade|12592", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Montecoran_Doll", "t": "Montecoran Doll"}
-{"id": "xenoblade|12593", "b": 1, "n": "Myrmidon Eugene", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Myrmidon_Eugene", "s": "Myrmidon Eugene (Japanese: , Katanagari no Edomon) is a Unique Monster in .", "t": "Myrmidon Eugene"}
+{"id": "xenoblade|12593", "u": "https://xenoblade.fandom.com/wiki/Myrmidon_Eugene", "t": "Myrmidon Eugene", "b": 1, "n": "Myrmidon Eugene", "p": [], "x": ["sword dance", "rage cutter", "air slash", "recharge boost", "swordsmanship", "electric blade"], "f": [], "z": "", "st": "game", "s": "Myrmidon Eugene (Japanese: , Katanagari no Edomon) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|12595", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muscle_Branch", "t": "Muscle Branch"}
 {"id": "xenoblade|12596", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mookah_Flour", "t": "Mookah Flour"}
 {"id": "xenoblade|12597", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mordow_Blant_%28XC2%29", "t": "Mordow Blant (XC2)"}
@@ -190,61 +190,61 @@
 {"id": "xenoblade|12616", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muscle_Slash", "t": "Muscle Slash"}
 {"id": "xenoblade|12617", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Muscle_Uppercut", "t": "Muscle Uppercut"}
 {"id": "xenoblade|12618", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Motor_Chip", "t": "Motor Chip"}
-{"id": "xenoblade|12621", "b": 1, "n": "Moui", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Moui", "s": "Moui is an NPC in .", "t": "Moui"}
-{"id": "xenoblade|12622", "b": 1, "n": "Mopopo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mopopo", "s": "Mopopo is an NPC in .", "t": "Mopopo"}
-{"id": "xenoblade|12623", "b": 1, "n": "Mylak", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mylak", "s": "Mylak is an NPC in .", "t": "Mylak"}
-{"id": "xenoblade|12624", "b": 1, "n": "Morca", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Morca", "s": "Morca is an NPC in .", "t": "Morca"}
+{"id": "xenoblade|12621", "u": "https://xenoblade.fandom.com/wiki/Moui", "t": "Moui", "b": 1, "n": "Moui", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti on a bridge, no ability stated", "st": "game", "s": "Moui is an NPC in . He is a Gormotti who can be found on a bridge by Tretl Windmill Plaza in Torigoth, Gormott.", "fq": ""}
+{"id": "xenoblade|12622", "u": "https://xenoblade.fandom.com/wiki/Mopopo", "t": "Mopopo", "b": 1, "n": "Mopopo", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon at a camp, no ability stated", "st": "game", "s": "Mopopo is an NPC in .", "fq": ""}
+{"id": "xenoblade|12623", "u": "https://xenoblade.fandom.com/wiki/Mylak", "t": "Mylak", "b": 1, "n": "Mylak", "p": [], "x": [], "f": [], "z": "none stated: NPC Tantalese, partner of Humhum, no ability stated", "st": "game", "s": "Mylak is an NPC in . He is a Tantalese who can be found at the Sealed Quarry in the Kingdom of Tantal during the quest Partners.", "fq": ""}
+{"id": "xenoblade|12624", "u": "https://xenoblade.fandom.com/wiki/Morca", "t": "Morca", "b": 1, "n": "Morca", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti in Torigoth, no ability stated", "st": "game", "s": "Morca is an NPC in . Morca is a Gormotti who can be found in Torigoth in the Gormott Province.", "fq": ""}
 {"id": "xenoblade|12625", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mysterious_Note", "t": "Mysterious Note"}
 {"id": "xenoblade|12626", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morythan_Tablet_1", "t": "Morythan Tablet 1"}
 {"id": "xenoblade|12627", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morythan_Tablet_2", "t": "Morythan Tablet 2"}
 {"id": "xenoblade|12628", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morythan_Tablet_3", "t": "Morythan Tablet 3"}
 {"id": "xenoblade|12630", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Movement_Heal", "t": "Movement Heal"}
-{"id": "xenoblade|12632", "b": 1, "n": "Motty", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Motty", "s": "Motty is an NPC in .", "t": "Motty"}
-{"id": "xenoblade|12633", "b": 1, "n": "Mulba", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mulba", "s": "Mulba is an NPC in .", "t": "Mulba"}
-{"id": "xenoblade|12634", "b": 1, "n": "Mokumoku", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mokumoku", "s": "Mokumoku is an NPC in .", "t": "Mokumoku"}
-{"id": "xenoblade|12635", "b": 1, "n": "The Mount Driver", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mount_Driver", "s": "The Mount Driver (Japanese: , Monbura Doraibā) is a quest-exclusive enemy in .", "t": "Mount Driver"}
+{"id": "xenoblade|12632", "u": "https://xenoblade.fandom.com/wiki/Motty", "t": "Motty", "b": 1, "n": "Motty", "p": [], "x": [], "f": [], "z": "none stated: NPC merchant, woodworker, no ability stated", "st": "game", "s": "Motty is an NPC in . She is a Gormotti and can be found in Torigoth Market in the Gormott Province.", "fq": ""}
+{"id": "xenoblade|12633", "u": "https://xenoblade.fandom.com/wiki/Mulba", "t": "Mulba", "b": 1, "n": "Mulba", "p": [], "x": [], "f": [], "z": "none stated: NPC Urayan ticket counter clerk, no ability stated", "st": "game", "s": "Mulba is an NPC in . Mulba is an Urayan who can be found at the Mymoma Playhouse ticket counter in the Kingdom of Uraya.", "fq": ""}
+{"id": "xenoblade|12634", "u": "https://xenoblade.fandom.com/wiki/Mokumoku", "t": "Mokumoku", "b": 1, "n": "Mokumoku", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon at a camp, no ability stated", "st": "game", "s": "Mokumoku is an NPC in .", "fq": ""}
+{"id": "xenoblade|12635", "u": "https://xenoblade.fandom.com/wiki/Mount_Driver", "t": "Mount Driver", "b": 1, "n": "Mount Driver", "p": [], "x": ["auto-attack", "muscle spark", "power rays", "blaster", "enraged state"], "f": [], "z": "", "st": "game", "s": "The Mount Driver (Japanese: , Monbura Doraibā) is a quest-exclusive enemy in .", "fq": ""}
 {"id": "xenoblade|12636", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mustard_Contract", "t": "Mustard Contract"}
 {"id": "xenoblade|12637", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Music_Box_Contract", "t": "Music Box Contract"}
 {"id": "xenoblade|12638", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Musical_Contract", "t": "Musical Contract"}
-{"id": "xenoblade|12640", "b": 1, "n": "Mughtal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mughtal", "s": "Mughtal is an NPC in .", "t": "Mughtal"}
-{"id": "xenoblade|12641", "b": 1, "n": "Monich", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Monich", "s": "Monich is an NPC in .", "t": "Monich"}
-{"id": "xenoblade|12642", "b": 1, "n": "Mololo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mololo", "s": "Mololo is an NPC in .", "t": "Mololo"}
+{"id": "xenoblade|12640", "u": "https://xenoblade.fandom.com/wiki/Mughtal", "t": "Mughtal", "b": 1, "n": "Mughtal", "p": [], "x": [], "f": [], "z": "none stated: NPC offering a DLC quest, no ability stated", "st": "game", "s": "Mughtal is an NPC in .", "fq": ""}
+{"id": "xenoblade|12641", "u": "https://xenoblade.fandom.com/wiki/Monich", "t": "Monich", "b": 1, "n": "Monich", "p": [], "x": [], "f": [], "z": "none stated: soldier NPC offering a merc mission, no ability stated", "st": "game", "s": "Monich is an NPC in .", "fq": ""}
+{"id": "xenoblade|12642", "u": "https://xenoblade.fandom.com/wiki/Mololo", "t": "Mololo", "b": 1, "n": "Mololo", "p": [], "x": [], "f": [], "z": "none stated: reformed Nopon thief, quest giver, no ability stated", "st": "game", "s": "Mololo is an NPC in .", "fq": ""}
 {"id": "xenoblade|12644", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mysterious_Part", "t": "Mysterious Part"}
 {"id": "xenoblade|12645", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morythan_Tablet", "t": "Morythan Tablet"}
 {"id": "xenoblade|12646", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Most_Awful_News%3F%21", "t": "Most Awful News?!"}
-{"id": "xenoblade|12647", "b": 1, "n": "Momoni", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Momoni", "s": "Momoni is an NPC in .", "t": "Momoni"}
+{"id": "xenoblade|12647", "u": "https://xenoblade.fandom.com/wiki/Momoni", "t": "Momoni", "b": 1, "n": "Momoni", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC who provides money, no ability stated", "st": "game", "s": "Momoni is an NPC in .", "fq": ""}
 {"id": "xenoblade|12648", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mukkle_Medooz", "t": "Mukkle Medooz"}
-{"id": "xenoblade|12651", "b": 1, "n": "Monabh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Monabh", "s": "Monabh is an NPC in .", "t": "Monabh"}
+{"id": "xenoblade|12651", "u": "https://xenoblade.fandom.com/wiki/Monabh", "t": "Monabh", "b": 1, "n": "Monabh", "p": [], "x": [], "f": [], "z": "none stated: NPC at Hardhaigh Dock, no ability stated", "st": "game", "s": "Monabh is an NPC in .", "fq": ""}
 {"id": "xenoblade|12652", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moks_Eluca", "t": "Moks Eluca"}
-{"id": "xenoblade|12653", "b": 1, "n": "Monono", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Monono", "s": "Monono is an NPC in .", "t": "Monono"}
+{"id": "xenoblade|12653", "u": "https://xenoblade.fandom.com/wiki/Monono", "t": "Monono", "b": 1, "n": "Monono", "p": [], "x": [], "f": [], "z": "none stated: NPC on Titan Battleship, no ability stated", "st": "game", "s": "Monono is an NPC in .", "fq": ""}
 {"id": "xenoblade|12654", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morytha_the_Unknown", "t": "Morytha the Unknown"}
 {"id": "xenoblade|12655", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mor_Ardain_Salvage_Point", "t": "Mor Ardain Salvage Point"}
 {"id": "xenoblade|12656", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moordre_Quadwing", "t": "Moordre Quadwing"}
 {"id": "xenoblade|12657", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mynah_Medooz", "t": "Mynah Medooz"}
-{"id": "xenoblade|12658", "b": 1, "n": "Monopon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Monopon", "s": "Monopon is a Challenge Battle Boss in .", "t": "Monopon"}
+{"id": "xenoblade|12658", "u": "https://xenoblade.fandom.com/wiki/Monopon", "t": "Monopon", "b": 1, "n": "Monopon", "p": [], "x": [], "f": [], "z": "none stated: Challenge battle boss, no ability stated", "st": "game", "s": "Monopon is a Challenge Battle Boss in .", "fq": ""}
 {"id": "xenoblade|12659", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monado_Storm", "t": "Monado Storm"}
 {"id": "xenoblade|12661", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monado_Beat", "t": "Monado Beat"}
 {"id": "xenoblade|12662", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monado_Striker", "t": "Monado Striker"}
-{"id": "xenoblade|12663", "b": 1, "n": "Myron", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Myron", "s": "Myron is an Ardainian in .", "t": "Myron"}
+{"id": "xenoblade|12663", "u": "https://xenoblade.fandom.com/wiki/Myron", "t": "Myron", "b": 1, "n": "Myron", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no ability stated", "st": "game", "s": "Myron is an Ardainian in .", "fq": ""}
 {"id": "xenoblade|12666", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Molten_Salsa", "t": "Molten Salsa"}
 {"id": "xenoblade|12667", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mystic_Slice", "t": "Mystic Slice"}
-{"id": "xenoblade|12668", "b": 1, "n": "Mungo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mungo", "s": "Mungo is an NPC in .", "t": "Mungo"}
+{"id": "xenoblade|12668", "u": "https://xenoblade.fandom.com/wiki/Mungo", "t": "Mungo", "b": 1, "n": "Mungo", "p": [], "x": [], "f": [], "z": "none stated: Tornan medical NPC, no ability stated", "st": "game", "s": "Mungo is an NPC in full.", "fq": ""}
 {"id": "xenoblade|12669", "b": 0, "u": "https://xenoblade.fandom.com/wiki/My_First_Adventure", "t": "My First Adventure"}
-{"id": "xenoblade|12670", "b": 1, "n": "Morumo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Morumo", "s": "Morumo is an NPC in .", "t": "Morumo"}
+{"id": "xenoblade|12670", "u": "https://xenoblade.fandom.com/wiki/Morumo", "t": "Morumo", "b": 1, "n": "Morumo", "p": [], "x": [], "f": [], "z": "none stated: Nopon trader chairman NPC, no ability stated", "st": "game", "s": "Morumo is an NPC in full.", "fq": ""}
 {"id": "xenoblade|12671", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mystery_Talisman", "t": "Mystery Talisman"}
 {"id": "xenoblade|12672", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Moisturizing_Bagel", "t": "Moisturizing Bagel"}
 {"id": "xenoblade|12673", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Munchygrub", "t": "Munchygrub"}
 {"id": "xenoblade|12674", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Motley_Cobra", "t": "Motley Cobra"}
 {"id": "xenoblade|12676", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Murakmor%27s_Flashstone", "t": "Murakmor's Flashstone"}
 {"id": "xenoblade|12678", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Myrrhes_Crustip", "t": "Myrrhes Crustip"}
-{"id": "xenoblade|12679", "b": 1, "n": "Momimi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Momimi", "s": "Momimi is an NPC in .", "t": "Momimi"}
-{"id": "xenoblade|12681", "b": 1, "n": "Mulaea", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mulaea", "s": "Mulaea is an NPC in .", "t": "Mulaea"}
+{"id": "xenoblade|12679", "u": "https://xenoblade.fandom.com/wiki/Momimi", "t": "Momimi", "b": 1, "n": "Momimi", "p": [], "x": [], "f": [], "z": "none stated: Nopon guild leader NPC, no ability stated", "st": "game", "s": "Momimi is an NPC in full.", "fq": ""}
+{"id": "xenoblade|12681", "u": "https://xenoblade.fandom.com/wiki/Mulaea", "t": "Mulaea", "b": 1, "n": "Mulaea", "p": [], "x": [], "f": [], "z": "none stated: Leftherian NPC, no ability stated", "st": "game", "s": "Mulaea is an NPC in .", "fq": ""}
 {"id": "xenoblade|12682", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Morrow_Cob", "t": "Morrow Cob"}
 {"id": "xenoblade|12684", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Monado_Unbound", "t": "Monado Unbound"}
 {"id": "xenoblade|12685", "b": 0, "u": "", "t": "", "z": "no source page: NO-SOURCE row, no page"}
 {"id": "xenoblade|12686", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mysterious_Raider", "t": "Mysterious Raider"}
 {"id": "xenoblade|12687", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Mortal_Bullet", "t": "Mortal Bullet"}
 {"id": "xenoblade|12688", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Multi_Blast", "t": "Multi Blast"}
-{"id": "xenoblade|12690", "b": 1, "n": "The Mysterious Enemy", "p": [], "x": [], "f": [], "z": "none stated: only game boss arts and stats", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Mysterious_Enemy", "s": "The Mysterious Enemy (Japanese: , Nazo no Teki) is an enemy in .", "t": "Mysterious Enemy"}
+{"id": "xenoblade|12690", "u": "https://xenoblade.fandom.com/wiki/Mysterious_Enemy", "t": "Mysterious Enemy", "b": 1, "n": "Mysterious Enemy", "p": [], "x": ["spearmanship", "chaos arch", "grim rush", "doom rain", "projectile attack"], "f": [], "z": "", "st": "game", "s": "The Mysterious Enemy (Japanese: , Nazo no Teki) is an enemy in .", "fq": ""}
 {"id": "xenoblade|12691", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Murmur_Rise", "t": "Murmur Rise"}
 {"id": "xenoblade|12693", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Myma_Gate", "t": "Myma Gate"}

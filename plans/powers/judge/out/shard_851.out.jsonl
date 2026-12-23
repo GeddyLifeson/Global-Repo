@@ -5,8 +5,8 @@
 {"id": "xenoblade|7651", "b": 2, "k": "weapon", "n": "Fruit Bouncer", "m": 1, "q": "They are gunberries wielded by Kino.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Fruit_Bouncer", "s": "Fruit Bouncers are weapons in Xenoblade Chronicles: Future Connected.", "t": "Fruit Bouncer"}
 {"id": "xenoblade|7652", "b": 2, "k": "weapon", "n": "Fruit Lobber", "m": 1, "q": "They are gunberries wielded by Kino.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Fruit_Lobber", "s": "Fruit Lobbers are weapons in Xenoblade Chronicles: Future Connected.", "t": "Fruit Lobber"}
 {"id": "xenoblade|7654", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gamma%2C_Main_Approach", "t": "Gamma, Main Approach"}
-{"id": "xenoblade|7655", "b": 1, "n": "Ghondor Vandham", "p": [], "x": [], "f": [], "z": "none stated: no supernatural ability described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ghondor", "s": "Ghondor Vandham (Japanese: ゴンドウ・ヴァンダム, Gondō Vandamu), or simply named Ghondor, is a character in .", "t": "Ghondor"}
-{"id": "xenoblade|7656", "b": 1, "n": "Gallivanter Buckley", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gallivanter_Buckley", "s": "Gallivanter Buckley (Japanese: , Jibashiri no Bakkuru) is a Unique Monster in .", "t": "Gallivanter Buckley"}
+{"id": "xenoblade|7655", "u": "https://xenoblade.fandom.com/wiki/Ghondor", "t": "Ghondor", "b": 1, "n": "Ghondor Vandham", "p": [], "x": ["martial arts", "fist fighting", "combat arts"], "f": [], "z": "", "st": "game", "s": "Ghondor Vandham (Japanese: ゴンドウ・ヴァンダム, Gondō Vandamu), or simply named Ghondor, is a character in .", "fq": ""}
+{"id": "xenoblade|7656", "u": "https://xenoblade.fandom.com/wiki/Gallivanter_Buckley", "t": "Gallivanter Buckley", "b": 1, "n": "Gallivanter Buckley", "p": [], "x": [], "f": [], "z": "none stated: unique monster of the Hox family, no ability stated", "st": "game", "s": "Gallivanter Buckley (Japanese: , Jibashiri no Bakkuru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|7657", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gamma_Canteen", "t": "Gamma Canteen"}
 {"id": "xenoblade|7658", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garf_Mine_Track", "t": "Garf Mine Track"}
 {"id": "xenoblade|7659", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Generator_Control_Room", "t": "Generator Control Room"}
@@ -19,7 +19,7 @@
 {"id": "xenoblade|7666", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fuschian_Fields", "t": "Fuschian Fields"}
 {"id": "xenoblade|7667", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gava_Junction", "t": "Gava Junction"}
 {"id": "xenoblade|7668", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gardin_Defense_Base", "t": "Gardin Defense Base"}
-{"id": "xenoblade|7669", "b": 1, "n": "Galloping Ghuldan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Galloping_Ghuldan", "s": "Galloping Ghuldan (Japanese: , Shunkyaku no Gorutān) is a Unique Monster in .", "t": "Galloping Ghuldan"}
+{"id": "xenoblade|7669", "u": "https://xenoblade.fandom.com/wiki/Galloping_Ghuldan", "t": "Galloping Ghuldan", "b": 1, "n": "Galloping Ghuldan", "p": [], "x": [], "f": [], "z": "none stated: unique monster of the Ellook family, no ability stated", "st": "game", "s": "Galloping Ghuldan (Japanese: , Shunkyaku no Gorutān) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|7670", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Funicular_Approach", "t": "Funicular Approach"}
 {"id": "xenoblade|7671", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gerran_Amoney", "t": "Gerran Amoney"}
 {"id": "xenoblade|7673", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gemini_Controller", "t": "Gemini Controller"}
@@ -34,7 +34,7 @@
 {"id": "xenoblade|7685", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gamma%2C_Staging_Yard", "t": "Gamma, Staging Yard"}
 {"id": "xenoblade|7686", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghillie_Mask", "t": "Ghillie Mask"}
 {"id": "xenoblade|7687", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gale_Leg_Frame", "t": "Gale Leg Frame"}
-{"id": "xenoblade|7692", "b": 1, "n": "Gambert", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gambert", "s": "Gambert is a NPC in who can be found in Colony Iota and Colony 30.", "t": "Gambert"}
+{"id": "xenoblade|7692", "u": "https://xenoblade.fandom.com/wiki/Gambert", "t": "Gambert", "b": 1, "n": "Gambert", "p": [], "x": [], "f": [], "z": "none stated: Colony Iota engineer NPC, no ability stated", "st": "game", "s": "Gambert is a NPC in who can be found in Colony Iota and Colony 30.", "fq": ""}
 {"id": "xenoblade|7695", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Full_Weak_Guard", "t": "Full Weak Guard"}
 {"id": "xenoblade|7697", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fury_Reaper", "t": "Fury Reaper"}
 {"id": "xenoblade|7698", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Furious_Flash", "t": "Furious Flash"}
@@ -52,13 +52,13 @@
 {"id": "xenoblade|7711", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Game_Skewers", "t": "Game Skewers"}
 {"id": "xenoblade|7712", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Georgie%27s_Special_Curry", "t": "Georgie's Special Curry"}
 {"id": "xenoblade|7713", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ftheri_Torpedo_Wrap", "t": "Ftheri Torpedo Wrap"}
-{"id": "xenoblade|7715", "b": 1, "n": "Georgie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Georgie", "s": "Georgie is an NPC in .", "t": "Georgie"}
+{"id": "xenoblade|7715", "u": "https://xenoblade.fandom.com/wiki/Georgie", "t": "Georgie", "b": 1, "n": "Georgie", "p": [], "x": [], "f": [], "z": "none stated: NPC cook in Colony 9, no ability stated", "st": "game", "s": "Georgie is an NPC in .", "fq": ""}
 {"id": "xenoblade|7716", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garrison_Key", "t": "Garrison Key"}
 {"id": "xenoblade|7717", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Galde_Volff", "t": "Galde Volff"}
 {"id": "xenoblade|7718", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Garfont_Mercenaries", "t": "Garfont Mercenaries"}
 {"id": "xenoblade|7720", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Getting_Qlued_In", "t": "Getting Qlued In"}
 {"id": "xenoblade|7722", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost_Acolyte", "t": "Ghost Acolyte"}
-{"id": "xenoblade|7723", "b": 1, "n": "The Ghost Crusader", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ghost_Crusader", "s": "The Ghost Crusader is a Main Boss in .", "t": "Ghost Crusader"}
+{"id": "xenoblade|7723", "u": "https://xenoblade.fandom.com/wiki/Ghost_Crusader", "t": "Ghost Crusader", "b": 1, "n": "Ghost Crusader", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "The Ghost Crusader is a Main Boss in .", "fq": ""}
 {"id": "xenoblade|7724", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost_A", "t": "Ghost A"}
 {"id": "xenoblade|7725", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost_B", "t": "Ghost B"}
 {"id": "xenoblade|7726", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghost_Cathedral", "t": "Ghost Cathedral"}
@@ -80,10 +80,10 @@
 {"id": "xenoblade|7742", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fuel_Recovery_Probe", "t": "Fuel Recovery Probe"}
 {"id": "xenoblade|7743", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glossy_Grady_Fan", "t": "Glossy Grady Fan"}
 {"id": "xenoblade|7744", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gold_Burdock_%28XC1%29", "t": "Gold Burdock (XC1)"}
-{"id": "xenoblade|7745", "b": 1, "n": "Giorgio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Giorgio", "s": "Giorgio (Japanese: , Kopamu) is a Homs in .", "t": "Giorgio"}
-{"id": "xenoblade|7746", "b": 1, "n": "Gluttonous Eugen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gluttonous_Eugen", "s": "Gluttonous Eugen (Japanese: , Bōshoku no Oigen) is a Unique Monster in Xenoblade Chronicles.", "t": "Gluttonous Eugen"}
-{"id": "xenoblade|7747", "b": 1, "n": "Gorman", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gorman", "s": "Gorman (Japanese: , Gēruman) is a Homs in Xenoblade Chronicles.", "t": "Gorman"}
-{"id": "xenoblade|7748", "b": 1, "n": "Gowago", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gowago", "s": "Gowago (Japanese: , Gowagowā) is a Nopon in .", "t": "Gowago"}
+{"id": "xenoblade|7745", "u": "https://xenoblade.fandom.com/wiki/Giorgio", "t": "Giorgio", "b": 1, "n": "Giorgio", "p": [], "x": [], "f": [], "z": "none stated: Homs chef NPC, no ability stated", "st": "game", "s": "Giorgio (Japanese: , Kopamu) is a Homs in .", "fq": ""}
+{"id": "xenoblade|7746", "u": "https://xenoblade.fandom.com/wiki/Gluttonous_Eugen", "t": "Gluttonous Eugen", "b": 1, "n": "Gluttonous Eugen", "p": [], "x": ["ultra smash", "dive attack", "smash", "gorge", "hp steal"], "f": [], "z": "", "st": "game", "s": "Gluttonous Eugen (Japanese: , Bōshoku no Oigen) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|7747", "u": "https://xenoblade.fandom.com/wiki/Gorman", "t": "Gorman", "b": 1, "n": "Gorman", "p": [], "x": [], "f": [], "z": "none stated: Homs NPC at Refugee Camp, no ability stated", "st": "game", "s": "Gorman (Japanese: , Gēruman) is a Homs in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|7748", "u": "https://xenoblade.fandom.com/wiki/Gowago", "t": "Gowago", "b": 1, "n": "Gowago", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC and challenge enemy, no ability stated", "st": "game", "s": "Gowago (Japanese: , Gowagowā) is a Nopon in .", "fq": ""}
 {"id": "xenoblade|7751", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giants%27_Mirror", "t": "Giants' Mirror"}
 {"id": "xenoblade|7753", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Hornet", "t": "Giant Hornet"}
 {"id": "xenoblade|7754", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gold_Dust_Illusion", "t": "Gold Dust Illusion"}
@@ -120,13 +120,13 @@
 {"id": "xenoblade|7786", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant", "t": "Giant"}
 {"id": "xenoblade|7787", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Good_Footing", "t": "Good Footing"}
 {"id": "xenoblade|7789", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Going_Out_to_Play", "t": "Going Out to Play"}
-{"id": "xenoblade|7791", "b": 1, "n": "Ghostly Mahatos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ghostly_Mahatos", "s": "Ghostly Mahatos (Japanese: , Kidō no Mahatosu) is a Unique Monster in .", "t": "Ghostly Mahatos"}
+{"id": "xenoblade|7791", "u": "https://xenoblade.fandom.com/wiki/Ghostly_Mahatos", "t": "Ghostly Mahatos", "b": 1, "n": "Ghostly Mahatos", "p": [{"id": "regeneration", "m": 1, "q": "the heal over time rate is 3.4% or 12,580 HP per two seconds", "c": "l"}], "x": ["channel v", "ether cannon", "super aura", "talent absorb", "ether bullet"], "f": [], "z": "", "st": "game", "s": "Ghostly Mahatos (Japanese: , Kidō no Mahatosu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|7792", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glacier_Element", "t": "Glacier Element"}
 {"id": "xenoblade|7793", "b": 2, "k": "armor", "n": "Glory Armour", "m": 1, "q": "medium torso armour", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Glory_Armour", "s": "Glory Armour is medium torso armour in Xenoblade Chronicles.", "t": "Glory Armour"}
 {"id": "xenoblade|7794", "b": 2, "k": "armor", "n": "Gracielle Chest", "m": 1, "q": "heavy torso armour", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gracielle_Chest", "s": "Gracielle Chests are heavy torso armour in Xenoblade Chronicles.", "t": "Gracielle Chest"}
-{"id": "xenoblade|7795", "b": 1, "n": "Graceful Holand", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Graceful_Holand", "s": "Graceful Holand (Japanese: , Yūgen no Hōrando) is a Unique Monster in Xenoblade Chronicles.", "t": "Graceful Holand"}
-{"id": "xenoblade|7796", "b": 1, "n": "Glacier Acon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Glacier_Acon", "s": "Glacier Acon (Japanese: , Hyōga no Eikōn) is a Unique Monster in Xenoblade Chronicles.", "t": "Glacier Acon"}
-{"id": "xenoblade|7797", "b": 1, "n": "Glorious Jurom", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Glorious_Jurom", "s": "Glorious Jurom (Japanese: , Ranman no Shuromu, Arrogant Shuromu) is a Unique Monster in Xenoblade Chronicles.", "t": "Glorious Jurom"}
+{"id": "xenoblade|7795", "u": "https://xenoblade.fandom.com/wiki/Graceful_Holand", "t": "Graceful Holand", "b": 1, "n": "Graceful Holand", "p": [], "x": ["volt eruption", "elemental bullet", "elemental cannon", "volt whip", "paralysis"], "f": [], "z": "", "st": "game", "s": "Graceful Holand (Japanese: , Yūgen no Hōrando) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|7796", "u": "https://xenoblade.fandom.com/wiki/Glacier_Acon", "t": "Glacier Acon", "b": 1, "n": "Glacier Acon", "p": [], "x": ["atomic glow", "blaze", "ether chaff", "drill screw", "feel bash", "side swing", "bolt screw"], "f": [], "z": "", "st": "game", "s": "Glacier Acon (Japanese: , Hyōga no Eikōn) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|7797", "u": "https://xenoblade.fandom.com/wiki/Glorious_Jurom", "t": "Glorious Jurom", "b": 1, "n": "Glorious Jurom", "p": [], "x": ["chainsaw fighting", "upper chainsaw", "breaker hand", "auto chainsaw", "deadly chainsaw", "lower chainsaw"], "f": [], "z": "", "st": "game", "s": "Glorious Jurom (Japanese: , Ranman no Shuromu, Arrogant Shuromu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|7799", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gigas_Telethia", "t": "Gigas Telethia"}
 {"id": "xenoblade|7801", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glowing_Upa_Seed", "t": "Glowing Upa Seed"}
 {"id": "xenoblade|7802", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giants%27_Key", "t": "Giants' Key"}
@@ -138,22 +138,22 @@
 {"id": "xenoblade|7810", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_King_Jaw", "t": "Giant King Jaw"}
 {"id": "xenoblade|7811", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glowing_in_the_Night", "t": "Glowing in the Night"}
 {"id": "xenoblade|7813", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Grex", "t": "Giant Grex"}
-{"id": "xenoblade|7814", "b": 1, "n": "Glennar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Glennar", "s": "Glennar (Japanese: , Gurennā; English dub: or ) is a Main Boss in Xenoblade Chronicles X.", "t": "Glennar"}
-{"id": "xenoblade|7815", "b": 1, "n": "Goliath", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Goliath%2C_the_Stronghold", "s": "Goliath, the Stronghold (Japanese: , Jōsai Goraiasu) is a Tyrant in Xenoblade Chronicles X.", "t": "Goliath, the Stronghold"}
-{"id": "xenoblade|7816", "b": 1, "n": "Gigio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gigio", "s": "Gigio (Japanese: , Jījo) is an NPC in Xenoblade Chronicles X.", "t": "Gigio"}
+{"id": "xenoblade|7814", "u": "https://xenoblade.fandom.com/wiki/Glennar", "t": "Glennar", "b": 1, "n": "Glennar", "p": [{"id": "energy_beam", "m": 1, "q": "His Beam Gatling attack can rack up damage quickly when combined with the Debilitating Beam used by one of the Prone Ruffians.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "You filthy Earth aliens do not belong on this planet.", "fq": ""}
+{"id": "xenoblade|7815", "u": "https://xenoblade.fandom.com/wiki/Goliath%2C_the_Stronghold", "t": "Goliath, the Stronghold", "b": 1, "n": "Goliath, the Stronghold", "p": [], "x": [], "f": [], "z": "none stated: Vigent tyrant boss; no ability stated", "st": "game", "s": "Goliath, the Stronghold (Japanese: , Jōsai Goraiasu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7816", "u": "https://xenoblade.fandom.com/wiki/Gigio", "t": "Gigio", "b": 1, "n": "Gigio", "p": [], "x": [], "f": [], "z": "none stated: NPC, Outfitters Division; no ability stated", "st": "game", "s": "Gigio (Japanese: , Jījo) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7817", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goblin%27s_Narrow", "t": "Goblin's Narrow"}
 {"id": "xenoblade|7818", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glowing_Cinicula", "t": "Glowing Cinicula"}
 {"id": "xenoblade|7819", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ghostwalker", "t": "Ghostwalker"}
 {"id": "xenoblade|7820", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glaive_Insidia", "t": "Glaive Insidia"}
 {"id": "xenoblade|7821", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gloam_Turba", "t": "Gloam Turba"}
-{"id": "xenoblade|7822", "b": 1, "n": "Heh. Leave it to the mad artist L", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Giogion", "s": "Giogion is a Ma-non in Xenoblade Chronicles X.", "t": "Giogion"}
+{"id": "xenoblade|7822", "u": "https://xenoblade.fandom.com/wiki/Giogion", "t": "Giogion", "b": 1, "n": "Giogion", "p": [], "x": [], "f": [], "z": "none stated: Ma-non NPC collaborating on devices; no ability stated", "st": "game", "s": "Heh. Leave it to the mad artist L, right?", "fq": ""}
 {"id": "xenoblade|7823", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goliath_Sylooth", "t": "Goliath Sylooth"}
-{"id": "xenoblade|7824", "b": 1, "n": "Giotto", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Giotto", "s": "Giotto is a NPC in Xenoblade Chronicles X.", "t": "Giotto"}
+{"id": "xenoblade|7824", "u": "https://xenoblade.fandom.com/wiki/Giotto", "t": "Giotto", "b": 1, "n": "Giotto", "p": [], "x": [], "f": [], "z": "none stated: Interceptors Division NPC; no ability stated", "st": "game", "s": "Giotto is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7825", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giddy_Adsecula", "t": "Giddy Adsecula"}
 {"id": "xenoblade|7826", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golden_Sardine", "t": "Golden Sardine"}
-{"id": "xenoblade|7828", "b": 1, "n": "Go-rha", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Go-rha%2C_the_Guardian_Deity", "s": "Go-rha, the Guardian Deity (Japanese: , Shugoshin Go-raa) is a Tyrant in Xenoblade Chronicles X.", "t": "Go-rha, the Guardian Deity"}
+{"id": "xenoblade|7828", "u": "https://xenoblade.fandom.com/wiki/Go-rha%2C_the_Guardian_Deity", "t": "Go-rha, the Guardian Deity", "b": 1, "n": "Go-rha, the Guardian Deity", "p": [], "x": ["attribute reflect"], "f": [], "z": "", "st": "game", "s": "Go-rha, the Guardian Deity (Japanese: , Shugoshin Go-raa) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7829", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glowing_Liceor", "t": "Glowing Liceor"}
-{"id": "xenoblade|7830", "b": 1, "n": "Gina", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gina", "s": "Gina is a NPC in Xenoblade Chronicles X.", "t": "Gina"}
+{"id": "xenoblade|7830", "u": "https://xenoblade.fandom.com/wiki/Gina", "t": "Gina", "b": 1, "n": "Gina", "p": [], "x": [], "f": [], "z": "none stated: Barista Court NPC; no ability stated", "st": "game", "s": "Gina is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7831", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gormless_Monkey", "t": "Gormless Monkey"}
 {"id": "xenoblade|7832", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Godmelon", "t": "Godmelon"}
 {"id": "xenoblade|7833", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gluttonutan_Clay", "t": "Gluttonutan Clay"}
@@ -163,16 +163,16 @@
 {"id": "xenoblade|7837", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glassy_Cricket", "t": "Glassy Cricket"}
 {"id": "xenoblade|7838", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gold_Papil", "t": "Gold Papil"}
 {"id": "xenoblade|7839", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gibney_Jackal", "t": "Gibney Jackal"}
-{"id": "xenoblade|7840", "b": 1, "n": "Gradivus", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gradivus%2C_the_Headless_Emperor", "s": "Gradivus, the Headless Emperor (Japanese: , Kubinashi Kōtei Guradeusu) is a Tyrant in Xenoblade Chronicles X.", "t": "Gradivus, the Headless Emperor"}
-{"id": "xenoblade|7841", "b": 1, "n": "Giraffin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Giraffin%2C_the_Old_Hand", "s": "Giraffin, the Old Hand (Japanese: , Rōren no Jīrafu) is a Tyrant in Xenoblade Chronicles X.", "t": "Giraffin, the Old Hand"}
-{"id": "xenoblade|7842", "b": 1, "n": "Gotthard", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gotthard%2C_the_Intimidating", "s": "Gotthard, the Intimidating (Japanese: , Kyōkaku no Gottoharuto) is a Tyrant in .", "t": "Gotthard, the Intimidating"}
-{"id": "xenoblade|7843", "b": 1, "n": "Gi-zho", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gi-zho%2C_the_Iron_Deity", "s": "Gi-zho, the Iron Deity (Japanese: , Tetsukishin Gi-zou) is a Tyrant in Xenoblade Chronicles X.", "t": "Gi-zho, the Iron Deity"}
+{"id": "xenoblade|7840", "u": "https://xenoblade.fandom.com/wiki/Gradivus%2C_the_Headless_Emperor", "t": "Gradivus, the Headless Emperor", "b": 1, "n": "Gradivus, the Headless Emperor", "p": [{"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged 6 Single Physical Res Down", "c": "m"}], "x": ["tyrant tail swing", "stomp", "drill stomp", "inferno missile", "roar", "dino mortar", "multi dino mortar", "thunder flash", "multi thunder mortar", "thunder mortar", "ether mortar", "inferno mortar", "sand breath", "eject parasite", "summon gerrid", "energy drain"], "f": [], "z": "", "st": "game", "s": "Gradivus, the Headless Emperor (Japanese: , Kubinashi Kōtei Guradeusu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7841", "u": "https://xenoblade.fandom.com/wiki/Giraffin%2C_the_Old_Hand", "t": "Giraffin, the Old Hand", "b": 1, "n": "Giraffin, the Old Hand", "p": [], "x": ["tyrant stomp", "neck swing", "ether shot", "back roar", "body press", "thermal ray", "debilitating breath"], "f": [], "z": "", "st": "game", "s": "Giraffin, the Old Hand (Japanese: , Rōren no Jīrafu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7842", "u": "https://xenoblade.fandom.com/wiki/Gotthard%2C_the_Intimidating", "t": "Gotthard, the Intimidating", "b": 1, "n": "Gotthard, the Intimidating", "p": [], "x": [], "f": [], "z": "none stated: Tyrant found in the sky; no ability stated.", "st": "game", "s": "Gotthard, the Intimidating (Japanese: , Kyōkaku no Gottoharuto) is a Tyrant in .", "fq": ""}
+{"id": "xenoblade|7843", "u": "https://xenoblade.fandom.com/wiki/Gi-zho%2C_the_Iron_Deity", "t": "Gi-zho, the Iron Deity", "b": 1, "n": "Gi-zho, the Iron Deity", "p": [], "x": [], "f": [], "z": "none stated: Tyrant Xe-dom machine; no ability stated.", "st": "game", "s": "Gi-zho, the Iron Deity (Japanese: , Tetsukishin Gi-zou) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7844", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golden_Mortifole_Feather", "t": "Golden Mortifole Feather"}
 {"id": "xenoblade|7845", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Sacrifole", "t": "Giant Sacrifole"}
 {"id": "xenoblade|7846", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golden_Yggralith_Heart", "t": "Golden Yggralith Heart"}
-{"id": "xenoblade|7848", "b": 1, "n": "Gi Zang", "p": [], "x": [], "f": [], "z": "none stated: no supernatural ability described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gi_Zang", "s": "Gi Zang (Japanese: , Gi Zangu) is a NPC in Xenoblade Chronicles X.", "t": "Gi Zang"}
-{"id": "xenoblade|7849", "b": 1, "n": "Gi Ziorde", "p": [], "x": [], "f": [], "z": "none stated: no supernatural ability described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gi_Ziorde", "s": "Gi Ziorde (Japanese: , Gi Zorude) is a NPC in Xenoblade Chronicles X.", "t": "Gi Ziorde"}
-{"id": "xenoblade|7850", "b": 1, "n": "Gi Ziordo", "p": [], "x": [], "f": [], "z": "none stated: no supernatural ability described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gi_Ziordo", "s": "Gi Ziordo (Japanese: , Gi Zorudo) is a NPC in Xenoblade Chronicles X.", "t": "Gi Ziordo"}
+{"id": "xenoblade|7848", "u": "https://xenoblade.fandom.com/wiki/Gi_Zang", "t": "Gi Zang", "b": 1, "n": "Gi Zang", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC and mission enemy; no ability stated.", "st": "game", "s": "Gi Zang (Japanese: , Gi Zangu) is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7849", "u": "https://xenoblade.fandom.com/wiki/Gi_Ziorde", "t": "Gi Ziorde", "b": 1, "n": "Gi Ziorde", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC and mission boss; no ability stated.", "st": "game", "s": "Gi Ziorde (Japanese: , Gi Zorude) is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7850", "u": "https://xenoblade.fandom.com/wiki/Gi_Ziordo", "t": "Gi Ziordo", "b": 1, "n": "Gi Ziordo", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC and mission boss; no ability stated.", "st": "game", "s": "Gi Ziordo (Japanese: , Gi Zorudo) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7851", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golden_Progen_Wing", "t": "Golden Progen Wing"}
 {"id": "xenoblade|7852", "b": 2, "k": "vehicle", "n": "Gold Courage", "m": 2, "q": "It is a Human-Made Skell piloted by Roselle", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Gold_Courage", "s": "Gold Courage (Japanese: , Gōrudo Bureibu) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Gold Courage"}
 {"id": "xenoblade|7853", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golden_Puff", "t": "Golden Puff"}
@@ -186,14 +186,14 @@
 {"id": "xenoblade|7861", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gold_Nopopotamus_Card", "t": "Gold Nopopotamus Card"}
 {"id": "xenoblade|7862", "b": 2, "k": "vehicle", "n": "Girhi Caladar", "m": 2, "q": "It is the Caladar Skell piloted by Da Girhi", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Girhi_Caladar", "s": "The Girhi Caladar (Japanese: , Giri Kakara) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "Girhi Caladar"}
 {"id": "xenoblade|7863", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Blue_Pearl", "t": "Giant Blue Pearl"}
-{"id": "xenoblade|7864", "b": 1, "n": "Go Belg", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Go_Belg", "s": "Go Belg (Japanese: , Go Berugu) is an NPC in Xenoblade Chronicles X.", "t": "Go Belg"}
+{"id": "xenoblade|7864", "u": "https://xenoblade.fandom.com/wiki/Go_Belg", "t": "Go Belg", "b": 1, "n": "Go Belg", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC; no ability stated.", "st": "game", "s": "Go Belg (Japanese: , Go Berugu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7865", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Girls%27_Night_Out", "t": "Girls' Night Out"}
 {"id": "xenoblade|7866", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Good_Fortun", "t": "Good Fortun"}
 {"id": "xenoblade|7867", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gold_Rush_%28XCX%29", "t": "Gold Rush (XCX)"}
 {"id": "xenoblade|7868", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Cavity", "t": "Giant Cavity"}
 {"id": "xenoblade|7869", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gold_Ceto_Membrane", "t": "Gold Ceto Membrane"}
-{"id": "xenoblade|7870", "b": 1, "n": "Go Sirho", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Go_Sirho", "s": "Go Sirho (Japanese: , Go Shiro) is an NPC in Xenoblade Chronicles X.", "t": "Go Sirho"}
-{"id": "xenoblade|7871", "b": 1, "n": "Go Rogan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Go_Rogan", "s": "Go Rogan (Japanese: , Go Rogan) is an NPC in Xenoblade Chronicles X.", "t": "Go Rogan"}
+{"id": "xenoblade|7870", "u": "https://xenoblade.fandom.com/wiki/Go_Sirho", "t": "Go Sirho", "b": 1, "n": "Go Sirho", "p": [], "x": [], "f": [], "z": "none stated: Wrothian craftsman NPC; no ability stated.", "st": "game", "s": "Go Sirho (Japanese: , Go Shiro) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7871", "u": "https://xenoblade.fandom.com/wiki/Go_Rogan", "t": "Go Rogan", "b": 1, "n": "Go Rogan", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC; no ability stated.", "st": "game", "s": "Go Rogan (Japanese: , Go Rogan) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7872", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gorkwa", "t": "Gorkwa"}
 {"id": "xenoblade|7873", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gnarlbranch_Sap", "t": "Gnarlbranch Sap"}
 {"id": "xenoblade|7874", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giving_It_Away", "t": "Giving It Away"}
@@ -223,19 +223,19 @@
 {"id": "xenoblade|7900", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Bird_Surge", "t": "Giant Bird Surge"}
 {"id": "xenoblade|7901", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Give_No_Ground", "t": "Give No Ground"}
 {"id": "xenoblade|7902", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Skell_Discovery", "t": "Giant Skell Discovery"}
-{"id": "xenoblade|7903", "b": 1, "n": "Gi Nogan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gi_Nogan", "s": "Gi Nogan (Japanese: , Gi Nogan) is an NPC in Xenoblade Chronicles X.", "t": "Gi Nogan"}
-{"id": "xenoblade|7904", "b": 1, "n": "Gi Bordo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gi_Bordo", "s": "Gi Bordo (Japanese: , Gi Borudo) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Gi Bordo"}
-{"id": "xenoblade|7905", "b": 1, "n": "Gi Nagri", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gi_Nagri", "s": "Gi Nagri (Japanese: , Gi Nagiri) is an NPC in Xenoblade Chronicles X.", "t": "Gi Nagri"}
+{"id": "xenoblade|7903", "u": "https://xenoblade.fandom.com/wiki/Gi_Nogan", "t": "Gi Nogan", "b": 1, "n": "Gi Nogan", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC; no ability stated.", "st": "game", "s": "Gi Nogan (Japanese: , Gi Nogan) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7904", "u": "https://xenoblade.fandom.com/wiki/Gi_Bordo", "t": "Gi Bordo", "b": 1, "n": "Gi Bordo", "p": [], "x": [], "f": [], "z": "none stated: Level 38-39 Wrothian enemy; no ability stated.", "st": "game", "s": "Gi Bordo (Japanese: , Gi Borudo) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|7905", "u": "https://xenoblade.fandom.com/wiki/Gi_Nagri", "t": "Gi Nagri", "b": 1, "n": "Gi Nagri", "p": [], "x": [], "f": [], "z": "none stated: Wrothian NPC; no ability stated.", "st": "game", "s": "Gi Nagri (Japanese: , Gi Nagiri) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|7906", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gone_Berserk", "t": "Gone Berserk"}
 {"id": "xenoblade|7907", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Giant_Protein_%28XC1%29", "t": "Giant Protein (XC1)"}
 {"id": "xenoblade|7909", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gooey_Gunge_%28XC1%29", "t": "Gooey Gunge (XC1)"}
 {"id": "xenoblade|7910", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golbogga%27s_Disk", "t": "Golbogga's Disk"}
-{"id": "xenoblade|7911", "b": 1, "n": "Gormott", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gormott_%28Titan%29", "s": "Gormott (Japanese: , Gūra, Gula; English dub: ) is a Titan in and .", "t": "Gormott (Titan)"}
+{"id": "xenoblade|7911", "u": "https://xenoblade.fandom.com/wiki/Gormott_%28Titan%29", "t": "Gormott (Titan)", "b": 1, "n": "Gormott", "p": [], "x": [], "f": [], "z": "none stated: titan, now dead, no ability stated", "st": "game", "s": "Gormott (Japanese: , Gūra, Gula; English dub: /ˈɡɔːrmɒt/) is a Titan in and .", "fq": ""}
 {"id": "xenoblade|7912", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gormott_Province", "t": "Gormott Province"}
 {"id": "xenoblade|7916", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goldmouth_Return_Port", "t": "Goldmouth Return Port"}
 {"id": "xenoblade|7917", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goldmouth_Exit_Dock", "t": "Goldmouth Exit Dock"}
 {"id": "xenoblade|7920", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gottarm_Driver", "t": "Gottarm Driver"}
-{"id": "xenoblade|7921", "b": 1, "n": "Glamorous Alfred", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Glamorous_Alfred", "s": "Glamorous Alfred (Japanese: , Kowaku no Maririn) is a Unique Monster in .", "t": "Glamorous Alfred"}
+{"id": "xenoblade|7921", "u": "https://xenoblade.fandom.com/wiki/Glamorous_Alfred", "t": "Glamorous Alfred", "b": 1, "n": "Glamorous Alfred", "p": [], "x": ["summoning", "cocoon"], "f": [], "z": "", "st": "game", "s": "Glamorous Alfred (Japanese: , Kowaku no Maririn) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|7922", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goldmouth_Warehouse", "t": "Goldmouth Warehouse"}
 {"id": "xenoblade|7924", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goldmouth_Wheelhouse", "t": "Goldmouth Wheelhouse"}
 {"id": "xenoblade|7925", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goldmouth_Res._Dist.", "t": "Goldmouth Res. Dist."}
@@ -244,7 +244,7 @@
 {"id": "xenoblade|7928", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goetuis_Wharf_2", "t": "Goetuis Wharf 2"}
 {"id": "xenoblade|7929", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Goetuis_Port_%28location%29", "t": "Goetuis Port (location)"}
 {"id": "xenoblade|7931", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gotrock_Oracle_Ruins", "t": "Gotrock Oracle Ruins"}
-{"id": "xenoblade|7932", "b": 1, "n": "Gladiator Orion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Gladiator_Orion", "s": "Gladiator Orion (Japanese: , Ōkaittōryū no Dan) is one of the Superbosses in .", "t": "Gladiator Orion"}
+{"id": "xenoblade|7932", "u": "https://xenoblade.fandom.com/wiki/Gladiator_Orion", "t": "Gladiator Orion", "b": 1, "n": "Gladiator Orion", "p": [], "x": ["swordsmanship", "counter", "fire circle", "evasion", "reflection"], "f": [], "z": "", "st": "game", "s": "Gladiator Orion (Japanese: , Ōkaittōryū no Dan) is one of the Superbosses in .", "fq": ""}
 {"id": "xenoblade|7933", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gormotti_Fish_Flakes", "t": "Gormotti Fish Flakes"}
 {"id": "xenoblade|7934", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gormotti_Honeytea", "t": "Gormotti Honeytea"}
 {"id": "xenoblade|7935", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gormott_Head", "t": "Gormott Head"}

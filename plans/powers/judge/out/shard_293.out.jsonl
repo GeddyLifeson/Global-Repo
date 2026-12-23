@@ -79,19 +79,19 @@
 {"id": "world-of-warcraft|271794", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hexamorph", "t": "Hexamorph"}
 {"id": "world-of-warcraft|271797", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Heroic_Impulse", "t": "Heroic Impulse"}
 {"id": "world-of-warcraft|271813", "b": 0, "u": "https://warcraft.wiki.gg/wiki/High_Hollows_Key", "t": "High Hollows Key"}
-{"id": "world-of-warcraft|271814", "b": 1, "n": "High Artificer Ataanya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/High_Artificer_Ataanya", "s": ".|upright]] High Artificer Ataanya is a draenei found in Aldor Rise in Shattrath City.", "t": "High Artificer Ataanya"}
-{"id": "world-of-warcraft|271823", "b": 1, "n": "High Elevator Etak'kaht", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/High_Elevator_Etak%27kaht", "s": "High Elevator Etak'kaht is an ascended nerubian located in the High Hollows in the City of Threads.", "t": "High Elevator Etak'kaht"}
+{"id": "world-of-warcraft|271814", "u": "https://warcraft.wiki.gg/wiki/High_Artificer_Ataanya", "t": "High Artificer Ataanya", "b": 1, "n": "High Artificer Ataanya", "p": [], "x": [], "f": [], "z": "none stated: draenei artificer, no ability stated", "st": "game", "s": ".|upright]] High Artificer Ataanya is a draenei found in Aldor Rise in Shattrath City.", "fq": ""}
+{"id": "world-of-warcraft|271823", "u": "https://warcraft.wiki.gg/wiki/High_Elevator_Etak%27kaht", "t": "High Elevator Etak'kaht", "b": 1, "n": "High Elevator Etak'kaht", "p": [], "x": [], "f": [], "z": "none stated: ascended nerubian, no ability stated", "st": "game", "s": "High Elevator Etak'kaht is an ascended nerubian located in the High Hollows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|271841", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hidden_Strike", "t": "Hidden Strike"}
 {"id": "world-of-warcraft|271874", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hidden_Spire", "t": "Hidden Spire"}
 {"id": "world-of-warcraft|271893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dreamweaver_Acolyte%27s_Staff", "t": "Dreamweaver Acolyte's Staff"}
 {"id": "world-of-warcraft|271908", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Highland_Drake%3A_Embodiment_of_the_Draconic_Gladiator", "t": "Highland Drake: Embodiment of the Draconic Gladiator"}
 {"id": "world-of-warcraft|271920", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Highcliff_Gull", "t": "Highcliff Gull"}
-{"id": "world-of-warcraft|271948", "b": 1, "n": "__NOTOC__\nHihveer", "p": [], "x": [], "f": [], "z": "none stated: only a game damage ability (12 Nature damage)", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Hihveer", "s": "__NOTOC__ Hihveer is an ohuna located at the Field of Ferocity in the Ohn'ahran Plains.", "t": "Hihveer"}
+{"id": "world-of-warcraft|271948", "u": "https://warcraft.wiki.gg/wiki/Hihveer", "t": "Hihveer", "b": 1, "n": "Hihveer", "p": [], "x": ["gale swoop"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Hihveer is an ohuna located at the Field of Ferocity in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|271957", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hinterlands_Leycryst", "t": "Hinterlands Leycryst"}
 {"id": "world-of-warcraft|271998", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Highmountain_Fortitude", "t": "Highmountain Fortitude"}
 {"id": "world-of-warcraft|272035", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Highmountain_Highball", "t": "Highmountain Highball"}
-{"id": "world-of-warcraft|272082", "b": 1, "n": "Hogwash", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Hogwash", "s": "Hogwash is a goblin located outside the Incontinental Hotel in the Undermine.", "t": "Hogwash"}
-{"id": "world-of-warcraft|272087", "b": 1, "n": "Hirrse", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Hirrse", "s": "Hirrse is a nerubian spiderling located in the Weaver's Wares shop in Umbral Bazaar in the City of Threads.", "t": "Hirrse"}
+{"id": "world-of-warcraft|272082", "u": "https://warcraft.wiki.gg/wiki/Hogwash", "t": "Hogwash", "b": 1, "n": "Hogwash", "p": [], "x": [], "f": [], "z": "none stated: goblin NPC, no ability stated", "st": "game", "s": "Hogwash is a goblin located outside the Incontinental Hotel in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|272087", "u": "https://warcraft.wiki.gg/wiki/Hirrse", "t": "Hirrse", "b": 1, "n": "Hirrse", "p": [], "x": [], "f": [], "z": "none stated: spiderling vendor, no ability stated", "st": "game", "s": "Hirrse is a nerubian spiderling located in the Weaver's Wares shop in Umbral Bazaar in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|272128", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hollow_Night", "t": "Hollow Night"}
 {"id": "world-of-warcraft|272129", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hoarder", "t": "Hoarder"}
 {"id": "world-of-warcraft|272132", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Holy_Providence", "t": "Holy Providence"}
@@ -109,7 +109,7 @@
 {"id": "world-of-warcraft|272280", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hooded_Iron_Lantern", "t": "Hooded Iron Lantern"}
 {"id": "world-of-warcraft|272282", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Horn_of_Lordaeron", "t": "Horn of Lordaeron"}
 {"id": "world-of-warcraft|272288", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Horde_Destroyer", "t": "Horde Destroyer"}
-{"id": "world-of-warcraft|272302", "b": 1, "n": "Horace the Rat Whisperer", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Horace_the_Rat_Whisperer", "s": "Horace the Rat Whisperer is a hobgoblin located with his three Star Trick Rats at Slam Central Station in Undermine.", "t": "Horace the Rat Whisperer"}
+{"id": "world-of-warcraft|272302", "u": "https://warcraft.wiki.gg/wiki/Horace_the_Rat_Whisperer", "t": "Horace the Rat Whisperer", "b": 1, "n": "Horace the Rat Whisperer", "p": [], "x": [], "f": [], "z": "none stated: hobgoblin with rats, no ability stated", "st": "game", "s": "Horace the Rat Whisperer is a hobgoblin located with his three Star Trick Rats at Slam Central Station in Undermine.", "fq": ""}
 {"id": "world-of-warcraft|272312", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Horde_Army", "t": "Horde Army"}
 {"id": "world-of-warcraft|272321", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Horde_Landing_Skiff", "t": "Horde Landing Skiff"}
 {"id": "world-of-warcraft|272324", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Horde_Tabard_of_Participation", "t": "Horde Tabard of Participation"}
@@ -117,11 +117,11 @@
 {"id": "world-of-warcraft|272345", "b": 0, "u": "", "t": "", "z": "no source page: no source page: Hound Jawbone row has no resolvable page"}
 {"id": "world-of-warcraft|272372", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hotel_Guest", "t": "Hotel Guest"}
 {"id": "world-of-warcraft|272373", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hotel_Maintenance", "t": "Hotel Maintenance"}
-{"id": "world-of-warcraft|272383", "b": 1, "n": "tww 2 Delves\nHovering Menace", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Hovering_Menace", "s": "Hovering Menace is a goblin located in delves as a Strange Disturbance.", "t": "Hovering Menace"}
+{"id": "world-of-warcraft|272383", "u": "https://warcraft.wiki.gg/wiki/Hovering_Menace", "t": "Hovering Menace", "b": 1, "n": "Hovering Menace", "p": [], "x": [], "f": [], "z": "none stated: goblin disturbance, no ability stated", "st": "game", "s": "tww 2 Delves Hovering Menace is a goblin located in delves as a Strange Disturbance.", "fq": ""}
 {"id": "world-of-warcraft|272387", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hot_Soup", "t": "Hot Soup"}
 {"id": "world-of-warcraft|272393", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hot_Footed", "t": "Hot Footed"}
 {"id": "world-of-warcraft|272416", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hubris", "t": "Hubris"}
-{"id": "world-of-warcraft|272442", "b": 1, "n": "Hraxian", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Hraxian", "s": "Hraxian was one of the oldest black dragons and Veritistrasz's idol.", "t": "Hraxian"}
+{"id": "world-of-warcraft|272442", "u": "https://warcraft.wiki.gg/wiki/Hraxian", "t": "Hraxian", "b": 1, "n": "Hraxian", "p": [], "x": [], "f": [], "z": "none stated: black dragon, no ability stated", "st": "game", "s": "Hraxian was one of the oldest black dragons and Veritistrasz's idol.", "fq": ""}
 {"id": "world-of-warcraft|272447", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hulking_Bloodguard", "t": "Hulking Bloodguard"}
 {"id": "world-of-warcraft|272448", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Hulking_Warshell", "t": "Hulking Warshell"}
 {"id": "world-of-warcraft|272500", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Humming_Arcane_Stone", "t": "Humming Arcane Stone"}
@@ -146,14 +146,14 @@
 {"id": "world-of-warcraft|272757", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Icy_Web", "t": "Icy Web"}
 {"id": "world-of-warcraft|272765", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Icefang_Howler", "t": "Icefang Howler"}
 {"id": "world-of-warcraft|272782", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Igira%27s_Cruel_Nightmare", "t": "Igira's Cruel Nightmare"}
-{"id": "world-of-warcraft|272816", "b": 1, "n": "Igram Underwing", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Igram_Underwing", "s": "Igram Underwing is an earthen flight master located in Gundargaz in the Ringing Deeps.", "t": "Igram Underwing"}
-{"id": "world-of-warcraft|272821", "b": 1, "n": "Iggraya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Iggraya", "s": "Iggraya is an earthen located at the Stoneshaper's Atrium in Dornogal.", "t": "Iggraya"}
+{"id": "world-of-warcraft|272816", "u": "https://warcraft.wiki.gg/wiki/Igram_Underwing", "t": "Igram Underwing", "b": 1, "n": "Igram Underwing", "p": [], "x": [], "f": [], "z": "none stated: flight master NPC, no ability stated", "st": "game", "s": "Igram Underwing is an earthen flight master located in Gundargaz in the Ringing Deeps.", "fq": ""}
+{"id": "world-of-warcraft|272821", "u": "https://warcraft.wiki.gg/wiki/Iggraya", "t": "Iggraya", "b": 1, "n": "Iggraya", "p": [], "x": [], "f": [], "z": "none stated: earthen collector, no ability stated", "st": "game", "s": "Iggraya is an earthen located at the Stoneshaper's Atrium in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|272841", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Illicit_Importer", "t": "Illicit Importer"}
 {"id": "world-of-warcraft|272847", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Illidari_Temptress", "t": "Illidari Temptress"}
-{"id": "world-of-warcraft|272855", "b": 1, "n": "City of Threads\nIliani", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Iliani", "s": "Iliani is a skitterling vendor located in Infuser in the City of Threads.", "t": "Iliani"}
+{"id": "world-of-warcraft|272855", "u": "https://warcraft.wiki.gg/wiki/Iliani", "t": "Iliani", "b": 1, "n": "Iliani", "p": [], "x": [], "f": [], "z": "none stated: skitterling vendor, no ability stated", "st": "game", "s": "City of Threads Iliani is a skitterling vendor located in Infuser in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|272866", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Illidari_Skull_Sentinel", "t": "Illidari Skull Sentinel"}
 {"id": "world-of-warcraft|272867", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Illidari_Tent", "t": "Illidari Tent"}
-{"id": "world-of-warcraft|272870", "b": 1, "n": "Magister Ilastar\nIlastar Songbreeze", "p": [], "x": ["mind_control"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ilastar_Songbreeze", "s": "Ilastar Songbreeze was one of the high elves who remained with the Alliance of Lordaeron after Quel'Thalas pulled out of the Alliance.", "t": "Ilastar Songbreeze"}
+{"id": "world-of-warcraft|272870", "u": "https://warcraft.wiki.gg/wiki/Ilastar_Songbreeze", "t": "Ilastar Songbreeze", "b": 1, "n": "Ilastar Songbreeze", "p": [], "x": ["light's mercy", "mind control", "sacred aura", "surge of light", "clone creation", "shadow magic", "undead"], "f": [], "z": "", "st": "game", "s": "Magister Ilastar Ilastar Songbreeze was one of the high elves who remained with the Alliance of Lordaeron after Quel'Thalas pulled out of the Alliance.", "fq": ""}
 {"id": "world-of-warcraft|272905", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Illusion%3A_Bronze_Infinite", "t": "Illusion: Bronze Infinite"}
 {"id": "world-of-warcraft|272929", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Illusionary_Barrier_X", "t": "Illusionary Barrier X"}
 {"id": "world-of-warcraft|272932", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Illusion%3A_Felshatter", "t": "Illusion: Felshatter"}
@@ -212,7 +212,7 @@
 {"id": "world-of-warcraft|273525", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ingest_Minerals", "t": "Ingest Minerals"}
 {"id": "world-of-warcraft|273529", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Inner_Forge", "t": "Inner Forge"}
 {"id": "world-of-warcraft|273580", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Insight", "t": "Insight"}
-{"id": "world-of-warcraft|273581", "b": 1, "n": "Innkeeper Brax", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Innkeeper_Brax", "s": "Innkeeper Brax is an earthen located in Gundargaz in the Ringing Deeps.", "t": "Innkeeper Brax"}
+{"id": "world-of-warcraft|273581", "u": "https://warcraft.wiki.gg/wiki/Innkeeper_Brax", "t": "Innkeeper Brax", "b": 1, "n": "Innkeeper Brax", "p": [], "x": ["brass knuckles"], "f": [], "z": "", "st": "game", "s": "Innkeeper Brax is an earthen located in Gundargaz in the Ringing Deeps.", "fq": ""}
 {"id": "world-of-warcraft|273614", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Inside_Connections", "t": "Inside Connections"}
 {"id": "world-of-warcraft|273647", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Inscrutable_Fragrance", "t": "Inscrutable Fragrance"}
 {"id": "world-of-warcraft|273667", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Intertwiner%27s_Shadowcowl", "t": "Intertwiner's Shadowcowl"}
@@ -223,7 +223,7 @@
 {"id": "world-of-warcraft|273731", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Intensify", "t": "Intensify"}
 {"id": "world-of-warcraft|273739", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Invading_Flametail", "t": "Invading Flametail"}
 {"id": "world-of-warcraft|273750", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Intoxicating_Toxic_Perfume_Formula", "t": "Intoxicating Toxic Perfume Formula"}
-{"id": "world-of-warcraft|273759", "b": 1, "n": "tww 1 Delves\nInvasive Sporecap", "p": [], "x": [], "f": [], "z": "none stated: only a game damage ability (Fungal Breath)", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Invasive_Sporecap", "s": "Invasive Sporecap is a lashroom located in delves as a Strange Disturbance.", "t": "Invasive Sporecap"}
+{"id": "world-of-warcraft|273759", "u": "https://warcraft.wiki.gg/wiki/Invasive_Sporecap", "t": "Invasive Sporecap", "b": 1, "n": "Invasive Sporecap", "p": [], "x": ["fungal breath"], "f": [], "z": "", "st": "game", "s": "tww 1 Delves Invasive Sporecap is a lashroom located in delves as a Strange Disturbance.", "fq": ""}
 {"id": "world-of-warcraft|273771", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Inverted_Prism", "t": "Inverted Prism"}
 {"id": "world-of-warcraft|273781", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Invasion_of_the_Iron_Horde", "t": "Invasion of the Iron Horde"}
 {"id": "world-of-warcraft|273783", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Invasive_Wurm", "t": "Invasive Wurm"}
@@ -234,17 +234,17 @@
 {"id": "world-of-warcraft|273799", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Invigorating_Fragrance", "t": "Invigorating Fragrance"}
 {"id": "world-of-warcraft|273814", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Into_the_Stars", "t": "Into the Stars"}
 {"id": "world-of-warcraft|273815", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Pilfer_Through_Parts", "t": "Pilfer Through Parts"}
-{"id": "world-of-warcraft|273830", "b": 1, "n": "Iremos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Iremos", "s": "Iremos was one of the drakes that Talinstrasz believed had been stolen from primal nests as an egg and infused with Order magic.", "t": "Iremos"}
+{"id": "world-of-warcraft|273830", "u": "https://warcraft.wiki.gg/wiki/Iremos", "t": "Iremos", "b": 1, "n": "Iremos", "p": [], "x": ["order magic"], "f": [], "z": "", "st": "game", "s": "Iremos was one of the drakes that Talinstrasz believed had been stolen from primal nests as an egg and infused with Order magic.", "fq": ""}
 {"id": "world-of-warcraft|273843", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Iron_Mantid", "t": "Iron Mantid"}
-{"id": "world-of-warcraft|273848", "b": 1, "n": "Ip'xal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Ip%27xal", "s": "Ip'xal is a nerubian located in the Burrows in the City of Threads.", "t": "Ip'xal"}
+{"id": "world-of-warcraft|273848", "u": "https://warcraft.wiki.gg/wiki/Ip%27xal", "t": "Ip'xal", "b": 1, "n": "Ip'xal", "p": [], "x": [], "f": [], "z": "none stated: nerubian vendor, no ability stated", "st": "game", "s": "Ip'xal is a nerubian located in the Burrows in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|273854", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ionized_Minnows", "t": "Ionized Minnows"}
-{"id": "world-of-warcraft|273855", "b": 1, "n": "Irizi the Unwanted", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Irizi_the_Unwanted", "s": "Irizi the Unwanted is a nerubian located in the City of Threads.", "t": "Irizi the Unwanted"}
+{"id": "world-of-warcraft|273855", "u": "https://warcraft.wiki.gg/wiki/Irizi_the_Unwanted", "t": "Irizi the Unwanted", "b": 1, "n": "Irizi the Unwanted", "p": [], "x": [], "f": [], "z": "none stated: nerubian vendor, no ability stated", "st": "game", "s": "Irizi the Unwanted is a nerubian located in the City of Threads.", "fq": ""}
 {"id": "world-of-warcraft|273863", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Iridescent_Integument", "t": "Iridescent Integument"}
 {"id": "world-of-warcraft|273894", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Iron_Rune", "t": "Iron Rune"}
 {"id": "world-of-warcraft|273903", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ironclaw_Alloy", "t": "Ironclaw Alloy"}
 {"id": "world-of-warcraft|273907", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ironclaw_Weightstone", "t": "Ironclaw Weightstone"}
 {"id": "world-of-warcraft|273936", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Iskaara_Tuskarr_Commendation", "t": "Iskaara Tuskarr Commendation"}
 {"id": "world-of-warcraft|273938", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Iskaara_Tuskarr_Insignia", "t": "Iskaara Tuskarr Insignia"}
-{"id": "world-of-warcraft|273961", "b": 1, "n": "NPC\nIsaandrae", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Isaandrae", "s": "Isaandrae is a draenei found with Carl Goodup outside the Caverns of Time in Tanaris during the Bronze Celebration.", "t": "Isaandrae"}
+{"id": "world-of-warcraft|273961", "u": "https://warcraft.wiki.gg/wiki/Isaandrae", "t": "Isaandrae", "b": 1, "n": "Isaandrae", "p": [], "x": ["summoning"], "f": [], "z": "", "st": "game", "s": "NPC Isaandrae is a draenei found with Carl Goodup outside the Caverns of Time in Tanaris during the Bronze Celebration.", "fq": ""}
 {"id": "world-of-warcraft|273963", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Island_Cockroach", "t": "Island Cockroach"}
 {"id": "world-of-warcraft|273995", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ironweb_Skitterer", "t": "Ironweb Skitterer"}

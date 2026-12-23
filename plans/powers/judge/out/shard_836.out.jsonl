@@ -53,10 +53,10 @@
 {"id": "xenoblade|1461", "b": 0, "u": "", "t": "", "z": "no source page: no Asghal page on the wiki"}
 {"id": "xenoblade|1462", "b": 0, "u": "", "t": "", "z": "no source page: no source page on wiki"}
 {"id": "xenoblade|1463", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Battle_of_Sword_Valley", "t": "Battle of Sword Valley"}
-{"id": "xenoblade|1464", "b": 1, "n": "Batubatu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Batubatu", "s": "Batubatu (Japanese: , Barudo) is a Nopon in .", "t": "Batubatu"}
-{"id": "xenoblade|1465", "b": 1, "n": "Bana", "p": [], "x": [], "f": [], "z": "none stated: page lists only trade and battle encounters, no powers", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bana_%28XC1%29", "s": "Bana (Japanese: , Bān) is a Nopon in .", "t": "Bana (XC1)"}
+{"id": "xenoblade|1464", "u": "https://xenoblade.fandom.com/wiki/Batubatu", "t": "Batubatu", "b": 1, "n": "Batubatu", "p": [], "x": [], "f": [], "z": "none stated: Nopon traveler with a niece, no ability stated", "st": "game", "s": "Batubatu (Japanese: , Barudo) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|1465", "u": "https://xenoblade.fandom.com/wiki/Bana_%28XC1%29", "t": "Bana (XC1)", "b": 1, "n": "Bana", "p": [], "x": [], "f": [], "z": "none stated: Nopon kingpin of a food scheme, no ability stated", "st": "game", "s": "Bana (Japanese: , Bān) is a Nopon in .", "fq": ""}
 {"id": "xenoblade|1466", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Azure_Hollyhock", "t": "Azure Hollyhock"}
-{"id": "xenoblade|1468", "b": 1, "n": "Baroba", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Baroba", "s": "Baroba (Japanese: , Baroru) is a Nopon in Xenoblade Chronicles.", "t": "Baroba"}
+{"id": "xenoblade|1468", "u": "https://xenoblade.fandom.com/wiki/Baroba", "t": "Baroba", "b": 1, "n": "Baroba", "p": [], "x": [], "f": [], "z": "none stated: Nopon in Xenoblade Chronicles, no ability stated", "st": "game", "s": "Baroba (Japanese: , Baroru) is a Nopon in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|1470", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Azure_Mouse", "t": "Azure Mouse"}
 {"id": "xenoblade|1471", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beat_Kilaki_to_it%21", "t": "Beat Kilaki to it!"}
 {"id": "xenoblade|1472", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Avenge_a_Mamapon%27s_Death", "t": "Avenge a Mamapon's Death"}
@@ -78,7 +78,7 @@
 {"id": "xenoblade|1492", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bafalgar_Tomb", "t": "Bafalgar Tomb"}
 {"id": "xenoblade|1494", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basin_Cave", "t": "Basin Cave"}
 {"id": "xenoblade|1495", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Back_Pain", "t": "Back Pain"}
-{"id": "xenoblade|1496", "b": 1, "n": "Balanced Palamedes", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Balanced_Palamedes", "s": "Balanced Palamedes (Japanese: , Tenbin no Paromidesu) is a Unique Monster in .", "t": "Balanced Palamedes"}
+{"id": "xenoblade|1496", "u": "https://xenoblade.fandom.com/wiki/Balanced_Palamedes", "t": "Balanced Palamedes", "b": 1, "n": "Balanced Palamedes", "p": [], "x": ["sliding sword", "rush", "shield bash"], "f": [], "z": "", "st": "game", "s": "Balanced Palamedes (Japanese: , Tenbin no Paromidesu) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|1497", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basin_Antol", "t": "Basin Antol"}
 {"id": "xenoblade|1498", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bagrus_Nebula", "t": "Bagrus Nebula"}
 {"id": "xenoblade|1501", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Azure_Flamii_Wing", "t": "Azure Flamii Wing"}
@@ -105,14 +105,14 @@
 {"id": "xenoblade|1529", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barbarich_Desert", "t": "Barbarich Desert"}
 {"id": "xenoblade|1530", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Balance_Breaker", "t": "Balance Breaker"}
 {"id": "xenoblade|1531", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bacchanal_Scirpo", "t": "Bacchanal Scirpo"}
-{"id": "xenoblade|1532", "b": 1, "n": "Barnabas, the Despot", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Barnabas%2C_the_Despot", "s": "Barnabas, the Despot (Japanese: , Bōkun Barunabāshu) is a Tyrant in Xenoblade Chronicles X.", "t": "Barnabas, the Despot"}
+{"id": "xenoblade|1532", "u": "https://xenoblade.fandom.com/wiki/Barnabas%2C_the_Despot", "t": "Barnabas, the Despot", "b": 1, "n": "Barnabas, the Despot", "p": [], "x": ["rock missile", "stone breath", "flying claw", "virus claw"], "f": [], "z": "", "st": "game", "s": "Barnabas, the Despot (Japanese: , Bōkun Barunabāshu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1533", "b": 0, "u": "https://xenoblade.fandom.com/wiki/BFFs", "t": "BFFs"}
 {"id": "xenoblade|1535", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Badr_Basin", "t": "Badr Basin"}
 {"id": "xenoblade|1536", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Badr_Stronghold", "t": "Badr Stronghold"}
 {"id": "xenoblade|1537", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bandits%27_Refuge", "t": "Bandits' Refuge"}
 {"id": "xenoblade|1538", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ball_Mosquito", "t": "Ball Mosquito"}
 {"id": "xenoblade|1539", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Badr_Stonebridge", "t": "Badr Stonebridge"}
-{"id": "xenoblade|1540", "b": 1, "n": "Bates", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bates", "s": "Bates is an NPC in Xenoblade Chronicles X.", "t": "Bates"}
+{"id": "xenoblade|1540", "u": "https://xenoblade.fandom.com/wiki/Bates", "t": "Bates", "b": 1, "n": "Bates", "p": [], "x": [], "f": [], "z": "none stated: NPC at Division Drive, no ability stated", "st": "game", "s": "Bates is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1541", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basic_Probe", "t": "Basic Probe"}
 {"id": "xenoblade|1542", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Balance_Rock", "t": "Balance Rock"}
 {"id": "xenoblade|1543", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beachside_Trove", "t": "Beachside Trove"}
@@ -123,13 +123,13 @@
 {"id": "xenoblade|1548", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baibai_Beetle", "t": "Baibai Beetle"}
 {"id": "xenoblade|1549", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Autoposturizer", "t": "Autoposturizer"}
 {"id": "xenoblade|1550", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beasts%27_Lair", "t": "Beasts' Lair"}
-{"id": "xenoblade|1551", "b": 1, "n": "Baabara, the Evangelical", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Baabara%2C_the_Evangelical", "s": "Baabara, the Evangelical (Japanese: , Fukuin no Mei, lit.", "t": "Baabara, the Evangelical"}
-{"id": "xenoblade|1552", "b": 1, "n": "Bart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bart", "s": "Bart is an NPC in Xenoblade Chronicles X.", "t": "Bart"}
+{"id": "xenoblade|1551", "u": "https://xenoblade.fandom.com/wiki/Baabara%2C_the_Evangelical", "t": "Baabara, the Evangelical", "b": 1, "n": "Baabara, the Evangelical", "p": [], "x": ["headbutt", "viscid acid", "charging attack"], "f": [], "z": "", "st": "game", "s": "Baabara, the Evangelical (Japanese: , Fukuin no Mei, lit.", "fq": ""}
+{"id": "xenoblade|1552", "u": "https://xenoblade.fandom.com/wiki/Bart", "t": "Bart", "b": 1, "n": "Bart", "p": [], "x": [], "f": [], "z": "none stated: NPC in Primordia, no ability stated", "st": "game", "s": "Bart is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1553", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Banshee_Cave", "t": "Banshee Cave"}
-{"id": "xenoblade|1554", "b": 1, "n": "Balduino, the Wicked-Eyed", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Balduino%2C_the_Wicked-Eyed", "s": "Balduino, the Wicked-Eyed (Japanese: , Angan no Baruduino) is a Tyrant in Xenoblade Chronicles X.", "t": "Balduino, the Wicked-Eyed"}
-{"id": "xenoblade|1555", "b": 1, "n": "Bartley, the Conflagration", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bartley%2C_the_Conflagration", "s": "Bartley, the Conflagration (Japanese: , Gōka no Bātore) is a Tyrant in Xenoblade Chronicles X.", "t": "Bartley, the Conflagration"}
-{"id": "xenoblade|1556", "b": 1, "n": "Badul, the One-Eyed", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Badul%2C_the_One-Eyed", "s": "Badul, the One-Eyed (Japanese: , Sekigan no Baduru) is a Tyrant in Xenoblade Chronicles X.", "t": "Badul, the One-Eyed"}
-{"id": "xenoblade|1557", "b": 1, "n": "Badul's Seidr", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Badul%27s_Seidr", "s": "Badul's Seidr (Japanese: , Baduru Sen'yō Basugia) is a Tyrant in Xenoblade Chronicles X.", "t": "Badul's Seidr"}
+{"id": "xenoblade|1554", "u": "https://xenoblade.fandom.com/wiki/Balduino%2C_the_Wicked-Eyed", "t": "Balduino, the Wicked-Eyed", "b": 1, "n": "Balduino, the Wicked-Eyed", "p": [{"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged 4 Single - - Ether Shot Ether Ranged Single", "c": "l"}], "x": ["ether shot", "ether velocity ray", "roar", "flying stomp", "ether storm", "energy drain"], "f": [], "z": "", "st": "game", "s": "Balduino, the Wicked-Eyed (Japanese: , Angan no Baruduino) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1555", "u": "https://xenoblade.fandom.com/wiki/Bartley%2C_the_Conflagration", "t": "Bartley, the Conflagration", "b": 1, "n": "Bartley, the Conflagration", "p": [{"id": "energy_beam", "m": 1, "q": "Spiral Laser Electric Ranged Single Taunt - Hypno Laser Ether Ranged Frontal Arc", "c": "l"}], "x": ["stomp", "body press", "roar", "acid bomber", "ether shot", "hypno laser"], "f": [], "z": "", "st": "game", "s": "Bartley, the Conflagration (Japanese: , Gōka no Bātore) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1556", "u": "https://xenoblade.fandom.com/wiki/Badul%2C_the_One-Eyed", "t": "Badul, the One-Eyed", "b": 1, "n": "Badul, the One-Eyed", "p": [], "x": [], "f": [], "z": "none stated: Milsaadi tyrant, no ability stated", "st": "game", "s": "Badul, the One-Eyed (Japanese: , Sekigan no Baduru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1557", "u": "https://xenoblade.fandom.com/wiki/Badul%27s_Seidr", "t": "Badul's Seidr", "b": 1, "n": "Badul's Seidr", "p": [{"id": "energy_beam", "m": 1, "q": "Debilitating Energy Beam Ranged 4 Multiple Beam Res Down", "c": "m"}], "x": ["double claw", "multi laser beam", "all-range beam", "energy cannon", "assault claw", "velocity ray", "maximal missiles"], "f": [], "z": "", "st": "game", "s": "Badul's Seidr (Japanese: , Baduru Sen'yō Basugia) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1558", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Awakened_Liceor", "t": "Awakened Liceor"}
 {"id": "xenoblade|1559", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Azure_Blatta", "t": "Azure Blatta"}
 {"id": "xenoblade|1561", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Background_Noise", "t": "Background Noise"}
@@ -144,14 +144,14 @@
 {"id": "xenoblade|1572", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barbed_Rook_Qmoeva", "t": "Barbed Rook Qmoeva"}
 {"id": "xenoblade|1573", "b": 0, "u": "https://xenoblade.fandom.com/wiki/BLADE_Trooper_%28Noctilum%29", "t": "BLADE Trooper (Noctilum)"}
 {"id": "xenoblade|1574", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Backup_Request_%28Phog%29", "t": "Backup Request (Phog)"}
-{"id": "xenoblade|1575", "b": 1, "n": "Avatar of God", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Avatar_of_God", "s": "Avatar of God is an NPC in Xenoblade Chronicles X.", "t": "Avatar of God"}
-{"id": "xenoblade|1576", "b": 1, "n": "Bazis Wolfen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Bazis_Wolfen", "s": "Bazis Wolfen (Japanese: , Bajishi Urufen) is an NPC in Xenoblade Chronicles X.", "t": "Bazis Wolfen"}
+{"id": "xenoblade|1575", "u": "https://xenoblade.fandom.com/wiki/Avatar_of_God", "t": "Avatar of God", "b": 1, "n": "Avatar of God", "p": [], "x": [], "f": [], "z": "none stated: NPC disguised as TW772: Trinn, no ability stated", "st": "game", "s": "Avatar of God is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|1576", "u": "https://xenoblade.fandom.com/wiki/Bazis_Wolfen", "t": "Bazis Wolfen", "b": 1, "n": "Bazis Wolfen", "p": [], "x": [], "f": [], "z": "none stated: Tree Clan hunter NPC, no ability stated", "st": "game", "s": "Bazis Wolfen (Japanese: , Bajishi Urufen) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1577", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Axing_Falsaxum", "t": "Axing Falsaxum"}
 {"id": "xenoblade|1578", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bananaleaf_Bonanza", "t": "Bananaleaf Bonanza"}
 {"id": "xenoblade|1579", "b": 2, "k": "weapon", "n": "Barrage-Cloak", "m": 2, "q": "The Barrage-Cloak is a superweapon for Skells", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Barrage-Cloak", "s": "The Barrage-Cloak is a superweapon for Skells in Xenoblade Chronicles X.", "t": "Barrage-Cloak"}
 {"id": "xenoblade|1580", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Azure_Sacrifole_Feather", "t": "Azure Sacrifole Feather"}
 {"id": "xenoblade|1581", "b": 0, "u": "https://xenoblade.fandom.com/wiki/BLADE_Soldier", "t": "BLADE Soldier"}
-{"id": "xenoblade|1582", "b": 1, "n": "May", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Avi", "s": "Avi (Japanese: , Avi) is a Human NPC in Xenoblade Chronicles X.", "t": "Avi"}
+{"id": "xenoblade|1582", "u": "https://xenoblade.fandom.com/wiki/Avi", "t": "Avi", "b": 1, "n": "Avi", "p": [], "x": [], "f": [], "z": "none stated: Lyvia in disguise, no ability stated", "st": "game", "s": "Avi (Japanese: , Avi) is a Human NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|1583", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Balaena_A", "t": "Balaena A"}
 {"id": "xenoblade|1584", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Balaena_B", "t": "Balaena B"}
 {"id": "xenoblade|1585", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barrel_Tosser", "t": "Barrel Tosser"}
@@ -208,12 +208,12 @@
 {"id": "xenoblade|1644", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baked_Narcipear", "t": "Baked Narcipear"}
 {"id": "xenoblade|1645", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bassani_Butchers", "t": "Bassani Butchers"}
 {"id": "xenoblade|1646", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bagoan_Sovereign", "t": "Bagoan Sovereign"}
-{"id": "xenoblade|1647", "b": 1, "n": "Azure Reginald", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Azure_Reginald", "s": "Azure Reginald (Japanese: , Sōten no Regiosu) is a Unique Monster in .", "t": "Azure Reginald"}
-{"id": "xenoblade|1648", "b": 1, "n": "Beast-Hunter William", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Beast-Hunter_William", "s": "Beast-Hunter William (Japanese: , Shishigari no Virumu) is a Unique Monster in .", "t": "Beast-Hunter William"}
-{"id": "xenoblade|1649", "b": 1, "n": "Autumn-Shower Melvin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Autumn-Shower_Melvin", "s": "Autumn-Shower Melvin (Japanese: , Akisame no Kashirudo) is a Unique Monster in .", "t": "Autumn-Shower Melvin"}
+{"id": "xenoblade|1647", "u": "https://xenoblade.fandom.com/wiki/Azure_Reginald", "t": "Azure Reginald", "b": 1, "n": "Azure Reginald", "p": [{"id": "regeneration", "m": 1, "q": "Recovers 0.5% HP every 9 seconds", "c": "l"}], "x": ["dragon roar", "dragon slam", "dragon wave", "jet breath", "auto-attack"], "f": [], "z": "", "st": "game", "s": "Azure Reginald (Japanese: , Sōten no Regiosu) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|1648", "u": "https://xenoblade.fandom.com/wiki/Beast-Hunter_William", "t": "Beast-Hunter William", "b": 1, "n": "Beast-Hunter William", "p": [], "x": ["muscle spark", "power rays", "blaster", "axe break", "megaslash", "flying cutter", "taunt", "greataxe", "guard"], "f": [], "z": "", "st": "game", "s": "Beast-Hunter William (Japanese: , Shishigari no Virumu) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|1649", "u": "https://xenoblade.fandom.com/wiki/Autumn-Shower_Melvin", "t": "Autumn-Shower Melvin", "b": 1, "n": "Autumn-Shower Melvin", "p": [], "x": ["counter", "hazy moon", "sword bite", "drop edge", "counter spin", "magnum edge", "katana", "evasion"], "f": [], "z": "", "st": "game", "s": "Autumn-Shower Melvin (Japanese: , Akisame no Kashirudo) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|1650", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bearing_Her_Soul", "t": "Bearing Her Soul"}
 {"id": "xenoblade|1651", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bafoo_Crustip", "t": "Bafoo Crustip"}
-{"id": "xenoblade|1653", "b": 1, "n": "Barcan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Barcan", "s": "Barcan is an NPC in .", "t": "Barcan"}
+{"id": "xenoblade|1653", "u": "https://xenoblade.fandom.com/wiki/Barcan", "t": "Barcan", "b": 1, "n": "Barcan", "p": [], "x": [], "f": [], "z": "none stated: Seafood shopkeeper NPC, no ability stated", "st": "game", "s": "Barcan is an NPC in .", "fq": ""}
 {"id": "xenoblade|1654", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bamboo_Seed", "t": "Bamboo Seed"}
 {"id": "xenoblade|1655", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beat_Shrimp", "t": "Beat Shrimp"}
 {"id": "xenoblade|1656", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bauz_Eks", "t": "Bauz Eks"}
@@ -232,7 +232,7 @@
 {"id": "xenoblade|1671", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Barz_Gyanna", "t": "Barz Gyanna"}
 {"id": "xenoblade|1672", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Avys_Quadwing", "t": "Avys Quadwing"}
 {"id": "xenoblade|1673", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aybam_Medooz", "t": "Aybam Medooz"}
-{"id": "xenoblade|1674", "b": 1, "n": "Badile", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Badile", "s": "Badile is an NPC in .", "t": "Badile"}
+{"id": "xenoblade|1674", "u": "https://xenoblade.fandom.com/wiki/Badile", "t": "Badile", "b": 1, "n": "Badile", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC at Admar Storage Zone, no ability stated", "st": "game", "s": "Badile is an NPC in .", "fq": ""}
 {"id": "xenoblade|1675", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Beastly_Core_Crystal", "t": "Beastly Core Crystal"}
 {"id": "xenoblade|1676", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Back_Attack_%28information%29", "t": "Back Attack (information)"}
 {"id": "xenoblade|1677", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bana%27s_Secret_Treasure", "t": "Bana's Secret Treasure"}
@@ -243,7 +243,7 @@
 {"id": "xenoblade|1682", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basics_of_Tiger%21_Tiger%21_2", "t": "Basics of Tiger! Tiger! 2"}
 {"id": "xenoblade|1683", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Basics_of_Tiger%21_Tiger%21_3", "t": "Basics of Tiger! Tiger! 3"}
 {"id": "xenoblade|1684", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Azure_Driver", "t": "Azure Driver"}
-{"id": "xenoblade|1685", "b": 1, "n": "Baltro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Baltro", "s": "Baltro is an NPC in .", "t": "Baltro"}
+{"id": "xenoblade|1685", "u": "https://xenoblade.fandom.com/wiki/Baltro", "t": "Baltro", "b": 1, "n": "Baltro", "p": [], "x": [], "f": [], "z": "none stated: Urayan shopkeeper NPC, no ability stated", "st": "game", "s": "Baltro is an NPC in .", "fq": ""}
 {"id": "xenoblade|1687", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bana_Etching_Contract", "t": "Bana Etching Contract"}
 {"id": "xenoblade|1688", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Bagna_Contract", "t": "Bagna Contract"}
 {"id": "xenoblade|1691", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Baked_Redfish", "t": "Baked Redfish"}

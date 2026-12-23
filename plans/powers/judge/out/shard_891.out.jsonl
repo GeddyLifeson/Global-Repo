@@ -45,8 +45,8 @@
 {"id": "xenoblade|19540", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Topple_Resist_%28XC1%29", "t": "Topple Resist (XC1)"}
 {"id": "xenoblade|19541", "b": 0, "u": "https://xenoblade.fandom.com/wiki/To_My_Loved_One...", "t": "To My Loved One..."}
 {"id": "xenoblade|19542", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Training_Ground_Roof", "t": "Training Ground Roof"}
-{"id": "xenoblade|19543", "b": 1, "n": "Trainer Harmelon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Trainer_Harmelon", "s": "Trainer Harmelon (Japanese: , Chōkyō no Hāmerun) is a Unique Monster in Xenoblade Chronicles.", "t": "Trainer Harmelon"}
-{"id": "xenoblade|19544", "b": 1, "n": "Tranquil Morax", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tranquil_Morax", "s": "Tranquil Morax (Japanese: , Heion no Morakusu) is a Unique Monster in Xenoblade Chronicles.", "t": "Tranquil Morax"}
+{"id": "xenoblade|19543", "u": "https://xenoblade.fandom.com/wiki/Trainer_Harmelon", "t": "Trainer Harmelon", "b": 1, "n": "Trainer Harmelon", "p": [], "x": ["haste", "recovery", "daze", "motivation", "down swipe", "side swipe", "frontal arc"], "f": [], "z": "", "st": "game", "s": "Trainer Harmelon (Japanese: , Chōkyō no Hāmerun) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|19544", "u": "https://xenoblade.fandom.com/wiki/Tranquil_Morax", "t": "Tranquil Morax", "b": 1, "n": "Tranquil Morax", "p": [], "x": ["over eater", "power down", "strength down", "break screw", "hard attack", "head shock", "topple", "sleep"], "f": [], "z": "", "st": "game", "s": "Tranquil Morax (Japanese: , Heion no Morakusu) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|19546", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Trainer_Tirkin_%28XC1%29", "t": "Trainer Tirkin (XC1)"}
 {"id": "xenoblade|19547", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Timed_Quest", "t": "Timed Quest"}
 {"id": "xenoblade|19549", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tramont_Wisp", "t": "Tramont Wisp"}
@@ -74,7 +74,7 @@
 {"id": "xenoblade|19571", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Towering_Shadow", "t": "Towering Shadow"}
 {"id": "xenoblade|19572", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Titan_Recharge", "t": "Titan Recharge"}
 {"id": "xenoblade|19573", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tranquilliser", "t": "Tranquilliser"}
-{"id": "xenoblade|19574", "b": 1, "n": "Tourteau, the Delectable", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tourteau%2C_the_Delectable", "s": "Tourteau, the Delectable (Japanese: , Gokuuma no Turutō) is a Tyrant in Xenoblade Chronicles X.", "t": "Tourteau, the Delectable"}
+{"id": "xenoblade|19574", "u": "https://xenoblade.fandom.com/wiki/Tourteau%2C_the_Delectable", "t": "Tourteau, the Delectable", "b": 1, "n": "Tourteau, the Delectable", "p": [], "x": ["slash", "pincers", "ether bubble", "phys res down", "guard", "self defending"], "f": [], "z": "", "st": "game", "s": "Tourteau, the Delectable (Japanese: , Gokuuma no Turutō) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19576", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Translucent_Cinicula", "t": "Translucent Cinicula"}
 {"id": "xenoblade|19577", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tough_Armored_Suid", "t": "Tough Armored Suid"}
 {"id": "xenoblade|19578", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Trained_Armored_Suid", "t": "Trained Armored Suid"}
@@ -84,19 +84,19 @@
 {"id": "xenoblade|19582", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Thunder_Duoguill", "t": "Thunder Duoguill"}
 {"id": "xenoblade|19583", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Transport_Pilot", "t": "Transport Pilot"}
 {"id": "xenoblade|19584", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Titan%27s_Table_BC", "t": "Titan's Table BC"}
-{"id": "xenoblade|19585", "b": 1, "n": "Tika", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tika", "s": "Tika (English dub: ) is an NPC in Xenoblade Chronicles X.", "t": "Tika"}
-{"id": "xenoblade|19586", "b": 1, "n": "Tracey", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tracey", "s": "Tracey is a NPC in Xenoblade Chronicles X.", "t": "Tracey"}
-{"id": "xenoblade|19587", "b": 1, "n": "Ton'barac", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ton%27barac", "s": "Ton'barac is a NPC in Xenoblade Chronicles X.", "t": "Ton'barac"}
+{"id": "xenoblade|19585", "u": "https://xenoblade.fandom.com/wiki/Tika", "t": "Tika", "b": 1, "n": "Tika", "p": [], "x": [], "f": [], "z": "none stated: NPC at Outfitters Test Hangar; no ability stated", "st": "game", "s": "Tika (English dub: /ˈtiː.kə/) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|19586", "u": "https://xenoblade.fandom.com/wiki/Tracey", "t": "Tracey", "b": 1, "n": "Tracey", "p": [], "x": [], "f": [], "z": "none stated: NPC near Barista Court; no ability stated", "st": "game", "s": "Tracey is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|19587", "u": "https://xenoblade.fandom.com/wiki/Ton%27barac", "t": "Ton'barac", "b": 1, "n": "Ton'barac", "p": [], "x": [], "f": [], "z": "none stated: NPC who trades a Nopopotamus Card; no ability stated", "st": "game", "s": "Ton'barac is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19588", "b": 0, "u": "https://xenoblade.fandom.com/wiki/To_Serve_Nopon", "t": "To Serve Nopon"}
 {"id": "xenoblade|19589", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Titanium_Oc-serv", "t": "Titanium Oc-serv"}
 {"id": "xenoblade|19590", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tractor_Beetle", "t": "Tractor Beetle"}
 {"id": "xenoblade|19591", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Timid_Sunflower", "t": "Timid Sunflower"}
 {"id": "xenoblade|19593", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tough_Blatta", "t": "Tough Blatta"}
 {"id": "xenoblade|19594", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tornado_Jacul", "t": "Tornado Jacul"}
-{"id": "xenoblade|19595", "b": 1, "n": "Tobias", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tobias", "s": "Tobias (Japanese: , Tobiasu) is an NPC in Xenoblade Chronicles X.", "t": "Tobias"}
+{"id": "xenoblade|19595", "u": "https://xenoblade.fandom.com/wiki/Tobias", "t": "Tobias", "b": 1, "n": "Tobias", "p": [], "x": [], "f": [], "z": "none stated: NPC near Repenta Diner; no ability stated", "st": "game", "s": "Tobias (Japanese: , Tobiasu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19596", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Toy_Monoceros", "t": "Toy Monoceros"}
-{"id": "xenoblade|19597", "b": 1, "n": "Tormenta, the Scarlet-Clad", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tormenta%2C_the_Scarlet-Clad", "s": "Tormenta, the Scarlet-Clad (Japanese: , Hiodoshi no Torumenta) is a Tyrant in Xenoblade Chronicles X.", "t": "Tormenta, the Scarlet-Clad"}
-{"id": "xenoblade|19598", "b": 1, "n": "Tico, the Precious", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tico%2C_the_Precious", "s": "Tico, the Precious (Japanese: , Torame no Tiko) is a Tyrant in Xenoblade Chronicles X.", "t": "Tico, the Precious"}
+{"id": "xenoblade|19597", "u": "https://xenoblade.fandom.com/wiki/Tormenta%2C_the_Scarlet-Clad", "t": "Tormenta, the Scarlet-Clad", "b": 1, "n": "Tormenta, the Scarlet-Clad", "p": [], "x": ["tackle", "acid bolt", "mouth bolt strike", "flash"], "f": [], "z": "", "st": "game", "s": "Tormenta, the Scarlet-Clad (Japanese: , Hiodoshi no Torumenta) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|19598", "u": "https://xenoblade.fandom.com/wiki/Tico%2C_the_Precious", "t": "Tico, the Precious", "b": 1, "n": "Tico, the Precious", "p": [], "x": [], "f": [], "z": "none stated: Blatta Tyrant insect; no ability or attack listed", "st": "game", "s": "Tico, the Precious (Japanese: , Torame no Tiko) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19600", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Topaz_Arenatect", "t": "Topaz Arenatect"}
 {"id": "xenoblade|19602", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tidal_Purgovent", "t": "Tidal Purgovent"}
 {"id": "xenoblade|19603", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Thunder_Scintimure", "t": "Thunder Scintimure"}
@@ -105,7 +105,7 @@
 {"id": "xenoblade|19606", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Trauma_Tension", "t": "Trauma Tension"}
 {"id": "xenoblade|19607", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tough_Humpsteak", "t": "Tough Humpsteak"}
 {"id": "xenoblade|19608", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Treasure_Sensor_%28XCX%29", "t": "Treasure Sensor (XCX)"}
-{"id": "xenoblade|19609", "b": 1, "n": "Trachlo Lythren", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Trachlo_Lythren", "s": "Trachlo Lythren (Japanese: , Torakuro Rishiron) is an NPC in Xenoblade Chronicles X.", "t": "Trachlo Lythren"}
+{"id": "xenoblade|19609", "u": "https://xenoblade.fandom.com/wiki/Trachlo_Lythren", "t": "Trachlo Lythren", "b": 1, "n": "Trachlo Lythren", "p": [], "x": [], "f": [], "z": "none stated: Zaruboggan NPC; no ability stated", "st": "game", "s": "Trachlo Lythren (Japanese: , Torakuro Rishiron) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19610", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Topaz_Wine", "t": "Topaz Wine"}
 {"id": "xenoblade|19611", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Trade_Agreement", "t": "Trade Agreement"}
 {"id": "xenoblade|19612", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Topple%3A_Barrier", "t": "Topple: Barrier"}
@@ -116,11 +116,11 @@
 {"id": "xenoblade|19617", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Training_Day", "t": "Training Day"}
 {"id": "xenoblade|19618", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Top-Secret_Mission_%28Julius%29", "t": "Top-Secret Mission (Julius)"}
 {"id": "xenoblade|19619", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tree_Lovers_Only", "t": "Tree Lovers Only"}
-{"id": "xenoblade|19620", "b": 1, "n": "Tikotiko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tikotiko", "s": "Tikotiko is an NPC in Xenoblade Chronicles X.", "t": "Tikotiko"}
+{"id": "xenoblade|19620", "u": "https://xenoblade.fandom.com/wiki/Tikotiko", "t": "Tikotiko", "b": 1, "n": "Tikotiko", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC at Ma-non Ship; no ability stated", "st": "game", "s": "Tikotiko is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19621", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Time_Attack_Mission", "t": "Time Attack Mission"}
-{"id": "xenoblade|19622", "b": 1, "n": "Tolba Wolfen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tolba_Wolfen", "s": "Tolba Wolfen is an NPC in Xenoblade Chronicles X.", "t": "Tolba Wolfen"}
+{"id": "xenoblade|19622", "u": "https://xenoblade.fandom.com/wiki/Tolba_Wolfen", "t": "Tolba Wolfen", "b": 1, "n": "Tolba Wolfen", "p": [], "x": [], "f": [], "z": "none stated: Tree Clan NPC, Gi Zang's would-be apprentice; no ability", "st": "game", "s": "Tolba Wolfen is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19624", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tip_of_the_Iceberg", "t": "Tip of the Iceberg"}
-{"id": "xenoblade|19625", "b": 1, "n": "Toluera", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Toluera", "s": "Toluera is an NPC in Xenoblade Chronicles X.", "t": "Toluera"}
+{"id": "xenoblade|19625", "u": "https://xenoblade.fandom.com/wiki/Toluera", "t": "Toluera", "b": 1, "n": "Toluera", "p": [], "x": [], "f": [], "z": "none stated: NPC, Zaruboggan, no ability stated", "st": "game", "s": "Toluera is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|19626", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Time_Attack", "t": "Time Attack"}
 {"id": "xenoblade|19627", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Title_Screen", "t": "Title Screen"}
 {"id": "xenoblade|19628", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Thunderstorm_Screen", "t": "Thunderstorm Screen"}
@@ -168,7 +168,7 @@
 {"id": "xenoblade|19670", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Topple_%28XC1%29", "t": "Topple (XC1)"}
 {"id": "xenoblade|19671", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tough_Tendon_%28XC1%29", "t": "Tough Tendon (XC1)"}
 {"id": "xenoblade|19672", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Titan", "t": "Titan"}
-{"id": "xenoblade|19673", "b": 1, "n": "Tora", "p": [], "x": [], "f": [], "z": "none stated: no superhuman power described, only stats and arts", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tora_%28XC2%29", "s": "Tora (Japanese: ) is one of the main playable characters in .", "t": "Tora (XC2)"}
+{"id": "xenoblade|19673", "u": "https://xenoblade.fandom.com/wiki/Tora_%28XC2%29", "t": "Tora (XC2)", "b": 1, "n": "Tora", "p": [], "x": ["artificial blade", "missile"], "f": [], "z": "", "st": "game", "s": "Destiny calling for Tora.", "fq": ""}
 {"id": "xenoblade|19675", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Torigoth", "t": "Torigoth"}
 {"id": "xenoblade|19676", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tiger%21_Tiger%21", "t": "Tiger! Tiger!"}
 {"id": "xenoblade|19678", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Treasure_Trove", "t": "Treasure Trove"}
@@ -221,30 +221,30 @@
 {"id": "xenoblade|19726", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Titan_Media", "t": "Titan Media"}
 {"id": "xenoblade|19727", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Titanic_Coccyx", "t": "Titanic Coccyx"}
 {"id": "xenoblade|19728", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Travel_Scope", "t": "Travel Scope"}
-{"id": "xenoblade|19730", "b": 1, "n": "The Titan-Hunter Lexos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Titan-Hunter_Lexos", "s": "The Titan-Hunter Lexos (Japanese: , Kyoshinjūgari no Rekusosu) is a quest-exclusive boss in .", "t": "Titan-Hunter Lexos"}
+{"id": "xenoblade|19730", "u": "https://xenoblade.fandom.com/wiki/Titan-Hunter_Lexos", "t": "Titan-Hunter Lexos", "b": 1, "n": "Titan-Hunter Lexos", "p": [], "x": [], "f": [], "z": "none stated: quest boss, no ability stated", "st": "game", "s": "The Titan-Hunter Lexos (Japanese: , Kyoshinjūgari no Rekusosu) is a quest-exclusive boss in .", "fq": ""}
 {"id": "xenoblade|19731", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tirkin_Totem_%28XC2%29", "t": "Tirkin Totem (XC2)"}
 {"id": "xenoblade|19735", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tolen_Krabble", "t": "Tolen Krabble"}
 {"id": "xenoblade|19736", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tiquil_Rodonya", "t": "Tiquil Rodonya"}
-{"id": "xenoblade|19737", "b": 1, "n": "Ashe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tishk", "s": "Ashe is an NPC in .", "t": "Tishk"}
-{"id": "xenoblade|19739", "b": 1, "n": "Tipitapi", "p": [], "x": [], "f": [], "z": "none stated: Nopon manager, no abilities described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tipitapi", "s": "Tipitapi, also known professionally as Teetapz, is a Nopon in .", "t": "Tipitapi"}
+{"id": "xenoblade|19737", "u": "https://xenoblade.fandom.com/wiki/Tishk", "t": "Tishk", "b": 1, "n": "Tishk", "p": [], "x": [], "f": [], "z": "none stated: NPC in Beraf Industry Ward, no ability stated", "st": "game", "s": "Ashe is an NPC in . He can be found in the Beraf Industry Ward in the Gormott Province.", "fq": ""}
+{"id": "xenoblade|19739", "u": "https://xenoblade.fandom.com/wiki/Tipitapi", "t": "Tipitapi", "b": 1, "n": "Tipitapi", "p": [], "x": [], "f": [], "z": "none stated: Nopon manager and Challenge Battle enemy, no ability stated", "st": "game", "s": "Tipitapi, also known professionally as Teetapz, is a Nopon in .", "fq": ""}
 {"id": "xenoblade|19740", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Timeworn_Machine", "t": "Timeworn Machine"}
 {"id": "xenoblade|19742", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Topsten_Trading", "t": "Topsten Trading"}
 {"id": "xenoblade|19743", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tirkin_Suppression", "t": "Tirkin Suppression"}
-{"id": "xenoblade|19744", "b": 1, "n": "The Torst Driver", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Torst_Driver", "s": "The Torst Driver (Japanese: , Torusuto Doraibā) is a quest-exclusive boss in .", "t": "Torst Driver"}
+{"id": "xenoblade|19744", "u": "https://xenoblade.fandom.com/wiki/Torst_Driver", "t": "Torst Driver", "b": 1, "n": "Torst Driver", "p": [], "x": ["enraged", "auto-attack", "muscle spark", "power rays", "blaster"], "f": [], "z": "", "st": "game", "s": "The Torst Driver (Japanese: , Torusuto Doraibā) is a quest-exclusive boss in .", "fq": ""}
 {"id": "xenoblade|19746", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Thunder_Crystal", "t": "Thunder Crystal"}
 {"id": "xenoblade|19747", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Torigoth_Contract", "t": "Torigoth Contract"}
 {"id": "xenoblade|19748", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Traveling_Bard", "t": "Traveling Bard"}
 {"id": "xenoblade|19750", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tome_of_Morytha_Vol._2", "t": "Tome of Morytha Vol. 2"}
 {"id": "xenoblade|19752", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tome_of_Morytha_Vol._4", "t": "Tome of Morytha Vol. 4"}
 {"id": "xenoblade|19753", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tinglip_Drink", "t": "Tinglip Drink"}
-{"id": "xenoblade|19754", "b": 1, "n": "Tilde", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tilde", "s": "Tilde is an NPC in .", "t": "Tilde"}
+{"id": "xenoblade|19754", "u": "https://xenoblade.fandom.com/wiki/Tilde", "t": "Tilde", "b": 1, "n": "Tilde", "p": [], "x": [], "f": [], "z": "none stated: NPC rice farmer, offers Merc Mission, no ability stated", "st": "game", "s": "Tilde is an NPC in . She is an Urayan who can be found in the Gwenith Paddies at Fonsa Myma in the Kingdom of Uraya.", "fq": ""}
 {"id": "xenoblade|19755", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Thunderslam", "t": "Thunderslam"}
-{"id": "xenoblade|19756", "b": 1, "n": "Torcall", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Torcall", "s": "Torcall is an NPC in .", "t": "Torcall"}
+{"id": "xenoblade|19756", "u": "https://xenoblade.fandom.com/wiki/Torcall", "t": "Torcall", "b": 1, "n": "Torcall", "p": [], "x": [], "f": [], "z": "none stated: NPC Ardainian soldier, no ability stated", "st": "game", "s": "Torcall is an NPC in .", "fq": ""}
 {"id": "xenoblade|19757", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tirkin_Crab", "t": "Tirkin Crab"}
 {"id": "xenoblade|19758", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tirkin_Sushi", "t": "Tirkin Sushi"}
 {"id": "xenoblade|19759", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tirkin_Sushi", "t": "Tirkin Sushi"}
-{"id": "xenoblade|19760", "b": 1, "n": "Toutour", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Toutour", "s": "Toutour is an NPC in .", "t": "Toutour"}
+{"id": "xenoblade|19760", "u": "https://xenoblade.fandom.com/wiki/Toutour", "t": "Toutour", "b": 1, "n": "Toutour", "p": [], "x": [], "f": [], "z": "none stated: tour guide NPC, gives quest, no ability stated", "st": "game", "s": "Toutour is an NPC in .", "fq": ""}
 {"id": "xenoblade|19761", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Top_Secret_Papers", "t": "Top Secret Papers"}
-{"id": "xenoblade|19762", "b": 1, "n": "Tolulu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Tolulu", "s": "Tolulu is an NPC in .", "t": "Tolulu"}
+{"id": "xenoblade|19762", "u": "https://xenoblade.fandom.com/wiki/Tolulu", "t": "Tolulu", "b": 1, "n": "Tolulu", "p": [], "x": [], "f": [], "z": "none stated: NPC housemaid then ticket collector, no ability stated", "st": "game", "s": "Tolulu is an NPC in .", "fq": ""}
 {"id": "xenoblade|19763", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Tora%27s_Angst", "t": "Tora's Angst"}
 {"id": "xenoblade|19764", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Titan_Illuminations", "t": "Titan Illuminations"}

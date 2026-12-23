@@ -77,7 +77,7 @@
 {"id": "xenoblade|6269", "b": 0, "u": "https://xenoblade.fandom.com/wiki/FN_Site_514", "t": "FN Site 514"}
 {"id": "xenoblade|6270", "b": 0, "u": "https://xenoblade.fandom.com/wiki/FN_Site_515", "t": "FN Site 515"}
 {"id": "xenoblade|6272", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Everwhelm_Falls", "t": "Everwhelm Falls"}
-{"id": "xenoblade|6273", "b": 1, "n": "Eutropio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eutropio%2C_the_Sea_Rumble", "s": "Eutropio, the Sea Rumble (Japanese: , Uminari no Eutoropio) is a Tyrant in Xenoblade Chronicles X.", "t": "Eutropio, the Sea Rumble"}
+{"id": "xenoblade|6273", "u": "https://xenoblade.fandom.com/wiki/Eutropio%2C_the_Sea_Rumble", "t": "Eutropio, the Sea Rumble", "b": 1, "n": "Eutropio, the Sea Rumble", "p": [{"id": "energy_beam", "m": 1, "q": "Ether Laser Ether Ranged Single - - -", "c": "l"}], "x": ["ether arts", "ether wing", "ether shot", "ether bomber", "tail attack"], "f": [], "z": "", "st": "game", "s": "Eutropio, the Sea Rumble (Japanese: , Uminari no Eutoropio) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6274", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evil_Mephite", "t": "Evil Mephite"}
 {"id": "xenoblade|6275", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exubera_Stalactite", "t": "Exubera Stalactite"}
 {"id": "xenoblade|6276", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exploding_Pansy", "t": "Exploding Pansy"}
@@ -85,11 +85,11 @@
 {"id": "xenoblade|6278", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Extra-large_Cash_Box", "t": "Extra-large Cash Box"}
 {"id": "xenoblade|6279", "b": 0, "u": "https://xenoblade.fandom.com/wiki/FN_Prototype_3", "t": "FN Prototype 3"}
 {"id": "xenoblade|6280", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Europium_Petramand", "t": "Europium Petramand"}
-{"id": "xenoblade|6281", "b": 1, "n": "Eustachio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eustachio%2C_the_Eccentric", "s": "Eustachio, the Eccentric (Japanese: , Kikotsu no Eusutakio) is a Tyrant in Xenoblade Chronicles X.", "t": "Eustachio, the Eccentric"}
-{"id": "xenoblade|6282", "b": 1, "n": "Etutanne", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Etutanne%2C_the_Bloodthirsty", "s": "Etutanne, the Bloodthirsty (Japanese: , Kakketsu no Etutanne) is a Tyrant in Xenoblade Chronicles X.", "t": "Etutanne, the Bloodthirsty"}
-{"id": "xenoblade|6284", "b": 1, "n": "Experimental Composite Qmoeva", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Experimental_Composite_Qmoeva", "s": "The Experimental Composite Qmoeva (Japanese: , Fukugō Shiken-gata Kumūba) is a Tyrant in Xenoblade Chronicles X.", "t": "Experimental Composite Qmoeva"}
-{"id": "xenoblade|6285", "b": 1, "n": "Experimental Compact Zig", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Experimental_Compact_Zig", "s": "The Experimental Compact Zig (Japanese: , Kogata Shiken-gata Jigu) is a Tyrant in Xenoblade Chronicles X.", "t": "Experimental Compact Zig"}
-{"id": "xenoblade|6286", "b": 1, "n": "Experimental Second-Gen Zig", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Experimental_Second-Gen_Zig", "s": "The Experimental Second-Gen Zig (Japanese: , Dai-ni Sedai Shiken-gata Jigu) is a Tyrant in Xenoblade Chronicles X.", "t": "Experimental Second-Gen Zig"}
+{"id": "xenoblade|6281", "u": "https://xenoblade.fandom.com/wiki/Eustachio%2C_the_Eccentric", "t": "Eustachio, the Eccentric", "b": 1, "n": "Eustachio, the Eccentric", "p": [], "x": [], "f": [], "z": "none stated: Tyrant Cantor; no ability stated", "st": "game", "s": "Eustachio, the Eccentric (Japanese: , Kikotsu no Eusutakio) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|6282", "u": "https://xenoblade.fandom.com/wiki/Etutanne%2C_the_Bloodthirsty", "t": "Etutanne, the Bloodthirsty", "b": 1, "n": "Etutanne, the Bloodthirsty", "p": [], "x": ["tackle", "acid bolt", "mouth bolt strike", "flash", "electric attacks"], "f": [], "z": "", "st": "game", "s": "Etutanne, the Bloodthirsty (Japanese: , Kakketsu no Etutanne) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|6284", "u": "https://xenoblade.fandom.com/wiki/Experimental_Composite_Qmoeva", "t": "Experimental Composite Qmoeva", "b": 1, "n": "Experimental Composite Qmoeva", "p": [], "x": [], "f": [], "z": "none stated: Tyrant machine; no ability stated", "st": "game", "s": "The Experimental Composite Qmoeva (Japanese: , Fukugō Shiken-gata Kumūba) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|6285", "u": "https://xenoblade.fandom.com/wiki/Experimental_Compact_Zig", "t": "Experimental Compact Zig", "b": 1, "n": "Experimental Compact Zig", "p": [], "x": [], "f": [], "z": "none stated: Tyrant Zig machine; no ability stated", "st": "game", "s": "The Experimental Compact Zig (Japanese: , Kogata Shiken-gata Jigu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|6286", "u": "https://xenoblade.fandom.com/wiki/Experimental_Second-Gen_Zig", "t": "Experimental Second-Gen Zig", "b": 1, "n": "Experimental Second-Gen Zig", "p": [{"id": "energy_beam", "m": 1, "q": "Homing Beam Beam Ranged 2 Multiple - - Beam Gatling Beam Ranged 16 Single - Weapon", "c": "l"}], "x": [], "f": [], "z": "", "st": "game", "s": "The Experimental Second-Gen Zig (Japanese: , Dai-ni Sedai Shiken-gata Jigu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|6287", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evil_Gerrid", "t": "Evil Gerrid"}
 {"id": "xenoblade|6288", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Everfreeze_Ore", "t": "Everfreeze Ore"}
 {"id": "xenoblade|6289", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Extra_Armor", "t": "Extra Armor"}
@@ -194,9 +194,9 @@
 {"id": "xenoblade|6400", "b": 0, "u": "https://xenoblade.fandom.com/wiki/FILE-R0502NP", "t": "FILE-R0502NP"}
 {"id": "xenoblade|6403", "b": 0, "u": "https://xenoblade.fandom.com/wiki/FILE-R0602NP", "t": "FILE-R0602NP"}
 {"id": "xenoblade|6404", "b": 0, "u": "https://xenoblade.fandom.com/wiki/FILE-R0401CC", "t": "FILE-R0401CC"}
-{"id": "xenoblade|6406", "b": 1, "n": "Etoto", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Etoto", "s": "Etoto is an NPC in .", "t": "Etoto"}
-{"id": "xenoblade|6407", "b": 1, "n": "Evileye Mambor", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Evileye_Mambor", "s": "Evileye Mambor (Japanese: , Jagan no Nebyura) is a Unique Monster in .", "t": "Evileye Mambor"}
-{"id": "xenoblade|6408", "b": 1, "n": "Excavator Darius", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Excavator_Darius", "s": "Excavator Darius (Japanese: , Anahori no Hepuri) is a Unique Monster in .", "t": "Excavator Darius"}
+{"id": "xenoblade|6406", "u": "https://xenoblade.fandom.com/wiki/Etoto", "t": "Etoto", "b": 1, "n": "Etoto", "p": [], "x": [], "f": [], "z": "none stated: NPC Nopon at canteen; no ability stated", "st": "game", "s": "Etoto is an NPC in . She is a Nopon who can be found at Rumbletum Canteen in the Argentum Trade Guild.", "fq": ""}
+{"id": "xenoblade|6407", "u": "https://xenoblade.fandom.com/wiki/Evileye_Mambor", "t": "Evileye Mambor", "b": 1, "n": "Evileye Mambor", "p": [], "x": ["skin upgrade"], "f": [], "z": "", "st": "game", "s": "Evileye Mambor (Japanese: , Jagan no Nebyura) is a Unique Monster in .", "fq": ""}
+{"id": "xenoblade|6408", "u": "https://xenoblade.fandom.com/wiki/Excavator_Darius", "t": "Excavator Darius", "b": 1, "n": "Excavator Darius", "p": [], "x": [], "f": [], "z": "none stated: Unique monster; no ability stated", "st": "game", "s": "Excavator Darius (Japanese: , Anahori no Hepuri) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|6409", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Refinery_Corridor", "t": "Ether Refinery Corridor"}
 {"id": "xenoblade|6410", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Separation_Tanks", "t": "Ether Separation Tanks"}
 {"id": "xenoblade|6411", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fable_Rock", "t": "Fable Rock"}
@@ -206,8 +206,8 @@
 {"id": "xenoblade|6415", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Executioner%27s_Sword", "t": "Executioner's Sword"}
 {"id": "xenoblade|6416", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fabel_Bufa", "t": "Fabel Bufa"}
 {"id": "xenoblade|6417", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_R%26D_Revolution", "t": "Ether R&D Revolution"}
-{"id": "xenoblade|6419", "b": 1, "n": "Eyvan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eyvan", "s": "Eyvan is an NPC in .", "t": "Eyvan"}
-{"id": "xenoblade|6420", "b": 1, "n": "Evart", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Evart", "s": "Evart is an NPC in .", "t": "Evart"}
+{"id": "xenoblade|6419", "u": "https://xenoblade.fandom.com/wiki/Eyvan", "t": "Eyvan", "b": 1, "n": "Eyvan", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Eyvan is an NPC in . Eyvan is a Gormotti who can be found at the Saets Lumber Co.", "fq": ""}
+{"id": "xenoblade|6420", "u": "https://xenoblade.fandom.com/wiki/Evart", "t": "Evart", "b": 1, "n": "Evart", "p": [], "x": [], "f": [], "z": "none stated: quest giver, no ability stated", "st": "game", "s": "Evart is an NPC in . Evart is a Tantalese who can be found at the Theospiti Temple Ruins in the Kingdom of Tantal.", "fq": ""}
 {"id": "xenoblade|6421", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Events_Theater", "t": "Events Theater"}
 {"id": "xenoblade|6422", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evasion_Focus", "t": "Evasion Focus"}
 {"id": "xenoblade|6423", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Tank_Key", "t": "Ether Tank Key"}
@@ -215,7 +215,7 @@
 {"id": "xenoblade|6426", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ether_Mod", "t": "Ether Mod"}
 {"id": "xenoblade|6427", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evasion_Mod", "t": "Evasion Mod"}
 {"id": "xenoblade|6428", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exquisite_Spiral", "t": "Exquisite Spiral"}
-{"id": "xenoblade|6429", "b": 1, "n": "Etta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Etta", "s": "Etta is an NPC in .", "t": "Etta"}
+{"id": "xenoblade|6429", "u": "https://xenoblade.fandom.com/wiki/Etta", "t": "Etta", "b": 1, "n": "Etta", "p": [], "x": [], "f": [], "z": "none stated: shop owner, no ability stated", "st": "game", "s": "Etta is an NPC in . She is an Ardainian who can be found in the Ayvill Shopping District of Alba Cavanich in the Empire of Mor Ardain.", "fq": ""}
 {"id": "xenoblade|6430", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Fabulously_Fierce_Hat", "t": "Fabulously Fierce Hat"}
 {"id": "xenoblade|6431", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Extra_Game_Options", "t": "Extra Game Options"}
 {"id": "xenoblade|6432", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Expansion_Pass", "t": "Expansion Pass"}
@@ -232,9 +232,9 @@
 {"id": "xenoblade|6445", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exotic_Watch", "t": "Exotic Watch"}
 {"id": "xenoblade|6446", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exotic_Bottoms", "t": "Exotic Bottoms"}
 {"id": "xenoblade|6447", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Exotic_Sandals", "t": "Exotic Sandals"}
-{"id": "xenoblade|6448", "b": 1, "n": "Evelen", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Evelen", "s": "Evelen (Japanese: , Shiishii) is a Nopon in .", "t": "Evelen"}
+{"id": "xenoblade|6448", "u": "https://xenoblade.fandom.com/wiki/Evelen", "t": "Evelen", "b": 1, "n": "Evelen", "p": [], "x": [], "f": [], "z": "none stated: Nopon ponspector and quest giver, no ability stated", "st": "game", "s": "Evelen (Japanese: , Shiishii) is a Nopon in .", "fq": ""}
 {"id": "xenoblade|6449", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evelen_on_the_Edge", "t": "Evelen on the Edge"}
-{"id": "xenoblade|6450", "b": 1, "n": "Eunes", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Eunes", "s": "Eunes is a NPC in .", "t": "Eunes"}
+{"id": "xenoblade|6450", "u": "https://xenoblade.fandom.com/wiki/Eunes", "t": "Eunes", "b": 1, "n": "Eunes", "p": [], "x": [], "f": [], "z": "none stated: Ardainian soldier NPC, no ability stated", "st": "game", "s": "Eunes is a NPC in . He is an Ardainian soldier who can be found at the Ardainian Garrison in Temperantia.", "fq": ""}
 {"id": "xenoblade|6455", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Executor", "t": "Executor"}
 {"id": "xenoblade|6456", "b": 0, "u": "", "t": "", "z": "no source page: page title NO-SOURCE; no resolvable page"}
 {"id": "xenoblade|6457", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Evello_Mortem_Tyrannis", "t": "Evello Mortem Tyrannis"}
@@ -247,4 +247,4 @@
 {"id": "xenoblade|6469", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ever-Revolfin", "t": "Ever-Revolfin"}
 {"id": "xenoblade|6470", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Etrekt_Ageshu", "t": "Etrekt Ageshu"}
 {"id": "xenoblade|6473", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Explosive_Plambus_Powder", "t": "Explosive Plambus Powder"}
-{"id": "xenoblade|6474", "b": 1, "n": "Evolved Sentry", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Evolved_Sentry", "s": "Evolved Sentry is a Quest Exclusive Boss in .", "t": "Evolved Sentry"}
+{"id": "xenoblade|6474", "u": "https://xenoblade.fandom.com/wiki/Evolved_Sentry", "t": "Evolved Sentry", "b": 1, "n": "Evolved Sentry", "p": [], "x": ["auto-attack", "raider's blade", "machine gun sweep", "three-gun salute", "machine gun sweep mk. ii", "enraged"], "f": [], "z": "", "st": "game", "s": "Evolved Sentry is a Quest Exclusive Boss in .", "fq": ""}

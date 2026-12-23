@@ -29,7 +29,7 @@
 {"id": "world-of-warcraft|261469", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Elite%3A_The_War_Within_Season_3", "t": "Elite: The War Within Season 3"}
 {"id": "world-of-warcraft|261481", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Elite%3A_Midnight_Season_1", "t": "Elite: Midnight Season 1"}
 {"id": "world-of-warcraft|261486", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Elite%3A_Midnight_Season_2", "t": "Elite: Midnight Season 2"}
-{"id": "world-of-warcraft|261500", "b": 1, "n": "Elmira Moonsurge", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Elmira_Moonsurge", "s": "Elmira Moonsurge is an ally card from the War of the Elements set.", "t": "Elmira Moonsurge"}
+{"id": "world-of-warcraft|261500", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Elmira_Moonsurge", "t": "Elmira Moonsurge"}
 {"id": "world-of-warcraft|261501", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Elwynn_kobolds", "t": "Elwynn kobolds"}
 {"id": "world-of-warcraft|261508", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Elune%27s_Fires", "t": "Elune's Fires"}
 {"id": "world-of-warcraft|261546", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Elusive_Moonfang_Dreamsaber", "t": "Elusive Moonfang Dreamsaber"}
@@ -50,7 +50,7 @@
 {"id": "world-of-warcraft|261798", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empowered_Boneguard", "t": "Empowered Boneguard"}
 {"id": "world-of-warcraft|261801", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empowered_Tinderbox", "t": "Empowered Tinderbox"}
 {"id": "world-of-warcraft|261808", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empowered_Flame", "t": "Empowered Flame"}
-{"id": "world-of-warcraft|261812", "b": 1, "n": "He's a bad guy. Moira less.\nThe Emperor Thaurissan", "p": [], "x": [], "f": [], "z": "none stated: leader ability adds Burn to allies attacks, no pool power", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Emperor_Thaurissan_%28Rumble%29", "s": "The Emperor Thaurissan is a leader unit of the Blackrock family.", "t": "Emperor Thaurissan (Rumble)"}
+{"id": "world-of-warcraft|261812", "u": "https://warcraft.wiki.gg/wiki/Emperor_Thaurissan_%28Rumble%29", "t": "Emperor Thaurissan (Rumble)", "b": 1, "n": "Emperor Thaurissan", "p": [], "x": ["fiery weapon enchant", "incinerate", "lava spike", "hubris", "moira's wit", "ground slam", "magma pillar", "eruption", "ranged aoe", "fire magic"], "f": [], "z": "", "st": "game", "s": "He's a bad guy. Moira less.", "fq": ""}
 {"id": "world-of-warcraft|261821", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empowered_Mulch", "t": "Empowered Mulch"}
 {"id": "world-of-warcraft|261824", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empowered_Eye_of_Gul%27dan", "t": "Empowered Eye of Gul'dan"}
 {"id": "world-of-warcraft|261826", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empowered_Attendant", "t": "Empowered Attendant"}
@@ -71,7 +71,7 @@
 {"id": "world-of-warcraft|261906", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empowering_Crystal_of_Anub%27ikkaj", "t": "Empowering Crystal of Anub'ikkaj"}
 {"id": "world-of-warcraft|261940", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Enchant_Chest_-_Waking_Stats", "t": "Enchant Chest - Waking Stats"}
 {"id": "world-of-warcraft|261942", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Enchant_Chest_-_Reserve_of_Intellect", "t": "Enchant Chest - Reserve of Intellect"}
-{"id": "world-of-warcraft|261947", "b": 1, "n": "Empurror", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Empurror", "s": "Empurror is a purrkin located on a ledge north of the Oasis in K'aresh looking at the Vanquisher's Wake island.", "t": "Empurror"}
+{"id": "world-of-warcraft|261947", "u": "https://warcraft.wiki.gg/wiki/Empurror", "t": "Empurror", "b": 1, "n": "Empurror", "p": [], "x": [], "f": [], "z": "none stated: named purrkin pet, no ability stated", "st": "game", "s": "Empurror is a purrkin located on a ledge north of the Oasis in K'aresh looking at the Vanquisher's Wake island.", "fq": ""}
 {"id": "world-of-warcraft|261954", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empty_Mysterious_Potion", "t": "Empty Mysterious Potion"}
 {"id": "world-of-warcraft|261962", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Empty_Manacell", "t": "Empty Manacell"}
 {"id": "world-of-warcraft|261968", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Enamored_Soulwing", "t": "Enamored Soulwing"}
@@ -89,7 +89,7 @@
 {"id": "world-of-warcraft|262117", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Enchanted_Ledger", "t": "Enchanted Ledger"}
 {"id": "world-of-warcraft|262176", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Enchanted_Mooncloth_Bag", "t": "Enchanted Mooncloth Bag"}
 {"id": "world-of-warcraft|262188", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Endless_Possibility", "t": "Endless Possibility"}
-{"id": "world-of-warcraft|262199", "b": 1, "n": "Endiri Dawnsurge", "p": [], "x": ["holy_combat"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Endiri_Dawnsurge", "s": "Endiri Dawnsurge is an Arathi located in Mereldar in Hallowfall.", "t": "Endiri Dawnsurge"}
+{"id": "world-of-warcraft|262199", "u": "https://warcraft.wiki.gg/wiki/Endiri_Dawnsurge", "t": "Endiri Dawnsurge", "b": 1, "n": "Endiri Dawnsurge", "p": [], "x": ["avenging wrath", "crusader strike", "divine storm", "holy damage"], "f": [], "z": "", "st": "game", "s": "Endiri Dawnsurge is an Arathi located in Mereldar in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|262261", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Energized_Scrap_Pup", "t": "Energized Scrap Pup"}
 {"id": "world-of-warcraft|262275", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Energized_Folio", "t": "Energized Folio"}
 {"id": "world-of-warcraft|262277", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Energy_Splinter", "t": "Energy Splinter"}
@@ -149,13 +149,13 @@
 {"id": "world-of-warcraft|263916", "b": 0, "u": "", "t": "", "z": "no source page: enum table, no page"}
 {"id": "world-of-warcraft|264027", "b": 0, "u": "", "t": "", "z": "no source page: enum table, no page"}
 {"id": "world-of-warcraft|264054", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Equinox_Reach", "t": "Equinox Reach"}
-{"id": "world-of-warcraft|264067", "b": 1, "n": "Hallowfall\nEoghan Knatley", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Eoghan_Knatley", "s": "Eoghan Knatley is an Arathi stationed at Beledar's Bounty in Hallowfall.", "t": "Eoghan Knatley"}
+{"id": "world-of-warcraft|264067", "u": "https://warcraft.wiki.gg/wiki/Eoghan_Knatley", "t": "Eoghan Knatley", "b": 1, "n": "Eoghan Knatley", "p": [], "x": [], "f": [], "z": "none stated: Arathi soldier, no ability stated", "st": "game", "s": "Hallowfall Eoghan Knatley is an Arathi stationed at Beledar's Bounty in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|264073", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Epic_Edition%3A_Voidlight_Surger", "t": "Epic Edition: Voidlight Surger"}
 {"id": "world-of-warcraft|264192", "b": 0, "u": "", "t": "", "z": "no source page: enum table, no page"}
 {"id": "world-of-warcraft|264209", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ephemeral_Star_Ooze", "t": "Ephemeral Star Ooze"}
 {"id": "world-of-warcraft|264211", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Epaulets_of_Overwhelming_Force", "t": "Epaulets of Overwhelming Force"}
 {"id": "world-of-warcraft|264215", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Escaped_Podling", "t": "Escaped Podling"}
-{"id": "world-of-warcraft|264231", "b": 1, "n": "__NOTOC__\nErrick Ryston", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Errick_Ryston", "s": "__NOTOC__ Errick Ryston is an Arathi located in the Lightspark Commissary in Hallowfall.", "t": "Errick Ryston"}
+{"id": "world-of-warcraft|264231", "u": "https://warcraft.wiki.gg/wiki/Errick_Ryston", "t": "Errick Ryston", "b": 1, "n": "Errick Ryston", "p": [], "x": [], "f": [], "z": "none stated: Arathi caretaker and vendor, no ability stated", "st": "game", "s": "__NOTOC__ Errick Ryston is an Arathi located in the Lightspark Commissary in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|264234", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Escape_Line", "t": "Escape Line"}
 {"id": "world-of-warcraft|264245", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Escaped_Rat", "t": "Escaped Rat"}
 {"id": "world-of-warcraft|264304", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Essence_of_Yu%27lon", "t": "Essence of Yu'lon"}
@@ -173,7 +173,7 @@
 {"id": "world-of-warcraft|264581", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Evercore", "t": "Evercore"}
 {"id": "world-of-warcraft|264582", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Evergrove_Keeper", "t": "Evergrove Keeper"}
 {"id": "world-of-warcraft|264584", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Ever_Painting", "t": "Ever Painting"}
-{"id": "world-of-warcraft|264607", "b": 1, "n": "NPC\nEvermore", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Evermore", "s": "Evermore is a wolf located in the Valley of Strength in Orgrimmar.", "t": "Evermore"}
+{"id": "world-of-warcraft|264607", "u": "https://warcraft.wiki.gg/wiki/Evermore", "t": "Evermore", "b": 1, "n": "Evermore", "p": [], "x": [], "f": [], "z": "none stated: named wolf NPC, no ability stated", "st": "game", "s": "NPC Evermore is a wolf located in the Valley of Strength in Orgrimmar.", "fq": ""}
 {"id": "world-of-warcraft|264608", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Excavation_Site", "t": "Excavation Site"}
 {"id": "world-of-warcraft|264659", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Excessively_Bejeweled_Curio", "t": "Excessively Bejeweled Curio"}
 {"id": "world-of-warcraft|264667", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Excavator%27s_Haversack", "t": "Excavator's Haversack"}
@@ -181,7 +181,7 @@
 {"id": "world-of-warcraft|264718", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Expedited_Takeoff", "t": "Expedited Takeoff"}
 {"id": "world-of-warcraft|264719", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Exorcist", "t": "Exorcist"}
 {"id": "world-of-warcraft|264725", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Expanded_Intellect", "t": "Expanded Intellect"}
-{"id": "world-of-warcraft|264745", "b": 1, "n": "Executor Nizrek", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Executor_Nizrek", "s": "Executor Nizrek, codenamed the Vizier, is one of the three leaders of the Severed Threads conspiracy, the other two being Widow Arak'nai (the Weaver) and Anub'azal (the General).", "t": "Executor Nizrek"}
+{"id": "world-of-warcraft|264745", "u": "https://warcraft.wiki.gg/wiki/Executor_Nizrek", "t": "Executor Nizrek", "b": 1, "n": "Executor Nizrek", "p": [], "x": [], "f": [], "z": "none stated: Severed Threads leader and Vizier, no ability stated", "st": "game", "s": "Executor Nizrek, codenamed the Vizier, is one of the three leaders of the Severed Threads conspiracy, the other two being Widow Arak'nai (the Weaver) and Anub'azal (the General).", "fq": ""}
 {"id": "world-of-warcraft|264776", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Exile%27s_Hideaway", "t": "Exile's Hideaway", "z": ""}
 {"id": "world-of-warcraft|264786", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Exhausted_Hornswog", "t": "Exhausted Hornswog"}
 {"id": "world-of-warcraft|264789", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Executioner%27s_Mark", "t": "Executioner's Mark"}
@@ -215,7 +215,7 @@
 {"id": "world-of-warcraft|265103", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Faithful_Heal", "t": "Faithful Heal"}
 {"id": "world-of-warcraft|265104", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Faithful_Dispel", "t": "Faithful Dispel"}
 {"id": "world-of-warcraft|265116", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fallen_Moonkin", "t": "Fallen Moonkin", "z": ""}
-{"id": "world-of-warcraft|265190", "b": 1, "n": "mop\nFarmer Doran", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Farmer_Doran", "s": "Farmer Doran was a pandaren located on the lower level of the Golden Terrace at the Shrine of Two Moons in the Vale of Eternal Blossoms.", "t": "Farmer Doran"}
+{"id": "world-of-warcraft|265190", "u": "https://warcraft.wiki.gg/wiki/Farmer_Doran", "t": "Farmer Doran", "b": 1, "n": "Farmer Doran", "p": [], "x": [], "f": [], "z": "none stated: pandaren farmer NPC, gossip only, no ability stated", "st": "game", "s": "mop Farmer Doran was a pandaren located on the lower level of the Golden Terrace at the Shrine of Two Moons in the Vale of Eternal Blossoms.", "fq": ""}
 {"id": "world-of-warcraft|265191", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fang_of_the_Frenzied_Nightclaw", "t": "Fang of the Frenzied Nightclaw"}
 {"id": "world-of-warcraft|265207", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fangs_of_the_Queen", "t": "Fangs of the Queen"}
 {"id": "world-of-warcraft|265233", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Farm_Moth", "t": "Farm Moth"}
@@ -228,7 +228,7 @@
 {"id": "world-of-warcraft|265408", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fearless_Gladiator", "t": "Fearless Gladiator"}
 {"id": "world-of-warcraft|265411", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Favored_Citizen", "t": "Favored Citizen"}
 {"id": "world-of-warcraft|265412", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Favored_Novice", "t": "Favored Novice"}
-{"id": "world-of-warcraft|265417", "b": 1, "n": "Fawkes Peppergear", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Fawkes_Peppergear", "s": "Fawkes Peppergear is a goblin located upstairs in the Incontinental Hotel during Liberation of Undermine.", "t": "Fawkes Peppergear"}
+{"id": "world-of-warcraft|265417", "u": "https://warcraft.wiki.gg/wiki/Fawkes_Peppergear", "t": "Fawkes Peppergear", "b": 1, "n": "Fawkes Peppergear", "p": [], "x": [], "f": [], "z": "none stated: goblin crafting supplies vendor, no ability stated", "st": "game", "s": "Fawkes Peppergear is a goblin located upstairs in the Incontinental Hotel during Liberation of Undermine.", "fq": ""}
 {"id": "world-of-warcraft|265433", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Feast_of_Prey", "t": "Feast of Prey"}
 {"id": "world-of-warcraft|265437", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Featherweight_Brawler", "t": "Featherweight Brawler"}
 {"id": "world-of-warcraft|265457", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Fear_and_Loathing", "t": "Fear and Loathing"}

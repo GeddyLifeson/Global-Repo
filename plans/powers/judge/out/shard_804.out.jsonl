@@ -4,14 +4,14 @@
 {"id": "world-of-warcraft|298437", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tangled_Yarn_of_Secrets", "t": "Tangled Yarn of Secrets"}
 {"id": "world-of-warcraft|298438", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tangled_Blight_Pile", "t": "Tangled Blight Pile", "z": ""}
 {"id": "world-of-warcraft|298440", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Talvash%27s_Brilliant_Gold_Ring", "t": "Talvash's Brilliant Gold Ring"}
-{"id": "world-of-warcraft|298441", "b": 1, "u": "https://warcraft.wiki.gg/wiki/Tam%27kar", "t": "Tam'kar", "z": "none stated: only ordinary game combat abilities, no pool power", "n": "Tam'kar", "p": [], "x": [], "f": [], "st": "", "s": "Tam'kar is an ogre summoned in the by placing the Ogre Lightning Rod atop Boulder'gor and shooting it with Lightning Bolt 10 times. He dies automatically after "}
+{"id": "world-of-warcraft|298441", "u": "https://warcraft.wiki.gg/wiki/Tam%27kar", "t": "Tam'kar", "b": 1, "n": "Tam'kar", "p": [], "x": ["lightning magic"], "f": [], "z": "", "st": "game", "s": "Tam'kar is an ogre summoned in the Arathi Highlands by placing the [Ogre Lightning Rod] atop Boulder'gor and shooting it with [Lightning Bolt] 10 times.", "fq": ""}
 {"id": "world-of-warcraft|298442", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Talons_of_Krag%27wa%27s_Disciple", "t": "Talons of Krag'wa's Disciple"}
 {"id": "world-of-warcraft|298443", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tamed_Marsuul", "t": "Tamed Marsuul"}
 {"id": "world-of-warcraft|298444", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tamed_Panthara", "t": "Tamed Panthara"}
-{"id": "world-of-warcraft|298445", "b": 1, "n": "Talvfrida", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Talvfrida", "s": "Talvfrida is an earthen located in the Great Forge in Ironforge.", "t": "Talvfrida"}
+{"id": "world-of-warcraft|298445", "u": "https://warcraft.wiki.gg/wiki/Talvfrida", "t": "Talvfrida", "b": 1, "n": "Talvfrida", "p": [], "x": [], "f": [], "z": "none stated: earthen NPC, no ability stated", "st": "game", "s": "Talvfrida is an earthen located in the Great Forge in Ironforge.", "fq": ""}
 {"id": "world-of-warcraft|298447", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Talons_of_the_Hypogeal_Nemesis", "t": "Talons of the Hypogeal Nemesis"}
-{"id": "world-of-warcraft|298452", "b": 1, "n": "Undermine\n__NOTOC__\nTally Doublespeak", "p": [], "x": ["buff-allies"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tally_Doublespeak", "s": "__NOTOC__ Tally Doublespeak is a goblin located at Hovel Hill in the Undermine.", "t": "Tally Doublespeak"}
-{"id": "world-of-warcraft|298454", "b": 1, "n": "Talltail", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Talltail", "s": "Talltail is a house cat located in the Shikaar Highlands in the Ohn'ahran Plains.", "t": "Talltail"}
+{"id": "world-of-warcraft|298452", "u": "https://warcraft.wiki.gg/wiki/Tally_Doublespeak", "t": "Tally Doublespeak", "b": 1, "n": "Tally Doublespeak", "p": [], "x": ["weapon coating", "leaping attack", "rally buff"], "f": [], "z": "", "st": "game", "s": "Undermine __NOTOC__ Tally Doublespeak is a goblin located at Hovel Hill in the Undermine.", "fq": ""}
+{"id": "world-of-warcraft|298454", "u": "https://warcraft.wiki.gg/wiki/Talltail", "t": "Talltail", "b": 1, "n": "Talltail", "p": [], "x": [], "f": [], "z": "none stated: house cat, no ability stated", "st": "game", "s": "Talltail is a house cat located in the Shikaar Highlands in the Ohn'ahran Plains.", "fq": ""}
 {"id": "world-of-warcraft|298455", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tamed_Wolf", "t": "Tamed Wolf"}
 {"id": "world-of-warcraft|298456", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tamed_Raptor", "t": "Tamed Raptor"}
 {"id": "world-of-warcraft|298457", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tamed_Cat", "t": "Tamed Cat"}
@@ -41,12 +41,12 @@
 {"id": "world-of-warcraft|298487", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Prayer_Bead_II", "t": "Tarnished Prayer Bead II", "z": ""}
 {"id": "world-of-warcraft|298488", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Prayer_Bead_III", "t": "Tarnished Prayer Bead III", "z": ""}
 {"id": "world-of-warcraft|298489", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tapped_Shadowforge_Keg", "t": "Tapped Shadowforge Keg", "z": ""}
-{"id": "world-of-warcraft|298490", "b": 1, "n": "Tarig", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tarig", "s": "Tarig is an earthen located in the Forgegrounds in Dornogal.", "t": "Tarig"}
-{"id": "world-of-warcraft|298491", "b": 1, "n": "__NOTOC__\nTarib", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tarib", "s": "__NOTOC__ Tarib is an earthen mining trainer located in the Forgegrounds in Dornogal.", "t": "Tarib"}
+{"id": "world-of-warcraft|298490", "u": "https://warcraft.wiki.gg/wiki/Tarig", "t": "Tarig", "b": 1, "n": "Tarig", "p": [], "x": [], "f": [], "z": "none stated: earthen NPC, no ability stated", "st": "game", "s": "Tarig is an earthen located in the Forgegrounds in Dornogal.", "fq": ""}
+{"id": "world-of-warcraft|298491", "u": "https://warcraft.wiki.gg/wiki/Tarib", "t": "Tarib", "b": 1, "n": "Tarib", "p": [], "x": [], "f": [], "z": "none stated: mining trainer, no ability stated", "st": "game", "s": "__NOTOC__ Tarib is an earthen mining trainer located in the Forgegrounds in Dornogal.", "fq": ""}
 {"id": "world-of-warcraft|298492", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tar-Coated_Gauntlets", "t": "Tar-Coated Gauntlets"}
 {"id": "world-of-warcraft|298493", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Targeted_Purification_Protocols", "t": "Targeted Purification Protocols", "z": ""}
 {"id": "world-of-warcraft|298494", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tar-Coated_Bindings", "t": "Tar-Coated Bindings"}
-{"id": "world-of-warcraft|298496", "b": 1, "n": "Tara Steelstrike", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tara_Steelstrike", "s": "Tara Steelstrike is an Arathi located in Mereldar in Hallowfall.", "t": "Tara Steelstrike"}
+{"id": "world-of-warcraft|298496", "u": "https://warcraft.wiki.gg/wiki/Tara_Steelstrike", "t": "Tara Steelstrike", "b": 1, "n": "Tara Steelstrike", "p": [], "x": [], "f": [], "z": "none stated: Arathi NPC, no ability stated", "st": "game", "s": "Tara Steelstrike is an Arathi located in Mereldar in Hallowfall.", "fq": ""}
 {"id": "world-of-warcraft|298499", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarasek_Boarder", "t": "Tarasek Boarder"}
 {"id": "world-of-warcraft|298500", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Bronze_Scale", "t": "Tarnished Bronze Scale", "z": ""}
 {"id": "world-of-warcraft|298501", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Horn", "t": "Tarnished Horn"}
@@ -58,7 +58,7 @@
 {"id": "world-of-warcraft|298509", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarasek_Frostclaw", "t": "Tarasek Frostclaw"}
 {"id": "world-of-warcraft|298510", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarasek_Plunderer", "t": "Tarasek Plunderer"}
 {"id": "world-of-warcraft|298511", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarasek_Skullbreaker", "t": "Tarasek Skullbreaker"}
-{"id": "world-of-warcraft|298512", "b": 1, "n": "Tarbonara Fizzlecrank", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tarbonara_Fizzlecrank", "s": "Tarbonara Fizzlecrank is the lead conspirator in the assassination of Rosebud Gallywix at the Gallagio's opening party.", "t": "Tarbonara Fizzlecrank"}
+{"id": "world-of-warcraft|298512", "u": "https://warcraft.wiki.gg/wiki/Tarbonara_Fizzlecrank", "t": "Tarbonara Fizzlecrank", "b": 1, "n": "Tarbonara Fizzlecrank", "p": [], "x": [], "f": [], "z": "none stated: conspirator, no ability stated", "st": "game", "s": "Tarbonara Fizzlecrank is the lead conspirator in the assassination of Rosebud Gallywix at the Gallagio's opening party.", "fq": ""}
 {"id": "world-of-warcraft|298514", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarasek_Looter", "t": "Tarasek Looter"}
 {"id": "world-of-warcraft|298515", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tar-Sealed_Scroll", "t": "Tar-Sealed Scroll"}
 {"id": "world-of-warcraft|298516", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Vrykul_Cleaver", "t": "Tarnished Vrykul Cleaver"}
@@ -67,7 +67,7 @@
 {"id": "world-of-warcraft|298519", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Mural", "t": "Tarnished Mural", "z": ""}
 {"id": "world-of-warcraft|298521", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tanglewood_Ancient", "t": "Tanglewood Ancient"}
 {"id": "world-of-warcraft|298522", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Taproot_Ribs", "t": "Taproot Ribs"}
-{"id": "world-of-warcraft|298523", "b": 1, "n": "Tarhu the Ransacker", "p": [], "x": ["void scavengers"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tarhu_the_Ransacker", "s": "Tarhu the Ransacker is an ethereal located in the Magisters' Park on the Isle of Quel'Danas.", "t": "Tarhu the Ransacker"}
+{"id": "world-of-warcraft|298523", "u": "https://warcraft.wiki.gg/wiki/Tarhu_the_Ransacker", "t": "Tarhu the Ransacker", "b": 1, "n": "Tarhu the Ransacker", "p": [], "x": ["shadow magic", "ethereal"], "f": [], "z": "", "st": "game", "s": "Tarhu the Ransacker is an ethereal located in the Magisters' Park on the Isle of Quel'Danas.", "fq": ""}
 {"id": "world-of-warcraft|298524", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Gold_Locket", "t": "Tarnished Gold Locket"}
 {"id": "world-of-warcraft|298535", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Dawnlit_Commander%27s_Armplates", "t": "Tarnished Dawnlit Commander's Armplates"}
 {"id": "world-of-warcraft|298536", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Dawnlit_Commander%27s_Breastplate", "t": "Tarnished Dawnlit Commander's Breastplate"}
@@ -96,7 +96,7 @@
 {"id": "world-of-warcraft|298596", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarasek_Stormclaw", "t": "Tarasek Stormclaw"}
 {"id": "world-of-warcraft|298597", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Amani_Glaive", "t": "Tarnished Amani Glaive", "z": ""}
 {"id": "world-of-warcraft|298598", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarnished_Pearl", "t": "Tarnished Pearl"}
-{"id": "world-of-warcraft|298599", "b": 1, "n": "Eversong Woods\nTarina the Tempest", "p": [], "x": ["lightning bolt"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tarina_the_Tempest", "s": "Tarina the Tempest is a naga located at the Sunset Strand in Eversong Woods.", "t": "Tarina the Tempest"}
+{"id": "world-of-warcraft|298599", "u": "https://warcraft.wiki.gg/wiki/Tarina_the_Tempest", "t": "Tarina the Tempest", "b": 1, "n": "Tarina the Tempest", "p": [], "x": ["lightning magic", "curse"], "f": [], "z": "", "st": "game", "s": "Eversong Woods Tarina the Tempest is a naga located at the Sunset Strand in Eversong Woods.", "fq": ""}
 {"id": "world-of-warcraft|298603", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Targus_Roughblade", "t": "Targus Roughblade"}
 {"id": "world-of-warcraft|298604", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tar%27gak_the_Felcrazed", "t": "Tar'gak the Felcrazed"}
 {"id": "world-of-warcraft|298605", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tania_Falan", "t": "Tania Falan"}
@@ -126,15 +126,15 @@
 {"id": "world-of-warcraft|298638", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tavern_Music_Soundtrack", "t": "Tavern Music Soundtrack"}
 {"id": "world-of-warcraft|298639", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tax", "t": "Tax"}
 {"id": "world-of-warcraft|298641", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tasty_Mussel", "t": "Tasty Mussel"}
-{"id": "world-of-warcraft|298642", "b": 1, "n": "Azure Span\nTata", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tata", "s": "Tata is a tuskarr child located on a boat in Kauriq Gleamlet in the Azure Span.", "t": "Tata"}
+{"id": "world-of-warcraft|298642", "u": "https://warcraft.wiki.gg/wiki/Tata", "t": "Tata", "b": 1, "n": "Tata", "p": [], "x": [], "f": [], "z": "none stated: tuskarr child, no ability stated", "st": "game", "s": "Azure Span Tata is a tuskarr child located on a boat in Kauriq Gleamlet in the Azure Span.", "fq": ""}
 {"id": "world-of-warcraft|298643", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tassets_of_Channeled_Fury", "t": "Tassets of Channeled Fury"}
 {"id": "world-of-warcraft|298644", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tattered_Goblin_Cap", "t": "Tattered Goblin Cap"}
 {"id": "world-of-warcraft|298645", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tattered_Standard", "t": "Tattered Standard"}
 {"id": "world-of-warcraft|298649", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tarragon_Soda", "t": "Tarragon Soda"}
 {"id": "world-of-warcraft|298650", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tauren_Sunhoof", "t": "Tauren Sunhoof"}
 {"id": "world-of-warcraft|298651", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tattered_Theater_Hood", "t": "Tattered Theater Hood"}
-{"id": "world-of-warcraft|298652", "b": 1, "n": "Undermine\nTaskmaster Zendu", "p": [], "x": ["bloodlust"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Taskmaster_Zendu", "s": "Taskmaster Zendu is the worldsoul memory of a zandalari troll located in the Undermine during Worldsoul Memory: Kaja'mite Contact event.", "t": "Taskmaster Zendu"}
-{"id": "world-of-warcraft|298653", "b": 1, "n": "Zul'Aman\nTavikko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tavikko", "s": "Tavikko is a forest troll innkeeper located in Amani'Zar Village in Zul'Aman.", "t": "Tavikko"}
+{"id": "world-of-warcraft|298652", "u": "https://warcraft.wiki.gg/wiki/Taskmaster_Zendu", "t": "Taskmaster Zendu", "b": 1, "n": "Taskmaster Zendu", "p": [], "x": ["bloodlust", "lightning magic", "storm slash"], "f": [], "z": "", "st": "game", "s": "Undermine Taskmaster Zendu is the worldsoul memory of a zandalari troll located in the Undermine during Worldsoul Memory: Kaja'mite Contact event.", "fq": ""}
+{"id": "world-of-warcraft|298653", "u": "https://warcraft.wiki.gg/wiki/Tavikko", "t": "Tavikko", "b": 1, "n": "Tavikko", "p": [], "x": [], "f": [], "z": "none stated: innkeeper, no ability stated", "st": "game", "s": "Zul'Aman Tavikko is a forest troll innkeeper located in Amani'Zar Village in Zul'Aman.", "fq": ""}
 {"id": "world-of-warcraft|298655", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Taunka_Artifact", "t": "Taunka Artifact"}
 {"id": "world-of-warcraft|298660", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tavern_Fixings", "t": "Tavern Fixings"}
 {"id": "world-of-warcraft|298661", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Taz%27Rah%27s_Cosmic_Edge", "t": "Taz'Rah's Cosmic Edge"}
@@ -168,10 +168,10 @@
 {"id": "world-of-warcraft|298708", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Lingering_Ancestors", "t": "Technique: Glyph of Lingering Ancestors"}
 {"id": "world-of-warcraft|298709", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Evaporation", "t": "Technique: Glyph of Evaporation"}
 {"id": "world-of-warcraft|298713", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tear_Down_the_Mighty", "t": "Tear Down the Mighty"}
-{"id": "world-of-warcraft|298719", "b": 1, "n": "Teacher Zas'rush", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Teacher_Zas%27rush", "s": "Teacher Zas'rush is a nerubian located in the Silken Ward in Azj-Kahet.", "t": "Teacher Zas'rush"}
+{"id": "world-of-warcraft|298719", "u": "https://warcraft.wiki.gg/wiki/Teacher_Zas%27rush", "t": "Teacher Zas'rush", "b": 1, "n": "Teacher Zas'rush", "p": [], "x": [], "f": [], "z": "none stated: nerubian NPC in Silken Ward, no ability stated", "st": "game", "s": "Teacher Zas'rush is a nerubian located in the Silken Ward in Azj-Kahet.", "fq": ""}
 {"id": "world-of-warcraft|298722", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Teatuft_Tamer", "t": "Teatuft Tamer"}
 {"id": "world-of-warcraft|298723", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Teal_Snapdragon_Treat", "t": "Teal Snapdragon Treat"}
-{"id": "world-of-warcraft|298724", "b": 1, "n": "Technician Rinklefuse", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Technician_Rinklefuse", "s": "Technician Rinklefuse is a goblin located at the Gallagio in the Undermine.", "t": "Technician Rinklefuse"}
+{"id": "world-of-warcraft|298724", "u": "https://warcraft.wiki.gg/wiki/Technician_Rinklefuse", "t": "Technician Rinklefuse", "b": 1, "n": "Technician Rinklefuse", "p": [], "x": [], "f": [], "z": "none stated: goblin NPC offering taxi service, no ability stated", "st": "game", "s": "Technician Rinklefuse is a goblin located at the Gallagio in the Undermine.", "fq": ""}
 {"id": "world-of-warcraft|298725", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Contract%3A_The_Cartels_of_Undermine", "t": "Technique: Contract: The Cartels of Undermine"}
 {"id": "world-of-warcraft|298726", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Contract%3A_Council_of_Dornogal", "t": "Technique: Contract: Council of Dornogal"}
 {"id": "world-of-warcraft|298727", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Contract%3A_Assembly_of_the_Deeps", "t": "Technique: Contract: Assembly of the Deeps"}
@@ -206,11 +206,11 @@
 {"id": "world-of-warcraft|298756", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Festering_Blood", "t": "Technique: Glyph of Festering Blood"}
 {"id": "world-of-warcraft|298757", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Loud_Horn", "t": "Technique: Glyph of Loud Horn"}
 {"id": "world-of-warcraft|298760", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Long_Winter", "t": "Technique: Glyph of Long Winter"}
-{"id": "world-of-warcraft|298761", "b": 1, "n": "Orgrimmar\nTazkan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Tazkan", "s": "Tazkan is a Zandalari troll located in the Drag in Orgrimmar during Children's Week.", "t": "Tazkan"}
+{"id": "world-of-warcraft|298761", "u": "https://warcraft.wiki.gg/wiki/Tazkan", "t": "Tazkan", "b": 1, "n": "Tazkan", "p": [], "x": [], "f": [], "z": "none stated: Zandalari troll NPC, no ability stated", "st": "game", "s": "Orgrimmar Tazkan is a Zandalari troll located in the Drag in Orgrimmar during Children's Week.", "fq": ""}
 {"id": "world-of-warcraft|298762", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Sprouting_Mushroom", "t": "Technique: Glyph of Sprouting Mushroom"}
 {"id": "world-of-warcraft|298764", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tazavesh_Shipping_Manifest", "t": "Tazavesh Shipping Manifest"}
 {"id": "world-of-warcraft|298765", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Tazavesh_Lookout%27s_Mace", "t": "Tazavesh Lookout's Mace"}
-{"id": "world-of-warcraft|298767", "b": 1, "n": "Technician Om'latif", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Technician_Om%27latif", "s": "Technician Om'latif is a broker located at the Atrium on K'aresh.", "t": "Technician Om'latif"}
+{"id": "world-of-warcraft|298767", "u": "https://warcraft.wiki.gg/wiki/Technician_Om%27latif", "t": "Technician Om'latif", "b": 1, "n": "Technician Om'latif", "p": [], "x": [], "f": [], "z": "none stated: broker NPC, former warpweaver by job only, no ability", "st": "game", "s": "Technician Om'latif is a broker located at the Atrium on K'aresh.", "fq": ""}
 {"id": "world-of-warcraft|298768", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Enduring_Deceit", "t": "Technique: Glyph of Enduring Deceit"}
 {"id": "world-of-warcraft|298769", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_the_Lean_Pack", "t": "Technique: Glyph of the Lean Pack"}
 {"id": "world-of-warcraft|298770", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Glyph_of_Condensation", "t": "Technique: Glyph of Condensation"}
@@ -238,7 +238,7 @@
 {"id": "world-of-warcraft|298799", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Teal_Suramar_Seat_Cushion", "t": "Teal Suramar Seat Cushion"}
 {"id": "world-of-warcraft|298806", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Contract%3A_Zul%27jarra%27s_Forces", "t": "Technique: Contract: Zul'jarra's Forces"}
 {"id": "world-of-warcraft|298807", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Draconic_Missive_of_Ingenuity", "t": "Technique: Draconic Missive of Ingenuity"}
-{"id": "world-of-warcraft|298810", "b": 1, "n": "Apprentice Telethayon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Apprentice_Telethayon", "s": "Apprentice Telethayon was one of Magister Duskwither's apprentice.", "t": "Apprentice Telethayon"}
+{"id": "world-of-warcraft|298810", "u": "https://wowpedia.fandom.com/wiki/Apprentice_Telethayon", "t": "Apprentice Telethayon", "b": 1, "n": "Apprentice Telethayon", "p": [], "x": ["undead"], "f": [], "z": "", "st": "game", "s": "Apprentice Telethayon was one of Magister Duskwither's apprentice.", "fq": ""}
 {"id": "world-of-warcraft|298812", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Winding_Slitherdrake%3A_White_Hair", "t": "Technique: Winding Slitherdrake: White Hair"}
 {"id": "world-of-warcraft|298813", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Verdant_Combatant%27s_Emblem", "t": "Technique: Verdant Combatant's Emblem"}
 {"id": "world-of-warcraft|298814", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Technique%3A_Verdant_Combatant%27s_Insignia_of_Alacrity", "t": "Technique: Verdant Combatant's Insignia of Alacrity"}

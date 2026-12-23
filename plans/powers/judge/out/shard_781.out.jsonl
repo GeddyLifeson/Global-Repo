@@ -63,7 +63,7 @@
 {"id": "world-of-warcraft|290416", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarlet_Monastery%3A_Platinum", "t": "Scarlet Monastery: Platinum"}
 {"id": "world-of-warcraft|290417", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarlet_Halls%3A_Platinum", "t": "Scarlet Halls: Platinum"}
 {"id": "world-of-warcraft|290418", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scared_Civilian", "t": "Scared Civilian"}
-{"id": "world-of-warcraft|290420", "b": 1, "n": "Zereth Mortis\nScaphio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Scaphio", "s": "Scaphio is a bufonid located in Dimensional Falls in Zereth Mortis.", "t": "Scaphio"}
+{"id": "world-of-warcraft|290420", "u": "https://warcraft.wiki.gg/wiki/Scaphio", "t": "Scaphio", "b": 1, "n": "Scaphio", "p": [], "x": [], "f": [], "z": "none stated: named bufonid creature, no ability stated", "st": "game", "s": "Zereth Mortis Scaphio is a bufonid located in Dimensional Falls in Zereth Mortis.", "fq": ""}
 {"id": "world-of-warcraft|290421", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarlet_Lady", "t": "Scarlet Lady"}
 {"id": "world-of-warcraft|290422", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarlet_Siege_Commander", "t": "Scarlet Siege Commander"}
 {"id": "world-of-warcraft|290423", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarlet_Bloodhound", "t": "Scarlet Bloodhound", "z": ""}
@@ -152,7 +152,7 @@
 {"id": "world-of-warcraft|290574", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarred_Blackrock_Choker", "t": "Scarred Blackrock Choker"}
 {"id": "world-of-warcraft|290575", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarred_Tabard_of_Gilneas", "t": "Scarred Tabard of Gilneas"}
 {"id": "world-of-warcraft|290577", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scepter_of_the_Endless_Night", "t": "Scepter of the Endless Night"}
-{"id": "world-of-warcraft|290578", "b": 1, "n": "Scavenger Ijax", "p": [], "x": ["leap"], "f": [], "z": "", "st": "game", "u": "https://warcraft.wiki.gg/wiki/Scavenger_Ijax", "s": "Scavenger Ijax is an abomination leftover found at the Sepulcher of Knowledge in Maldraxxus.", "t": "Scavenger Ijax"}
+{"id": "world-of-warcraft|290578", "u": "https://warcraft.wiki.gg/wiki/Scavenger_Ijax", "t": "Scavenger Ijax", "b": 1, "n": "Scavenger Ijax", "p": [], "x": ["leap"], "f": [], "z": "", "st": "game", "s": "Scavenger Ijax is an abomination leftover found at the Sepulcher of Knowledge in Maldraxxus.", "fq": ""}
 {"id": "world-of-warcraft|290579", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scavenging_Gormling", "t": "Scavenging Gormling"}
 {"id": "world-of-warcraft|290580", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scattered_Wisps_of_Hay", "t": "Scattered Wisps of Hay"}
 {"id": "world-of-warcraft|290581", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scarlet_Witchwick_Belt", "t": "Scarlet Witchwick Belt"}
@@ -223,7 +223,7 @@
 {"id": "world-of-warcraft|290680", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scorching_Dryad%27s_Chestpiece", "t": "Scorching Dryad's Chestpiece"}
 {"id": "world-of-warcraft|290682", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scorpion_Crunchies", "t": "Scorpion Crunchies"}
 {"id": "world-of-warcraft|290683", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scholarly_Cord", "t": "Scholarly Cord"}
-{"id": "world-of-warcraft|290684", "b": 1, "u": "https://warcraft.wiki.gg/wiki/Scorched_Screeching_Roguefeather", "t": "Scorched Screeching Roguefeather", "z": "none stated: page gives no powers", "n": "Scorched Screeching Roguefeather", "p": [], "x": [], "f": [], "st": "", "s": "Scorched Screeching Roguefeather is a harpy found at the Roguefeather Den in . It is immune to physical damage and can only be killed with Frost spells."}
+{"id": "world-of-warcraft|290684", "u": "https://warcraft.wiki.gg/wiki/Scorched_Screeching_Roguefeather", "t": "Scorched Screeching Roguefeather", "b": 1, "n": "Scorched Screeching Roguefeather", "p": [{"id": "invulnerability", "m": 1, "q": "It is immune to physical damage and can only be killed with Frost spells.", "c": "m"}], "x": [], "f": [], "z": "", "st": "game", "s": "Scorched Screeching Roguefeather is a harpy found at the Roguefeather Den in Thousand Needles.", "fq": ""}
 {"id": "world-of-warcraft|290687", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scourge_Shadow_Scalpel", "t": "Scourge Shadow Scalpel"}
 {"id": "world-of-warcraft|290688", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scourge_Crest", "t": "Scourge Crest"}
 {"id": "world-of-warcraft|290689", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Scornful_Sandshoal", "t": "Scornful Sandshoal"}

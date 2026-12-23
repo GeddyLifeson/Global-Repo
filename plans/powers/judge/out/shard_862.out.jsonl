@@ -8,9 +8,9 @@
 {"id": "xenoblade|10899", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lubricant_Oil", "t": "Lubricant Oil"}
 {"id": "xenoblade|10900", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Looking_for_Gold_Bugs", "t": "Looking for Gold Bugs"}
 {"id": "xenoblade|10901", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lucky_Fang", "t": "Lucky Fang"}
-{"id": "xenoblade|10903", "b": 1, "n": "Lurker Brog", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lurker_Brog", "s": "The Lurker Brog (Japanese: , Yamikakure Guroggu) is a one-of-a-kind quest exclusive enemy in Xenoblade Chronicles.", "t": "Lurker Brog"}
+{"id": "xenoblade|10903", "u": "https://xenoblade.fandom.com/wiki/Lurker_Brog", "t": "Lurker Brog", "b": 1, "n": "Lurker Brog", "p": [], "x": ["ultra smash i", "devour", "dive attack", "smash"], "f": [], "z": "", "st": "game", "s": "The Lurker Brog (Japanese: , Yamikakure Guroggu) is a one-of-a-kind quest exclusive enemy in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|10906", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Losing_the_Taste_for_Alcohol", "t": "Losing the Taste for Alcohol"}
-{"id": "xenoblade|10908", "b": 1, "n": "Lurker Krabble", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lurker_Krabble", "s": "The Lurker Krabble (Japanese: , Yamikakure Kuraibu) is a quest exclusive enemy in Xenoblade Chronicles.", "t": "Lurker Krabble"}
+{"id": "xenoblade|10908", "u": "https://xenoblade.fandom.com/wiki/Lurker_Krabble", "t": "Lurker Krabble", "b": 1, "n": "Lurker Krabble", "p": [], "x": ["ether break i", "hard bash", "krabble bash", "bubble"], "f": [], "z": "", "st": "game", "s": "The Lurker Krabble (Japanese: , Yamikakure Kuraibu) is a quest exclusive enemy in Xenoblade Chronicles.", "fq": ""}
 {"id": "xenoblade|10910", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lizard", "t": "Lizard"}
 {"id": "xenoblade|10911", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Looking_for_Freedom", "t": "Looking for Freedom"}
 {"id": "xenoblade|10912", "b": 0, "u": "https://xenoblade.fandom.com/wiki/M32_Scout_Unit", "t": "M32 Scout Unit"}
@@ -30,27 +30,27 @@
 {"id": "xenoblade|10929", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lower_Bulkhead_Bridge", "t": "Lower Bulkhead Bridge"}
 {"id": "xenoblade|10930", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lucky_Arachno_Box", "t": "Lucky Arachno Box"}
 {"id": "xenoblade|10931", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Living_Antol_Eye", "t": "Living Antol Eye"}
-{"id": "xenoblade|10932", "b": 1, "n": "Lin", "p": [], "x": [], "f": [], "z": "none stated: gameplay arts and skills only, no pool power", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lin", "s": "Lin Lee Koo (Japanese: , Rinrī Kū, Lynlee Ku; English dub: ), better known by her nickname Lin, is one of the eight main playable characters of .", "t": "Lin"}
+{"id": "xenoblade|10932", "u": "https://xenoblade.fandom.com/wiki/Lin", "t": "Lin", "b": 1, "n": "Lin Lee Koo", "p": [], "x": ["shield trooper", "shield combat", "gatling gun", "fire arts", "flame cloak", "hellfire"], "f": [], "z": "", "st": "game", "s": "I'm Lin Lee Koo—mechanic and top all-around fix-it-gal for BLADE.", "fq": ""}
 {"id": "xenoblade|10934", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Longsword", "t": "Longsword"}
 {"id": "xenoblade|10935", "b": 0, "u": "https://xenoblade.fandom.com/wiki/List_of_mining_locations", "t": "List of mining locations"}
 {"id": "xenoblade|10937", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Live_Recording", "t": "Live Recording"}
 {"id": "xenoblade|10939", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Little_Femina_Suid", "t": "Little Femina Suid"}
-{"id": "xenoblade|10940", "b": 1, "n": "Luciel, the Eternal", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Luciel%2C_the_Eternal", "s": "Luciel, the Eternal (Japanese: , Yūkyū no Rusheru) is a Tyrant in Xenoblade Chronicles X.", "t": "Luciel, the Eternal"}
+{"id": "xenoblade|10940", "u": "https://xenoblade.fandom.com/wiki/Luciel%2C_the_Eternal", "t": "Luciel, the Eternal", "b": 1, "n": "Luciel, the Eternal", "p": [], "x": ["topple", "thermal attacks", "gravity attacks", "blaze", "thermal res down"], "f": [], "z": "", "st": "game", "s": "Luciel, the Eternal (Japanese: , Yūkyū no Rusheru) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10941", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lurker_Suid", "t": "Lurker Suid"}
-{"id": "xenoblade|10943", "b": 1, "n": "Ludvik, the Picky Eater", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ludvik%2C_the_Picky_Eater", "s": "Ludvik, the Picky Eater (Japanese: , Henshoku no Rudovīku) is a Tyrant in Xenoblade Chronicles X.", "t": "Ludvik, the Picky Eater"}
+{"id": "xenoblade|10943", "u": "https://xenoblade.fandom.com/wiki/Ludvik%2C_the_Picky_Eater", "t": "Ludvik, the Picky Eater", "b": 1, "n": "Ludvik, the Picky Eater", "p": [], "x": ["peck", "rock shot", "hyper charge", "drop kick"], "f": [], "z": "", "st": "game", "s": "Ludvik, the Picky Eater (Japanese: , Henshoku no Rudovīku) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10944", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lotus_Keep_Building_Site", "t": "Lotus Keep Building Site"}
 {"id": "xenoblade|10946", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lost_Caro", "t": "Lost Caro"}
 {"id": "xenoblade|10947", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lophid", "t": "Lophid"}
 {"id": "xenoblade|10948", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lively_Tersqual", "t": "Lively Tersqual"}
-{"id": "xenoblade|10950", "b": 1, "n": "Lucy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lucy", "s": "Lucy is a NPC in Xenoblade Chronicles X.", "t": "Lucy"}
+{"id": "xenoblade|10950", "u": "https://xenoblade.fandom.com/wiki/Lucy", "t": "Lucy", "b": 1, "n": "Lucy", "p": [], "x": [], "f": [], "z": "none stated: NPC; no ability stated", "st": "game", "s": "Lucy is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10951", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Logi_Scirpo", "t": "Logi Scirpo"}
-{"id": "xenoblade|10952", "b": 1, "n": "Lularita", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lularita", "s": "Lularita (English dub: ) is an NPC in Xenoblade Chronicles X.", "t": "Lularita"}
+{"id": "xenoblade|10952", "u": "https://xenoblade.fandom.com/wiki/Lularita", "t": "Lularita", "b": 1, "n": "Lularita", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC; no ability stated", "st": "game", "s": "Lularita (English dub: /ˌluː.ləˈriː.tə/) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10953", "b": 2, "k": "vehicle", "n": "Lineage", "m": 2, "q": "a Human-Made Skell with an Urban frame", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lineage", "s": "|-|Primordia= |-|Oblivia= |-|Cauldros= Lineage (Japanese: , Rain Eiji) is a Mission Exclusive Enemy in Xenoblade Chronicles X.", "t": "Lineage"}
-{"id": "xenoblade|10954", "b": 1, "n": "Liviana", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Liviana", "s": "Liviana is an NPC in Xenoblade Chronicles X.", "t": "Liviana"}
-{"id": "xenoblade|10955", "b": 1, "n": "Lulladu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lulladu", "s": "Lulladu is an NPC in Xenoblade Chronicles X.", "t": "Lulladu"}
-{"id": "xenoblade|10956", "b": 1, "n": "Liza", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Liza", "s": "Liza (Japanese: , Raiza) is an NPC in Xenoblade Chronicles X.", "t": "Liza"}
-{"id": "xenoblade|10957", "b": 1, "n": "Lucia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lucia", "s": "Lucia is a NPC in Xenoblade Chronicles X.", "t": "Lucia"}
-{"id": "xenoblade|10958", "b": 1, "n": "Lockhart, the Killer of Hope", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lockhart%2C_the_Killer_of_Hope", "s": "Lockhart, the Killer of Hope (Japanese: , Zetsubō no Rokkuhāto) is a Tyrant in Xenoblade Chronicles X.", "t": "Lockhart, the Killer of Hope"}
+{"id": "xenoblade|10954", "u": "https://xenoblade.fandom.com/wiki/Liviana", "t": "Liviana", "b": 1, "n": "Liviana", "p": [], "x": [], "f": [], "z": "none stated: NPC; no ability stated", "st": "game", "s": "Liviana is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10955", "u": "https://xenoblade.fandom.com/wiki/Lulladu", "t": "Lulladu", "b": 1, "n": "Lulladu", "p": [], "x": [], "f": [], "z": "none stated: NPC; no ability stated", "st": "game", "s": "Lulladu is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10956", "u": "https://xenoblade.fandom.com/wiki/Liza", "t": "Liza", "b": 1, "n": "Liza", "p": [], "x": [], "f": [], "z": "none stated: NPC with a normal mission; no ability stated", "st": "game", "s": "Liza (Japanese: , Raiza) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10957", "u": "https://xenoblade.fandom.com/wiki/Lucia", "t": "Lucia", "b": 1, "n": "Lucia", "p": [], "x": [], "f": [], "z": "none stated: NPC; no ability stated", "st": "game", "s": "Lucia is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10958", "u": "https://xenoblade.fandom.com/wiki/Lockhart%2C_the_Killer_of_Hope", "t": "Lockhart, the Killer of Hope", "b": 1, "n": "Lockhart, the Killer of Hope", "p": [], "x": ["double sickle", "strike", "acid breath", "ether mortar", "tail mantis pile", "jam"], "f": [], "z": "", "st": "game", "s": "Lockhart, the Killer of Hope (Japanese: , Zetsubō no Rokkuhāto) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10959", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lionhearted", "t": "Lionhearted"}
 {"id": "xenoblade|10960", "b": 0, "u": "https://xenoblade.fandom.com/wiki/M%27gando_Gorge_BC", "t": "M'gando Gorge BC"}
 {"id": "xenoblade|10961", "b": 0, "u": "https://xenoblade.fandom.com/wiki/M%27gando_Gorge", "t": "M'gando Gorge"}
@@ -61,25 +61,25 @@
 {"id": "xenoblade|10966", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Logunie%27s_Driftwood_Boat", "t": "Logunie's Driftwood Boat"}
 {"id": "xenoblade|10967", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lost_Memory_Synthesizer", "t": "Lost Memory Synthesizer"}
 {"id": "xenoblade|10969", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lionbone_Bort", "t": "Lionbone Bort"}
-{"id": "xenoblade|10970", "b": 1, "n": "Loma", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Loma", "s": "Loma is an NPC in Xenoblade Chronicles X.", "t": "Loma"}
-{"id": "xenoblade|10974", "b": 1, "n": "Link Satellis", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Link_Satellis", "s": "The Link Satellis (Japanese: , Rinku Sateresu) is a Main Boss in Xenoblade Chronicles X.", "t": "Link Satellis"}
-{"id": "xenoblade|10975", "b": 1, "n": "Lomoth, the Beast-Eater", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lomoth%2C_the_Beast-Eater", "s": "Lomoth, the Beast-Eater (Japanese: , Shokujūka Rōmosu) is a Tyrant in Xenoblade Chronicles X.", "t": "Lomoth, the Beast-Eater"}
-{"id": "xenoblade|10977", "b": 1, "n": "Lyla, the Lustrous", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lyla%2C_the_Lustrous", "s": "Lyla, the Lustrous (Japanese: , Shunkō no Raira) is a Tyrant in Xenoblade Chronicles X.", "t": "Lyla, the Lustrous"}
+{"id": "xenoblade|10970", "u": "https://xenoblade.fandom.com/wiki/Loma", "t": "Loma", "b": 1, "n": "Loma", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC; no ability stated", "st": "game", "s": "Loma is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10974", "u": "https://xenoblade.fandom.com/wiki/Link_Satellis", "t": "Link Satellis", "b": 1, "n": "Link Satellis", "p": [{"id": "energy_beam", "m": 1, "q": "When an ally is toppled, it launches a laser causing an amount of damage.", "c": "m"}], "x": ["ether laser", "multi ether"], "f": [], "z": "", "st": "game", "s": "The Link Satellis (Japanese: , Rinku Sateresu) is a Main Boss in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10975", "u": "https://xenoblade.fandom.com/wiki/Lomoth%2C_the_Beast-Eater", "t": "Lomoth, the Beast-Eater", "b": 1, "n": "Lomoth, the Beast-Eater", "p": [], "x": ["slash", "chirp", "viscid acid", "posterior flying slash"], "f": [], "z": "", "st": "game", "s": "Lomoth, the Beast-Eater (Japanese: , Shokujūka Rōmosu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|10977", "u": "https://xenoblade.fandom.com/wiki/Lyla%2C_the_Lustrous", "t": "Lyla, the Lustrous", "b": 1, "n": "Lyla, the Lustrous", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster; no ability stated", "st": "game", "s": "Lyla, the Lustrous (Japanese: , Shunkō no Raira) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10978", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lyla%27s_Galdr", "t": "Lyla's Galdr"}
 {"id": "xenoblade|10979", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Logistical_Support_Quo", "t": "Logistical Support Quo"}
 {"id": "xenoblade|10980", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Logi_Blatta", "t": "Logi Blatta"}
 {"id": "xenoblade|10982", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lunar_Ceto", "t": "Lunar Ceto"}
-{"id": "xenoblade|10983", "b": 1, "n": "Loda Gorida", "p": [], "x": [], "f": [], "z": "none stated: battle stats only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Loda_Gorida", "s": "Loda Gorida (Japanese: , Roda Gorido) is a NPC in Xenoblade Chronicles X.", "t": "Loda Gorida"}
+{"id": "xenoblade|10983", "u": "https://xenoblade.fandom.com/wiki/Loda_Gorida", "t": "Loda Gorida", "b": 1, "n": "Loda Gorida", "p": [], "x": [], "f": [], "z": "none stated: mission boss, no ability stated", "st": "game", "s": "Loda Gorida (Japanese: , Roda Gorido) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|10984", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Long_Shot", "t": "Long Shot"}
 {"id": "xenoblade|10985", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Long_Topple", "t": "Long Topple"}
 {"id": "xenoblade|10986", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Luminous_Puge", "t": "Luminous Puge"}
 {"id": "xenoblade|10989", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lumenoa_Leaf", "t": "Lumenoa Leaf"}
 {"id": "xenoblade|10990", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lucky_Rainbow_Whisker", "t": "Lucky Rainbow Whisker"}
 {"id": "xenoblade|10991", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lowly_Terebra", "t": "Lowly Terebra"}
-{"id": "xenoblade|10992", "b": 1, "n": "Lonlon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lonlon", "s": "Lonlon is a Nopon in .", "t": "Lonlon"}
+{"id": "xenoblade|10992", "u": "https://xenoblade.fandom.com/wiki/Lonlon", "t": "Lonlon", "b": 1, "n": "Lonlon", "p": [], "x": [], "f": [], "z": "none stated: Nopon trader, no ability stated", "st": "game", "s": "Lonlon is a Nopon in .", "fq": ""}
 {"id": "xenoblade|10993", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lone_Survivors", "t": "Lone Survivors"}
 {"id": "xenoblade|10994", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lophid_Jaw_Meat", "t": "Lophid Jaw Meat"}
-{"id": "xenoblade|10995", "b": 1, "n": "Lyvia", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lyvia", "s": "Lyvia (Japanese: , Rivia) is an NPC in .", "t": "Lyvia"}
+{"id": "xenoblade|10995", "u": "https://xenoblade.fandom.com/wiki/Lyvia", "t": "Lyvia", "b": 1, "n": "Lyvia", "p": [], "x": [], "f": [], "z": "none stated: NPC, LV757 human appearance, no ability stated", "st": "game", "s": "Lyvia (Japanese: , Rivia) is an NPC in .", "fq": ""}
 {"id": "xenoblade|10996", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Longevity_Bough", "t": "Longevity Bough"}
 {"id": "xenoblade|10997", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lilting_Lilies", "t": "Lilting Lilies"}
 {"id": "xenoblade|10998", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lost_Memento", "t": "Lost Memento"}
@@ -136,7 +136,7 @@
 {"id": "xenoblade|11057", "b": 2, "k": "armor", "n": "Lovestruck Kitty Ears", "m": 1, "q": "casual head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Lovestruck_Kitty_Ears", "s": "Lovestruck Kitty Ears are casual head armor in Xenoblade Chronicles X.", "t": "Lovestruck Kitty Ears"}
 {"id": "xenoblade|11058", "b": 0, "u": "https://xenoblade.fandom.com/wiki/List_of_Xenoblade_Chronicles_X_pre-release_and_unused_content", "t": "List of Xenoblade Chronicles X pre-release and unused content"}
 {"id": "xenoblade|11059", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Loading_Bay", "t": "Loading Bay"}
-{"id": "xenoblade|11060", "b": 1, "n": "Limuli", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Limuli", "s": "Limuli (Japanese: , Rimurimu) is an NPC in .", "t": "Limuli"}
+{"id": "xenoblade|11060", "u": "https://xenoblade.fandom.com/wiki/Limuli", "t": "Limuli", "b": 1, "n": "Limuli", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no ability stated", "st": "game", "s": "Limuli (Japanese: , Rimurimu) is an NPC in .", "fq": ""}
 {"id": "xenoblade|11061", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lysaat", "t": "Lysaat"}
 {"id": "xenoblade|11063", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lyta_Oasis", "t": "Lyta Oasis"}
 {"id": "xenoblade|11064", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Living_Quarters", "t": "Living Quarters"}
@@ -157,8 +157,8 @@
 {"id": "xenoblade|11080", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lunana_Smoothie", "t": "Lunana Smoothie"}
 {"id": "xenoblade|11081", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Love_Beyond_the_Clouds", "t": "Love Beyond the Clouds"}
 {"id": "xenoblade|11082", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Llysiau_Greens", "t": "Llysiau Greens"}
-{"id": "xenoblade|11083", "b": 1, "n": "Lucisthenes", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lucisthenes", "s": "Lucisthenes is an NPC in .", "t": "Lucisthenes"}
-{"id": "xenoblade|11084", "b": 1, "n": "Linnaea", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Linnaea", "s": "Linnaea is an NPC in .", "t": "Linnaea"}
+{"id": "xenoblade|11083", "u": "https://xenoblade.fandom.com/wiki/Lucisthenes", "t": "Lucisthenes", "b": 1, "n": "Lucisthenes", "p": [], "x": [], "f": [], "z": "none stated: Tantalese shopkeeper, no ability stated", "st": "game", "s": "Lucisthenes is an NPC in .", "fq": ""}
+{"id": "xenoblade|11084", "u": "https://xenoblade.fandom.com/wiki/Linnaea", "t": "Linnaea", "b": 1, "n": "Linnaea", "p": [], "x": [], "f": [], "z": "none stated: Tantalese shopkeeper, no ability stated", "st": "game", "s": "Linnaea is an NPC in .", "fq": ""}
 {"id": "xenoblade|11085", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Little_Bunnit", "t": "Little Bunnit"}
 {"id": "xenoblade|11086", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Limdo_Flamii_%28XC2%29", "t": "Limdo Flamii (XC2)"}
 {"id": "xenoblade|11087", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Loska%27s_Gap", "t": "Loska's Gap"}
@@ -168,7 +168,7 @@
 {"id": "xenoblade|11094", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lybarian_Chowder", "t": "Lybarian Chowder"}
 {"id": "xenoblade|11095", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Luna_Lizard_Wreath", "t": "Luna Lizard Wreath"}
 {"id": "xenoblade|11097", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lutino_Deeds", "t": "Lutino Deeds"}
-{"id": "xenoblade|11098", "b": 1, "n": "Lucida", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lucida", "s": "Lucida is an NPC in .", "t": "Lucida"}
+{"id": "xenoblade|11098", "u": "https://xenoblade.fandom.com/wiki/Lucida", "t": "Lucida", "b": 1, "n": "Lucida", "p": [], "x": [], "f": [], "z": "none stated: Leftherian shopkeeper, no ability stated", "st": "game", "s": "Lucida is an NPC in .", "fq": ""}
 {"id": "xenoblade|11099", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lun_Scorpox_%28XC2%29", "t": "Lun Scorpox (XC2)"}
 {"id": "xenoblade|11100", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Love_Thread", "t": "Love Thread"}
 {"id": "xenoblade|11101", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Limitless_Rose", "t": "Limitless Rose"}
@@ -182,19 +182,19 @@
 {"id": "xenoblade|11109", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lucky_Telefactor", "t": "Lucky Telefactor"}
 {"id": "xenoblade|11110", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lodranite_Chip", "t": "Lodranite Chip"}
 {"id": "xenoblade|11117", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Linka_Skeet", "t": "Linka Skeet"}
-{"id": "xenoblade|11119", "b": 1, "n": "Llonya", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Llonya", "s": "Llonya is an NPC in .", "t": "Llonya"}
-{"id": "xenoblade|11120", "b": 1, "n": "Lucarion", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lucarion", "s": "Lucarion is an NPC in .", "t": "Lucarion"}
-{"id": "xenoblade|11121", "b": 1, "n": "Lutie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lutie", "s": "Lutie is an NPC in .", "t": "Lutie"}
-{"id": "xenoblade|11122", "b": 1, "n": "Lynnaeon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lynnaeon", "s": "Lynnaeon is an NPC in .", "t": "Lynnaeon"}
-{"id": "xenoblade|11123", "b": 1, "n": "Llin", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Llin", "s": "Llin is an NPC in .", "t": "Llin"}
+{"id": "xenoblade|11119", "u": "https://xenoblade.fandom.com/wiki/Llonya", "t": "Llonya", "b": 1, "n": "Llonya", "p": [], "x": [], "f": [], "z": "none stated: quest giver, Common Blade, no ability stated", "st": "game", "s": "Llonya is an NPC in .", "fq": ""}
+{"id": "xenoblade|11120", "u": "https://xenoblade.fandom.com/wiki/Lucarion", "t": "Lucarion", "b": 1, "n": "Lucarion", "p": [], "x": [], "f": [], "z": "none stated: quest giver, Tantalese, no ability stated", "st": "game", "s": "Lucarion is an NPC in .", "fq": ""}
+{"id": "xenoblade|11121", "u": "https://xenoblade.fandom.com/wiki/Lutie", "t": "Lutie", "b": 1, "n": "Lutie", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no ability stated", "st": "game", "s": "Lutie is an NPC in . Lutie is an Ardainian who can be found at the Central Exchange in the Argentum Trade Guild during Fool's Gold.", "fq": ""}
+{"id": "xenoblade|11122", "u": "https://xenoblade.fandom.com/wiki/Lynnaeon", "t": "Lynnaeon", "b": 1, "n": "Lynnaeon", "p": [], "x": [], "f": [], "z": "none stated: agriculturist, quest giver, no ability stated", "st": "game", "s": "Lynnaeon is an NPC in .", "fq": ""}
+{"id": "xenoblade|11123", "u": "https://xenoblade.fandom.com/wiki/Llin", "t": "Llin", "b": 1, "n": "Llin", "p": [], "x": [], "f": [], "z": "none stated: Gormotti shopkeeper, no ability stated", "st": "game", "s": "Llin is an NPC in . He is a Gormotti shopkeeper who can be found at the Torigoth Market in the Gormott Province.", "fq": ""}
 {"id": "xenoblade|11124", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lucky_Core_Crystal", "t": "Lucky Core Crystal"}
-{"id": "xenoblade|11125", "b": 1, "n": "Lope", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lope", "s": "Lope is an NPC in .", "t": "Lope"}
+{"id": "xenoblade|11125", "u": "https://xenoblade.fandom.com/wiki/Lope", "t": "Lope", "b": 1, "n": "Lope", "p": [], "x": [], "f": [], "z": "none stated: NPC Gormotti, no ability stated", "st": "game", "s": "Lope is an NPC in . He is a Gormotti who can be found in the Galad Residential Zone of Torigoth in the Gormott Province.", "fq": ""}
 {"id": "xenoblade|11126", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Limits_of_Awareness", "t": "Limits of Awareness"}
 {"id": "xenoblade|11128", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Limdo_Flamii_Egg", "t": "Limdo Flamii Egg"}
-{"id": "xenoblade|11129", "b": 1, "n": "Loyal Celdros", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Loyal_Celdros", "s": "The Loyal Celdros (Japanese: , Chūjitsu no Kerubadarosu) is a Quest Exclusive Boss in .", "t": "Loyal Celdros"}
+{"id": "xenoblade|11129", "u": "https://xenoblade.fandom.com/wiki/Loyal_Celdros", "t": "Loyal Celdros", "b": 1, "n": "Loyal Celdros", "p": [], "x": ["enraged state", "summoning reinforcements", "plunging fang", "scratch n bark"], "f": [], "z": "", "st": "game", "s": "The Loyal Celdros (Japanese: , Chūjitsu no Kerubadarosu) is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|11130", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lost_Kingdom", "t": "Lost Kingdom"}
-{"id": "xenoblade|11131", "b": 1, "n": "Lindwurm Cougar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Cougar", "s": "The Lindwurm Cougar (Japanese: , Rintovurumu Kūgā) is a quest-exclusive boss in .", "t": "Lindwurm Cougar"}
-{"id": "xenoblade|11132", "b": 1, "n": "Lindwurm Drake", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Drake", "s": "The Lindwurm Drake (Japanese: , Rintovurumu Dorēku) is a Quest Exclusive Boss in .", "t": "Lindwurm Drake"}
+{"id": "xenoblade|11131", "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Cougar", "t": "Lindwurm Cougar", "b": 1, "n": "Lindwurm Cougar", "p": [], "x": [], "f": [], "z": "none stated: boss; Lindwurm Titan, no ability stated", "st": "game", "s": "The Lindwurm Cougar (Japanese: , Rintovurumu Kūgā) is a quest-exclusive boss in .", "fq": ""}
+{"id": "xenoblade|11132", "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Drake", "t": "Lindwurm Drake", "b": 1, "n": "Lindwurm Drake", "p": [], "x": [], "f": [], "z": "none stated: boss; Lindwurm member, no ability stated", "st": "game", "s": "The Lindwurm Drake (Japanese: , Rintovurumu Dorēku) is a Quest Exclusive Boss in .", "fq": ""}
 {"id": "xenoblade|11133", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Falcon", "t": "Lindwurm Falcon"}
 {"id": "xenoblade|11134", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lindwurm_Hind", "t": "Lindwurm Hind"}
 {"id": "xenoblade|11135", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Littlepon_Contract", "t": "Littlepon Contract"}
@@ -211,16 +211,16 @@
 {"id": "xenoblade|11147", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lion_Claw", "t": "Lion Claw"}
 {"id": "xenoblade|11148", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lustrous_Heal", "t": "Lustrous Heal"}
 {"id": "xenoblade|11149", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lunar_Salutation", "t": "Lunar Salutation"}
-{"id": "xenoblade|11150", "b": 1, "n": "Little Jacko", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Little_Jacko", "s": "Little Jacko is an NPC in .", "t": "Little Jacko"}
-{"id": "xenoblade|11151", "b": 1, "n": "Lomlom", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lomlom", "s": "Lomlom is an NPC in .", "t": "Lomlom"}
+{"id": "xenoblade|11150", "u": "https://xenoblade.fandom.com/wiki/Little_Jacko", "t": "Little Jacko", "b": 1, "n": "Little Jacko", "p": [], "x": [], "f": [], "z": "none stated: shopkeeper NPC, no ability stated", "st": "game", "s": "Little Jacko is an NPC in .", "fq": ""}
+{"id": "xenoblade|11151", "u": "https://xenoblade.fandom.com/wiki/Lomlom", "t": "Lomlom", "b": 1, "n": "Lomlom", "p": [], "x": [], "f": [], "z": "none stated: NPC, gives Crane Protection mission; no ability stated", "st": "game", "s": "Lomlom is an NPC in .", "fq": ""}
 {"id": "xenoblade|11152", "b": 0, "u": "https://xenoblade.fandom.com/wiki/M.I.A._Nopon", "t": "M.I.A. Nopon"}
 {"id": "xenoblade|11153", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Luck_Mod", "t": "Luck Mod"}
 {"id": "xenoblade|11154", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Luck_Boost", "t": "Luck Boost"}
-{"id": "xenoblade|11155", "b": 1, "n": "Lucanos", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lucanos", "s": "Lucanos is an NPC in .", "t": "Lucanos"}
+{"id": "xenoblade|11155", "u": "https://xenoblade.fandom.com/wiki/Lucanos", "t": "Lucanos", "b": 1, "n": "Lucanos", "p": [], "x": [], "f": [], "z": "none stated: NPC, offers Warming Stralu mission; no ability stated", "st": "game", "s": "Lucanos is an NPC in .", "fq": ""}
 {"id": "xenoblade|11156", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lone_Wolf", "t": "Lone Wolf"}
-{"id": "xenoblade|11157", "b": 1, "n": "Lunatheo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lunatheo", "s": "Lunatheo is an NPC in .", "t": "Lunatheo"}
+{"id": "xenoblade|11157", "u": "https://xenoblade.fandom.com/wiki/Lunatheo", "t": "Lunatheo", "b": 1, "n": "Lunatheo", "p": [], "x": [], "f": [], "z": "none stated: NPC, spoken to in Failure and Success; no ability", "st": "game", "s": "Lunatheo is an NPC in .", "fq": ""}
 {"id": "xenoblade|11158", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Looks_Stamp", "t": "Looks Stamp"}
-{"id": "xenoblade|11159", "b": 1, "n": "Lulili", "p": [], "x": [], "f": [], "z": "none stated: Nopon enemy arts only", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lulili", "s": "Lulili is an NPC in .", "t": "Lulili"}
+{"id": "xenoblade|11159", "u": "https://xenoblade.fandom.com/wiki/Lulili", "t": "Lulili", "b": 1, "n": "Lulili", "p": [], "x": ["guru-guru-mo attack", "ose-ose-mo attack", "bure-bure-mo ether attack"], "f": [], "z": "", "st": "game", "s": "Lulili is an NPC in .", "fq": ""}
 {"id": "xenoblade|11160", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lingering_Resentment", "t": "Lingering Resentment"}
 {"id": "xenoblade|11161", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lucidran_Guldo", "t": "Lucidran Guldo"}
 {"id": "xenoblade|11162", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Livid_Upa", "t": "Livid Upa"}
@@ -234,7 +234,7 @@
 {"id": "xenoblade|11171", "b": 2, "k": "armor", "n": "M-RARM-RNG", "m": 2, "q": "Skell Wear right arm armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-RARM-RNG", "s": "M-RARM-RNG is Skell Wear right arm armor in Xenoblade Chronicles X.", "t": "M-RARM-RNG"}
 {"id": "xenoblade|11172", "b": 2, "k": "armor", "n": "M-LEGS-RNG", "m": 2, "q": "Skell Wear leg armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/M-LEGS-RNG", "s": "M-LEGS-RNG is Skell Wear leg armor in Xenoblade Chronicles X.", "t": "M-LEGS-RNG"}
 {"id": "xenoblade|11173", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lyanne_Meadow", "t": "Lyanne Meadow"}
-{"id": "xenoblade|11174", "b": 1, "n": "Lunar Amaruq", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lunar_Amaruq", "s": "Lunar Amaruq (Japanese: , Gekkō no Rupusu) is a Unique Monster in .", "t": "Lunar Amaruq"}
+{"id": "xenoblade|11174", "u": "https://xenoblade.fandom.com/wiki/Lunar_Amaruq", "t": "Lunar Amaruq", "b": 1, "n": "Lunar Amaruq", "p": [], "x": [], "f": [], "z": "none stated: unique monster; Volff family, no ability stated", "st": "game", "s": "Lunar Amaruq (Japanese: , Gekkō no Rupusu) is a Unique Monster in full.", "fq": ""}
 {"id": "xenoblade|11175", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Lowe_Blant", "t": "Lowe Blant"}
 {"id": "xenoblade|11176", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Love-Hate_Sausage", "t": "Love-Hate Sausage"}
 {"id": "xenoblade|11177", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Literally_Killer_Tart", "t": "Literally Killer Tart"}
@@ -245,6 +245,6 @@
 {"id": "xenoblade|11182", "b": 2, "k": "armor", "n": "Limited Sunglasses", "m": 1, "q": "Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Limited_Sunglasses", "s": "Limited Sunglasses are Casual Wear head armor in Xenoblade Chronicles X.", "t": "Limited Sunglasses"}
 {"id": "xenoblade|11183", "b": 2, "k": "armor", "n": "Limited Sport Glasses", "m": 1, "q": "Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Limited_Sport_Glasses", "s": "Limited Sport Glasses are Casual Wear head armor in Xenoblade Chronicles X.", "t": "Limited Sport Glasses"}
 {"id": "xenoblade|11184", "b": 2, "k": "armor", "n": "Limited Round Sunglasses", "m": 1, "q": "Casual Wear head armor", "c": "h", "p": [], "u": "https://xenoblade.fandom.com/wiki/Limited_Round_Sunglasses", "s": "Limited Round Sunglasses are Casual Wear head armor in Xenoblade Chronicles X.", "t": "Limited Round Sunglasses"}
-{"id": "xenoblade|11185", "b": 1, "n": "Lyta", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Lyta", "s": "Lyta is an NPC in .", "t": "Lyta"}
-{"id": "xenoblade|11186", "b": 1, "n": "Luc", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Luc", "s": "Luc is an NPC in .", "t": "Luc"}
+{"id": "xenoblade|11185", "u": "https://xenoblade.fandom.com/wiki/Lyta", "t": "Lyta", "b": 1, "n": "Lyta", "p": [], "x": [], "f": [], "z": "none stated: NPC Tornan Driver; quest giver, no ability stated", "st": "game", "s": "Lyta is an NPC in full.", "fq": ""}
+{"id": "xenoblade|11186", "u": "https://xenoblade.fandom.com/wiki/Luc", "t": "Luc", "b": 1, "n": "Luc", "p": [], "x": [], "f": [], "z": "none stated: NPC, young soldier hopeful; no ability stated", "st": "game", "s": "Luc is an NPC in full.", "fq": ""}
 {"id": "xenoblade|11187", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Live_in_Mor_Ardain", "t": "Live in Mor Ardain"}

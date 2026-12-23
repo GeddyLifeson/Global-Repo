@@ -20,10 +20,10 @@
 {"id": "xenoblade|15972", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rustpool_Banks", "t": "Rustpool Banks"}
 {"id": "xenoblade|15974", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rubidium_Oc-serv", "t": "Rubidium Oc-serv"}
 {"id": "xenoblade|15975", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Roof_Rock", "t": "Roof Rock"}
-{"id": "xenoblade|15976", "b": 1, "n": "Roderick", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Roderick%2C_the_Fleet-Footed", "s": "Roderick, the Fleet-Footed (Japanese: , Shikku no Roderikku) is a Tyrant in Xenoblade Chronicles X.", "t": "Roderick, the Fleet-Footed"}
+{"id": "xenoblade|15976", "u": "https://xenoblade.fandom.com/wiki/Roderick%2C_the_Fleet-Footed", "t": "Roderick, the Fleet-Footed", "b": 1, "n": "Roderick, the Fleet-Footed", "p": [], "x": ["lunge to stagger attackers"], "f": [], "z": "", "st": "game", "s": "Roderick, the Fleet-Footed (Japanese: , Shikku no Roderikku) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|15977", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rust_Lake", "t": "Rust Lake"}
 {"id": "xenoblade|15978", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rock_Potamus", "t": "Rock Potamus"}
-{"id": "xenoblade|15979", "b": 1, "n": "Roscoe", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Roscoe", "s": "Roscoe (Japanese: , Rosukoru) is an NPC in Xenoblade Chronicles X.", "t": "Roscoe"}
+{"id": "xenoblade|15979", "u": "https://xenoblade.fandom.com/wiki/Roscoe", "t": "Roscoe", "b": 1, "n": "Roscoe", "p": [], "x": [], "f": [], "z": "none stated: NPC mission giver, no ability stated", "st": "game", "s": "Roscoe (Japanese: , Rosukoru) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|15980", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Roof_Rock_BC", "t": "Roof Rock BC"}
 {"id": "xenoblade|15981", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruby_Forfex", "t": "Ruby Forfex"}
 {"id": "xenoblade|15982", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rock_Simius", "t": "Rock Simius"}
@@ -35,9 +35,9 @@
 {"id": "xenoblade|15989", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rustpool_Banks_BC", "t": "Rustpool Banks BC"}
 {"id": "xenoblade|15990", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rowdy_Potamus", "t": "Rowdy Potamus"}
 {"id": "xenoblade|15991", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruins_on_the_Sandbank", "t": "Ruins on the Sandbank"}
-{"id": "xenoblade|15992", "b": 1, "n": "Rutantan", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rutantan", "s": "Rutantan is a NPC in Xenoblade Chronicles X.", "t": "Rutantan"}
-{"id": "xenoblade|15993", "b": 1, "n": "Ryo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ryo", "s": "Ryo is an NPC in Xenoblade Chronicles X.", "t": "Ryo"}
-{"id": "xenoblade|15994", "b": 1, "n": "Rosie Kellington", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rosie", "s": "Rosie Kellington (Japanese: , Rōjī) is a NPC in Xenoblade Chronicles X.", "t": "Rosie"}
+{"id": "xenoblade|15992", "u": "https://xenoblade.fandom.com/wiki/Rutantan", "t": "Rutantan", "b": 1, "n": "Rutantan", "p": [], "x": [], "f": [], "z": "none stated: NPC at Hangar, no ability stated", "st": "game", "s": "Rutantan is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|15993", "u": "https://xenoblade.fandom.com/wiki/Ryo", "t": "Ryo", "b": 1, "n": "Ryo", "p": [], "x": [], "f": [], "z": "none stated: NPC working outside hangar, no ability stated", "st": "game", "s": "Ryo is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|15994", "u": "https://xenoblade.fandom.com/wiki/Rosie", "t": "Rosie", "b": 1, "n": "Rosie Kellington", "p": [], "x": [], "f": [], "z": "none stated: NPC data analyst, no ability stated", "st": "game", "s": "Rosie Kellington (Japanese: , Rōjī) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|15995", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rockmole%27s_Burrow", "t": "Rockmole's Burrow"}
 {"id": "xenoblade|15996", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rooney_Cavern", "t": "Rooney Cavern"}
 {"id": "xenoblade|15997", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruins_on_the_Butte", "t": "Ruins on the Butte"}
@@ -46,25 +46,25 @@
 {"id": "xenoblade|16000", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Royal_Grape", "t": "Royal Grape"}
 {"id": "xenoblade|16001", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruge_Daikon", "t": "Ruge Daikon"}
 {"id": "xenoblade|16002", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rod_of_Brutality_%2B10", "t": "Rod of Brutality +10"}
-{"id": "xenoblade|16005", "b": 1, "n": "Rolf", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rolf%2C_the_Sonorous", "s": "Rolf, the Sonorous (, Bisei no Rorufu) is a Tyrant in Xenoblade Chronicles X.", "t": "Rolf, the Sonorous"}
-{"id": "xenoblade|16007", "b": 1, "n": "Rodriguez", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rodriguez%2C_the_Twin-Tusked", "s": "Rodriguez, the Twin-Tusked (, Sōga no Rodorigesu) is a Tyrant in Xenoblade Chronicles X.", "t": "Rodriguez, the Twin-Tusked"}
-{"id": "xenoblade|16008", "b": 1, "n": "Roimi", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Roimi%2C_the_Affluent", "s": "Roimi, the Affluent (, Kinkō no Roimi) is a Tyrant in Xenoblade Chronicles X.", "t": "Roimi, the Affluent"}
-{"id": "xenoblade|16010", "b": 1, "n": "Ruth", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ruth%2C_the_Shunner_of_Light", "s": "Ruth, the Shunner of Light (Japanese: , Dankō no Rūsu) is a Tyrant in Xenoblade Chronicles X.", "t": "Ruth, the Shunner of Light"}
-{"id": "xenoblade|16011", "b": 1, "n": "Sadar", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sadar%2C_the_Unhinged", "s": "Sadar, the Unhinged (Japanese: , Kyōran no Sadā) is a Tyrant in Xenoblade Chronicles X.", "t": "Sadar, the Unhinged"}
+{"id": "xenoblade|16005", "u": "https://xenoblade.fandom.com/wiki/Rolf%2C_the_Sonorous", "t": "Rolf, the Sonorous", "b": 1, "n": "Rolf, the Sonorous", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster, no ability stated", "st": "game", "s": "Rolf, the Sonorous (, Bisei no Rorufu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|16007", "u": "https://xenoblade.fandom.com/wiki/Rodriguez%2C_the_Twin-Tusked", "t": "Rodriguez, the Twin-Tusked", "b": 1, "n": "Rodriguez, the Twin-Tusked", "p": [], "x": ["tyrant bite", "tackle", "lick", "multi mortar", "back bionic mortar", "water smash"], "f": [], "z": "", "st": "game", "s": "Rodriguez, the Twin-Tusked (, Sōga no Rodorigesu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|16008", "u": "https://xenoblade.fandom.com/wiki/Roimi%2C_the_Affluent", "t": "Roimi, the Affluent", "b": 1, "n": "Roimi, the Affluent", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster, no ability stated", "st": "game", "s": "Roimi, the Affluent (, Kinkō no Roimi) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|16010", "u": "https://xenoblade.fandom.com/wiki/Ruth%2C_the_Shunner_of_Light", "t": "Ruth, the Shunner of Light", "b": 1, "n": "Ruth, the Shunner of Light", "p": [], "x": ["spin tackle", "jam", "reinforce", "self-destruct"], "f": [], "z": "", "st": "game", "s": "Ruth, the Shunner of Light (Japanese: , Dankō no Rūsu) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|16011", "u": "https://xenoblade.fandom.com/wiki/Sadar%2C_the_Unhinged", "t": "Sadar, the Unhinged", "b": 1, "n": "Sadar, the Unhinged", "p": [], "x": [], "f": [], "z": "none stated: Tyrant monster, Marnuck Ganglion member, no ability stated", "st": "game", "s": "Sadar, the Unhinged (Japanese: , Kyōran no Sadā) is a Tyrant in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|16012", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sadar%27s_Qmoeva", "t": "Sadar's Qmoeva"}
 {"id": "xenoblade|16013", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saffron_Arenatect", "t": "Saffron Arenatect"}
 {"id": "xenoblade|16014", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rust_Blatta", "t": "Rust Blatta"}
 {"id": "xenoblade|16015", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saffron_Germivore", "t": "Saffron Germivore"}
 {"id": "xenoblade|16016", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ryyz%27s_Silver_Piercings", "t": "Ryyz's Silver Piercings"}
-{"id": "xenoblade|16017", "b": 1, "n": "SN333: Jisanne", "p": [], "x": [], "f": [], "z": "none stated: game arts list only, no power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/SN333%3A_Jisanne", "s": "SN333: Jisanne (English dub: , Japanese: , SN333: Jisānu) is a NPC in Xenoblade Chronicles X.", "t": "SN333: Jisanne"}
-{"id": "xenoblade|16018", "b": 1, "n": "SG002: Slenna", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/SG002%3A_Slenna", "s": "SG002: Slenna (Japanese: , SG002: Suren) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "t": "SG002: Slenna"}
-{"id": "xenoblade|16019", "b": 1, "n": "ST816: Stalio", "p": [], "x": [], "f": [], "z": "none stated: game arts list only, no power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/ST816%3A_Stalio", "s": "ST816: Stalio (Japanese: , ST816: Sutario) is an NPC in Xenoblade Chronicles X.", "t": "ST816: Stalio"}
+{"id": "xenoblade|16017", "u": "https://xenoblade.fandom.com/wiki/SN333%3A_Jisanne", "t": "SN333: Jisanne", "b": 1, "n": "SN333: Jisanne", "p": [], "x": [], "f": [], "z": "none stated: Secondary boss, no ability stated", "st": "game", "s": "SN333: Jisanne (English dub: /dʒiˈzɑːn/, Japanese: , SN333: Jisānu) is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|16018", "u": "https://xenoblade.fandom.com/wiki/SG002%3A_Slenna", "t": "SG002: Slenna", "b": 1, "n": "SG002: Slenna", "p": [], "x": [], "f": [], "z": "none stated: Secondary boss, Definian, no ability stated", "st": "game", "s": "SG002: Slenna (Japanese: , SG002: Suren) is a Mission Exclusive Secondary Boss in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|16019", "u": "https://xenoblade.fandom.com/wiki/ST816%3A_Stalio", "t": "ST816: Stalio", "b": 1, "n": "ST816: Stalio", "p": [], "x": [], "f": [], "z": "none stated: Definian boss NPC, no ability stated", "st": "game", "s": "ST816: Stalio (Japanese: , ST816: Sutario) is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|16020", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rotund_Caro", "t": "Rotund Caro"}
 {"id": "xenoblade|16021", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Running_Shark", "t": "Running Shark"}
 {"id": "xenoblade|16023", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rocket_Shrad", "t": "Rocket Shrad"}
-{"id": "xenoblade|16024", "b": 1, "n": "Saiden", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Saiden", "s": "Saiden (English dub: ) is a NPC in Xenoblade Chronicles X.", "t": "Saiden"}
+{"id": "xenoblade|16024", "u": "https://xenoblade.fandom.com/wiki/Saiden", "t": "Saiden", "b": 1, "n": "Saiden", "p": [], "x": [], "f": [], "z": "none stated: NPC at Division Drive, no ability stated", "st": "game", "s": "Saiden (English dub: /ˈsaɪ.dən/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|16025", "b": 2, "k": "armor", "n": "Ruinous Devil Wings", "m": 1, "q": "casual head armor", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Ruinous_Devil_Wings", "s": "Ruinous Devil Wings are a casual head armor in Xenoblade Chronicles X.", "t": "Ruinous Devil Wings"}
-{"id": "xenoblade|16026", "b": 1, "n": "Run'tonam", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Run%27tonam", "s": "Run'tonam is an NPC in Xenoblade Chronicles X.", "t": "Run'tonam"}
+{"id": "xenoblade|16026", "u": "https://xenoblade.fandom.com/wiki/Run%27tonam", "t": "Run'tonam", "b": 1, "n": "Run'tonam", "p": [], "x": [], "f": [], "z": "none stated: Orphean NPC, no ability stated", "st": "game", "s": "Run'tonam is an NPC in Xenoblade Chronicles X.", "fq": ""}
 {"id": "xenoblade|16027", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Running_on_Empty", "t": "Running on Empty"}
 {"id": "xenoblade|16028", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE title, Roselle page absent"}
 {"id": "xenoblade|16029", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rocky_Research", "t": "Rocky Research"}
@@ -84,14 +84,14 @@
 {"id": "xenoblade|16047", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rotten_Meat_%28XC1%29", "t": "Rotten Meat (XC1)"}
 {"id": "xenoblade|16048", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rough_Skin_%28XC1%29", "t": "Rough Skin (XC1)"}
 {"id": "xenoblade|16049", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Run%27tonam%27s_Right_Arm", "t": "Run'tonam's Right Arm"}
-{"id": "xenoblade|16050", "b": 1, "n": "Sachair", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sachair", "s": "Sachair is an NPC in .", "t": "Sachair"}
+{"id": "xenoblade|16050", "u": "https://xenoblade.fandom.com/wiki/Sachair", "t": "Sachair", "b": 1, "n": "Sachair", "p": [], "x": [], "f": [], "z": "none stated: Ardainian salvager NPC, no ability stated", "st": "game", "s": "Sachair is an NPC in .", "fq": ""}
 {"id": "xenoblade|16052", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rumbletum_Canteen_%28shop%29", "t": "Rumbletum Canteen (shop)"}
 {"id": "xenoblade|16053", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rolling_Smash_%28XC2%29", "t": "Rolling Smash (XC2)"}
 {"id": "xenoblade|16054", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rumbling_Smash", "t": "Rumbling Smash"}
 {"id": "xenoblade|16056", "b": 0, "u": "", "t": "", "z": "no source page: no source page: NO-SOURCE title, Rosa page absent"}
 {"id": "xenoblade|16057", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saber_Slash_%28XC2%29", "t": "Saber Slash (XC2)"}
 {"id": "xenoblade|16058", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ropl", "t": "Ropl"}
-{"id": "xenoblade|16059", "b": 1, "n": "Runaway Train Bool", "p": [], "x": [], "f": [], "z": "none stated: game arts list only, no power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Runaway_Train_Bool", "s": "Runaway Train Bool (Japanese: , Bōsō Kikansha Buru) is a Unique Monster in .", "t": "Runaway Train Bool"}
+{"id": "xenoblade|16059", "u": "https://xenoblade.fandom.com/wiki/Runaway_Train_Bool", "t": "Runaway Train Bool", "b": 1, "n": "Runaway Train Bool", "p": [], "x": [], "f": [], "z": "none stated: Unique Garlus Driver monster, no ability stated", "st": "game", "s": "Runaway Train Bool (Japanese: , Bōsō Kikansha Buru) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|16061", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saets_Chief%27s_Residence", "t": "Saets Chief's Residence"}
 {"id": "xenoblade|16062", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruined_Laborers%27_Bridge", "t": "Ruined Laborers' Bridge"}
 {"id": "xenoblade|16063", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Royal_Guard_Barracks", "t": "Royal Guard Barracks"}
@@ -108,7 +108,7 @@
 {"id": "xenoblade|16074", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sadecott_Deeds", "t": "Sadecott Deeds"}
 {"id": "xenoblade|16075", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rumble_Cello", "t": "Rumble Cello"}
 {"id": "xenoblade|16076", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sadecott_Groceries", "t": "Sadecott Groceries"}
-{"id": "xenoblade|16077", "b": 1, "n": "Ruvie", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ruvie", "s": "Ruvie is an NPC in .", "t": "Ruvie"}
+{"id": "xenoblade|16077", "u": "https://xenoblade.fandom.com/wiki/Ruvie", "t": "Ruvie", "b": 1, "n": "Ruvie", "p": [], "x": [], "f": [], "z": "none stated: Urayan shopkeeper NPC, no ability stated", "st": "game", "s": "Ruvie is an NPC in . Ruvie is an Urayan who can be found in Fonsa Myma in the Kingdom of Uraya.", "fq": ""}
 {"id": "xenoblade|16078", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rook_Arachno_%28XC2%29", "t": "Rook Arachno (XC2)"}
 {"id": "xenoblade|16079", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rub-a-Dub-Dub", "t": "Rub-a-Dub-Dub"}
 {"id": "xenoblade|16080", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruffian_Bunnit_%28XC2%29", "t": "Ruffian Bunnit (XC2)"}
@@ -130,30 +130,30 @@
 {"id": "xenoblade|16097", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rootless_Sandwort", "t": "Rootless Sandwort"}
 {"id": "xenoblade|16100", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rodonya", "t": "Rodonya"}
 {"id": "xenoblade|16101", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rumors_of_a_Battleship", "t": "Rumors of a Battleship"}
-{"id": "xenoblade|16103", "b": 1, "n": "Saffran", "p": [], "x": [], "f": [], "z": "none stated: game arts list only, no power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Saffran", "s": "Saffran (Japanese: , Safan) is an NPC in .", "t": "Saffran"}
-{"id": "xenoblade|16104", "b": 1, "n": "Saclich", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Saclich", "s": "Saclich is an NPC in .", "t": "Saclich"}
+{"id": "xenoblade|16103", "u": "https://xenoblade.fandom.com/wiki/Saffran", "t": "Saffran", "b": 1, "n": "Saffran", "p": [], "x": ["auto-attack", "grenade", "stock beat", "swordsmanship", "army corps reinforcements"], "f": [], "z": "", "st": "game", "s": "Saffran (Japanese: , Safan) is an NPC in .", "fq": ""}
+{"id": "xenoblade|16104", "u": "https://xenoblade.fandom.com/wiki/Saclich", "t": "Saclich", "b": 1, "n": "Saclich", "p": [], "x": [], "f": [], "z": "none stated: Ardainian soldier quest giver, no ability stated", "st": "game", "s": "Saclich is an NPC in .", "fq": ""}
 {"id": "xenoblade|16105", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rumors_of_Execution", "t": "Rumors of Execution"}
 {"id": "xenoblade|16106", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saffran%27s_Key", "t": "Saffran's Key"}
 {"id": "xenoblade|16107", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruska_Noodle_Contract", "t": "Ruska Noodle Contract"}
 {"id": "xenoblade|16108", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rumble_Contract", "t": "Rumble Contract"}
 {"id": "xenoblade|16109", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rough_Diamond", "t": "Rough Diamond"}
-{"id": "xenoblade|16110", "b": 1, "n": "Rvano", "p": [], "x": [], "f": [], "z": "none stated: game arts list only, no power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rvano", "s": "Rvano (Japanese: , Uruvano) is an NPC in .", "t": "Rvano"}
+{"id": "xenoblade|16110", "u": "https://xenoblade.fandom.com/wiki/Rvano", "t": "Rvano", "b": 1, "n": "Rvano", "p": [], "x": ["auto-attack", "sword bite", "hazy moon", "counterattack"], "f": [], "z": "", "st": "game", "s": "Rvano (Japanese: , Uruvano) is an NPC in .", "fq": ""}
 {"id": "xenoblade|16111", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Round_Up", "t": "Round Up"}
-{"id": "xenoblade|16112", "b": 1, "n": "Roni", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Roni", "s": "Roni is an NPC in .", "t": "Roni"}
+{"id": "xenoblade|16112", "u": "https://xenoblade.fandom.com/wiki/Roni", "t": "Roni", "b": 1, "n": "Roni", "p": [], "x": [], "f": [], "z": "none stated: Young Indoline NPC, no ability stated", "st": "game", "s": "Roni is an NPC in . He is a young Indoline who can be found at Seoris Plaza in the Indoline Praetorium.", "fq": ""}
 {"id": "xenoblade|16113", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rood_Igna", "t": "Rood Igna"}
 {"id": "xenoblade|16114", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sabertooth_Slash", "t": "Sabertooth Slash"}
 {"id": "xenoblade|16115", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacred_Beast%27s_Blessing", "t": "Sacred Beast's Blessing"}
 {"id": "xenoblade|16116", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacrificial_Chop", "t": "Sacrificial Chop"}
-{"id": "xenoblade|16117", "b": 1, "n": "Rocke", "p": [], "x": [], "f": [], "z": "none stated: game arts list only, no power described", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rocke", "s": "Rocke (Japanese: , Rokuto) is an NPC in .", "t": "Rocke"}
-{"id": "xenoblade|16118", "b": 1, "n": "Rynello", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rynello", "s": "Rynello is an NPC in .", "t": "Rynello"}
+{"id": "xenoblade|16117", "u": "https://xenoblade.fandom.com/wiki/Rocke", "t": "Rocke", "b": 1, "n": "Rocke", "p": [], "x": ["auto-attack", "muscle spark", "power rays", "blaster"], "f": [], "z": "", "st": "game", "s": "Rocke (Japanese: , Rokuto) is an NPC in .", "fq": ""}
+{"id": "xenoblade|16118", "u": "https://xenoblade.fandom.com/wiki/Rynello", "t": "Rynello", "b": 1, "n": "Rynello", "p": [], "x": [], "f": [], "z": "none stated: Indoline trader NPC, no ability stated", "st": "game", "s": "Rynello is an NPC in .", "fq": ""}
 {"id": "xenoblade|16119", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rusted_Old_Watch", "t": "Rusted Old Watch"}
-{"id": "xenoblade|16120", "b": 1, "n": "Sael", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Sael", "s": "Sael is an NPC in .", "t": "Sael"}
-{"id": "xenoblade|16121", "b": 1, "n": "Runatio", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Runatio", "s": "Runatio is an NPC in .", "t": "Runatio"}
+{"id": "xenoblade|16120", "u": "https://xenoblade.fandom.com/wiki/Sael", "t": "Sael", "b": 1, "n": "Sael", "p": [], "x": [], "f": [], "z": "none stated: Ardainian civilian NPC, no abilities stated", "st": "game", "s": "Sael is an NPC in . He is an Ardainian civilian can be found at Hardhaigh Gate in the Empire of Mor Ardain during the Blade Quest Newt Recruits, and in Beraf Industry Ward otherwise.", "fq": ""}
+{"id": "xenoblade|16121", "u": "https://xenoblade.fandom.com/wiki/Runatio", "t": "Runatio", "b": 1, "n": "Runatio", "p": [], "x": [], "f": [], "z": "none stated: Indoline NPC, no abilities stated", "st": "game", "s": "Runatio is an NPC in .", "fq": ""}
 {"id": "xenoblade|16122", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ryder_Igna", "t": "Ryder Igna"}
 {"id": "xenoblade|16123", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacred_Wood", "t": "Sacred Wood"}
 {"id": "xenoblade|16124", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruby-Stew_Buloofo", "t": "Ruby-Stew Buloofo"}
 {"id": "xenoblade|16125", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacred_Staircase", "t": "Sacred Staircase"}
-{"id": "xenoblade|16126", "b": 1, "n": "Rolipoli", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rolipoli", "s": "Rolipoli is an NPC in .", "t": "Rolipoli"}
+{"id": "xenoblade|16126", "u": "https://xenoblade.fandom.com/wiki/Rolipoli", "t": "Rolipoli", "b": 1, "n": "Rolipoli", "p": [], "x": [], "f": [], "z": "none stated: Nopon driver and quest giver, no abilities stated", "st": "game", "s": "Rolipoli is an NPC in full.", "fq": ""}
 {"id": "xenoblade|16127", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sachsum_Gardens", "t": "Sachsum Gardens"}
 {"id": "xenoblade|16128", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rynea%27s_Charm", "t": "Rynea's Charm"}
 {"id": "xenoblade|16129", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruby-Stew_Buloofo", "t": "Ruby-Stew Buloofo"}
@@ -165,13 +165,13 @@
 {"id": "xenoblade|16136", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Roose_Blant", "t": "Roose Blant"}
 {"id": "xenoblade|16137", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sable_Volff", "t": "Sable Volff"}
 {"id": "xenoblade|16138", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Safety_Measures", "t": "Safety Measures"}
-{"id": "xenoblade|16139", "b": 1, "n": "Rooroo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rooroo", "s": "Rooroo is an NPC in .", "t": "Rooroo"}
+{"id": "xenoblade|16139", "u": "https://xenoblade.fandom.com/wiki/Rooroo", "t": "Rooroo", "b": 1, "n": "Rooroo", "p": [], "x": [], "f": [], "z": "none stated: Nopon group leader, no abilities stated", "st": "game", "s": "Rooroo is an NPC in full.", "fq": ""}
 {"id": "xenoblade|16140", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Round_Cutter", "t": "Round Cutter"}
 {"id": "xenoblade|16142", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacrificial_Altar", "t": "Sacrificial Altar"}
 {"id": "xenoblade|16143", "b": 2, "k": "armor", "n": "Rudra Hoods", "m": 1, "q": "light head armour", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Rudra_Hood", "s": "Rudra Hoods are light head armour in Xenoblade Chronicles: Future Connected.", "t": "Rudra Hood"}
 {"id": "xenoblade|16144", "b": 2, "k": "armor", "n": "Rudra Jackets", "m": 1, "q": "light torso armour", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Rudra_Jacket", "s": "Rudra Jackets are light torso armour in Xenoblade Chronicles: Future Connected.", "t": "Rudra Jacket"}
 {"id": "xenoblade|16145", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rubble_Trouble", "t": "Rubble Trouble"}
-{"id": "xenoblade|16146", "b": 1, "n": "Rudodo", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Rudodo", "s": "Rudodo is a Nopon child NPC in .", "t": "Rudodo"}
+{"id": "xenoblade|16146", "u": "https://xenoblade.fandom.com/wiki/Rudodo", "t": "Rudodo", "b": 1, "n": "Rudodo", "p": [], "x": [], "f": [], "z": "none stated: Nopon child NPC, no abilities stated", "st": "game", "s": "Rudodo is a Nopon child NPC in .", "fq": ""}
 {"id": "xenoblade|16147", "b": 2, "k": "armor", "n": "Rustly Knapsacks", "m": 1, "q": "light legs armour", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Rustly_Knapsack", "s": "Rustly Knapsacks are light legs armour in .", "t": "Rustly Knapsack"}
 {"id": "xenoblade|16148", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Round_2_at_Merclibay", "t": "Round 2 at Merclibay"}
 {"id": "xenoblade|16149", "b": 2, "k": "armor", "n": "Rudra Wristbands", "m": 1, "q": "light arms armour", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/Rudra_Wristband", "s": "Rudra Wristbands are light arms armour in Xenoblade Chronicles: Future Connected.", "t": "Rudra Wristband"}
@@ -190,12 +190,12 @@
 {"id": "xenoblade|16165", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saber_Siege", "t": "Saber Siege"}
 {"id": "xenoblade|16166", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Royal_Summoner", "t": "Royal Summoner"}
 {"id": "xenoblade|16167", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruins_of_Seebu_Camp", "t": "Ruins of Seebu Camp"}
-{"id": "xenoblade|16168", "b": 1, "n": "Saberly Dorampé", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Saberly_Doramp%C3%A9", "s": "Saberly Dorampé (Japanese: , Nagakiba no Doranpa) is a Unique Monster in .", "t": "Saberly Dorampé"}
+{"id": "xenoblade|16168", "u": "https://xenoblade.fandom.com/wiki/Saberly_Doramp%C3%A9", "t": "Saberly Dorampé", "b": 1, "n": "Saberly Dorampé", "p": [], "x": ["enraged"], "f": [], "z": "", "st": "game", "s": "Saberly Dorampé (Japanese: , Nagakiba no Doranpa) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|16169", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sage%27s_Balcony", "t": "Sage's Balcony"}
 {"id": "xenoblade|16170", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saffronia_Tree", "t": "Saffronia Tree"}
 {"id": "xenoblade|16171", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rutez_Barr", "t": "Rutez Barr"}
 {"id": "xenoblade|16172", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rujah_Headwaters", "t": "Rujah Headwaters"}
-{"id": "xenoblade|16173", "b": 1, "n": "Ruthless Grokken", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ruthless_Grokken", "s": "Ruthless Grokken (Japanese: , Bōaku no Gurokken) is a Unique Monster in .", "t": "Ruthless Grokken"}
+{"id": "xenoblade|16173", "u": "https://xenoblade.fandom.com/wiki/Ruthless_Grokken", "t": "Ruthless Grokken", "b": 1, "n": "Ruthless Grokken", "p": [], "x": ["enraged"], "f": [], "z": "", "st": "game", "s": "Ruthless Grokken (Japanese: , Bōaku no Gurokken) is a Unique Monster in .", "fq": ""}
 {"id": "xenoblade|16174", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rottswoe_Battlescar", "t": "Rottswoe Battlescar"}
 {"id": "xenoblade|16175", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sage%27s_Domicile", "t": "Sage's Domicile"}
 {"id": "xenoblade|16179", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ruska", "t": "Ruska"}
@@ -216,7 +216,7 @@
 {"id": "xenoblade|16201", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sack_of_Dark_Grapes", "t": "Sack of Dark Grapes"}
 {"id": "xenoblade|16202", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rusted_Pressure_Helm", "t": "Rusted Pressure Helm"}
 {"id": "xenoblade|16203", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Round_Origin_Shard", "t": "Round Origin Shard"}
-{"id": "xenoblade|16204", "b": 1, "n": "Ruggyscruggy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Ruggyscruggy", "s": "Ruggyscruggy is a Nopon NPC in .", "t": "Ruggyscruggy"}
+{"id": "xenoblade|16204", "u": "https://xenoblade.fandom.com/wiki/Ruggyscruggy", "t": "Ruggyscruggy", "b": 1, "n": "Ruggyscruggy", "p": [], "x": [], "f": [], "z": "none stated: Nopon NPC, no abilities stated", "st": "game", "s": "Ruggyscruggy is a Nopon NPC in .", "fq": ""}
 {"id": "xenoblade|16205", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rotten_Caterpile", "t": "Rotten Caterpile"}
 {"id": "xenoblade|16209", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rogue_Ropl", "t": "Rogue Ropl"}
 {"id": "xenoblade|16210", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Rogue_Tirkin", "t": "Rogue Tirkin"}
@@ -233,7 +233,7 @@
 {"id": "xenoblade|16223", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saffronia_Village", "t": "Saffronia Village"}
 {"id": "xenoblade|16225", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Saffronia", "t": "Saffronia"}
 {"id": "xenoblade|16226", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Sacred_Perses", "t": "Sacred Perses"}
-{"id": "xenoblade|16227", "b": 1, "n": "Saed", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://xenoblade.fandom.com/wiki/Saed", "s": "Saed is an NPC in .", "t": "Saed"}
+{"id": "xenoblade|16227", "u": "https://xenoblade.fandom.com/wiki/Saed", "t": "Saed", "b": 1, "n": "Saed", "p": [], "x": [], "f": [], "z": "none stated: Ardainian NPC, no abilities stated", "st": "game", "s": "Saed is an NPC in . He is an Ardainian who can be found in the Beraf Industry Ward in the Empire of Mor Ardain.", "fq": ""}
 {"id": "xenoblade|16228", "b": 2, "k": "armor", "n": "SK50ME H-HEAD-ETH", "m": 1, "q": "SK50ME H-HEAD-ETH is heavy head Skell Armor in and . It is one of the few pieces of skell armor manufactured by Meredith & Co..", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/SK50ME_H-HEAD-ETH", "s": "SK50ME H-HEAD-ETH is heavy head Skell Armor in and .", "t": "SK50ME H-HEAD-ETH"}
 {"id": "xenoblade|16229", "b": 2, "k": "armor", "n": "SK50GG L-HEAD-DEF", "m": 1, "q": "SK50GG L-HEAD-DEF is light head Skell Armor in and . It is manufactured by Grenada Galactic Group.", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/SK50GG_L-HEAD-DEF", "s": "SK50GG L-HEAD-DEF is light head Skell Armor in and .", "t": "SK50GG L-HEAD-DEF"}
 {"id": "xenoblade|16230", "b": 2, "k": "armor", "n": "SK50ME H-BODY-ETH", "m": 1, "q": "SK50ME H-BODY-ETH is heavy torso Skell Armor in and . It is one of the few pieces of skell armor manufactured by Meredith & Co..", "c": "m", "p": [], "u": "https://xenoblade.fandom.com/wiki/SK50ME_H-BODY-ETH", "s": "SK50ME H-BODY-ETH is heavy torso Skell Armor in and .", "t": "SK50ME H-BODY-ETH"}

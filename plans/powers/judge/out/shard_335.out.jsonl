@@ -1,7 +1,7 @@
 {"id": "world-of-warcraft|74515", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expert_Skinner%27s_Cap", "t": "Expert Skinner's Cap"}
-{"id": "world-of-warcraft|74516", "b": 1, "n": "__NOTOC__\nExplorer Ko'nali", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Explorer_Ko%27nali", "s": "__NOTOC__ Explorer Ko'nali is a tuskarr located in Morqut Islet and the Caldera of the Menders in the Forbidden Reach.", "t": "Explorer Ko'nali"}
-{"id": "world-of-warcraft|74517", "b": 1, "n": "Forbidden Reach\nExplorer To'noro", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Explorer_To%27noro", "s": "Explorer To'noro is a tuskarr located in the Caldera of the Menders in the Forbidden Reach.", "t": "Explorer To'noro"}
-{"id": "world-of-warcraft|74518", "b": 1, "n": "Darkshore\nExplorer Mnyeh", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Explorer_Mnyeh", "s": "Explorer Mnyeh is a vulpera found with Truffles in Darkshore.", "t": "Explorer Mnyeh"}
+{"id": "world-of-warcraft|74516", "u": "https://wowpedia.fandom.com/wiki/Explorer_Ko%27nali", "t": "Explorer Ko'nali", "b": 1, "n": "Explorer Ko'nali", "p": [], "x": [], "f": [], "z": "none stated: tuskarr explorer, no ability stated", "st": "game", "s": "__NOTOC__ Explorer Ko'nali is a tuskarr located in Morqut Islet and the Caldera of the Menders in the Forbidden Reach.", "fq": ""}
+{"id": "world-of-warcraft|74517", "u": "https://wowpedia.fandom.com/wiki/Explorer_To%27noro", "t": "Explorer To'noro", "b": 1, "n": "Explorer To'noro", "p": [], "x": [], "f": [], "z": "none stated: tuskarr explorer, no ability stated", "st": "game", "s": "Forbidden Reach Explorer To'noro is a tuskarr located in the Caldera of the Menders in the Forbidden Reach.", "fq": ""}
+{"id": "world-of-warcraft|74518", "u": "https://wowpedia.fandom.com/wiki/Explorer_Mnyeh", "t": "Explorer Mnyeh", "b": 1, "n": "Explorer Mnyeh", "p": [], "x": [], "f": [], "z": "none stated: vulpera explorer, no ability stated", "st": "game", "s": "Darkshore Explorer Mnyeh is a vulpera found with Truffles in Darkshore.", "fq": ""}
 {"id": "world-of-warcraft|74520", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expert_Alchemist%27s_Hat", "t": "Expert Alchemist's Hat"}
 {"id": "world-of-warcraft|74521", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_League_Campsite", "t": "Explorer's League Campsite"}
 {"id": "world-of-warcraft|74522", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exploring_Azeroth%3A_Pandaria", "t": "Exploring Azeroth: Pandaria"}
@@ -17,17 +17,17 @@
 {"id": "world-of-warcraft|74536", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expelled_Earth_Elemental", "t": "Expelled Earth Elemental"}
 {"id": "world-of-warcraft|74537", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expelled_Rubble", "t": "Expelled Rubble"}
 {"id": "world-of-warcraft|74538", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explore_Zaralek_Cavern", "t": "Explore Zaralek Cavern"}
-{"id": "world-of-warcraft|74539", "b": 1, "n": "The Experimental Trial", "p": [], "x": ["slime burst nature aoe"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Experimental_Trial", "s": "The Experimental Trial is a slime giant located in the central room of Zskera Vault: Ur in the Forbidden Reach.", "t": "Experimental Trial"}
+{"id": "world-of-warcraft|74539", "u": "https://wowpedia.fandom.com/wiki/Experimental_Trial", "t": "Experimental Trial", "b": 1, "n": "Experimental Trial", "p": [], "x": ["channeled explosion", "toxic slime"], "f": [], "z": "", "st": "game", "s": "The Experimental Trial is a slime giant located in the central room of Zskera Vault: Ur in the Forbidden Reach.", "fq": ""}
 {"id": "world-of-warcraft|74542", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Experimental_Decay_Cauldron", "t": "Experimental Decay Cauldron"}
 {"id": "world-of-warcraft|74543", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Experiment_1%2C_Kitewing", "t": "Experiment 1, Kitewing"}
-{"id": "world-of-warcraft|74547", "b": 1, "n": "Zaralek Cavern\nExplorer Bezzert", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Explorer_Bezzert", "s": "Explorer Bezzert is a jungle troll located in Zaralek Cavern.", "t": "Explorer Bezzert"}
+{"id": "world-of-warcraft|74547", "u": "https://wowpedia.fandom.com/wiki/Explorer_Bezzert", "t": "Explorer Bezzert", "b": 1, "n": "Explorer Bezzert", "p": [], "x": [], "f": [], "z": "none stated: jungle troll explorer, no ability stated", "st": "game", "s": "Zaralek Cavern Explorer Bezzert is a jungle troll located in Zaralek Cavern.", "fq": ""}
 {"id": "world-of-warcraft|74550", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explore_the_Emerald_Dream", "t": "Explore the Emerald Dream"}
 {"id": "world-of-warcraft|74552", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Explorer%27s_Walking_Stick", "t": "Explorer's Walking Stick"}
 {"id": "world-of-warcraft|74561", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_C%27Thun", "t": "Eye of C'Thun"}
 {"id": "world-of-warcraft|74562", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Moam", "t": "Eye of Moam"}
 {"id": "world-of-warcraft|74565", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Sulfuras", "t": "Eye of Sulfuras"}
-{"id": "world-of-warcraft|74566", "b": 1, "n": "", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Exzhal", "s": "(old model).]] Exzhal is a Zandalari troll who was originally a level 60 quest giver on Yojamba Isle in Stranglethorn Vale as a servitor of King Rastakhan.", "t": "Exzhal"}
-{"id": "world-of-warcraft|74567", "b": 1, "n": "Eyahn Eagletalon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eyahn_Eagletalon", "s": "Eyahn Eagletalon is a tauren quest giver found at Camp Sungraze in Mulgore.", "t": "Eyahn Eagletalon"}
+{"id": "world-of-warcraft|74566", "u": "https://wowpedia.fandom.com/wiki/Exzhal", "t": "Exzhal", "b": 1, "n": "Exzhal", "p": [], "x": ["spellcasting"], "f": [], "z": "", "st": "game", "s": "(old model).]] Exzhal is a Zandalari troll who was originally a level 60 quest giver on Yojamba Isle in Stranglethorn Vale as a servitor of King Rastakhan.", "fq": ""}
+{"id": "world-of-warcraft|74567", "u": "https://wowpedia.fandom.com/wiki/Eyahn_Eagletalon", "t": "Eyahn Eagletalon", "b": 1, "n": "Eyahn Eagletalon", "p": [], "x": [], "f": [], "z": "none stated: tauren quest giver, no ability stated", "st": "game", "s": "Eyahn Eagletalon is a tauren quest giver found at Camp Sungraze in Mulgore.", "fq": ""}
 {"id": "world-of-warcraft|74568", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra-Dimensional_Ghost_Revealer", "t": "Extra-Dimensional Ghost Revealer"}
 {"id": "world-of-warcraft|74569", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Flame", "t": "Eye of Flame"}
 {"id": "world-of-warcraft|74570", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Rend", "t": "Eye of Rend"}
@@ -59,7 +59,7 @@
 {"id": "world-of-warcraft|74625", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extinguishing_Outland", "t": "Extinguishing Outland"}
 {"id": "world-of-warcraft|74626", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extinguishing_Kalimdor", "t": "Extinguishing Kalimdor"}
 {"id": "world-of-warcraft|74630", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Eternity_loot", "t": "Eye of Eternity loot"}
-{"id": "world-of-warcraft|74631", "b": 1, "n": "Eydis Darkbane", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eydis_Darkbane", "s": "Eydis Darkbane is one of two bosses in the fourth encounter in the Trial of the Crusader raid instance, released in Patch 3.2.", "t": "Eydis Darkbane"}
+{"id": "world-of-warcraft|74631", "u": "https://wowpedia.fandom.com/wiki/Eydis_Darkbane", "t": "Eydis Darkbane", "b": 1, "n": "Eydis Darkbane", "p": [], "x": [], "f": [], "z": "none stated: raid boss, no ability stated", "st": "game", "s": "Eydis Darkbane is one of two bosses in the fourth encounter in the Trial of the Crusader raid instance, released in Patch 3.2.", "fq": ""}
 {"id": "world-of-warcraft|74632", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Zul", "t": "Eye of Zul"}
 {"id": "world-of-warcraft|74633", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Storm_Domination", "t": "Eye of the Storm Domination"}
 {"id": "world-of-warcraft|74634", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Storm_Veteran", "t": "Eye of the Storm Veteran"}
@@ -92,15 +92,15 @@
 {"id": "world-of-warcraft|74693", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extinguishing_Pandaria", "t": "Extinguishing Pandaria"}
 {"id": "world-of-warcraft|74695", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extreme_Treasure_Hunter", "t": "Extreme Treasure Hunter"}
 {"id": "world-of-warcraft|74696", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eyes_On_The_Ground", "t": "Eyes On The Ground"}
-{"id": "world-of-warcraft|74697", "b": 1, "n": "Eyan Gerdzu", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eyan_Gerdzu", "s": "Eyan Gerdzu is a pandaren mason found atop the tower at Dawn's Blossom in the Jade Forest.", "t": "Eyan Gerdzu"}
+{"id": "world-of-warcraft|74697", "u": "https://wowpedia.fandom.com/wiki/Eyan_Gerdzu", "t": "Eyan Gerdzu", "b": 1, "n": "Eyan Gerdzu", "p": [], "x": [], "f": [], "z": "none stated: pandaren mason, no ability stated", "st": "game", "s": "Eyan Gerdzu is a pandaren mason found atop the tower at Dawn's Blossom in the Jade Forest.", "fq": ""}
 {"id": "world-of-warcraft|74698", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extinguished_Ember_of_Galakras", "t": "Extinguished Ember of Galakras"}
 {"id": "world-of-warcraft|74701", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Ogzor", "t": "Eye of Ogzor"}
-{"id": "world-of-warcraft|74703", "b": 1, "n": "Exterminator Lemmy", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Exterminator_Lemmy", "s": "Exterminator Lemmy is a goblin located in Sporemist Shallows in Spires of Arak.", "t": "Exterminator Lemmy"}
+{"id": "world-of-warcraft|74703", "u": "https://wowpedia.fandom.com/wiki/Exterminator_Lemmy", "t": "Exterminator Lemmy", "b": 1, "n": "Exterminator Lemmy", "p": [], "x": [], "f": [], "z": "none stated: goblin quest giver, no ability stated", "st": "game", "s": "Exterminator Lemmy is a goblin located in Sporemist Shallows in Spires of Arak.", "fq": ""}
 {"id": "world-of-warcraft|74708", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra_Large_Grooming_Comb", "t": "Extra Large Grooming Comb"}
 {"id": "world-of-warcraft|74712", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_a_Bleeding_Hollow_Chieftain", "t": "Eye of a Bleeding Hollow Chieftain"}
 {"id": "world-of-warcraft|74713", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extendable_Wand", "t": "Extendable Wand"}
 {"id": "world-of-warcraft|74715", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Azshara_%28instance%29", "t": "Eye of Azshara (instance)"}
-{"id": "world-of-warcraft|74719", "b": 1, "n": "__NOTOC__\nEyepiercer", "p": [], "x": ["bleed slash", "fear howl shadow"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eyepiercer", "s": "__NOTOC__ Eyepiercer is saberon that can be summoned at the Blackfang Challenge Arena in Fang'rila in the Tanaan Jungle.", "t": "Eyepiercer"}
+{"id": "world-of-warcraft|74719", "u": "https://wowpedia.fandom.com/wiki/Eyepiercer", "t": "Eyepiercer", "b": 1, "n": "Eyepiercer", "p": [], "x": ["bleeding attack", "fear howl", "ground stomp"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Eyepiercer is saberon that can be summoned at the Blackfang Challenge Arena in Fang'rila in the Tanaan Jungle.", "fq": ""}
 {"id": "world-of-warcraft|74721", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Anzu", "t": "Eye of Anzu"}
 {"id": "world-of-warcraft|74724", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Observation", "t": "Eye of Observation"}
 {"id": "world-of-warcraft|74725", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Har%27gunn_the_Blind", "t": "Eye of Har'gunn the Blind"}
@@ -115,7 +115,7 @@
 {"id": "world-of-warcraft|74757", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Azshara%3A_Wrath_of_Azshara", "t": "Eye of Azshara: Wrath of Azshara"}
 {"id": "world-of-warcraft|74759", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisitely_Stinky_Cheese", "t": "Exquisitely Stinky Cheese"}
 {"id": "world-of-warcraft|74761", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Warden", "t": "Eye of the Warden"}
-{"id": "world-of-warcraft|74766", "b": 1, "n": "__NOTOC__\nEye of Gurgh", "p": [], "x": ["chaos gaze polymorph/fear/sleep cone"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eye_of_Gurgh", "s": "__NOTOC__ Eye of Gurgh is a darkglare located in the Felsworn Vault on the Broken Shore.", "t": "Eye of Gurgh"}
+{"id": "world-of-warcraft|74766", "u": "https://wowpedia.fandom.com/wiki/Eye_of_Gurgh", "t": "Eye of Gurgh", "b": 1, "n": "Eye of Gurgh", "p": [], "x": ["chaos glare", "disorient", "fear", "poison bite", "polymorph", "sleep"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Eye of Gurgh is a darkglare located in the Felsworn Vault on the Broken Shore.", "fq": ""}
 {"id": "world-of-warcraft|74767", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extract_of_the_Afterlife", "t": "Extract of the Afterlife"}
 {"id": "world-of-warcraft|74768", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Antorus", "t": "Eye of Antorus"}
 {"id": "world-of-warcraft|74772", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Ernstenbok", "t": "Eye of Ernstenbok"}
@@ -124,7 +124,7 @@
 {"id": "world-of-warcraft|74776", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extinguished_Eye", "t": "Extinguished Eye"}
 {"id": "world-of-warcraft|74777", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Inquisition", "t": "Eye of Inquisition"}
 {"id": "world-of-warcraft|74779", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extreme_Makeover%3A_Fel_Edition", "t": "Extreme Makeover: Fel Edition"}
-{"id": "world-of-warcraft|74780", "b": 1, "n": "Stormheim\nExtremely Volatile Stormheim Sheep", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Extremely_Volatile_Stormheim_Sheep", "s": "Extremely Volatile Stormheim Sheep is a sheep located in Stormheim.", "t": "Extremely Volatile Stormheim Sheep"}
+{"id": "world-of-warcraft|74780", "u": "https://wowpedia.fandom.com/wiki/Extremely_Volatile_Stormheim_Sheep", "t": "Extremely Volatile Stormheim Sheep", "b": 1, "n": "Extremely Volatile Stormheim Sheep", "p": [], "x": [], "f": [], "z": "none stated: sheep, no ability stated", "st": "game", "s": "Stormheim Extremely Volatile Stormheim Sheep is a sheep located in Stormheim.", "fq": ""}
 {"id": "world-of-warcraft|74781", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Expulsom", "t": "Expulsom"}
 {"id": "world-of-warcraft|74782", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Obsidian_Fragment", "t": "Eye of Obsidian Fragment"}
 {"id": "world-of-warcraft|74785", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Keletress", "t": "Eye of Keletress"}
@@ -143,9 +143,9 @@
 {"id": "world-of-warcraft|74804", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Nashal", "t": "Eye of Nashal"}
 {"id": "world-of-warcraft|74808", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Sethraliss", "t": "Eye of Sethraliss"}
 {"id": "world-of-warcraft|74810", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Theras", "t": "Eye of Theras"}
-{"id": "world-of-warcraft|74811", "b": 1, "n": "Nazjatar\nEye of the Corruptor", "p": [], "x": ["damage reduction aura", "debuff max health"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Corruptor", "s": "__NOTOC__ The Eye of the Corruptor is a greater merciless one located in Zin-Azshari in Nazjatar.", "t": "Eye of the Corruptor"}
+{"id": "world-of-warcraft|74811", "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Corruptor", "t": "Eye of the Corruptor", "b": 1, "n": "Eye of the Corruptor", "p": [], "x": ["shadow magic", "curse", "mind flay", "void magic"], "f": [], "z": "", "st": "game", "s": "Nazjatar Eye of the Corruptor (floating eyeball) __NOTOC__ The Eye of the Corruptor is a greater merciless one located in Zin-Azshari in Nazjatar.", "fq": ""}
 {"id": "world-of-warcraft|74812", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Xibala", "t": "Eye of Xibala"}
-{"id": "world-of-warcraft|74816", "b": 1, "n": "Zuldazar\nExtra Buff Peon", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Extra_Buff_Peon", "s": "Extra Buff Peon is an orc located in Zuldazar during Faction Assaults.", "t": "Extra Buff Peon"}
+{"id": "world-of-warcraft|74816", "u": "https://wowpedia.fandom.com/wiki/Extra_Buff_Peon", "t": "Extra Buff Peon", "b": 1, "n": "Extra Buff Peon", "p": [], "x": [], "f": [], "z": "none stated: orc event NPC, no ability stated", "st": "game", "s": "Zuldazar Extra Buff Peon is an orc located in Zuldazar during Faction Assaults.", "fq": ""}
 {"id": "world-of-warcraft|74824", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exposed_Fish", "t": "Exposed Fish"}
 {"id": "world-of-warcraft|74829", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Warding", "t": "Eye of Warding"}
 {"id": "world-of-warcraft|74831", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extravagant_Epaulettes", "t": "Extravagant Epaulettes"}
@@ -173,7 +173,7 @@
 {"id": "world-of-warcraft|74868", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra_Lemony_Herb_Filet", "t": "Extra Lemony Herb Filet"}
 {"id": "world-of-warcraft|74869", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra_Sugary_Fish_Feast", "t": "Extra Sugary Fish Feast"}
 {"id": "world-of-warcraft|74872", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Damnation", "t": "Eye of Damnation"}
-{"id": "world-of-warcraft|74873", "b": 1, "n": "Eyegor", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eyegor", "s": "Eyegor is a dredger pet tamer located at the Decimated Crossroad in Revendreth.", "t": "Eyegor"}
+{"id": "world-of-warcraft|74873", "u": "https://wowpedia.fandom.com/wiki/Eyegor", "t": "Eyegor", "b": 1, "n": "Eyegor", "p": [], "x": [], "f": [], "z": "none stated: dredger pet tamer; pet battles are a skill, no ability stated", "st": "game", "s": "Eyegor is a dredger pet tamer located at the Decimated Crossroad in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|74876", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisite_Earring", "t": "Exquisite Earring"}
 {"id": "world-of-warcraft|74877", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Beholder", "t": "Eye of the Beholder"}
 {"id": "world-of-warcraft|74879", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisitely_Aerodynamic_Shoulderpads", "t": "Exquisitely Aerodynamic Shoulderpads"}
@@ -183,7 +183,7 @@
 {"id": "world-of-warcraft|74883", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extravagantly_Embroidered_Pouch", "t": "Extravagantly Embroidered Pouch"}
 {"id": "world-of-warcraft|74884", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Allseeing", "t": "Eye of Allseeing"}
 {"id": "world-of-warcraft|74885", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Extermination", "t": "Eye of Extermination"}
-{"id": "world-of-warcraft|74886", "b": 1, "n": "Eye of Gorgoa", "p": [], "x": ["shadow gaze torture"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eye_of_Gorgoa", "s": "Eye of Gorgoa is a soul seeker located on the Apholeias, Herald of Loss platform in the Crucible of the Damned of the Maw during The Soul Blade, part of the Night Fae Assault.", "t": "Eye of Gorgoa"}
+{"id": "world-of-warcraft|74886", "u": "https://wowpedia.fandom.com/wiki/Eye_of_Gorgoa", "t": "Eye of Gorgoa", "b": 1, "n": "Eye of Gorgoa", "p": [], "x": ["shadow magic", "aerial strikes", "focused blast", "wracking gaze"], "f": [], "z": "", "st": "game", "s": "Eye of Gorgoa is a soul seeker located on the Apholeias, Herald of Loss platform in the Crucible of the Damned of the Maw during The Soul Blade, part of the Night Fae Assault.", "fq": ""}
 {"id": "world-of-warcraft|74887", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_Wish_You_Were_Here", "t": "Eye Wish You Were Here"}
 {"id": "world-of-warcraft|74888", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Affliction", "t": "Eye of Affliction"}
 {"id": "world-of-warcraft|74889", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Zolramus", "t": "Eye of Zolramus"}
@@ -191,13 +191,13 @@
 {"id": "world-of-warcraft|74892", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Shatug", "t": "Eye of Shatug"}
 {"id": "world-of-warcraft|74893", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye%27s_Overlook", "t": "Eye's Overlook"}
 {"id": "world-of-warcraft|74896", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye-Plucker_Grips", "t": "Eye-Plucker Grips"}
-{"id": "world-of-warcraft|74899", "b": 1, "n": "Sl\nExpunged Arrogance", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Expunged_Arrogance", "s": "Expunged Arrogance was a manifestation located in Revendreth.", "t": "Expunged Arrogance"}
+{"id": "world-of-warcraft|74899", "u": "https://wowpedia.fandom.com/wiki/Expunged_Arrogance", "t": "Expunged Arrogance", "b": 1, "n": "Expunged Arrogance", "p": [], "x": [], "f": [], "z": "none stated: manifestation, no ability stated", "st": "game", "s": "Sl Expunged Arrogance was a manifestation located in Revendreth.", "fq": ""}
 {"id": "world-of-warcraft|74902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Tectus", "t": "Eye of Tectus"}
 {"id": "world-of-warcraft|74905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_the_Wailer", "t": "Eye of the Wailer"}
 {"id": "world-of-warcraft|74907", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Revelation", "t": "Eye of Revelation"}
 {"id": "world-of-warcraft|74908", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extract_of_Prodigious_Sands", "t": "Extract of Prodigious Sands"}
 {"id": "world-of-warcraft|74909", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eye_of_Vorath", "t": "Eye of Vorath"}
-{"id": "world-of-warcraft|74911", "b": 1, "n": "The Eye of Il'gynoth", "p": [], "x": ["shadow gaze", "damage reduction vs non-explosion"], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Eye_of_Il%27gynoth", "s": "The Eye of Il'gynoth is a giant eye located in the reflection of Un'Goro Crater within the The Emerald Nightmare.", "t": "Eye of Il'gynoth"}
+{"id": "world-of-warcraft|74911", "u": "https://wowpedia.fandom.com/wiki/Eye_of_Il%27gynoth", "t": "Eye of Il'gynoth", "b": 1, "n": "Eye of Il'gynoth", "p": [{"id": "giant_size", "m": 1, "q": "The Eye of Il'gynoth is a giant eye located in the reflection of Un'Goro Crater", "c": "m"}], "x": ["shadow magic", "death blossom", "nightmare gaze", "damage reduction"], "f": [], "z": "", "st": "game", "s": "The Eye of Il'gynoth is a giant eye located in the reflection of Un'Goro Crater within the The Emerald Nightmare.", "fq": ""}
 {"id": "world-of-warcraft|74912", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exquisite_Necklace", "t": "Exquisite Necklace"}
 {"id": "world-of-warcraft|74914", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Exuberant_Foal", "t": "Exuberant Foal"}
 {"id": "world-of-warcraft|74915", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Extra_Crispy_Mutton", "t": "Extra Crispy Mutton"}
@@ -229,7 +229,7 @@
 {"id": "world-of-warcraft|74959", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Face_Smasher", "t": "Face Smasher"}
 {"id": "world-of-warcraft|74960", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faded_Hakkari_Cloak", "t": "Faded Hakkari Cloak"}
 {"id": "world-of-warcraft|74961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faction_exclusive_recipes", "t": "Faction exclusive recipes"}
-{"id": "world-of-warcraft|74963", "b": 1, "n": "__NOTOC__\nFabian Lanzonelli", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fabian_Lanzonelli", "s": "__NOTOC__ Fabian Lanzonelli is a human general goods and bag vendor located at Allerian Stronghold in Terokkar Forest.", "t": "Fabian Lanzonelli"}
+{"id": "world-of-warcraft|74963", "u": "https://wowpedia.fandom.com/wiki/Fabian_Lanzonelli", "t": "Fabian Lanzonelli", "b": 1, "n": "Fabian Lanzonelli", "p": [], "x": [], "f": [], "z": "none stated: vendor, no ability stated", "st": "game", "s": "__NOTOC__ Fabian Lanzonelli is a human general goods and bag vendor located at Allerian Stronghold in Terokkar Forest.", "fq": ""}
 {"id": "world-of-warcraft|74965", "b": 0, "u": "https://wowpedia.fandom.com/wiki/FT", "t": "FT"}
 {"id": "world-of-warcraft|74969", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faceplate_of_the_Impenetrable", "t": "Faceplate of the Impenetrable"}
 {"id": "world-of-warcraft|74970", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ezra_Grimm%27s_Postbox_Key", "t": "Ezra Grimm's Postbox Key"}
@@ -246,5 +246,5 @@
 {"id": "world-of-warcraft|74989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faceless_One%27s_Withered_Brain", "t": "Faceless One's Withered Brain"}
 {"id": "world-of-warcraft|74992", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faceless_One%27s_Blood", "t": "Faceless One's Blood"}
 {"id": "world-of-warcraft|74993", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faction_Champions", "t": "Faction Champions"}
-{"id": "world-of-warcraft|74994", "b": 1, "n": "__NOTOC__\nFabioso the Fabulous", "p": [], "x": [], "f": [], "z": "", "st": "game", "u": "https://wowpedia.fandom.com/wiki/Fabioso_the_Fabulous", "s": "__NOTOC__ Fabioso the Fabulous is a high elf located in Dalaran.", "t": "Fabioso the Fabulous"}
+{"id": "world-of-warcraft|74994", "u": "https://wowpedia.fandom.com/wiki/Fabioso_the_Fabulous", "t": "Fabioso the Fabulous", "b": 1, "n": "Fabioso the Fabulous", "p": [], "x": [], "f": [], "z": "none stated: directions guide, no ability stated", "st": "game", "s": "__NOTOC__ Fabioso the Fabulous is a high elf located in Dalaran.", "fq": ""}
 {"id": "world-of-warcraft|74997", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Faction_Change", "t": "Faction Change"}
