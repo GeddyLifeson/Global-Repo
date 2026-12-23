@@ -13,3 +13,12 @@
 - CMD reproduces the audit: 17,850 items in no recipe, loot or trade; 2,164 strict orphans.
 - 617 of them already had an ITEM_ROLES row. Added 601 rows (579 spawn eggs, 22 technical/UI items) under the assumed default that spawn eggs and technical items are admin/UI items, not survival items (UNTESTED, Marlon can reverse).
 - 946 strict orphans remain with no role (`ITEM_ROLES_ORPHANS_OPEN.csv`): aerialhell 156, diaithirworldsys 79, eternal_starlight 65, the_backwoods 64, undergarden 63, morered 59, untamedwilds 49, alexscaves 46, 46 boss items. Each needs a real role from the mod's own source or a Java-drop LOG line. No invented rows. F13 and G67 stay open.
+
+## F13 and G67 close (2026-12-23)
+Measured on ports `origin/uxa1b2` jars plus kubejs, rule: no recipe, loot (beyond self-drop), trade, tag or script.
+- Before: 55,952 items, 4,520 strict orphans, 81 boss items among them. The audit's 2,164 was counted on a smaller pack.
+- After: 2,012 strict orphans, all with a proof; 0 unexplained; 0 boss items. 2,460 recipes and 6 boss loot tables on ports branch `claude/item-roles-data`.
+- Per id: `ITEM_ROLES_CLOSE.csv` (status `role` = given a recipe or loot; any other status = why it needs none; `unverified` = 97 audit ids not checked).
+- Rerun: `jarset.py`, then `gen.py`, `index_add.py`, `validate.py` in `tools/item_roles/`.
+- Limits: proofs are static (class, lang or data), not game logs. Stand-in jar versions for aether_ii, forbidden_arcanus and six FTB mods. Undergarden, Nether Descent, Immersive Vehicles and ScalableLux not read. Recipes follow rules, not hand balance. Boot UNTESTED.
+- Open: champion tokens drop from elites at Age I while the Age table puts `champion_token` at VII.
