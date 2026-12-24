@@ -1,0 +1,250 @@
+{"id": "xcom|717", "b": 0, "u": "https://xcom.fandom.com/wiki/Weapons_%28XCOM%3A_Enemy_Unknown%29", "t": "Weapons (XCOM: Enemy Unknown)"}
+{"id": "xcom|718", "b": 0, "u": "https://xcom.fandom.com/wiki/Situation_Room", "t": "Situation Room"}
+{"id": "xcom|720", "b": 0, "u": "https://xcom.fandom.com/wiki/Skeleton_Key", "t": "Skeleton Key"}
+{"id": "xcom|722", "b": 0, "u": "https://xcom.fandom.com/wiki/Scientist_%28XCOM%3A_Enemy_Unknown%29", "t": "Scientist (XCOM: Enemy Unknown)"}
+{"id": "xcom|723", "b": 0, "u": "https://xcom.fandom.com/wiki/Defense_Matrix_%28Dodge%29", "t": "Defense Matrix (Dodge)"}
+{"id": "xcom|724", "b": 0, "u": "https://xcom.fandom.com/wiki/Soldier_%28XCOM%3A_Enemy_Unknown%29", "t": "Soldier (XCOM: Enemy Unknown)"}
+{"id": "xcom|725", "b": 0, "u": "https://xcom.fandom.com/wiki/S.C.O.P.E._Upgrade", "t": "S.C.O.P.E. Upgrade"}
+{"id": "xcom|726", "b": 0, "u": "https://xcom.fandom.com/wiki/XComGame.int", "t": "XComGame.int"}
+{"id": "xcom|727", "b": 0, "u": "https://xcom.fandom.com/wiki/S.H.I.V._Repair", "t": "S.H.I.V. Repair"}
+{"id": "xcom|730", "b": 0, "u": "https://xcom.fandom.com/wiki/Rookie_%28rank%29", "t": "Rookie (rank)"}
+{"id": "xcom|731", "b": 0, "u": "https://xcom.fandom.com/wiki/Sectopod_Autopsy", "t": "Sectopod Autopsy"}
+{"id": "xcom|732", "b": 0, "u": "https://xcom.fandom.com/wiki/Squad_Tactics_%28XCOM%3A_Enemy_Unknown%29", "t": "Squad Tactics (XCOM: Enemy Unknown)"}
+{"id": "xcom|733", "b": 0, "u": "https://xcom.fandom.com/wiki/Slingshot_Content_Pack", "t": "Slingshot Content Pack"}
+{"id": "xcom|734", "b": 0, "u": "https://xcom.fandom.com/wiki/Target_Escort", "t": "Target Escort"}
+{"id": "xcom|736", "b": 0, "u": "https://xcom.fandom.com/wiki/Stun_Immune", "t": "Stun Immune"}
+{"id": "xcom|737", "u": "https://xcom.fandom.com/wiki/Small_Scout", "t": "Small Scout", "b": 2, "k": "vehicle", "n": "Small Scout", "m": 1, "q": "The Small Scout is an alien spacecraft in XCOM: Enemy Unknown.", "c": "m", "p": [], "s": "The Small Scout is an alien spacecraft in XCOM: Enemy Unknown."}
+{"id": "xcom|738", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_Hero", "t": "XCOM Hero"}
+{"id": "xcom|741", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_Funding_%28XCOM%3A_Enemy_Unknown%29", "t": "XCOM Funding (XCOM: Enemy Unknown)"}
+{"id": "xcom|742", "b": 0, "u": "https://xcom.fandom.com/wiki/The_Bureau%3A_XCOM_Declassified", "t": "The Bureau: XCOM Declassified"}
+{"id": "xcom|743", "b": 0, "u": "https://xcom.fandom.com/wiki/Sectoid_%28The_Bureau%3A_XCOM_Declassified%29", "t": "Sectoid (The Bureau: XCOM Declassified)"}
+{"id": "xcom|745", "u": "https://xcom.fandom.com/wiki/Shield_Commander", "t": "Shield Commander", "b": 1, "n": "Shield Commander", "p": [], "x": ["shield casting", "shield recharge", "regenerating shield", "grenade throwing", "melee combat", "laser smg combat"], "f": [], "z": "", "st": "game", "s": "Outsider squad leader who specializes in shielding.", "fq": ""}
+{"id": "xcom|746", "b": 0, "u": "https://xcom.fandom.com/wiki/Sleepwalker_%28The_Bureau%3A_XCOM_Declassified%29", "t": "Sleepwalker (The Bureau: XCOM Declassified)"}
+{"id": "xcom|747", "u": "https://xcom.fandom.com/wiki/Z-62_Machine_Pistol", "t": "Z-62 Machine Pistol", "b": 2, "k": "weapon", "n": "Z-62 Machine Pistol", "m": 1, "q": "European .32 caliber machine pistol. Fully automatic, effective at close range.", "c": "m", "p": [], "s": "The Z-62 Machine Pistol is a weapon in The Bureau: XCOM Declassified."}
+{"id": "xcom|748", "b": 0, "u": "https://xcom.fandom.com/wiki/Resupply_Station", "t": "Resupply Station"}
+{"id": "xcom|749", "u": "https://xcom.fandom.com/wiki/Tech_Commander", "t": "Tech Commander", "b": 1, "n": "Tech Commander", "p": [], "x": ["shield bubbles", "turret deployment", "shield casting", "grenade throwing", "melee combat", "laser pulse rifle combat"], "f": [], "z": "", "st": "game", "s": "A Tech Commander is an enemy in The Bureau: XCOM Declassified.", "fq": ""}
+{"id": "xcom|750", "u": "https://xcom.fandom.com/wiki/Sticky_Grenade_%28The_Bureau%3A_XCOM_Declassified%29", "t": "Sticky Grenade (The Bureau: XCOM Declassified)", "b": 2, "k": "weapon", "n": "Sticky Grenade", "m": 1, "q": "This grenade can stick to covers, causing nearby aliens to runaway.", "c": "m", "p": [], "s": "The Sticky Grenade is an explosive weapon in The Bureau: XCOM Declassified."}
+{"id": "xcom|751", "b": 0, "u": "https://xcom.fandom.com/wiki/Silacoid", "t": "Silacoid"}
+{"id": "xcom|752", "u": "https://xcom.fandom.com/wiki/Rotary_Plasma_Cannon", "t": "Rotary Plasma Cannon", "b": 2, "k": "weapon", "n": "Rotary Plasma Cannon", "m": 1, "q": "It is a powerful rapid firing weapon with a huge ammo capacity.", "c": "m", "p": [], "s": "Devastating weapon with a slow spin-up but an extremely high rate of fire."}
+{"id": "xcom|753", "b": 0, "u": "https://xcom.fandom.com/wiki/Sniper_Elite", "t": "Sniper Elite"}
+{"id": "xcom|755", "b": 0, "u": "https://xcom.fandom.com/wiki/Rocket_Sniper", "t": "Rocket Sniper"}
+{"id": "xcom|759", "b": 0, "u": "https://xcom.fandom.com/wiki/Seeker", "t": "Seeker"}
+{"id": "xcom|761", "b": 0, "u": "https://xcom.fandom.com/wiki/Tactical_Rigging", "t": "Tactical Rigging"}
+{"id": "xcom|762", "b": 0, "u": "https://xcom.fandom.com/wiki/Sentinel_Drone", "t": "Sentinel Drone"}
+{"id": "xcom|763", "b": 0, "u": "https://xcom.fandom.com/wiki/Shaped_Armor", "t": "Shaped Armor"}
+{"id": "xcom|764", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_Base_Defense", "t": "XCOM Base Defense"}
+{"id": "xcom|765", "b": 0, "u": "https://xcom.fandom.com/wiki/Site_Recon", "t": "Site Recon"}
+{"id": "xcom|766", "b": 0, "u": "https://xcom.fandom.com/wiki/Seeker_Wreck", "t": "Seeker Wreck"}
+{"id": "xcom|769", "b": 0, "u": "https://xcom.fandom.com/wiki/Restorative_Mist", "t": "Restorative Mist"}
+{"id": "xcom|770", "b": 0, "u": "https://xcom.fandom.com/wiki/Secondary_Heart", "t": "Secondary Heart"}
+{"id": "xcom|771", "b": 0, "u": "https://xcom.fandom.com/wiki/Signal_From_Beyond", "t": "Signal From Beyond"}
+{"id": "xcom|778", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_2", "t": "XCOM 2"}
+{"id": "xcom|779", "b": 0, "u": "https://xcom.fandom.com/wiki/Squad_Leader_Class", "t": "Squad Leader Class"}
+{"id": "xcom|782", "b": 0, "u": "https://xcom.fandom.com/wiki/Specialist_Class_%28XCOM_2%29", "t": "Specialist Class (XCOM 2)"}
+{"id": "xcom|783", "b": 0, "u": "https://xcom.fandom.com/wiki/Sharpshooter_Class_%28XCOM_2%29", "t": "Sharpshooter Class (XCOM 2)"}
+{"id": "xcom|788", "u": "https://xcom.fandom.com/wiki/Shredder_Gun", "t": "Shredder Gun", "b": 2, "k": "weapon", "n": "Shredder Gun", "m": 1, "q": "This wrist-mounted slug thrower sprays a cone of razor-sharp particles, damaging multiple enemies and shredding their armor.", "c": "m", "p": [], "s": "The Shredder Gun is a heavy weapon in XCOM 2."}
+{"id": "xcom|789", "u": "https://xcom.fandom.com/wiki/W.A.R._Suit", "t": "W.A.R. Suit", "b": 2, "k": "armor", "n": "W.A.R. Suit", "m": 1, "q": "This powered heavy battle armor grants massive damage resistance and survivability, as well as a wrist-mounted Heavy Weapon hardpoint.", "c": "m", "p": [], "s": "We're calling this heavy power armor the W.A.R."}
+{"id": "xcom|796", "u": "https://xcom.fandom.com/wiki/Skulljack", "t": "Skulljack", "b": 2, "k": "weapon", "n": "Skulljack", "m": 1, "q": "In combat, a soldier equipped with a Skulljack can melee enemies for special results.", "c": "m", "p": [], "s": "The Skulljack is a Proving Ground project in XCOM 2."}
+{"id": "xcom|799", "u": "https://xcom.fandom.com/wiki/Shredstorm_Cannon", "t": "Shredstorm Cannon", "b": 2, "k": "weapon", "n": "Shredstorm Cannon", "m": 1, "q": "The Shredstorm Cannon is a shotgun-like Heavy Weapon that fires sharp particles in a relatively wide cone.", "c": "m", "p": [], "s": "The Shredstorm Cannon is a heavy weapon in XCOM 2."}
+{"id": "xcom|802", "b": 0, "u": "https://xcom.fandom.com/wiki/Rumor_from_the_Resistance_%28XCOM_2%29", "t": "Rumor from the Resistance (XCOM 2)"}
+{"id": "xcom|805", "b": 0, "u": "https://xcom.fandom.com/wiki/Secondary_Weapons", "t": "Secondary Weapons"}
+{"id": "xcom|813", "b": 0, "u": "https://xcom.fandom.com/wiki/Tongue_Pull", "t": "Tongue Pull"}
+{"id": "xcom|817", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_2%3A_Anarchy%27s_Children", "t": "XCOM 2: Anarchy's Children"}
+{"id": "xcom|818", "u": "https://xcom.fandom.com/wiki/Serpent_Suit", "t": "Serpent Suit", "b": 2, "k": "armor", "n": "Serpent Suit", "m": 1, "q": "The Serpent Suit and its upgrade, the Serpent Armor are light armors available with the Alien Hunters DLC.", "c": "m", "p": [], "s": "I'm not entirely sure how much of this armor is new material, and how much of it Tygan cut right out of the Viper itself."}
+{"id": "xcom|819", "b": 0, "u": "https://xcom.fandom.com/wiki/The_Resistance", "t": "The Resistance"}
+{"id": "xcom|820", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_2%3A_Alien_Hunters", "t": "XCOM 2: Alien Hunters"}
+{"id": "xcom|821", "b": 0, "u": "https://xcom.fandom.com/wiki/SPARK_%28XCOM_2%29", "t": "SPARK (XCOM 2)"}
+{"id": "xcom|822", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_2%3A_Shen%27s_Last_Gift", "t": "XCOM 2: Shen's Last Gift"}
+{"id": "xcom|823", "u": "https://xcom.fandom.com/wiki/Shadowkeeper", "t": "Shadowkeeper", "b": 2, "k": "weapon", "n": "Shadowkeeper", "m": 1, "q": "It is a flintlock style pistol that can be equipped by Sharpshooters.", "c": "m", "p": [], "s": "The way this one is sighted in, there's no excuse for missed shots."}
+{"id": "xcom|824", "b": 0, "u": "https://xcom.fandom.com/wiki/Viper_King_Autopsy", "t": "Viper King Autopsy"}
+{"id": "xcom|825", "b": 0, "u": "https://xcom.fandom.com/wiki/Viper_King_Corpse", "t": "Viper King Corpse"}
+{"id": "xcom|826", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_2%3A_War_of_the_Chosen", "t": "XCOM 2: War of the Chosen"}
+{"id": "xcom|827", "b": 0, "u": "https://xcom.fandom.com/wiki/The_Lost", "t": "The Lost"}
+{"id": "xcom|828", "u": "https://xcom.fandom.com/wiki/Vektor_Rifle", "t": "Vektor Rifle", "b": 2, "k": "weapon", "n": "Vektor Rifle", "m": 1, "q": "The Vektor Rifle is the Reaper's conventional primary weapon in XCOM 2.", "c": "m", "p": [], "s": "The Vektor Rifle is the Reaper's conventional primary weapon in XCOM 2."}
+{"id": "xcom|829", "u": "https://xcom.fandom.com/wiki/Ripjack", "t": "Ripjack", "b": 2, "k": "weapon", "n": "Ripjack", "m": 1, "q": "The Ripjack is the conventional secondary weapon of the Skirmishers.", "c": "m", "p": [], "s": "The Ripjack is a conventional secondary weapon introduced in the XCOM 2 DLC, War of the Chosen."}
+{"id": "xcom|830", "b": 0, "u": "https://xcom.fandom.com/wiki/Unconscious", "t": "Unconscious"}
+{"id": "xcom|831", "b": 0, "u": "https://xcom.fandom.com/wiki/Spectre", "t": "Spectre"}
+{"id": "xcom|832", "b": 0, "u": "https://xcom.fandom.com/wiki/Resistance_Factions", "t": "Resistance Factions"}
+{"id": "xcom|833", "b": 0, "u": "https://xcom.fandom.com/wiki/SITREP", "t": "SITREP"}
+{"id": "xcom|834", "b": 0, "u": "https://xcom.fandom.com/wiki/Will_Points_%28XCOM_2%29", "t": "Will Points (XCOM 2)"}
+{"id": "xcom|835", "b": 0, "u": "https://xcom.fandom.com/wiki/Training_Center", "t": "Training Center"}
+{"id": "xcom|836", "u": "https://xcom.fandom.com/wiki/Temnotic_Rifle", "t": "Temnotic Rifle", "b": 2, "k": "weapon", "n": "Temnotic Rifle", "m": 1, "q": "It is the magnetic variant of the Vektor Rifle.", "c": "m", "p": [], "s": "The Temnotic Rifle is a primary weapon in War of the Chosen for Reapers."}
+{"id": "xcom|837", "b": 0, "u": "https://xcom.fandom.com/wiki/The_Lost_Autopsy", "t": "The Lost Autopsy"}
+{"id": "xcom|838", "b": 0, "u": "https://xcom.fandom.com/wiki/Resistance_Orders", "t": "Resistance Orders"}
+{"id": "xcom|839", "b": 0, "u": "https://xcom.fandom.com/wiki/Resistance_Ring_%28War_of_the_Chosen%29", "t": "Resistance Ring (War of the Chosen)"}
+{"id": "xcom|841", "u": "https://xcom.fandom.com/wiki/Shard_Gauntlets", "t": "Shard Gauntlets", "b": 2, "k": "weapon", "n": "Shard Gauntlets", "m": 1, "q": "the gauntlets capture the users' latent power and amplify it", "c": "m", "p": [], "s": "Shard Gauntlets are the conventional primary weapon of the Templars."}
+{"id": "xcom|842", "b": 0, "u": "https://xcom.fandom.com/wiki/Warlock_Weapons", "t": "Warlock Weapons"}
+{"id": "xcom|843", "b": 0, "u": "https://xcom.fandom.com/wiki/Ultrasonic_Lure", "t": "Ultrasonic Lure"}
+{"id": "xcom|844", "b": 0, "u": "https://xcom.fandom.com/wiki/Sustaining_Sphere", "t": "Sustaining Sphere"}
+{"id": "xcom|845", "u": "https://xcom.fandom.com/wiki/XCOM_Turret", "t": "XCOM Turret", "b": 1, "n": "XCOM Turret", "p": [], "x": ["mechanical chassis", "double tap", "squadsight"], "f": [], "z": "", "st": "game", "s": "The XCOM Turret is a robotic unit given by the Defense Matrix to use under XCOM's control in both the UFO Avenger Defense mission and the Chosen Avenger Defense mission.", "fq": ""}
+{"id": "xcom|847", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_2%3A_War_of_the_Chosen_%E2%80%93_Tactical_Legacy_Pack", "t": "XCOM 2: War of the Chosen – Tactical Legacy Pack"}
+{"id": "xcom|848", "b": 0, "u": "https://xcom.fandom.com/wiki/Spectre_Autopsy", "t": "Spectre Autopsy"}
+{"id": "xcom|849", "b": 0, "u": "https://xcom.fandom.com/wiki/Spectre_Corpse", "t": "Spectre Corpse"}
+{"id": "xcom|850", "b": 0, "u": "https://xcom.fandom.com/wiki/The_Lost_Corpse", "t": "The Lost Corpse"}
+{"id": "xcom|851", "u": "https://xcom.fandom.com/wiki/Tempest_Gauntlets", "t": "Tempest Gauntlets", "b": 2, "k": "weapon", "n": "Tempest Gauntlets", "m": 1, "q": "Tempest Gauntlets are the second tier of Gauntlet weapons available to Templars.", "c": "m", "p": [], "s": "Tempest Gauntlets are the second tier of Gauntlet weapons available to Templars."}
+{"id": "xcom|852", "b": 0, "u": "https://xcom.fandom.com/wiki/Tired_or_shaken_%28War_of_the_Chosen%29", "t": "Tired or shaken (War of the Chosen)"}
+{"id": "xcom|853", "b": 0, "u": "https://xcom.fandom.com/wiki/Supply_Raid_%28XCOM_2%29", "t": "Supply Raid (XCOM 2)"}
+{"id": "xcom|854", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM%3A_Chimera_Squad", "t": "XCOM: Chimera Squad"}
+{"id": "xcom|855", "b": 0, "u": "https://xcom.fandom.com/wiki/Tranq_Rounds_%28XCOM%3A_Chimera_Squad%29", "t": "Tranq Rounds (XCOM: Chimera Squad)"}
+{"id": "xcom|856", "u": "https://xcom.fandom.com/wiki/Turncoat_Grenade_%28XCOM%3A_Chimera_Squad%29", "t": "Turncoat Grenade (XCOM: Chimera Squad)", "b": 2, "k": "weapon", "n": "Turncoat Grenade", "m": 1, "q": "deploys a psionic burst that briefly convinces organic targets to see friends as foes", "c": "m", "p": [], "s": "A Turncoat Grenade is a Utility Item in XCOM: Chimera Squad."}
+{"id": "xcom|858", "b": 0, "u": "https://xcom.fandom.com/wiki/Shrike_%28XCOM%3A_Chimera_Squad%29", "t": "Shrike (XCOM: Chimera Squad)"}
+{"id": "xcom|859", "u": "https://xcom.fandom.com/wiki/Shadow_Lance", "t": "Shadow Lance", "b": 2, "k": "weapon", "n": "Shadow Lance", "m": 1, "q": "It is the plasma variant of the Vektor Rifle, and deals more damage than its conventional counterpart.", "c": "m", "p": [], "s": "The Shadow Lance is a primary weapon in the XCOM 2 expansion, War of the Chosen."}
+{"id": "xcom|864", "b": 0, "u": "https://xcom.fandom.com/wiki/Zudjari_Invasion", "t": "Zudjari Invasion"}
+{"id": "xcom|865", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM_Legends", "t": "XCOM Legends"}
+{"id": "xcom|866", "b": 0, "u": "https://xcom.fandom.com/wiki/XCOM%3A_UFO_Defense", "t": "XCOM: UFO Defense"}
+{"id": "xcom|867", "b": 0, "u": "https://xcom.fandom.com/wiki/Tactical_combat_UI_%28XCOM_2%29", "t": "Tactical combat UI (XCOM 2)"}
+{"id": "xcom|869", "b": 0, "u": "https://xcom.fandom.com/wiki/Sight_radius_%28XCOM_2%29", "t": "Sight radius (XCOM 2)"}
+{"id": "xcom|870", "b": 0, "u": "https://xcom.fandom.com/wiki/Turn_%28XCOM_2%29", "t": "Turn (XCOM 2)"}
+{"id": "xcom|875", "b": 0, "u": "https://xcom.fandom.com/wiki/War_Stories", "t": "War Stories"}
+{"id": "xcom|876", "b": 0, "u": "https://xcom.fandom.com/wiki/Resistance_HQ", "t": "Resistance HQ"}
+{"id": "xenoblade|0", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Acid_Upa", "t": "Acid Upa"}
+{"id": "xenoblade|1", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Gutsy_Trader", "t": "A Gutsy Trader"}
+{"id": "xenoblade|2", "u": "https://xenoblade.fandom.com/wiki/Ababa", "t": "Ababa", "b": 1, "n": "Ababa", "p": [], "x": [], "f": [], "z": "none stated: Nopon merchant, no ability stated", "st": "game", "s": "Ababa (Japanese: ) is a Nopon in .", "fq": ""}
+{"id": "xenoblade|3", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Mysterious_Light", "t": "A Mysterious Light"}
+{"id": "xenoblade|4", "u": "https://xenoblade.fandom.com/wiki/Adidi", "t": "Adidi", "b": 1, "n": "Adidi", "p": [], "x": [], "f": [], "z": "none stated: Nopon merchant, no ability stated", "st": "game", "s": "Adidi (Japanese: , Arinda) is a Nopon in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|5", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Young_Captain%27s_Challenge", "t": "A Young Captain's Challenge"}
+{"id": "xenoblade|6", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Curry_Conundrum", "t": "A Curry Conundrum"}
+{"id": "xenoblade|7", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Young_Captain%27s_Request", "t": "A Young Captain's Request"}
+{"id": "xenoblade|9", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Thank_You", "t": "A Thank You"}
+{"id": "xenoblade|10", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Thoughtful_Idea", "t": "A Thoughtful Idea"}
+{"id": "xenoblade|11", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Dash_of_Colour", "t": "A Dash of Colour"}
+{"id": "xenoblade|12", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Worried_Bug-Lover", "t": "A Worried Bug-Lover"}
+{"id": "xenoblade|13", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Tormented_Bug-Lover", "t": "A Tormented Bug-Lover"}
+{"id": "xenoblade|14", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyss_Heather_%28XC1%29", "t": "Abyss Heather (XC1)"}
+{"id": "xenoblade|16", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Mysterious_Delicacy", "t": "A Mysterious Delicacy"}
+{"id": "xenoblade|17", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Gift%3F", "t": "A Gift?"}
+{"id": "xenoblade|18", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Acerola_Pea", "t": "Acerola Pea"}
+{"id": "xenoblade|19", "u": "https://xenoblade.fandom.com/wiki/Acrylic_Driver", "t": "Acrylic Driver", "b": 2, "k": "weapon", "n": "Acrylic Driver", "m": 1, "q": "They are gunlances wielded by Reyn, and can be bought from one shop in Colony 9 or traded for.", "c": "m", "p": [], "s": "Acrylic Drivers (Japanese: , Akurirubankā) are weapons in ."}
+{"id": "xenoblade|20", "u": "https://xenoblade.fandom.com/wiki/Abyss_Earrings", "t": "Abyss Earrings", "b": 2, "k": "armor", "n": "Abyss Earrings", "m": 1, "q": "are light head armour in Xenoblade Chronicles", "c": "m", "p": [], "s": "Abyss Earrings (Japanese: , Zekkai no Piasu) are light head armour in Xenoblade Chronicles."}
+{"id": "xenoblade|23", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Young_Captain%27s_Trust", "t": "A Young Captain's Trust"}
+{"id": "xenoblade|24", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Selfish_Girl%27s_Mistake", "t": "A Selfish Girl's Mistake"}
+{"id": "xenoblade|25", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Tough_Battle", "t": "A Tough Battle"}
+{"id": "xenoblade|26", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Flower_for_a_Rose", "t": "A Flower for a Rose"}
+{"id": "xenoblade|27", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Delectable_Delicacy", "t": "A Delectable Delicacy"}
+{"id": "xenoblade|28", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Tantalising_Treat", "t": "A Tantalising Treat"}
+{"id": "xenoblade|29", "u": "https://xenoblade.fandom.com/wiki/Ace_Lancer", "t": "Ace Lancer", "b": 2, "k": "weapon", "n": "Ace Lancer", "m": 1, "q": "It is a gunlance wielded by Reyn.", "c": "m", "p": [], "s": "An Ace Lancer (Japanese: , Ēsuransā) is a weapon in Xenoblade Chronicles."}
+{"id": "xenoblade|30", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Memento_of_Daddy", "t": "A Memento of Daddy"}
+{"id": "xenoblade|31", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Young_Captain%27s_Rise", "t": "A Young Captain's Rise"}
+{"id": "xenoblade|32", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Young_Captain%27s_Revival", "t": "A Young Captain's Revival"}
+{"id": "xenoblade|33", "u": "https://xenoblade.fandom.com/wiki/Acid_Staff", "t": "Acid Staff", "b": 2, "k": "weapon", "n": "Acid Staff", "m": 1, "q": "It is a staff wielded by Melia that can be purchased at Colony 6 Shop 3 for 13,800 Gold.", "c": "m", "p": [], "s": "The Acid Staff (Japanese: , Ashiddosutaffu) is a weapon in Xenoblade Chronicles."}
+{"id": "xenoblade|34", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Big_Brother%27s_Fight", "t": "A Big Brother's Fight"}
+{"id": "xenoblade|35", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Place_to_Come_Home_to", "t": "A Place to Come Home to"}
+{"id": "xenoblade|36", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Gift_For_Miko", "t": "A Gift For Miko"}
+{"id": "xenoblade|37", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyss_Basin", "t": "Abyss Basin"}
+{"id": "xenoblade|38", "b": 0, "u": "https://xenoblade.fandom.com/wiki/5th_Pulse_Zone", "t": "5th Pulse Zone"}
+{"id": "xenoblade|39", "u": "https://xenoblade.fandom.com/wiki/Abominable_Hiln", "t": "Abominable Hiln", "b": 1, "n": "Abominable Hiln", "p": [], "x": ["howling mockery", "winged awakening", "twin attack", "poison breath"], "f": [], "z": "", "st": "game", "s": "The Abominable Hiln (Japanese: , Jūhan no Hirun) is a quest exclusive enemy in .", "fq": ""}
+{"id": "xenoblade|40", "b": 0, "u": "https://xenoblade.fandom.com/wiki/3rd_Gate", "t": "3rd Gate"}
+{"id": "xenoblade|41", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Necessary_Upgrade", "t": "A Necessary Upgrade"}
+{"id": "xenoblade|43", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Dauntless_Trader", "t": "A Dauntless Trader"}
+{"id": "xenoblade|44", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Poet%27s_Concerns", "t": "A Poet's Concerns"}
+{"id": "xenoblade|45", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Little_Brother%27s_Fight", "t": "A Little Brother's Fight"}
+{"id": "xenoblade|46", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Merciful_End", "t": "A Merciful End"}
+{"id": "xenoblade|47", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Release_From_Duty", "t": "A Release From Duty"}
+{"id": "xenoblade|48", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Advanced_Frame", "t": "Advanced Frame"}
+{"id": "xenoblade|49", "b": 0, "u": "https://xenoblade.fandom.com/wiki/AP_Up", "t": "AP Up"}
+{"id": "xenoblade|50", "u": "https://xenoblade.fandom.com/wiki/Active_Impulso", "t": "Active Impulso", "b": 1, "n": "Active Impulso", "p": [], "x": ["nutrient absorb", "hp steal", "slash", "topple", "vile fungus", "arts seal"], "f": [], "z": "", "st": "game", "s": "Active Impulso (Japanese: , Nōdō no Inpuruso) is a Unique Monster in Xenoblade Chronicles.", "fq": ""}
+{"id": "xenoblade|52", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Weapon_Just_For_Me", "t": "A Weapon Just For Me"}
+{"id": "xenoblade|54", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Token_of_Friendship", "t": "A Token of Friendship"}
+{"id": "xenoblade|55", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Admiral_Arachno", "t": "Admiral Arachno"}
+{"id": "xenoblade|56", "b": 0, "u": "https://xenoblade.fandom.com/wiki/3rd_Gate_Front_Line", "t": "3rd Gate Front Line"}
+{"id": "xenoblade|57", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Advanced_Plate", "t": "Advanced Plate"}
+{"id": "xenoblade|58", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Final_Sweet_Favour", "t": "A Final Sweet Favour"}
+{"id": "xenoblade|59", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Butler%27s_Concerns", "t": "A Butler's Concerns"}
+{"id": "xenoblade|60", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Maid%27s_Concerns", "t": "A Maid's Concerns"}
+{"id": "xenoblade|63", "b": 0, "u": "https://xenoblade.fandom.com/wiki/1st_Lift_-_GF", "t": "1st Lift - GF"}
+{"id": "xenoblade|64", "b": 0, "u": "https://xenoblade.fandom.com/wiki/2nd_Fuel_Supply_Room", "t": "2nd Fuel Supply Room"}
+{"id": "xenoblade|65", "b": 0, "u": "https://xenoblade.fandom.com/wiki/1st_Control_Platform", "t": "1st Control Platform"}
+{"id": "xenoblade|66", "b": 0, "u": "https://xenoblade.fandom.com/wiki/5th_Gate", "t": "5th Gate"}
+{"id": "xenoblade|68", "b": 0, "u": "https://xenoblade.fandom.com/wiki/1st_Lift_-_B1F", "t": "1st Lift - B1F"}
+{"id": "xenoblade|69", "b": 0, "u": "https://xenoblade.fandom.com/wiki/6th_Gate", "t": "6th Gate"}
+{"id": "xenoblade|70", "b": 0, "u": "https://xenoblade.fandom.com/wiki/4th_Gate", "t": "4th Gate"}
+{"id": "xenoblade|71", "b": 0, "u": "https://xenoblade.fandom.com/wiki/3rd_Fuel_Supply_Room", "t": "3rd Fuel Supply Room"}
+{"id": "xenoblade|72", "b": 0, "u": "https://xenoblade.fandom.com/wiki/1st_Zebrai_Bulkhead", "t": "1st Zebrai Bulkhead"}
+{"id": "xenoblade|73", "b": 0, "u": "https://xenoblade.fandom.com/wiki/2nd_Gamalt_Bulkhead", "t": "2nd Gamalt Bulkhead"}
+{"id": "xenoblade|74", "b": 0, "u": "https://xenoblade.fandom.com/wiki/4th_Control_Platform", "t": "4th Control Platform"}
+{"id": "xenoblade|75", "b": 0, "u": "https://xenoblade.fandom.com/wiki/1st_Fuel_Supply_Room", "t": "1st Fuel Supply Room"}
+{"id": "xenoblade|77", "b": 0, "u": "https://xenoblade.fandom.com/wiki/3rd_Lift_Engine_Room", "t": "3rd Lift Engine Room"}
+{"id": "xenoblade|81", "b": 0, "u": "https://xenoblade.fandom.com/wiki/3rd_Lift_-_2F", "t": "3rd Lift - 2F"}
+{"id": "xenoblade|82", "b": 0, "u": "https://xenoblade.fandom.com/wiki/3rd_Control_Platform", "t": "3rd Control Platform"}
+{"id": "xenoblade|83", "b": 0, "u": "https://xenoblade.fandom.com/wiki/2nd_Turbine_Room", "t": "2nd Turbine Room"}
+{"id": "xenoblade|84", "b": 0, "u": "https://xenoblade.fandom.com/wiki/2nd_Control_Platform", "t": "2nd Control Platform"}
+{"id": "xenoblade|85", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Advanced_Plug", "t": "Advanced Plug"}
+{"id": "xenoblade|86", "b": 0, "u": "https://xenoblade.fandom.com/wiki/100th_Hox_Spur", "t": "100th Hox Spur"}
+{"id": "xenoblade|87", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Heropon%27s_Perspective", "t": "A Heropon's Perspective"}
+{"id": "xenoblade|88", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Scene_Revisited", "t": "A Scene Revisited"}
+{"id": "xenoblade|89", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Broken_Watch", "t": "A Broken Watch"}
+{"id": "xenoblade|90", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Wistful_Glow", "t": "A Wistful Glow"}
+{"id": "xenoblade|91", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Mysterious_Sanctuary", "t": "A Mysterious Sanctuary"}
+{"id": "xenoblade|92", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Day_Like_Any_Other", "t": "A Day Like Any Other"}
+{"id": "xenoblade|93", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Gift_for_a_Loved_One", "t": "A Gift for a Loved One"}
+{"id": "xenoblade|95", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Breathtaking_Sight", "t": "A Breathtaking Sight"}
+{"id": "xenoblade|96", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Night-Time_Chat", "t": "A Night-Time Chat"}
+{"id": "xenoblade|97", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Family_of_Two", "t": "A Family of Two"}
+{"id": "xenoblade|98", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Tragic_Decision", "t": "A Tragic Decision"}
+{"id": "xenoblade|100", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Friend_on_My_Mind", "t": "A Friend on My Mind"}
+{"id": "xenoblade|101", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Spiritual_Place", "t": "A Spiritual Place"}
+{"id": "xenoblade|102", "b": 0, "u": "https://xenoblade.fandom.com/wiki/ABOreSSs", "t": "ABOreSSs"}
+{"id": "xenoblade|105", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aaroy_Plain_BC", "t": "Aaroy Plain BC"}
+{"id": "xenoblade|106", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Aaroy_Plain", "t": "Aaroy Plain"}
+{"id": "xenoblade|107", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adsecula", "t": "Adsecula"}
+{"id": "xenoblade|108", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Hero%27s_Ride", "t": "A Hero's Ride"}
+{"id": "xenoblade|109", "u": "https://xenoblade.fandom.com/wiki/Ada", "t": "Ada", "b": 1, "n": "Ada", "p": [], "x": [], "f": [], "z": "none stated: NPC, no ability stated", "st": "game", "s": "Ada (Japanese: , Eida, English dub: /ˈeɪ.də/) is a NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|110", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Activate_Overdrive", "t": "Activate Overdrive"}
+{"id": "xenoblade|111", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyssal_Levitath", "t": "Abyssal Levitath"}
+{"id": "xenoblade|112", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyssal_Vesper", "t": "Abyssal Vesper"}
+{"id": "xenoblade|113", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adonis_Turba", "t": "Adonis Turba"}
+{"id": "xenoblade|114", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyssal_Blatta", "t": "Abyssal Blatta"}
+{"id": "xenoblade|115", "u": "https://xenoblade.fandom.com/wiki/Aalis", "t": "Aalis", "b": 1, "n": "Aalis", "p": [], "x": [], "f": [], "z": "none stated: NPC in Armory Alley, no ability stated", "st": "game", "s": "Aalis (Japanese: , Aarisu) is a Ma-non NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|116", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_New_Rival%3F", "t": "A New Rival?"}
+{"id": "xenoblade|117", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Acorn..._Abacuses%3F", "t": "Acorn... Abacuses?"}
+{"id": "xenoblade|118", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Tip_of_the_Cap", "t": "A Tip of the Cap"}
+{"id": "xenoblade|119", "u": "https://xenoblade.fandom.com/wiki/Adelbert", "t": "Adelbert", "b": 1, "n": "Adelbert", "p": [], "x": [], "f": [], "z": "none stated: Harriers team leader NPC, no ability stated", "st": "game", "s": "Adelbert (Japanese: , Āderuberuto) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|121", "u": "https://xenoblade.fandom.com/wiki/Ackwar", "t": "Ackwar", "b": 1, "n": "Ackwar", "p": [], "x": [], "f": [], "z": "none stated: Mediators Division NPC, no ability stated", "st": "game", "s": "Ackwar (Japanese: , Akuaru) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|123", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Acid_Dilus", "t": "Acid Dilus"}
+{"id": "xenoblade|124", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_False_Hope", "t": "A False Hope"}
+{"id": "xenoblade|125", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Present_for_Hope", "t": "A Present for Hope"}
+{"id": "xenoblade|126", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adamant_Suid", "t": "Adamant Suid"}
+{"id": "xenoblade|127", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Day_in_the_Life", "t": "A Day in the Life"}
+{"id": "xenoblade|128", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Absop%27s_Swallowtail", "t": "Absop's Swallowtail"}
+{"id": "xenoblade|129", "b": 0, "u": "https://xenoblade.fandom.com/wiki/5th_Gen_Recycler", "t": "5th Gen Recycler"}
+{"id": "xenoblade|130", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Acorn_Abacus", "t": "Acorn Abacus"}
+{"id": "xenoblade|132", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Acton_Rock_Shards", "t": "Acton Rock Shards"}
+{"id": "xenoblade|133", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A-HAB_autonomous_AI", "t": "A-HAB autonomous AI"}
+{"id": "xenoblade|134", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyssal_Cricket", "t": "Abyssal Cricket"}
+{"id": "xenoblade|135", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Clandestine_Operation", "t": "A Clandestine Operation"}
+{"id": "xenoblade|136", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adsecula_Extermination_%28Shadow%29", "t": "Adsecula Extermination (Shadow)"}
+{"id": "xenoblade|137", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Proper_Chopper", "t": "A Proper Chopper"}
+{"id": "xenoblade|139", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adder_Byroad", "t": "Adder Byroad"}
+{"id": "xenoblade|141", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adamant_Armored_Suid", "t": "Adamant Armored Suid"}
+{"id": "xenoblade|142", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyssal_Sacrifole", "t": "Abyssal Sacrifole"}
+{"id": "xenoblade|143", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Abyssal_Unafulge", "t": "Abyssal Unafulge"}
+{"id": "xenoblade|144", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adsecula_Gold_Nugget", "t": "Adsecula Gold Nugget"}
+{"id": "xenoblade|145", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adsecula_Straw", "t": "Adsecula Straw"}
+{"id": "xenoblade|146", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Great_Divide", "t": "A Great Divide"}
+{"id": "xenoblade|147", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adventure%21", "t": "Adventure!"}
+{"id": "xenoblade|148", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_New_Taste_Sensation", "t": "A New Taste Sensation"}
+{"id": "xenoblade|149", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Concerned_Citizen", "t": "A Concerned Citizen"}
+{"id": "xenoblade|150", "b": 0, "u": "https://xenoblade.fandom.com/wiki/AM_Terminal", "t": "AM Terminal"}
+{"id": "xenoblade|151", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Prideful_Man", "t": "A Prideful Man"}
+{"id": "xenoblade|152", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Dubious_Operation", "t": "A Dubious Operation"}
+{"id": "xenoblade|153", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Grim_Undertaking", "t": "A Grim Undertaking"}
+{"id": "xenoblade|154", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Dish_Served_Cold", "t": "A Dish Served Cold"}
+{"id": "xenoblade|155", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_New_Life", "t": "A New Life"}
+{"id": "xenoblade|156", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Look_at_Lichen", "t": "A Look at Lichen"}
+{"id": "xenoblade|158", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Adsecula_Oil_Drop", "t": "Adsecula Oil Drop"}
+{"id": "xenoblade|159", "u": "https://xenoblade.fandom.com/wiki/Adolphus", "t": "Adolphus", "b": 1, "n": "Adolphus", "p": [], "x": [], "f": [], "z": "none stated: NPC human in New Los Angeles, no ability stated", "st": "game", "s": "Adolphus (Japanese: , Adorufasu) is an NPC in Xenoblade Chronicles X.", "fq": ""}
+{"id": "xenoblade|160", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Painful_Lesson", "t": "A Painful Lesson"}
+{"id": "xenoblade|161", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Covert_Rescue", "t": "A Covert Rescue"}
+{"id": "xenoblade|162", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Question_of_Causes", "t": "A Question of Causes"}
+{"id": "xenoblade|163", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Hard_Pill_to_Swallow", "t": "A Hard Pill to Swallow"}
+{"id": "xenoblade|164", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Community_Service", "t": "A Community Service"}
+{"id": "xenoblade|165", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Crickety_Cure", "t": "A Crickety Cure"}
+{"id": "xenoblade|166", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Desert_Deferred", "t": "A Desert Deferred"}
+{"id": "xenoblade|167", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Hero%27s_Welcome", "t": "A Hero's Welcome"}
+{"id": "xenoblade|168", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_History_Lesson", "t": "A History Lesson"}
+{"id": "xenoblade|169", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Little_Protection", "t": "A Little Protection"}
+{"id": "xenoblade|170", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Miranium_Problem", "t": "A Miranium Problem"}
+{"id": "xenoblade|171", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_Moment_of_Brilliance", "t": "A Moment of Brilliance"}
+{"id": "xenoblade|172", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_New_Audience", "t": "A New Audience"}
+{"id": "xenoblade|173", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_New_Flavor", "t": "A New Flavor"}
+{"id": "xenoblade|174", "b": 0, "u": "https://xenoblade.fandom.com/wiki/A_New_Spark", "t": "A New Spark"}

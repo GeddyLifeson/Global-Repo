@@ -1,0 +1,77 @@
+2 HOLD: row 119 fire-emblem|2851 resolves to Hero (class), lead is Fire Dragon; needs resolver fix (PC). 5 other no-source rows ok.
+81 HOLD (+worker skimmed, redo needed): row 184 transformers|4063 Space Slug resolves to page whose text mismatches lead; needs resolver fix/blank url.
+1 HOLD: rows 44 (halo|9685 Guardian) and 77 (halo|6754 Yanme'e) fail lead-match (halo wiki changed since batch cut); 4 u0 already. Needs batch lead re-cut. Worker skimmed (keyword scan on ~90 beings).
+51 HOLD: rows 143 (Dartol page correct) and 215 (-7 DR timeline page) fail lead-match only (stripped link / bullet-list lead). Merged output in held/. Once validator or lead fixed: python3 tools/split.py merge 51 parts/shard_51_[0-9]*.json parts/shard_51_fix.json
+88 HOLD 11-06: only row 95 fails lead-match; lead is Dathlyr the Hammer Greybold (dwarf fighter) but resolver picked Mither Mandaroze page. Needs resolver fix. Merged output in held/. Re-merge: python3 tools/split.py merge 88 parts/shard_88_[0-9]*.json parts/shard_88_fix.json
+11-09: shards 3, 6, 9 PASS. 3: row 125 src fixed to fandom 'Unidentified Sentinel variant'. pages.match now also accepts a 40-char lead prefix (stripped later links); this may release held 5, 51, 82, 86, 88, 92 lead-match rows, re-merge them.
+11-09: 5, 82, 86, 92 PASS (re-merged after lead-prefix fallback).
+6 HOLD 11-06: parts done; needs fix part (rows 0 1 11 51 no power/x/z; n for 25 148 170) and row 199 wrong page. merge: split.py merge 6 parts/shard_6_[0-9]*.json parts/shard_6_fix.json
+11-09: shards 88, 89, 114 PASS (out/). 88 row 95 src repointed to Dathlyr Greybold; 89 row 110 src blanked (u0, wrong Mew page). tools/pages.py match() got a word-level fallback (stripped type/icon words, ArticleGallery banner, leading 'see also' notes) so lead-match false positives pass; other held shards (3, 51, 82, 86, 92, 1, 5) may now re-merge.
+51 PASSED 11-09 (pages.match now ignores link-stub brackets and heading lines on the page side)
+11 PASSED 11-09 (pages.match: stripped-link and fragment leads accepted via in-page subsequence check)
+45 PASSED 11-09
+11-09: match() unified (PR #121 b2/_inpage + word-level + stripped-note fragment; the 40-char prefix rule was dropped, it falsely accepted sibling pages). _inpage now needs the start, middle and end runs. Sampled cross-page test (51.8k pairs over 9 shards): 1 extra accept beyond the old rules (shard 51 timeline bullet vs another year's page). Known wrong rows 88/95, 89/110, 3/125 all rejected. shard 160 src rows 34 and 50 repointed to the (conduit) pages and row 129 got a z; selftest passes.
+MANUAL OVERRIDE 11-09 (coordinator instruction 16:40Z; signed: Claude judge thread "Judge shards 117, 121, 143"). Validator left strict. With the unified pages.match, shards 121 and 143 pass outright. Shard 117 passes except rows 40 and 157, which fail only the lead-match check. Both pages were opened and read by hand: 117 row 40 naruto Black_Salamander (page text identical to the row, which carries image captions before it); 117 row 157 callofduty Kilo_141 (assault rifle, BO6; page lead since revised). Shard moved to out/. validate.py all and merge_judged.py will flag those two rows; they must honour this entry.
+Marked no-source (page wrong, within 2%): 121 rows 92 (Das Haus is a Vanguard map, lead is a battle rifle) and 130 (generic Tank page, lead is a medium tank); 117 rows 9 and 123 (no matching page).
+Signed manual overrides read by validate.py (exact shard, row and resolved url; lead-match check only):
+OVERRIDE shard=117 row=40 url=https://naruto.fandom.com/wiki/Black_Salamander
+OVERRIDE shard=117 row=157 url=https://callofduty.fandom.com/wiki/Kilo_141
+
+RULE 11-19 (review A15): before changing pages.match/_match/_inpage/_wmatch, run `python3 tools/match_regress.py` (known-wrong rows 88/95, 89/110, 3/125 must stay rejected; the 300 frozen known-right pairs must stay accepted; sibling false accepts must not exceed the frozen baseline of 76 in 3000). Every hand edit to a batches/shard_N.src.jsonl row must be logged here as `SRCEDIT shard=N row=I old=<url> new=<url>`; OVERRIDE lines stay exact (shard/row/url).
+438 HOLD 11-19 (coordinator VERIFY_RULE): 8 rows without a source page (idx 1, 5, 142, 152, 162, 189, 190, 191) exceed the 2% cap; a retry pushed a hand-repointed src that is not logged. Out file removed from out/. Re-judge after resolver/dump fix.
+440 HOLD 11-19 (coordinator VERIFY_RULE): rows 11-17 (Lunarglow items, world-of-warcraft|129236-129242) had no source page; the shard was passed locally by hand-editing batches/shard_440.src.jsonl, which was never pushed or logged. Out file removed from out/. Re-judge after resolver/dump fix. Unlogged edit, for the record: SRCEDIT shard=440 row=11..17 old=(blank) new=https://wowpedia.fandom.com/wiki/Lunarglow_{Cowl,Handwraps,Leggings,Robe,Sandals,Shoulderpads,Wristwraps}
+453 HOLD 11-19: rows 148-154 (Mercenary Contract: Mage/Warrior/Druid/Paladin/Shaman/Rogue/Priest) have no resolvable page (warcraft.wiki.gg pages are template-only), 7 > cap 5. Parts judged locally only; not pushed. Re-judge after resolver/dump fix.
+458 HOLD 11-19: 11 no-source rows (ids 138635, 138637, 139042-139045, 139047-139049, 139088, 139155) exceed the 2% cap. Parts judged locally only; not pushed. Re-judge after resolver/dump fix.
+SRCEDIT shard=459 row=(id world-of-warcraft|139592) old=(blank) new=https://warcraft.wiki.gg/wiki/Mote_of_Mana  (logged 11-19; shard 459 passed validate.py with it, the patched src is local only)
+SRCEDIT shard=462 row=(id world-of-warcraft|141209) old=(blank) new=https://warcraft.wiki.gg/wiki/Muradin_Hood
+SRCEDIT shard=462 row=(id world-of-warcraft|141525) old=(blank) new=https://warcraft.wiki.gg/wiki/Musty_Cloth  (logged 11-19; 462 passes validate.py only with the patched local src; 4 other no-source rows u0)
+469 HOLD 11-19: 7 no-source rows (ids world-of-warcraft|144885-144891, Nifflevar Girdle/Boots/Chestpiece/Gloves/Helmet/Legguards/Shoulderguards, idx 198-204) exceed cap 5. Parts judged locally only (parts/shard_469_*.json); not pushed. Re-judge after resolver/dump fix.
+478 HOLD 11-19: 9 no-source rows (ids world-of-warcraft|149170, 149431-149435, 149481, 149553, 149554; idx 20, 154-158, 188, 221, 222) exceed cap 5. Parts judged locally only (parts/shard_478_*.json); not pushed. Re-judge after resolver/dump fix.
+479 HOLD 11-19: 9 no-source rows (ids world-of-warcraft|149688, 149797-149803, 149836, 149932; idx 52, 106-111, 124, 168) exceed cap 5. Parts judged locally only; not pushed. Re-judge after resolver/dump fix.
+PRESCREEN HOLD 11-19 (blank src url count >5, not judged, same cap rule): 480 (6), 485 (6), 491, 492, 493. Re-judge after resolver/dump fix.
+SRCEDIT shard=595 row=171 old=https://warcraft.wiki.gg/wiki/The_Plague_Quarter new=https://warcraft.wiki.gg/wiki/The_Plague_Quarter_(10_player)
+SRCEDIT shard=548 row=123 old=https://wowpedia.fandom.com/wiki/Shocking%21 new=https://wowpedia.fandom.com/wiki/Shocking%21_(25_player)
+SRCEDIT shard=596 row=245 old=https://wowpedia.fandom.com/wiki/The_Traitor_King new=https://wowpedia.fandom.com/wiki/The_Traitor_King_(10_player)
+11-19 revalidation after GR #139 (481 judged shards): 306 PASS, 175 REJECT. The three new checks (unit word, material constants, m>=7 scale) caused only 15 rows in 9 shards to reject, all m>=7 without scale evidence; no unit-word or free-constant rejects. Check fixed: validate.py SCALE2 adds globe/world(s)/plane/dimension/interstellar/cosmic/god (6 rows then pass: shards 1 r50, 2 r203, 5 r136, 11 r103, 86 r169, 116 r134). Data fixed: 9 power entries with m>=7 and no scale in the quote lowered to m=6 (shards 1 r17 energy_beam, 1 r28 regeneration, 5 r47 time_stop, 5 r129/r130 giant_size, 5 r177 telepathy, 47 r51/r129 time_stop, 219 r129 blink). No src url edited, so no SRCEDIT lines. Full output: VALIDATE_ALL_2026-11-19.txt (run before these fixes). The other rejects are older checks, unchanged: gear/power quote <15 chars, source url differs, >2% no-source rows, empty page, lead mismatch.
+11-19 url-mismatch rows (judged page matches the lead, resolver now points elsewhere or is blank); resolver src set to the judged page:
+SRCEDIT shard=841 row=64 old=https://www.xenoserieswiki.org/wiki/Assault_Rifle new=https://xenoblade.fandom.com/wiki/Delta_Assault_Rifle_II
+SRCEDIT shard=841 row=65 old=https://www.xenoserieswiki.org/wiki/Assault_Rifle new=https://xenoblade.fandom.com/wiki/Delta_Assault_Rifle_III
+SRCEDIT shard=842 row=106 old=https://www.xenoserieswiki.org/wiki/Rifle new=https://xenoblade.fandom.com/wiki/Delta_Sniper_Rifle_II
+SRCEDIT shard=842 row=135 old=(blank) new=https://xenoblade.fandom.com/wiki/Dicy_Stone
+SRCEDIT shard=843 row=164 old=https://xenoblade.fandom.com/wiki/Hexad-Partican new=https://xenoblade.fandom.com/wiki/Dragoon-Lance
+SRCEDIT shard=892 row=199 old=https://xenoblade.fandom.com/wiki/Ultra_Infinite_Spex new=https://xenoblade.fandom.com/wiki/Ultra_Regal_Spex
+SRCEDIT shard=869 row=32 old=(blank) new=https://xenoblade.fandom.com/wiki/Near_Jubilee_Gate
+SRCEDIT shard=869 row=33 old=(blank) new=https://xenoblade.fandom.com/wiki/Near_Morytha_Falls
+SRCEDIT shard=873 row=49 old=(blank) new=https://xenoblade.fandom.com/wiki/Swift_Zektol
+11-19 wikilink-fragment/disambig src titles repointed to the real page whose text matches the lead (checked with pages.match):
+SRCEDIT shard=3 row=165 old=https://tolkiengateway.net/wiki/-_Balrog%5D%5D_Demons new=https://tolkiengateway.net/wiki/Demons
+SRCEDIT shard=4 row=238 old=https://tolkiengateway.net/wiki/%5D%5DMew new=https://tolkiengateway.net/wiki/Mew
+SRCEDIT shard=4 row=237 old=https://tolkiengateway.net/wiki/%5D%5D_Bilbo%E2%80%99s_birthday_speech new=(blank; wikilink-fragment title, page not resolvable)
+SRCEDIT shard=47 row=124 old=https://tolkiengateway.net/wiki/%5D%5D_This_Canto_tells_how_Beren new=(blank; wikilink-fragment title, page not resolvable)
+SRCEDIT shard=81 row=178 old=https://tolkiengateway.net/wiki/%5D%5D_Hounds new=https://tolkiengateway.net/wiki/Hounds
+SRCEDIT shard=90 row=22 old=https://tolkiengateway.net/wiki/%5D%5DPsamathos_Psamathides new=https://tolkiengateway.net/wiki/Psamathos_Psamathides
+SRCEDIT shard=105 row=91 old=https://tolkiengateway.net/wiki/%5D%5D_The_Lord_and_Lady_of_L%C3%B3rien new=(blank; wikilink-fragment title, page not resolvable)
+SRCEDIT shard=118 row=64 old=https://tolkiengateway.net/wiki/-_Hill_Trolls%5D%5D_Etten new=https://tolkiengateway.net/wiki/Etten
+SRCEDIT shard=118 row=70 old=https://tolkiengateway.net/wiki/%5D%5D_Tom_Bombadil%27s_mythological_origins_in_the_internal_cosmo new=(blank; wikilink-fragment title, page not resolvable)
+SRCEDIT shard=840 row=234 old=https://xenoblade.fandom.com/wiki/Dana new=https://xenoblade.fandom.com/wiki/Dana_%28XCX%29
+SRCEDIT shard=860 row=173 old=https://xenoblade.fandom.com/wiki/Leaf_Coil new=https://xenoblade.fandom.com/wiki/Leaf_Coil_%28XC1%29
+SRCEDIT shard=883 row=138 old=https://xenoblade.fandom.com/wiki/Smash new=https://xenoblade.fandom.com/wiki/Smash_%28XC2%29
+SRCEDIT shard=883 row=156 old=https://xenoblade.fandom.com/wiki/Skeeter_Nest new=https://xenoblade.fandom.com/wiki/Skeeter_Nest_%28XC2%29
+11-19 OVERRIDE (Claude thread "Fix the 175 rejected judged shards"; DC page subject equals the row subject, the page was rewritten after the batch cut, lead-match only; judged quotes are verbatim in the page per validate.py):
+OVERRIDE shard=5 row=71 url=https://dc.fandom.com/wiki/Zatanna
+OVERRIDE shard=44 row=53 url=https://dc.fandom.com/wiki/Mister_Freeze
+OVERRIDE shard=113 row=58 url=https://dc.fandom.com/wiki/Catwoman
+OVERRIDE shard=113 row=75 url=https://dc.fandom.com/wiki/Poison_Ivy
+11-19 disambig/wrong-NPC src fixes:
+SRCEDIT shard=306 row=103 old=https://xenoblade.fandom.com/wiki/Costa_Aries new=https://xenoblade.fandom.com/wiki/Costa_Aries_%28XC1%29
+SRCEDIT shard=835 row=39 old=https://xenoblade.fandom.com/wiki/Art_Core_Coil new=https://xenoblade.fandom.com/wiki/Art_Core_Coil_%28XC1%29
+SRCEDIT shard=835 row=249 old=https://xenoblade.fandom.com/wiki/Ascension_Blade new=https://xenoblade.fandom.com/wiki/Ascension_Blade_%28XC2%29
+SRCEDIT shard=836 row=52 old=https://xenoblade.fandom.com/wiki/Phaedlico new=(blank; Phaedlico page is a different NPC, no Asghal page)
+SRCEDIT shard=854 row=53 old=https://xenoblade.fandom.com/wiki/Head new=https://xenoblade.fandom.com/wiki/Head_Shaker_%28XC1%29
+SRCEDIT shard=867 row=12 old=https://xenoblade.fandom.com/wiki/Monado_Shield new=https://xenoblade.fandom.com/wiki/Monado_Shield_%28XC1%29
+SRCEDIT shard=873 row=34 old=https://xenoblade.fandom.com/wiki/Polar_Pearl new=https://xenoblade.fandom.com/wiki/Polar_Pearl_%28TTGC%29
+SRCEDIT shard=879 row=91 old=https://xenoblade.fandom.com/wiki/Saber_Slash new=https://xenoblade.fandom.com/wiki/Saber_Slash_%28XC2%29
+SRCEDIT shard=891 row=210 old=https://xenoblade.fandom.com/wiki/Totorio_Moramora new=https://xenoblade.fandom.com/wiki/Totorio_Moramora_%28XC2%29
+11-19 474 no-source rows resolved by exact title candidates on every host (pages.match accepted); src and out repointed, being rows set b1 with z none stated, others b0. Every edit is in SRCEDIT_nosrc_2026-11-19.tsv (shard, row, old, new). Tool: tools/resolve_nosrc.py.
+12-23 API RE-JUDGE v2 (api_judge.py, claude-haiku-5-5 high, 104166 rows): 804 shards written, all pass validate.py against the cached pages. 91 rejected, 83 for the 2% no-source cap. Judgments for held shards are in api_v2_raw.tar.gz; after the resolver finds their pages, judge the new rows and run api_export.py write v2.
+12-23 HOLD, never judged and still without an out file: 191 192 197 199 202 230 305 312 313 438 440 453 458 469 478 479 480 485 491 492 493 508 512 518 521 523 572 574 576 582 584 586 587 590 628 630 631 636 643 647 650 657 661 677 680 683 691 693 694 695 697 698 699 716 721 723 725 728 730 731 733 735 736 742 751 756 758 761 764 766 829 878 903 904 905 906 907 908 910 911 912 920 921 922
