@@ -19,7 +19,7 @@
 {"id": "world-of-warcraft|110455", "b": 0, "u": "https://wowpedia.fandom.com/wiki/In_Time%2C_the_Arcane_Corrupts_All%21", "t": "In Time, the Arcane Corrupts All!"}
 {"id": "world-of-warcraft|110498", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incarnation", "t": "Incarnation"}
 {"id": "world-of-warcraft|110523", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Inanimate_Hakkari_Bijou", "t": "Inanimate Hakkari Bijou"}
-{"id": "world-of-warcraft|110585", "u": "https://wowpedia.fandom.com/wiki/Incinerator_Vythe", "t": "Incinerator Vythe", "b": 1, "n": "Incinerator Vythe", "p": [], "x": ["fel fireball"], "f": [], "z": "", "st": "game", "s": "Highmountain __NOTOC__ Incinerator Vythe is a man'ari eredar located in Highmountain during the Legion Assaults.", "fq": ""}
+{"id": "world-of-warcraft|110585", "u": "https://wowpedia.fandom.com/wiki/Incinerator_Vythe", "t": "Incinerator Vythe", "b": 1, "n": "Incinerator Vythe", "p": [{"id": "fireball", "m": 1, "q": "== Abilities == Fel Fireball", "c": "m"}], "x": ["fel fireball"], "f": [], "st": "game", "s": "Highmountain __NOTOC__ Incinerator Vythe is a man'ari eredar located in Highmountain during the Legion Assaults.", "fq": ""}
 {"id": "world-of-warcraft|110631", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incandescent_Azergem_Crystalback", "t": "Incandescent Azergem Crystalback"}
 {"id": "world-of-warcraft|110670", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incorporeal_Weave", "t": "Incorporeal Weave"}
 {"id": "world-of-warcraft|110671", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Incriminating_Ledger", "t": "Incriminating Ledger"}

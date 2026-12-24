@@ -167,7 +167,7 @@
 {"id": "world-of-warcraft|182736", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sending_Stone%3A_Initial_Report", "t": "Sending Stone: Initial Report"}
 {"id": "world-of-warcraft|182737", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sending_Stone%3A_The_Prisoner", "t": "Sending Stone: The Prisoner"}
 {"id": "world-of-warcraft|182741", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sentinel%27s_Tower_Shield", "t": "Sentinel's Tower Shield"}
-{"id": "world-of-warcraft|182742", "u": "https://wowpedia.fandom.com/wiki/Senega", "t": "Senega", "b": 1, "n": "Senega", "p": [], "x": ["tail sweep", "sear magic", "wild magic", "frost breath", "mana surge", "arcane storm"], "f": [], "z": "", "st": "game", "s": "Senega is a young wylderdrake companion.", "fq": ""}
+{"id": "world-of-warcraft|182742", "u": "https://wowpedia.fandom.com/wiki/Senega", "t": "Senega", "b": 1, "n": "Senega", "p": [{"id": "freeze_breath", "m": 1, "q": "Tail Sweep Sear Magic Wild Magic Frost Breath (pet battle ability)", "c": "m"}], "x": ["tail sweep", "sear magic", "wild magic", "frost breath", "mana surge", "arcane storm"], "f": [], "st": "game", "s": "Senega is a young wylderdrake companion.", "fq": ""}
 {"id": "world-of-warcraft|182743", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Senegos%27s_Old_Spellbook", "t": "Senegos's Old Spellbook"}
 {"id": "world-of-warcraft|182744", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Self-Heating_Rations", "t": "Self-Heating Rations"}
 {"id": "world-of-warcraft|182747", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Self-Accelerating_Drive_Shaft", "t": "Self-Accelerating Drive Shaft"}

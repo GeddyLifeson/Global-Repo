@@ -123,7 +123,7 @@
 {"id": "world-of-warcraft|302730", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undamaged_Serpent_Scale", "t": "Undamaged Serpent Scale"}
 {"id": "world-of-warcraft|302734", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Undulating_Sporecloak", "t": "Undulating Sporecloak"}
 {"id": "world-of-warcraft|302736", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underlight_Flutterer", "t": "Underlight Flutterer"}
-{"id": "world-of-warcraft|302737", "u": "https://warcraft.wiki.gg/wiki/Undying_Laborer", "t": "Undying Laborer", "b": 1, "n": "Undying Laborer", "p": [], "x": ["undead", "resurrection", "armor piercing"], "f": [], "z": "", "st": "game", "s": "The Undying Laborer is a skeleton found in the Gold Coast Quarry and Jangolode Mine in Westfall.", "fq": ""}
+{"id": "world-of-warcraft|302737", "u": "https://warcraft.wiki.gg/wiki/Undying_Laborer", "t": "Undying Laborer", "b": 1, "n": "Undying Laborer", "p": [{"id": "immortal_body", "m": 1, "q": "Once reduced to 0 hit points, it will return to life unless a Holy spell is cast on it.", "c": "m"}], "x": ["undead", "resurrection", "armor piercing"], "f": [], "st": "game", "s": "The Undying Laborer is a skeleton found in the Gold Coast Quarry and Jangolode Mine in Westfall.", "fq": ""}
 {"id": "world-of-warcraft|302739", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Unearthed_Stone_Arrowhead", "t": "Unearthed Stone Arrowhead"}
 {"id": "world-of-warcraft|302745", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underground_Economics", "t": "Underground Economics"}
 {"id": "world-of-warcraft|302746", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Underlight_Shorestalker", "t": "Underlight Shorestalker"}

@@ -144,7 +144,7 @@
 {"id": "world-of-warcraft|196666", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splinter_Fist_Warrior", "t": "Splinter Fist Warrior"}
 {"id": "world-of-warcraft|196669", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporeling_Claw", "t": "Sporeling Claw"}
 {"id": "world-of-warcraft|196672", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporeggar_Tabard", "t": "Sporeggar Tabard"}
-{"id": "world-of-warcraft|196673", "u": "https://wowpedia.fandom.com/wiki/Sporewing", "t": "Sporewing", "b": 1, "n": "Sporewing", "p": [], "x": ["energizing spores", "spore cloud"], "f": [], "z": "", "st": "game", "s": "Sporewing is a named sporebat who flies around the southwest corner of Dead Mire in Zangarmarsh.", "fq": ""}
+{"id": "world-of-warcraft|196673", "u": "https://wowpedia.fandom.com/wiki/Sporewing", "t": "Sporewing", "b": 1, "n": "Sporewing", "p": [{"id": "flight", "m": 1, "q": "Sporewing is a named sporebat who flies around the southwest corner of Dead Mire", "c": "h"}], "x": ["energizing spores", "spore cloud"], "f": [], "st": "game", "s": "Sporewing is a named sporebat who flies around the southwest corner of Dead Mire in Zangarmarsh.", "fq": ""}
 {"id": "world-of-warcraft|196674", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Split_Bone_Necklace", "t": "Split Bone Necklace"}
 {"id": "world-of-warcraft|196677", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Splintered_Log", "t": "Splintered Log"}
 {"id": "world-of-warcraft|196678", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Sporebat_Eye", "t": "Sporebat Eye"}

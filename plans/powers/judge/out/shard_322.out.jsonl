@@ -98,7 +98,7 @@
 {"id": "world-of-warcraft|68957", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embers_of_Neltharion_%28achievement%29", "t": "Embers of Neltharion (achievement)"}
 {"id": "world-of-warcraft|68960", "u": "https://wowpedia.fandom.com/wiki/Embar_Firepath", "t": "Embar Firepath", "b": 1, "n": "Embar Firepath", "p": [], "x": [], "f": [], "z": "none stated: tauren encounter NPC, no ability stated", "st": "game", "s": "Vault of the Incarnates Embar Firepath is a tauren located in the Vault of the Incarnates as part of The Primalist Council encounter.", "fq": ""}
 {"id": "world-of-warcraft|68961", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elusive_Bull", "t": "Elusive Bull"}
-{"id": "world-of-warcraft|68963", "u": "https://wowpedia.fandom.com/wiki/Emberdusk", "t": "Emberdusk", "b": 1, "n": "Emberdusk", "p": [], "x": ["fire attacks", "shadowflame", "charge"], "f": [], "z": "", "st": "game", "s": "Emberdusk is a rare elite molten phoenix that spawns on a cliff overlooking the center of the Zaqali Caldera in Zaralek Cavern.", "fq": ""}
+{"id": "world-of-warcraft|68963", "u": "https://wowpedia.fandom.com/wiki/Emberdusk", "t": "Emberdusk", "b": 1, "n": "Emberdusk", "p": [{"id": "flight", "m": 1, "q": "Fly Away! — Charges toward a new location.", "c": "m"}], "x": ["fire attacks", "shadowflame", "charge"], "f": [], "st": "game", "s": "Emberdusk is a rare elite molten phoenix that spawns on a cliff overlooking the center of the Zaqali Caldera in Zaralek Cavern.", "fq": ""}
 {"id": "world-of-warcraft|68964", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embertail_Rock_Cobra", "t": "Embertail Rock Cobra"}
 {"id": "world-of-warcraft|68965", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ember_Shalewing", "t": "Ember Shalewing"}
 {"id": "world-of-warcraft|68966", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emberstone_Dress", "t": "Emberstone Dress"}
@@ -234,7 +234,7 @@
 {"id": "world-of-warcraft|69254", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embrace_of_the_Tides", "t": "Embrace of the Tides"}
 {"id": "world-of-warcraft|69255", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emergency_Fire_Valve", "t": "Emergency Fire Valve"}
 {"id": "world-of-warcraft|69260", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emblem_of_Renown", "t": "Emblem of Renown"}
-{"id": "world-of-warcraft|69261", "u": "https://wowpedia.fandom.com/wiki/Emeni", "t": "Emeni", "b": 1, "n": "Emeni", "p": [], "x": ["abomination", "disembodied spirit"], "f": [], "z": "", "st": "game", "s": "Emeni, the Slaughter Daughter, is a notorious abomination of Maldraxxus who secedes from the House of Constructs to join the Seat of the Primus during the :Necrolords Campaign.", "fq": ""}
+{"id": "world-of-warcraft|69261", "u": "https://wowpedia.fandom.com/wiki/Emeni", "t": "Emeni", "b": 1, "n": "Emeni", "p": [{"id": "hard_body", "m": 1, "q": "possessed a skin impervious to mortal weapons", "c": "h"}], "x": ["abomination", "disembodied spirit"], "f": [], "st": "game", "s": "Emeni, the Slaughter Daughter, is a notorious abomination of Maldraxxus who secedes from the House of Constructs to join the Seat of the Primus during the :Necrolords Campaign.", "fq": ""}
 {"id": "world-of-warcraft|69263", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emerald_Glade", "t": "Emerald Glade"}
 {"id": "world-of-warcraft|69264", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Embittered_Locket", "t": "Embittered Locket"}
 {"id": "world-of-warcraft|69265", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Emergency_Pool_Pony", "t": "Emergency Pool Pony"}

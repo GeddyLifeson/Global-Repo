@@ -103,7 +103,7 @@
 {"id": "world-of-warcraft|148281", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Oiled_Feathers", "t": "Oiled Feathers"}
 {"id": "world-of-warcraft|148292", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Old_Ironforge", "t": "Old Ironforge"}
 {"id": "world-of-warcraft|148309", "u": "https://wowpedia.fandom.com/wiki/Omusa_Thunderhorn", "t": "Omusa Thunderhorn", "b": 1, "n": "Omusa Thunderhorn", "p": [], "x": ["ghost"], "f": [], "z": "", "st": "game", "s": "Omusa Thunderhorn was a tauren wind rider flight master located in Camp Taurajo in the Barrens.", "fq": ""}
-{"id": "world-of-warcraft|148313", "u": "https://wowpedia.fandom.com/wiki/Olm_the_Wise", "t": "Olm the Wise", "b": 1, "n": "Olm the Wise", "p": [], "x": [], "f": [], "z": "none stated: owl NPC; no ability stated", "st": "game", "s": "Olm the Summoner Olm the Wise is a rare owl formerly affiliated with the Cenarion Circle in Felwood.", "fq": ""}
+{"id": "world-of-warcraft|148313", "u": "https://wowpedia.fandom.com/wiki/Olm_the_Wise", "t": "Olm the Wise", "b": 1, "n": "Olm the Wise", "p": [{"id": "flight", "m": 1, "q": "He is usually found flying around between Irontree Woods and Talonbranch Glade.", "c": "h"}], "x": [], "f": [], "st": "game", "s": "Olm the Summoner Olm the Wise is a rare owl formerly affiliated with the Cenarion Circle in Felwood.", "fq": ""}
 {"id": "world-of-warcraft|148341", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Old_Teamster%27s_Skull", "t": "Old Teamster's Skull"}
 {"id": "world-of-warcraft|148348", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Old_Magic_Broom", "t": "Old Magic Broom"}
 {"id": "world-of-warcraft|148358", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Old_Footlocker", "t": "Old Footlocker"}

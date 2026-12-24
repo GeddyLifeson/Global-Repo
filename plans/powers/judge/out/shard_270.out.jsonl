@@ -16,7 +16,7 @@
 {"id": "world-of-warcraft|190973", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Skyfire_Deck_Gun", "t": "Skyfire Deck Gun"}
 {"id": "world-of-warcraft|190975", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Skyfire_Gryphon", "t": "Skyfire Gryphon"}
 {"id": "world-of-warcraft|190981", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Skyguard_Ace", "t": "Skyguard Ace"}
-{"id": "world-of-warcraft|190984", "u": "https://wowpedia.fandom.com/wiki/Skycaller_Drez%27mal", "t": "Skycaller Drez'mal", "b": 1, "n": "Skycaller Drez'mal", "p": [], "x": ["call infernal", "fel fireball", "felshard meteors", "incinerating blast"], "f": [], "z": "", "st": "game", "s": "Highmountain __NOTOC__ Skycaller Drez'mal is a man'ari eredar located in Highmountain during the Legion Assaults.", "fq": ""}
+{"id": "world-of-warcraft|190984", "u": "https://wowpedia.fandom.com/wiki/Skycaller_Drez%27mal", "t": "Skycaller Drez'mal", "b": 1, "n": "Skycaller Drez'mal", "p": [{"id": "fireball", "m": 1, "q": "Call Infernal Fel Fireball Felshard Meteors", "c": "m"}], "x": ["call infernal", "fel fireball", "felshard meteors", "incinerating blast"], "f": [], "st": "game", "s": "Highmountain __NOTOC__ Skycaller Drez'mal is a man'ari eredar located in Highmountain during the Legion Assaults.", "fq": ""}
 {"id": "world-of-warcraft|190989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Skyfire_Gyrocopter_Pilot", "t": "Skyfire Gyrocopter Pilot"}
 {"id": "world-of-warcraft|191009", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Skyguard_Engineer", "t": "Skyguard Engineer"}
 {"id": "world-of-warcraft|191016", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Skyhorn_Eagle", "t": "Skyhorn Eagle"}

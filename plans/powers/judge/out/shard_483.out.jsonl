@@ -128,7 +128,7 @@
 {"id": "world-of-warcraft|152026", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Parched_Buzzard", "t": "Parched Buzzard"}
 {"id": "world-of-warcraft|152028", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Parasite_Evening", "t": "Parasite Evening"}
 {"id": "world-of-warcraft|152037", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Paoquan_Hollow", "t": "Paoquan Hollow"}
-{"id": "world-of-warcraft|152039", "u": "https://wowpedia.fandom.com/wiki/Pao-kun_the_Pyromancer", "t": "Pao-kun the Pyromancer", "b": 1, "n": "Pao-kun the Pyromancer", "p": [], "x": ["pyromancy", "fireball", "rain of fire"], "f": [], "z": "", "st": "game", "s": "Pao-kun the Pyromancer is a yaungol located at Fire Camp Ordo in Kun-Lai Summit.", "fq": ""}
+{"id": "world-of-warcraft|152039", "u": "https://wowpedia.fandom.com/wiki/Pao-kun_the_Pyromancer", "t": "Pao-kun the Pyromancer", "b": 1, "n": "Pao-kun the Pyromancer", "p": [{"id": "fireball", "m": 1, "q": "== Abilities == Fireball Rain of Fire", "c": "h"}], "x": ["pyromancy", "fireball", "rain of fire"], "f": [], "st": "game", "s": "Pao-kun the Pyromancer is a yaungol located at Fire Camp Ordo in Kun-Lai Summit.", "fq": ""}
 {"id": "world-of-warcraft|152041", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Panther_Figurine", "t": "Panther Figurine"}
 {"id": "world-of-warcraft|152043", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Parasitic_Shadowfiend", "t": "Parasitic Shadowfiend"}
 {"id": "world-of-warcraft|152046", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Partially_Soaked_Pages", "t": "Partially Soaked Pages"}

@@ -134,7 +134,7 @@
 {"id": "world-of-warcraft|89898", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gjalerbron_Prisoner", "t": "Gjalerbron Prisoner"}
 {"id": "world-of-warcraft|89899", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gjalerbron_Rune-Caster", "t": "Gjalerbron Rune-Caster"}
 {"id": "world-of-warcraft|89900", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gjalerbron_Warrior", "t": "Gjalerbron Warrior"}
-{"id": "world-of-warcraft|89901", "u": "https://wowpedia.fandom.com/wiki/Glacion", "t": "Glacion", "b": 1, "n": "Glacion", "p": [], "x": ["frost breath", "ice blast"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Glacion is a frost wyrm found at Gjalerbron in Howling Fjord.", "fq": ""}
+{"id": "world-of-warcraft|89901", "u": "https://wowpedia.fandom.com/wiki/Glacion", "t": "Glacion", "b": 1, "n": "Glacion", "p": [{"id": "freeze_breath", "m": 1, "q": "Frost Breath — Inflicts Frost damage to an enemy and reduces its movement speed for 6 sec.", "c": "h"}], "x": ["frost breath", "ice blast"], "f": [], "st": "game", "s": "__NOTOC__ Glacion is a frost wyrm found at Gjalerbron in Howling Fjord.", "fq": ""}
 {"id": "world-of-warcraft|89902", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gjalerbron_Skeleton", "t": "Gjalerbron Skeleton"}
 {"id": "world-of-warcraft|89903", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gjalerbron_Gargoyle", "t": "Gjalerbron Gargoyle"}
 {"id": "world-of-warcraft|89905", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Glacier_Sharpened_Vileblade", "t": "Glacier Sharpened Vileblade"}
