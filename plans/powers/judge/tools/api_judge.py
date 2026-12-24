@@ -8,6 +8,7 @@ Here every row must come back with a verdict and a reason; code checks every quo
   api_judge.py run SAMPLE.json MODEL EFFORT OUT  judge a sample now (pilot)
   api_judge.py compare GOLD OUT...               recall and precision against GOLD, plus the old judgments
   api_judge.py submit TAG N [N...]               send whole shards as Message Batches (half price)
+  api_judge.py rows TAG LIST.json [single]       send only these "shard:row" keys as one Message Batch
   api_judge.py collect TAG                       fetch finished batches into api/TAG/
 Reads batches/ and cache/ only; never fetches a wiki page.
 """
@@ -196,16 +197,37 @@ def submit(tag, ns, model='claude-haiku-5-5', effort='high'):
         open(f'{d}/batches.txt', 'a').write(b.id + '\n'); json.dump(sorted(done), open(f'{d}/shards.json', 'w'))
         print(b.id, len(part), 'shards', len(reqs), 'requests', flush=True)
 
+def pick(keys):
+    """Page rows for "shard:row" keys, in the order given; every key must have a cached page."""
+    by = {r['key']: r for n in dict.fromkeys(int(k.split(':')[0]) for k in keys) for r in shard(n)}
+    return [by[k] for k in keys]
+
+def send(tag, keys, single=False, model='claude-haiku-5-5', effort='high'):
+    """Judge just these rows. requests.json maps each request to its rows, so collect need not rebuild whole-shard groups."""
+    d = f'{J}/api/{tag}'; os.makedirs(d, exist_ok=True)
+    if os.path.exists(f'{d}/batches.txt'): sys.exit(f'{d} already has a batch; use a new tag')
+    per = collections.defaultdict(list)
+    for r in pick(keys): per[r['key'].split(':')[0]].append(r)
+    gs = [g for rows in per.values() for g in ([[r] for r in rows] if single else groups(rows))]
+    ids = [f's{n}_{lo}_{len(g)}' for g in gs for n, lo in [g[0]['key'].split(':')]]
+    b = anthropic.Anthropic().messages.batches.create(requests=[{'custom_id': c, 'params': params(g, model, effort)} for c, g in zip(ids, gs)])
+    json.dump({c: [r['key'] for r in g] for c, g in zip(ids, gs)}, open(f'{d}/requests.json', 'w'))
+    open(f'{d}/batches.txt', 'w').write(b.id + '\n')
+    print(b.id, len(keys), 'rows', len(gs), 'requests', flush=True)
+
 def collect(tag):
     d = f'{J}/api/{tag}'; c = anthropic.Anthropic(); use = collections.Counter(); res = collections.defaultdict(dict); redo = []; wait = 0
     cache = {}
+    man = json.load(open(f'{d}/requests.json')) if os.path.exists(f'{d}/requests.json') else {}
     for bid in open(f'{d}/batches.txt').read().split():
         b = c.messages.batches.retrieve(bid)
         if b.processing_status != 'ended': wait += 1; print(bid, b.processing_status, b.request_counts.processing, 'left'); continue
         for x in c.messages.batches.results(bid):
             n, lo, k = map(int, x.custom_id[1:].split('_'))
-            if n not in cache: cache = {n: groups(shard(n, True))} if len(cache) > 40 else {**cache, n: groups(shard(n, True))}
-            g = next(g for g in cache[n] if g[0]['key'] == f'{n}:{lo}' and len(g) == k)
+            if x.custom_id in man: g = pick(man[x.custom_id])
+            else:
+                if n not in cache: cache = {n: groups(shard(n, True))} if len(cache) > 40 else {**cache, n: groups(shard(n, True))}
+                g = next(g for g in cache[n] if g[0]['key'] == f'{n}:{lo}' and len(g) == k)
             if x.result.type != 'succeeded': use[x.result.type] += 1; redo += [r['key'] for r in g]; continue
             m = x.result.message; use['in'] += m.usage.input_tokens; use['out'] += m.usage.output_tokens; use[m.stop_reason] += 1
             good, bad = check(g, m); res[n].update(good); redo += bad
@@ -221,5 +243,6 @@ if __name__ == '__main__':
         json.dump({'rows': r, 'usage': u}, open(a[4], 'w', encoding='utf-8'), ensure_ascii=False); print(a[2], a[3], u, f'{time.time() - t:.0f}s')
     elif a[0] == 'compare': compare(a[1], a[2:])
     elif a[0] == 'submit': submit(a[1], [int(n) for n in a[2:]])
+    elif a[0] == 'rows': send(a[1], json.load(open(a[2], encoding='utf-8')), a[3:] == ['single'])
     elif a[0] == 'collect': collect(a[1])
     else: print(__doc__)
