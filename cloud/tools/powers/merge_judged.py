@@ -11,15 +11,18 @@ out, files = sys.argv[1], sys.argv[2:]
 JT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../plans/powers/judge/tools')
 sys.path.insert(0, JT)
 import re as _re
+gated = set()
 for f in list(files):
     m = _re.search(r'judge/out/shard_(\d+)\.out\.jsonl$', f.replace(os.sep, '/'))
     if m:
         import validate
         er = validate.check(int(m.group(1)))
         if er: sys.exit(f'REJECTED shard {m.group(1)}: {len(er)} problems, first: row {er[0][0]} {er[0][1]}')
-R = '/mnt/project-files/plans'
+        gated.add(f)
+R = os.environ.get('PLANS_ROOT', '/mnt/project-files/plans')
 text = {}
-for f in glob.glob('/mnt/project-files/plans/powers/judge/inthread/shard_??.jsonl') + glob.glob('/mnt/project-files/plans/powers/judge/inthread/shard_???.jsonl') + glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../plans/powers/pcrun/priority.jsonl.gz')):
+_repo = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../plans/powers')
+for f in glob.glob(f'{R}/powers/judge/inthread/shard_??.jsonl') + glob.glob(f'{R}/powers/judge/inthread/shard_???.jsonl') + [b for b in glob.glob(f'{_repo}/judge/batches/shard_*.jsonl') if not b.endswith('.src.jsonl')] + glob.glob(f'{_repo}/pcrun/priority.jsonl.gz'):
     for l in (gzip.open(f, 'rt', encoding='utf-8') if f.endswith('.gz') else open(f, encoding='utf-8')):
         d = json.loads(l); text[d['id']] = d['text']
 ids = {r['id'] for r in jp.pool_rows()}
@@ -28,7 +31,9 @@ for f in files:
     for l in (gzip.open(f, 'rt', encoding='utf-8') if f.endswith('.gz') else open(f, encoding='utf-8')):
         d = json.loads(l)
         if d['id'] not in text or 'error' in d: bad += 1; continue
-        v, why = jp.validate(text[d['id']], dict(d), ids)
+        # Gated shards quote the full page, which validate.py already checked; jp.validate only knows the lead, so give it those quotes too.
+        src = '\n'.join([text[d['id']], d.get('q') or ''] + [p.get('q') or '' for p in d.get('p') or []]) if f in gated else text[d['id']]
+        v, why = jp.validate(src, dict(d), ids)
         if v is None: bad += 1; continue
         res[d['id']] = {'id': d['id'], **v}
 print('pages', len(res), 'rejected', bad)
