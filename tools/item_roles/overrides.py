@@ -365,11 +365,8 @@ mysticalagriculture:infusion_crystal [P.P|.D.|P.P] P=prosperity_shard D=diamond
 # ids smelted or broken down into something useful instead of being crafted
 CONSUME = {
     'aerialhell:ruby_ore': ('smelt', 'aerialhell:ruby'),
-    'aerialhell:volucite_ore': ('smelt', 'aerialhell:volucite_shard'),
     'aerialhell:fluorite_ore': ('smelt', 'aerialhell:fluorite'),
     'aerialhell:smoky_quartz_ore': ('smelt', 'aerialhell:smoky_quartz'),
-    'aerialhell:magmatic_gel_ore': ('smelt', 'aerialhell:magmatic_gel'),
-    'aerialhell:obsidian_ore': ('smelt', 'aerialhell:obsidian_shard'),
     'diaithirworldsys:jewelry_gem_vein': ('smelt', 'diaithirworldsys:jewelry_citrine'),
     'diaithirworldsys:jewelry_deepslate_gem_vein': ('smelt', 'diaithirworldsys:jewelry_citrine'),
     'neovitae:copper_fragment': ('smelt', 'minecraft:copper_nugget'),

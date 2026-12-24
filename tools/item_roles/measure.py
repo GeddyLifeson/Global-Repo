@@ -105,7 +105,8 @@ def load(jarset, kubejs):
         for f in fs:
             rel = 'data/' + os.path.relpath(os.path.join(dp, f), root).replace(os.sep, '/')
             m = DATA.match(rel)
-            if m:
+            # a tag that only says which tool mines a block is not a use, and would hide the mods' own tag here
+            if m and not (m[2] == 'tags' and re.match(r'block/(mineable/|needs_)', m[3])):
                 k = (m[1], m[2], m[3])
                 if k in data and m[2] == 'recipe':
                     shadowed[k] = data[k]
@@ -193,7 +194,9 @@ def analyse(items, parsed, modids, scripts):
         elif kind in ('villager_trade', 'trade_set') or f'{kind}/{path}'.startswith(('economy/vendors', 'economy/goods')):
             for s, _ in strings(j):
                 hit(s, 'trade', ev)
-        elif kind not in PLACEMENT and not any(x in f'{kind}/{path}' for x in NOT_A_USE_DATA):
+        # our own biome modifiers name placed features, which share their ids with the ore blocks
+        elif (kind not in PLACEMENT and not any(x in f'{kind}/{path}' for x in NOT_A_USE_DATA)
+              and not (src.startswith('kubejs/') and path.startswith('biome_modifier/'))):
             for s, _ in strings(j):
                 if s in use:
                     use[s].setdefault('other_data', ev)

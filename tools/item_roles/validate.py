@@ -153,10 +153,76 @@ for target, j in new.items():
         if gain > 1.0001:
             errors['gain loop'].append(f'{target}: {i} -> {out} -> {i} returns x{gain:.2f}')
 
+# Aerial Hell's ores, tool tags and portal parts are hand-written under kubejs/data: every reference must resolve
+realms = {path: j for (ns, kind, path), (_, j) in parsed.items() if ns == 'diaithir_overworld_biomes' and kind == 'realms'}
+registered = lambda i: (any(b['id'] == i.split(':')[1] for b in realms[i.split(':')[0]]['blocks'])
+                        if i.split(':')[0] in realms else i in blocks)
+
+
+def data(kind, ref, folder):
+    ns, _, path = ref.partition(':')
+    hit = parsed.get((ns, kind, f'{folder}/{path}'))
+    if not hit:
+        errors['worldgen'].append(f'{ref}: no {folder}')
+    return hit and hit[1]
+
+
+ores, features = set(), 0
+for (ns, kind, path), (src, j) in parsed.items():
+    if not (kind == 'neoforge' and path.startswith('biome_modifier/') and src.startswith('kubejs/')
+            and j['type'] == 'neoforge:add_features'):
+        continue
+    if j['biomes'].startswith('#') and not j['biomes'].startswith('#minecraft:'):
+        data('tags', j['biomes'][1:], 'worldgen/biome')
+    for ref in [j['features']] if isinstance(j['features'], str) else j['features']:
+        features += 1
+        placed = data('worldgen', ref, 'placed_feature')
+        found = placed and data('worldgen', placed['feature'], 'configured_feature')
+        for t in (found or {}).get('config', {}).get('targets', []):
+            for block in filter(None, (t['state']['Name'], t['target'].get('block'))):
+                if not registered(block):
+                    errors['worldgen'].append(f'{ref}: {block} is not a registered block')
+            ores.add(t['state']['Name'])
+
+hell = realms['aerialhell']['blocks']
+errors['worldgen'] += [f'aerialhell:{b["id"]}: nothing generates it' for b in hell
+                       if b['id'].endswith('_ore') and 'aerialhell:' + b['id'] not in ores]
+with open(os.path.join(KUBEJS, 'data', 'minecraft', 'tags', 'block', 'mineable', 'pickaxe.json'), encoding='utf-8') as h:
+    picked = set(json.load(h)['values'])
+need = {'aerialhell:' + b['id'] for b in hell if b['mat'] in ('stone', 'metal', 'ore')}
+errors['worldgen'] += [f'{i}: drops nothing, not in mineable/pickaxe' for i in sorted(need - picked)]
+errors['worldgen'] += [f'mineable/pickaxe: {i} is not a registered block' for i in sorted(picked) if not registered(i)]
+
+# the overridden noise settings are the mod's own, minus the bedrock roof
+key = 'data/aerialhell/worldgen/noise_settings/aerial_hell.json'
+original = next(json.loads(z.read(key)) for path in jarset.values() for _, z in measure.zips(path) if key in z.namelist())
+rules = original['surface_rule']['sequence']
+rules[:] = [r for r in rules if 'minecraft:bedrock_roof' not in json.dumps(r)]
+if parsed['aerialhell', 'worldgen', 'noise_settings/aerial_hell'][1] != original:
+    errors['worldgen'].append('noise_settings/aerial_hell differs from the mod beyond the bedrock roof: redo the override')
+
+# the hand-written recipes: known ids, and no grid or furnace input that another recipe already takes
+mine = {k: j for k, (src, j) in parsed.items() if k[1] == 'recipe' and src.startswith('kubejs/data/aerialhell/')}
+grid = Grid({k: v for k, v in parsed.items() if k not in mine})
+for (ns, _, path), j in sorted(mine.items()):
+    ins = list(j['key'].values()) if 'key' in j else j.get('ingredients') or [j['ingredient']]
+    bad = [i for i in [*ins, j['result']['id']] if not (alternatives(i, tags) if i.startswith('#') else i in items)]
+    if bad:
+        errors['worldgen'].append(f'{ns}:{path}: unknown {bad}')
+    elif j['type'] == 'minecraft:crafting_shaped':
+        if grid.clash_shaped(j['pattern'], j['key']):
+            errors['clash'].append(f'{ns}:{path}')
+    elif j['type'] == 'minecraft:smelting':
+        taken = alternatives(j['ingredient'], tags) if j['ingredient'].startswith('#') else [j['ingredient']]
+        errors['clash'] += [f'{ns}:{path}' for i in taken if i in grid.smelted]
+print('hand-written features', features, '| ore blocks generated', len(ores), '| hand-written recipes', len(mine))
+
 with open(os.path.join(PLANS, 'ITEM_ROLES_CLOSE.csv'), encoding='utf-8', newline='') as h:
     proof = {r['id']: r for r in csv.DictReader(h)}
 strict = [i for i in items if not any(k in use[i] for k in measure.STRICT_EXCLUDES)]
 unexplained = [i for i in strict if i not in proof or proof[i]['status'] in ('OPEN', 'role') or not proof[i]['role_or_proof']]
+# "smelted from its ore" must be true: gen writes no recipe for an ore that a tag already counts as used
+unexplained += [i for i, r in proof.items() if r['status'] == 'made' and 'made' not in use.get(i, {})]
 boss = [i for i in strict if i.startswith('diaithirbosses:')]
 boss_open = [i for i in unexplained if i.startswith('diaithirbosses:')]
 if unexplained:
@@ -165,7 +231,7 @@ if unexplained:
 print('items', len(items), '| boss loot tables', tables, '| new recipes', len(new), '| types', dict(collections.Counter(j['type'].split(':')[1] for j in new.values())))
 print('strict orphans', len(strict), '| with a proof of use', len(strict) - len(unexplained), '| unexplained', len(unexplained))
 print('boss items', sum(1 for i in items if i.startswith('diaithirbosses:')), '| strict', len(boss), '| unexplained', len(boss_open))
-for k in ('json', 'type', 'missing id', 'age', 'role', 'clash', 'gain loop', 'unexplained'):
+for k in ('json', 'type', 'missing id', 'age', 'role', 'clash', 'gain loop', 'worldgen', 'unexplained'):
     print(f'{k}: {len(errors[k])}')
     for line in errors[k][:15]:
         print('   ', line)

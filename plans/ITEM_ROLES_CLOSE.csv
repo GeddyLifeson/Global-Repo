@@ -293,7 +293,6 @@ aerialhell:obsidian_helmet,role,IV,"crafted, shaped from obsidian_shard"
 aerialhell:obsidian_hoe,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
 aerialhell:obsidian_leggings,role,IV,"crafted, shaped from obsidian_shard"
 aerialhell:obsidian_pickaxe,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
-aerialhell:obsidian_shard,made,IV,smelted from its ore (role recipe on the ore)
 aerialhell:obsidian_shovel,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
 aerialhell:obsidian_shuriken,role,IV,"crafted, shaped from obsidian_shard"
 aerialhell:obsidian_spear,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
@@ -435,8 +434,6 @@ aerialhell:stellar_jungle_tree_sapling,role,IV,dye source: makes brown dye
 aerialhell:stellar_jungle_tree_vine_rope_spool,role,IV,crafted: string + stellar_jungle_tree_planks
 aerialhell:stellar_lighter,role,IV,crafted stellar_lighter: stellar_stone_crystal + iron_ingot
 aerialhell:stellar_podzol,role,IV,crafted stellar_podzol: stellar_dirt + stellar_fern
-aerialhell:stellar_portal_frame_block,data,IV,diaithir-worldgen-suite-neoforge-26.1.2-1.0.0.jar:data/diaithir_overworld_biomes/realms/aerialhell.json
-aerialhell:stellar_portal_frame_brick,worldgen,IV,placed by the mod and drops nothing: no block loot entry
 aerialhell:stellar_roots,role,IV,dye source: makes gray dye
 aerialhell:stellar_stone_automaton_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:stellar_stone_breaker,role,IV,"crafted, shaped from stellar_stone_crystal + sky_stick"
@@ -499,7 +496,6 @@ aerialhell:volucite_hoe,role,IV,"crafted, shaped from volucite_shard + sky_stick
 aerialhell:volucite_leggings,role,IV,"crafted, shaped from volucite_shard"
 aerialhell:volucite_pickaxe,role,IV,"crafted, shaped from volucite_shard + sky_stick"
 aerialhell:volucite_resonator,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_shard,made,IV,smelted from its ore (role recipe on the ore)
 aerialhell:volucite_shovel,role,IV,"crafted, shaped from volucite_shard + sky_stick"
 aerialhell:volucite_shuriken,role,IV,"crafted, shaped from volucite_shard"
 aerialhell:volucite_spear,role,IV,"crafted, shaped from volucite_shard + sky_stick"
