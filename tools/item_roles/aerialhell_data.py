@@ -134,6 +134,11 @@ for block, spec in sorted(BLOCK.items()):
         skipped['no upstream table'].append(name)
         continue
     t = table(read(path))
+    # upstream caps some drops before the Fortune bonus, which lets Fortune pass the cap
+    for e in (c for p in (t or {}).get('pools', []) for x in p['entries'] for c in x.get('children', [x])):
+        names = [f['function'].split(':')[-1] for f in e.get('functions', [])]
+        if 'limit_count' in names and 'apply_bonus' in names and names.index('limit_count') < names.index('apply_bonus'):
+            e['functions'].insert(names.index('apply_bonus'), e['functions'].pop(names.index('limit_count')))
     if t and name in CAPS:
         for e in (c for p in t['pools'] for x in p['entries'] for c in x.get('children', [x])):
             fns = e.get('functions', [])

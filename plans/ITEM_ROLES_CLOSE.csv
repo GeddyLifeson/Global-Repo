@@ -77,11 +77,11 @@ aerialhell:crystal_spider_spawn_egg,creative,IV,spawn egg: creative and command 
 aerialhell:crystallized_fire,role,IV,crafted crystallized_fire: blaze_powder + crystal
 aerialhell:crystallized_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:dead_roots,role,IV,dye source: makes gray dye
-aerialhell:dead_stellar_jungle_tree_log,role,IV,crafted dead_stellar_jungle_tree_log: stellar_jungle_tree_log + dead_bush
+aerialhell:dead_stellar_jungle_tree_log,role,IV,cut from stellar_jungle_tree_log at the stonecutter
 aerialhell:dimension_shatterer_projectile,technical,IV,helper block and projectile: data/diaithir_overworld_biomes/realms/aerialhell.json
 aerialhell:electro_spirit_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:evil_cow_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:eye_shadow_pine_log,role,IV,crafted eye_shadow_pine_log: shadow_pine_log + spider_eye
+aerialhell:eye_shadow_pine_log,role,IV,cut from shadow_pine_log at the stonecutter
 aerialhell:fat_phantom_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:fire_spirit_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:flying_jellyfish_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -161,23 +161,23 @@ aerialhell:purple_shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:purplish_stellar_grass,role,IV,dye source: makes green dye
 aerialhell:sandy_sheep_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_aerial_tree_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:shadow_aerial_tree_log,role,IV,crafted shadow_aerial_tree_log: aerial_tree_log + ink_sac
+aerialhell:shadow_aerial_tree_log,role,IV,cut from aerial_tree_log at the stonecutter
 aerialhell:shadow_automaton_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_brambles,role,IV,dye source: makes gray dye
 aerialhell:shadow_catacombs_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:shadow_catacombs_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:shadow_catacombs_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:shadow_copper_pine_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:shadow_copper_pine_log,role,IV,crafted shadow_copper_pine_log: copper_pine_log + ink_sac
+aerialhell:shadow_copper_pine_log,role,IV,cut from copper_pine_log at the stonecutter
 aerialhell:shadow_flying_skull_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_glowing_roots,role,IV,dye source: makes light_gray dye
 aerialhell:shadow_golden_beech_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:shadow_golden_beech_log,role,IV,crafted shadow_golden_beech_log: golden_beech_log + ink_sac
+aerialhell:shadow_golden_beech_log,role,IV,cut from golden_beech_log at the stonecutter
 aerialhell:shadow_grass,role,IV,dye source: makes green dye
 aerialhell:shadow_grass_ball,role,IV,dye source: makes green dye
 aerialhell:shadow_grass_block,role,IV,dye source: makes light_gray dye
 aerialhell:shadow_lapis_robinia_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:shadow_lapis_robinia_log,role,IV,crafted shadow_lapis_robinia_log: lapis_robinia_log + ink_sac
+aerialhell:shadow_lapis_robinia_log,role,IV,cut from lapis_robinia_log at the stonecutter
 aerialhell:shadow_pine_barrel,unported,IV,a plain block on this port: no container or screen
 aerialhell:shadow_pine_barrel_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:shadow_pine_chest,unported,IV,a plain block on this port: no container or screen
@@ -187,7 +187,7 @@ aerialhell:shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_pine_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_spider_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_stellar_jungle_tree_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:shadow_stellar_jungle_tree_log,role,IV,crafted shadow_stellar_jungle_tree_log: stellar_jungle_tree_log + ink_sac
+aerialhell:shadow_stellar_jungle_tree_log,role,IV,cut from stellar_jungle_tree_log at the stonecutter
 aerialhell:shadow_stone,role,IV,smelts into stone
 aerialhell:shadow_troll_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shroomboom_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -824,7 +824,6 @@ create:creative_crate,java,IV,diaithir-power-suite-neoforge-26.1.2-1.0.0.jar!com
 create:creative_fluid_tank,technical,IV,"debug, creative or display-only id"
 create:creative_motor,java,IV,diaithir-power-suite-neoforge-26.1.2-1.0.0.jar!com.zurrtum.create.api.stress.BlockStressValues reads AllBlocks.CREATIVE_MOTOR
 create:cuckoo_clock,unported,IV,registered stub: no English name and drawn as the barrier item
-create:deepslate_zinc_ore,role,IV,smelts into zinc_ingot
 create:desk_bell,java,IV,diaithir-power-suite-neoforge-26.1.2-1.0.0.jar!com.zurrtum.create.content.contraptions.behaviour.BellMovementBehaviour reads AllBlocks.DESK_BELL
 create:display_board,unported,V,registered stub: no English name and drawn as the barrier item
 create:display_link,java,V,diaithir-power-suite-neoforge-26.1.2-1.0.0.jar!com.zurrtum.create.api.behaviour.display.DisplayTarget reads AllBlocks.DISPLAY_LINK
@@ -2514,7 +2513,7 @@ forbidden_arcanus:draco_arcanus_leggings,java,IV,forbidden_arcanus-26.1.2-2.8.0-
 forbidden_arcanus:draco_arcanus_scepter,role,IV,"crafted, shaped from dragon_scale + deorum_ingot + blaze_rod"
 forbidden_arcanus:draco_arcanus_staff,role,IV,"crafted, shaped from dragon_scale + deorum_ingot + arcane_crystal"
 forbidden_arcanus:ectoplasm_bottle,role,IV,crafted ectoplasm_bottle: glass_bottle + corrupt_soul
-forbidden_arcanus:edelwood_branch,role,IV,crafted edelwood_branch: edelwood_log + edelwood_log
+forbidden_arcanus:edelwood_branch,role,IV,cut from edelwood_log at the stonecutter
 forbidden_arcanus:edelwood_lava_bucket,java,IV,forbidden_arcanus-26.1.2-2.8.0-beta.2.jar!com.stal111.forbidden_arcanus.common.item.bucket.BucketFamily reads ModItems.EDELWOOD_LAVA_BUCKET
 forbidden_arcanus:edelwood_milk_bucket,java,IV,forbidden_arcanus-26.1.2-2.8.0-beta.2.jar!com.stal111.forbidden_arcanus.common.item.bucket.BucketFamily reads ModItems.EDELWOOD_MILK_BUCKET
 forbidden_arcanus:edelwood_powder_snow_bucket,java,IV,forbidden_arcanus-26.1.2-2.8.0-beta.2.jar!com.stal111.forbidden_arcanus.common.item.bucket.BucketFamily reads ModItems.EDELWOOD_POWDER_SNOW_BUCKET
@@ -3220,7 +3219,6 @@ occultism:ritual_dummy/custom_ritual_craft,technical,III,"debug, creative or dis
 occultism:ritual_dummy/custom_ritual_eye,technical,III,"debug, creative or display-only id"
 occultism:ritual_dummy/custom_ritual_misc,technical,III,"debug, creative or display-only id"
 occultism:ritual_dummy/custom_ritual_possess,technical,III,"debug, creative or display-only id"
-occultism:silver_ore_deepslate,role,III,smelts into silver_ingot
 occultism:spawn_egg/afrit_unbound,creative,III,spawn egg: creative and command item
 occultism:spawn_egg/familiar_goat,creative,III,spawn egg: creative and command item
 occultism:spawn_egg/familiar_shub_niggurath,creative,III,spawn egg: creative and command item
@@ -3717,7 +3715,7 @@ stellaris:mars_rock,role,VI,smelts into stone
 stellaris:mars_sand,role,VI,crafted mars_sand: sand + mars_stone
 stellaris:mars_stone,role,VI,smelts into stone
 stellaris:moon_cobblestone,role,VI,smelts into stone
-stellaris:moon_deepslate,role,VI,crafted moon_deepslate: deepslate + moon_stone
+stellaris:moon_deepslate,role,VI,cut from moon_stone at the stonecutter
 stellaris:moon_globe,role,VI,"crafted, shaped from moon_stone + map + titanium_ingot"
 stellaris:moon_pillar_side,block_state,VI,placed form or face of a block; the game registers no item
 stellaris:moon_polished_stone_brick_stairs,role,VI,"crafted, shaped from polished_moon_stone"
@@ -4122,7 +4120,6 @@ untamedwilds:flora_orchid_pink,role,I,dye source: makes pink dye
 untamedwilds:flora_orchid_purple,role,I,dye source: makes purple dye
 untamedwilds:flora_orchid_red,role,I,dye source: makes red dye
 untamedwilds:flora_pampas_grass,java,I,diaithir-realms-suite-neoforge-26.1.2-1.0.0.jar!untamedwilds.block.TallGrassBlock reads ModBlock.PAMPAS_GRASS
-untamedwilds:food_aardvark_cucumber,role,I,compost: makes bone meal
 untamedwilds:football_fish_spawn_egg,creative,I,spawn egg: creative and command item
 untamedwilds:giant_clam_spawn_egg,creative,I,spawn egg: creative and command item
 untamedwilds:giant_salamander_spawn_egg,creative,I,spawn egg: creative and command item

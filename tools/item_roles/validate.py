@@ -127,7 +127,8 @@ def edges(j):
 
 graph = collections.defaultdict(dict)
 for (ns, kind, path), (_, j) in parsed.items():
-    if kind == 'recipe' and isinstance(j, dict) and not measure.disabled(j, modids | {'minecraft', 'neoforge', 'c', ns}):
+    if (kind == 'recipe' and isinstance(j, dict) and j.get('type') not in measure.NOT_CONSUMED
+            and not measure.disabled(j, modids | {'minecraft', 'neoforge', 'c', ns})):
         for i, o, r in edges(j):
             if r > graph[i].get(o, 0):
                 graph[i][o] = r

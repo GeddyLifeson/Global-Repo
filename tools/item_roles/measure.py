@@ -22,6 +22,9 @@ UNREGISTERED = re.compile('|'.join((
     r'kattersstructures:(the_beast_within|the_soul_siphon|the_staff_of_ages|weather_shaper)',
     r'apothic_enchanting:infused_endshelf', r'pointblank:railriser', r'mysticalagriculture:mystical_seeds',
     r'rftoolsutility:computer_module', r'structurize:blockbarreldeco_(onside|standing)')))
+# the listed item is not the price of the result: a miner wears out over many rolls, an ore infusion costs essences
+NOT_CONSUMED = ('occultism:miner', 'mysticalagriculture:ore_infusion')
+REGISTRY_TAG = re.compile(r'(items?|blocks?)/')
 # data that lists items (prices, masses, ranges, guide pages) without giving or taking them
 NOT_A_USE_DATA = ('economy/prices', 'economy/derived_prices', 'economy/tech_ages', 'economy/gates', 'economy/drink_value',
                   'codex/', 'library/', 'progression/graph', 'vs_mass', 'earth_ranges', 'museumexhibits', 'patchouli_books',
@@ -77,8 +80,22 @@ def zips(path):
                 stack.append((n.rsplit('/', 1)[1], zipfile.ZipFile(io.BytesIO(z.read(n)))))
 
 
+def merge_tag(files):
+    """One item or block tag from every pack's copy, lowest first, as the game stacks them."""
+    values, src = [], files[0][0]
+    name = lambda v: v if isinstance(v, str) else v.get('id', '')
+    for src, raw in files:
+        j = json.loads(raw.decode('utf-8-sig'), strict=False)
+        if j.get('replace'):
+            values = []
+        drop = {name(v) for v in j.get('remove', [])}
+        values = [v for v in values + j.get('values', []) if name(v) not in drop]
+    return src, {'values': values}
+
+
 def load(jarset, kubejs):
     items, blocks, lang, modids, data = {}, set(), {}, {'minecraft', 'neoforge', 'c'}, {}
+    tag_files = {}
     for key, path in jarset.items():
         for jar, z in zips(path):
             for n in z.namelist():
@@ -108,7 +125,9 @@ def load(jarset, kubejs):
                                 lang.setdefault(m[1] + ':' + m[2], v)
                 elif n.startswith('data/'):
                     m = DATA.match(n)
-                    if m:
+                    if m and m[2] == 'tags' and REGISTRY_TAG.match(m[3]):
+                        tag_files.setdefault((m[1], m[2], m[3]), []).append((jar, z.read(n)))
+                    elif m:
                         data.setdefault((m[1], m[2], m[3]), (jar, z.read(n)))
     shadowed = {}
     root = os.path.join(kubejs, 'data')
@@ -119,6 +138,9 @@ def load(jarset, kubejs):
             # a tag that only says which tool mines a block is not a use, and would hide the mods' own tag here
             if m and not (m[2] == 'tags' and re.match(r'block/(mineable/|needs_)', m[3])):
                 k = (m[1], m[2], m[3])
+                if m[2] == 'tags' and REGISTRY_TAG.match(m[3]):
+                    tag_files.setdefault(k, []).append(('kubejs/' + rel, open(os.path.join(dp, f), 'rb').read()))
+                    continue
                 if k in data and m[2] == 'recipe':
                     shadowed[k] = data[k]
                 data[k] = ('kubejs/' + rel, open(os.path.join(dp, f), 'rb').read())
@@ -128,6 +150,11 @@ def load(jarset, kubejs):
             parsed[k] = (src, json.loads(raw.decode('utf-8-sig'), strict=False))
         except ValueError:
             pass
+    for k, files in tag_files.items():
+        try:
+            parsed[k] = merge_tag(files)
+        except ValueError as e:
+            sys.exit(f'bad tag {k}: {e}')
     for k, (src, raw) in shadowed.items():
         try:
             parsed[(k[0], 'shadowed_recipe', k[2])] = (src, json.loads(raw.decode('utf-8-sig'), strict=False))
@@ -154,6 +181,9 @@ def analyse(items, parsed, modids, scripts):
         if kind == 'tags' and path.split('/')[0] in ('item', 'items', 'block', 'blocks') and isinstance(j, dict):
             reg, name = path.split('/', 1)
             vals = [v if isinstance(v, str) else v.get('id', '') for v in j.get('values', [])]
+            # a tag that only says which tool mines a block is not a use
+            if reg.startswith('block') and re.match(r'mineable/|needs_', name):
+                continue
             tags.setdefault(('item' if reg.startswith('item') else 'block', ns + ':' + name), []).extend(vals)
 
     def members(tag, seen):

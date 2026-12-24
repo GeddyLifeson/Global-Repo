@@ -142,14 +142,14 @@ aerialhell:raw_ruby_block [###|###|###] #=raw_ruby
 aerialhell:raw_volucite_block [###|###|###] #=raw_volucite
 aerialhell:raw_azurite_crystal_block [###|###|###] #=raw_azurite_crystal
 # trees and building blocks
-aerialhell:shadow_aerial_tree_log = aerial_tree_log ink_sac
-aerialhell:shadow_copper_pine_log = copper_pine_log ink_sac
-aerialhell:shadow_golden_beech_log = golden_beech_log ink_sac
-aerialhell:shadow_lapis_robinia_log = lapis_robinia_log ink_sac
-aerialhell:shadow_stellar_jungle_tree_log = stellar_jungle_tree_log ink_sac
-aerialhell:eye_shadow_pine_log = shadow_pine_log spider_eye
+aerialhell:shadow_aerial_tree_log | aerial_tree_log
+aerialhell:shadow_copper_pine_log | copper_pine_log
+aerialhell:shadow_golden_beech_log | golden_beech_log
+aerialhell:shadow_lapis_robinia_log | lapis_robinia_log
+aerialhell:shadow_stellar_jungle_tree_log | stellar_jungle_tree_log
+aerialhell:eye_shadow_pine_log | shadow_pine_log
 aerialhell:hollow_shadow_pine_log | shadow_pine_log
-aerialhell:dead_stellar_jungle_tree_log = stellar_jungle_tree_log dead_bush
+aerialhell:dead_stellar_jungle_tree_log | stellar_jungle_tree_log
 aerialhell:enchanted_lapis_robinia_log = lapis_robinia_log lapis_lazuli
 aerialhell:petrified_aerial_tree_log = aerial_tree_log stellar_stone
 aerialhell:light_mud_bricks = mud_bricks glowstone_dust
@@ -197,7 +197,7 @@ stellaris:iced_magma_block = magma_block mars_stone blue_ice
 stellaris:mars_ice = ice mars_stone
 stellaris:mars_regolith = gravel mars_stone
 stellaris:mars_sand = sand mars_stone
-stellaris:moon_deepslate = deepslate moon_stone
+stellaris:moon_deepslate | moon_stone
 stellaris:moon_polished_stone_brick_stairs [#..|##.|###] #=polished_moon_stone *4
 stellaris:packed_ice_pillar = packed_ice packed_ice moon_stone
 stellaris:polished_packed_ice = packed_ice moon_stone
@@ -213,7 +213,7 @@ forbidden_arcanus:corrupted_arcane_crystal_obelisk [C|C|S] C=corrupted_arcane_cr
 forbidden_arcanus:draco_arcanus_scepter [..S|.D.|A..] S=dragon_scale D=deorum_ingot A=blaze_rod
 forbidden_arcanus:draco_arcanus_staff [.SA|.DS|D..] S=dragon_scale D=deorum_ingot A=arcane_crystal
 forbidden_arcanus:ectoplasm_bottle = glass_bottle corrupt_soul
-forbidden_arcanus:edelwood_branch = edelwood_log edelwood_log
+forbidden_arcanus:edelwood_branch | edelwood_log
 forbidden_arcanus:encapsulated_black_hole [OAO|ANA|OAO] O=obsidian A=arcane_crystal N=nether_star
 forbidden_arcanus:mortar [D.D|SDS|.S.] D=deorum_nugget S=stone
 # Dimensional Doors: its own thread and fabric
