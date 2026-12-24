@@ -24,7 +24,7 @@
 {"id": "xenoblade|5311", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Detonating_Wave", "t": "Detonating Wave"}
 {"id": "xenoblade|5315", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Doodlenoodles_Recipe", "t": "Doodlenoodles Recipe"}
 {"id": "xenoblade|5316", "u": "https://xenoblade.fandom.com/wiki/Desperate_Agnian", "t": "Desperate Agnian", "b": 1, "n": "Desperate Agnian", "p": [], "x": [], "f": [], "z": "none stated: Boss Agnus soldier, only generic Ether arts listed", "st": "game", "s": "The Desperate Agnian (Japanese: ) is a Boss in .", "fq": ""}
-{"id": "xenoblade|5317", "u": "https://xenoblade.fandom.com/wiki/Desperate_Kevesi", "t": "Desperate Kevesi", "b": 1, "n": "Desperate Kevesi", "p": [], "x": ["healing magic"], "f": [], "z": "", "st": "game", "s": "The Desperate Kevesi (Japanese: ) is a Boss in .", "fq": ""}
+{"id": "xenoblade|5317", "u": "https://xenoblade.fandom.com/wiki/Desperate_Kevesi", "t": "Desperate Kevesi", "b": 1, "n": "Desperate Kevesi", "p": [{"id": "whirlwind", "m": 1, "q": "Whirlwind Physical AOE around user", "c": "m"}], "x": ["healing magic"], "f": [], "st": "game", "s": "The Desperate Kevesi (Japanese: ) is a Boss in .", "fq": ""}
 {"id": "xenoblade|5318", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Disciple", "t": "Disciple"}
 {"id": "xenoblade|5319", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Disappearing_World", "t": "Disappearing World"}
 {"id": "xenoblade|5320", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Desolation", "t": "Desolation"}

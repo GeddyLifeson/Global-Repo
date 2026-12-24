@@ -204,7 +204,7 @@
 {"id": "world-of-warcraft|88968", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghostrider_of_Karabor", "t": "Ghostrider of Karabor"}
 {"id": "world-of-warcraft|88969", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Giant_Egg", "t": "Giant Egg"}
 {"id": "world-of-warcraft|89130", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Ghostly_Human_Celebrant", "t": "Ghostly Human Celebrant"}
-{"id": "world-of-warcraft|89260", "u": "https://wowpedia.fandom.com/wiki/Giant_Boar", "t": "Giant Boar", "b": 1, "n": "Giant Boar", "p": [], "x": ["trample"], "f": [], "z": "", "st": "game", "s": "Exile's Reach __NOTOC__ The Giant Boar is a boar located at the Darkmaul Plains on Exile's Reach.", "fq": ""}
+{"id": "world-of-warcraft|89260", "u": "https://wowpedia.fandom.com/wiki/Giant_Boar", "t": "Giant Boar", "b": 1, "n": "Giant Boar", "p": [{"id": "dash", "m": 1, "q": "Command the giant boar to charge forward, increasing its speed", "c": "m"}], "x": ["trample"], "f": [], "st": "game", "s": "Exile's Reach __NOTOC__ The Giant Boar is a boar located at the Darkmaul Plains on Exile's Reach.", "fq": ""}
 {"id": "world-of-warcraft|89345", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gillijim%27s_Isle", "t": "Gillijim's Isle"}
 {"id": "world-of-warcraft|89347", "u": "https://wowpedia.fandom.com/wiki/Gidge_Spellweaver", "t": "Gidge Spellweaver", "b": 1, "n": "Gidge Spellweaver", "p": [], "x": [], "f": [], "z": "none stated: Gnome tailoring vendor and quest giver, no ability stated.", "st": "game", "s": "__NOTOC__ Gidge Spellweaver is a gnome spellfire tailoring vendor located in the Lower City in Shattrath City.", "fq": ""}
 {"id": "world-of-warcraft|89360", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Gift_of_Adoration%3A_Undercity", "t": "Gift of Adoration: Undercity"}

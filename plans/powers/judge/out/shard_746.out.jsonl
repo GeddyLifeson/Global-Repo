@@ -100,7 +100,7 @@
 {"id": "world-of-warcraft|277522", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Lush_Garden_Fungal_Fountain", "t": "Lush Garden Fungal Fountain"}
 {"id": "world-of-warcraft|277523", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Lush_Garden_Fungal_Chair", "t": "Lush Garden Fungal Chair"}
 {"id": "world-of-warcraft|277524", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Lush_Garden_Fungal_Basin", "t": "Lush Garden Fungal Basin"}
-{"id": "world-of-warcraft|277527", "u": "https://warcraft.wiki.gg/wiki/Luumak_the_Insatiable", "t": "Luumak the Insatiable", "b": 1, "n": "Luumak the Insatiable", "p": [], "x": ["frost breath", "glacial fangs"], "f": [], "z": "", "st": "game", "s": "Azure Span Luumak the Insatiable is a hydra located in Iskaara in the Azure Span during the Community Feast.", "fq": ""}
+{"id": "world-of-warcraft|277527", "u": "https://warcraft.wiki.gg/wiki/Luumak_the_Insatiable", "t": "Luumak the Insatiable", "b": 1, "n": "Luumak the Insatiable", "p": [{"id": "freeze_breath", "m": 1, "q": "Frost Breath — Stuns all enemies in front of the caster, rendering them unable to move or attack for 3 sec.", "c": "h"}], "x": ["frost breath", "glacial fangs"], "f": [], "st": "game", "s": "Azure Span Luumak the Insatiable is a hydra located in Iskaara in the Azure Span during the Community Feast.", "fq": ""}
 {"id": "world-of-warcraft|277528", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Lush_Garden_Decor_Pack_2", "t": "Lush Garden Decor Pack 2"}
 {"id": "world-of-warcraft|277529", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Lush_Garden_Hedge", "t": "Lush Garden Hedge"}
 {"id": "world-of-warcraft|277530", "b": 0, "u": "https://warcraft.wiki.gg/wiki/Lush_Garden_Window", "t": "Lush Garden Window"}

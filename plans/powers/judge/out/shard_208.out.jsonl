@@ -38,7 +38,7 @@
 {"id": "world-of-warcraft|66959", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Echo_of_Life", "t": "Echo of Life"}
 {"id": "world-of-warcraft|66979", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eclipsion", "t": "Eclipsion"}
 {"id": "world-of-warcraft|66988", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eclipse", "t": "Eclipse"}
-{"id": "world-of-warcraft|67148", "u": "https://wowpedia.fandom.com/wiki/Echo_of_First_Arcanist_Thalyssra", "t": "Echo of First Arcanist Thalyssra", "b": 1, "n": "Echo of First Arcanist Thalyssra", "p": [], "x": ["arcane bolt", "time stop"], "f": [], "z": "", "st": "game", "s": "Suramar Echo of First Arcanist Thalyssra is a projection of Thalyssra briefly appearing in Dalaran and Suramar during Magic Message.", "fq": ""}
+{"id": "world-of-warcraft|67148", "u": "https://wowpedia.fandom.com/wiki/Echo_of_First_Arcanist_Thalyssra", "t": "Echo of First Arcanist Thalyssra", "b": 1, "n": "Echo of First Arcanist Thalyssra", "p": [{"id": "time_stop", "m": 1, "q": "== Abilities == Thalyssra's Bolt Time Stop", "c": "m"}], "x": ["arcane bolt", "time stop"], "f": [], "st": "game", "s": "Suramar Echo of First Arcanist Thalyssra is a projection of Thalyssra briefly appearing in Dalaran and Suramar during Magic Message.", "fq": ""}
 {"id": "world-of-warcraft|67226", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Eclipse-Caller", "t": "Eclipse-Caller"}
 {"id": "world-of-warcraft|67232", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Echoing_Reprimand_%28Covenant_ability%29", "t": "Echoing Reprimand (Covenant ability)"}
 {"id": "world-of-warcraft|67332", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Elder_Rise", "t": "Elder Rise"}

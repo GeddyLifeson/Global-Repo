@@ -1,7 +1,7 @@
 {"id": "world-of-warcraft|84878", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Grenade", "t": "Frost Grenade"}
 {"id": "world-of-warcraft|84880", "u": "https://wowpedia.fandom.com/wiki/Frigid_Band", "t": "Frigid Band", "b": 2, "k": "armor", "n": "Frigid Band", "m": 1, "q": "Frigid Band drops from Ethereum Prisoners with shared loot tables, freed from Ethereum Prison.", "c": "m", "p": [], "s": "Frigid Band drops from Ethereum Prisoners with shared loot tables, freed from Ethereum Prison."}
 {"id": "world-of-warcraft|84884", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frog_Leg_Stew", "t": "Frog Leg Stew"}
-{"id": "world-of-warcraft|84889", "u": "https://wowpedia.fandom.com/wiki/Frigid_Lieutenant", "t": "Frigid Lieutenant", "b": 1, "n": "Frigid Lieutenant", "p": [], "x": ["frost breath"], "f": [], "z": "", "st": "game", "s": "The Frigid Lieutenant is a hydra located in the Searing Gorge.", "fq": ""}
+{"id": "world-of-warcraft|84889", "u": "https://wowpedia.fandom.com/wiki/Frigid_Lieutenant", "t": "Frigid Lieutenant", "b": 1, "n": "Frigid Lieutenant", "p": [{"id": "freeze_breath", "m": 1, "q": "Frost Breath — Inflicts Frost damage to an enemy.", "c": "h"}], "x": ["frost breath"], "f": [], "st": "game", "s": "The Frigid Lieutenant is a hydra located in the Searing Gorge.", "fq": ""}
 {"id": "world-of-warcraft|84890", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Strike", "t": "Frost Strike"}
 {"id": "world-of-warcraft|84894", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frost_Nymph", "t": "Frost Nymph"}
 {"id": "world-of-warcraft|84895", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Frostblade_Shrine", "t": "Frostblade Shrine"}

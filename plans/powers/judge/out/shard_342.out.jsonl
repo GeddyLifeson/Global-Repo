@@ -178,7 +178,7 @@
 {"id": "world-of-warcraft|78564", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Felwood_Furbolgs", "t": "Felwood Furbolgs"}
 {"id": "world-of-warcraft|78570", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Feltalon_Roostmother", "t": "Feltalon Roostmother"}
 {"id": "world-of-warcraft|78575", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Felwing_Swarmer", "t": "Felwing Swarmer"}
-{"id": "world-of-warcraft|78579", "u": "https://wowpedia.fandom.com/wiki/Fernn_the_Turncoat", "t": "Fernn the Turncoat", "b": 1, "n": "Fernn the Turncoat", "p": [], "x": ["battle shout", "saber rattle", "whirlwind"], "f": [], "z": "", "st": "game", "s": "Fernn the Turncoat is a human located in Southport Watch in Tiragarde Sound.", "fq": ""}
+{"id": "world-of-warcraft|78579", "u": "https://wowpedia.fandom.com/wiki/Fernn_the_Turncoat", "t": "Fernn the Turncoat", "b": 1, "n": "Fernn the Turncoat", "p": [{"id": "whirlwind", "m": 1, "q": "Saber Rattle — Inflicts Physical damage. Whirlwind", "c": "m"}], "x": ["battle shout", "saber rattle", "whirlwind"], "f": [], "st": "game", "s": "Fernn the Turncoat is a human located in Southport Watch in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|78580", "u": "https://wowpedia.fandom.com/wiki/Ferix_Glintzap", "t": "Ferix Glintzap", "b": 1, "n": "Ferix Glintzap", "p": [], "x": [], "f": [], "z": "none stated: goblin vendor, no ability stated", "st": "game", "s": "Ferix Glintzap is a goblin located at Wolf's Den in Tiragarde Sound.", "fq": ""}
 {"id": "world-of-warcraft|78581", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Fermented_Greatshark", "t": "Fermented Greatshark"}
 {"id": "world-of-warcraft|78582", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Felsworn_Magus", "t": "Felsworn Magus"}

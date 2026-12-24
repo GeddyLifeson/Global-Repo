@@ -2,7 +2,7 @@
 {"id": "xenoblade|8893", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Happy_Camper_Gear", "t": "Happy Camper Gear"}
 {"id": "xenoblade|8896", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Heartbreak_Igna", "t": "Heartbreak Igna"}
 {"id": "xenoblade|8898", "u": "https://xenoblade.fandom.com/wiki/Hallowcanter_Hazerune", "t": "Hallowcanter Hazerune", "b": 1, "n": "Hallowcanter Hazerune", "p": [], "x": ["horn dance", "tank march", "ice breath", "shackle healing", "enraged", "auto-attack"], "f": [], "z": "", "st": "game", "s": "Hallowcanter Hazerune (Japanese: , Teitetsu no Heizurūn) is a Unique Monster in .", "fq": ""}
-{"id": "xenoblade|8905", "u": "https://xenoblade.fandom.com/wiki/Hammurabi%27s_Qmoeva", "t": "Hammurabi's Qmoeva", "b": 1, "n": "Hammurabi's Qmoeva", "p": [], "x": [], "f": [], "z": "none stated: tyrant machine, no ability stated", "st": "game", "s": "Hammurabi's Qmoeva (Japanese: , Hamurabi Sen'yō Kumūba) is a Tyrant in .", "fq": ""}
+{"id": "xenoblade|8905", "u": "https://xenoblade.fandom.com/wiki/Hammurabi%27s_Qmoeva", "t": "Hammurabi's Qmoeva", "b": 1, "n": "Hammurabi's Qmoeva", "p": [{"id": "flight", "m": 1, "q": "It can be found at level 54 flying around the Tower of Eternity in Volitaris.", "c": "h"}], "x": [], "f": [], "st": "game", "s": "Hammurabi's Qmoeva (Japanese: , Hamurabi Sen'yō Kumūba) is a Tyrant in .", "fq": ""}
 {"id": "xenoblade|8923", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ice_Cabbage_%28XC1%29", "t": "Ice Cabbage (XC1)"}
 {"id": "xenoblade|8926", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Hill_Firefly_%28XC1%29", "t": "Hill Firefly (XC1)"}
 {"id": "xenoblade|8932", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Ice_Monkey", "t": "Ice Monkey"}

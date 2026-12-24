@@ -144,7 +144,7 @@
 {"id": "world-of-warcraft|65982", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusky_Grotto", "t": "Dusky Grotto"}
 {"id": "world-of-warcraft|65983", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dutiful_Laborer", "t": "Dutiful Laborer"}
 {"id": "world-of-warcraft|65984", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Skull", "t": "Dusty Skull"}
-{"id": "world-of-warcraft|65985", "u": "https://wowpedia.fandom.com/wiki/Dustbrawl", "t": "Dustbrawl", "b": 1, "n": "Dustbrawl", "p": [], "x": ["abrasive coating", "dust storm", "sand blast"], "f": [], "z": "", "st": "game", "s": "__NOTOC__ Dustbrawl is a sandstorm elemental located in Gormhive in Ardenweald.", "fq": ""}
+{"id": "world-of-warcraft|65985", "u": "https://wowpedia.fandom.com/wiki/Dustbrawl", "t": "Dustbrawl", "b": 1, "n": "Dustbrawl", "p": [{"id": "whirlwind", "m": 1, "q": "Dust Storm — Creates a dust-filled tornado that flies around the caster", "c": "h"}], "x": ["abrasive coating", "dust storm", "sand blast"], "f": [], "st": "game", "s": "__NOTOC__ Dustbrawl is a sandstorm elemental located in Gormhive in Ardenweald.", "fq": ""}
 {"id": "world-of-warcraft|65987", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dusty_Meditation_Crystal", "t": "Dusty Meditation Crystal"}
 {"id": "world-of-warcraft|65988", "u": "https://wowpedia.fandom.com/wiki/Duskwatcher%27s_Legguards", "t": "Duskwatcher's Legguards", "b": 2, "k": "armor", "n": "Duskwatcher's Legguards", "m": 1, "q": "The Duskwatcher's Legguards item is a quest reward from Wildmane Cleansing.", "c": "m", "p": [], "s": "The Duskwatcher's Legguards item is a quest reward from Wildmane Cleansing."}
 {"id": "world-of-warcraft|65989", "b": 0, "u": "https://wowpedia.fandom.com/wiki/Dutybound_Spellblade", "t": "Dutybound Spellblade"}

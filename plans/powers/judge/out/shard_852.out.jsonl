@@ -69,7 +69,7 @@
 {"id": "xenoblade|8013", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gloomwheel", "t": "Gloomwheel"}
 {"id": "xenoblade|8015", "u": "https://xenoblade.fandom.com/wiki/Gideon", "t": "Gideon", "b": 1, "n": "Gideon", "p": [], "x": [], "f": [], "z": "none stated: inventor and tutor, no ability stated", "st": "game", "s": "Gideon is an NPC in full.", "fq": ""}
 {"id": "xenoblade|8016", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golden_Twin_Mesa", "t": "Golden Twin Mesa"}
-{"id": "xenoblade|8017", "u": "https://xenoblade.fandom.com/wiki/Gourmand_Galgan", "t": "Gourmand Galgan", "b": 1, "n": "Gourmand Galgan", "p": [], "x": ["self-healing art"], "f": [], "z": "", "st": "game", "s": "Gourmand Galgan (Japanese: , Daibōshoku no Garugan) is a Unique Monster in full.", "fq": ""}
+{"id": "xenoblade|8017", "u": "https://xenoblade.fandom.com/wiki/Gourmand_Galgan", "t": "Gourmand Galgan", "b": 1, "n": "Gourmand Galgan", "p": [{"id": "regeneration", "m": 1, "q": "Its Skin Upgrade art allows is to fully heal itself and level up to level 41 during the fight.", "c": "m"}], "x": ["self-healing art"], "f": [], "st": "game", "s": "Gourmand Galgan (Japanese: , Daibōshoku no Garugan) is a Unique Monster in full.", "fq": ""}
 {"id": "xenoblade|8019", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Golden_Land_Talisman", "t": "Golden Land Talisman"}
 {"id": "xenoblade|8020", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Gormotti_Sashimi_Plate", "t": "Gormotti Sashimi Plate"}
 {"id": "xenoblade|8021", "b": 0, "u": "https://xenoblade.fandom.com/wiki/Glossy_Chamomile", "t": "Glossy Chamomile"}
