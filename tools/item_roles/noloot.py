@@ -32,7 +32,7 @@ TABLE = [
     ('millager', r'potted_rose', 'pot:millager:rose'),
     ('mysticalagriculture', r'soul_glass', 'silk'),
     ('storagedrawers', r'keybutton_(drawer|quantify|concealment)', 'self'),
-    ('structurize', r'blockbarreldeco_(onside|standing)|block(fluid|solid)?substitution', 'self'),
+    ('structurize', r'block(fluid|solid)?substitution', 'self'),
     ('structurize', r'blocktagsubstitution', 'keep:structurize:captured_block'),
     ('untamedwilds', r'block_(lard|pearl)', 'self'),
 ]
@@ -158,6 +158,7 @@ NONE = [
     ('storagedrawers', r'framed_trim', 'code-drop', 'returns itself with its frame materials', 'BlockFramedTrim.getDrops'),
     ('strainers', r'.*_water', 'fluid', 'fluid block of StrainersFluids', 'StrainersFluids'),
     ('structurize', r'caliper|multiblock|sceptergold|sceptersteel', 'not-registered', 'an item, not a block', None),
+    ('structurize', r'blockbarreldeco_(onside|standing)', 'not-registered', 'no class of this mod names the id', None),
     ('theaurorian', r'aurorian_portal', 'no-drop', 'noLootTable', 'AurorianPortalBlock'),
     ('theaurorian', r'moon_temple_(bars|stairs)|fog_wall', 'unbreakable', 'copies runestone, which realms data marks unbreakable', 'DiaithirAurorian'),
     ('theaurorian', r'boss_spawner', 'upstream-none', 'dungeon spawner; upstream has no table', 'BossSpawnerBlock'),

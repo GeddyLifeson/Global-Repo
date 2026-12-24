@@ -37,7 +37,11 @@ ae2wtlib:wireless_universal_terminal,java,VII,diaithir-tech-ext-suite-neoforge-2
 aerialhell:absolute_zero_sword,role,IV,crafted absolute_zero_sword: volucite_sword + blue_ice
 aerialhell:aerial_berry_bush,role,IV,dye source: makes green dye
 aerialhell:aerial_hell_portal,worldgen,IV,placed by the mod and drops nothing: no block loot entry
+aerialhell:aerial_tree_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:aerial_tree_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:aerial_tree_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
+aerialhell:aerial_tree_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:aerial_tree_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:aerial_tree_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:aerial_tree_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:block_cracker,creative,IV,developer tool
@@ -46,15 +50,23 @@ aerialhell:blossoming_vines,role,IV,dye source: makes green dye
 aerialhell:blue_meanie_cluster,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:blue_meanie_crop,role,IV,dye source: makes blue dye
 aerialhell:brambles,role,IV,dye source: makes gray dye
+aerialhell:broken_high_power_light_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
+aerialhell:broken_high_power_shadow_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
+aerialhell:broken_weak_light_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
+aerialhell:broken_weak_shadow_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:chained_god_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:chained_god_trophy,role,IV,drops from the chained_god boss (loot table); trades down into a gold block
+aerialhell:chained_god_trophy,role,IV,drops from the chained_god boss (loot table); trades down into 3 gold ingots
 aerialhell:chiseled_golden_nether_bricks,role,IV,cut from golden_nether_bricks at the stonecutter
 aerialhell:chiseled_lunatic_stone,role,IV,cut from lunatic_stone at the stonecutter
 aerialhell:chiseled_mud_bricks,role,IV,cut from mud_bricks at the stonecutter
 aerialhell:chiseled_shadow_catacombs_bricks,role,IV,cut from shadow_catacombs_bricks at the stonecutter
 aerialhell:chiseled_stellar_grass_block,role,IV,cut from stellar_grass_block at the stonecutter
 aerialhell:chiseled_volucite_stone,role,IV,cut from volucite_stone at the stonecutter
+aerialhell:copper_pine_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:copper_pine_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:copper_pine_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
+aerialhell:copper_pine_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:copper_pine_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:copper_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:copper_pine_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:cortinarius_cow_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -75,11 +87,15 @@ aerialhell:fire_spirit_spawn_egg,creative,IV,spawn egg: creative and command ite
 aerialhell:flying_jellyfish_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:forest_caterpillar_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:forgotten_battle_trident,role,IV,crafted forgotten_battle_trident: trident + volucite_shard
+aerialhell:freezer,unported,IV,a plain block on this port: no container or screen
 aerialhell:frozen_chicken,role,IV,thaws into chicken in a furnace
 aerialhell:frozen_glowing_stick_fruit,role,IV,thaws into glowing_stick_fruit in a furnace
 aerialhell:frozen_phantom_meat,role,IV,thaws into phantom_meat in a furnace
 aerialhell:frozen_turtle_meat,role,IV,thaws into turtle_meat in a furnace
 aerialhell:full_moon_flower,role,IV,dye source: makes green dye
+aerialhell:ghost_boat_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:ghost_boat_chest,unported,IV,a plain block on this port: no container or screen
+aerialhell:ghost_boat_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:ghost_boat_wool,role,IV,crafted: white_wool + ghost_boat_planks
 aerialhell:ghost_slime_ninja_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:ghost_slime_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -91,31 +107,45 @@ aerialhell:gliding_turtle_spawn_egg,creative,IV,spawn egg: creative and command 
 aerialhell:glowing_roots,role,IV,dye source: makes gray dye
 aerialhell:glowing_stellar_grass,role,IV,dye source: makes green dye
 aerialhell:glowing_stick_fruit_vines,role,IV,dye source: makes green dye
+aerialhell:golden_beech_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:golden_beech_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:golden_beech_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
+aerialhell:golden_beech_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:golden_beech_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:golden_beech_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:golden_beech_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:golden_nether_chest,role,IV,crafted golden_nether_chest: chest + golden_nether_bricks
+aerialhell:golden_nether_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:golden_nether_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:golden_nether_prison_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
+aerialhell:gray_shroom_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:gray_shroom_chest,unported,IV,a plain block on this port: no container or screen
+aerialhell:gray_shroom_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:gray_shroom_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:hell_spider_spawn_egg,creative,IV,spawn egg: creative and command item
+aerialhell:high_power_light_reactor,unported,IV,a plain block on this port: no container or screen
+aerialhell:high_power_shadow_reactor,unported,IV,a plain block on this port: no container or screen
 aerialhell:hollow_purple_shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:hollow_shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:ice_spirit_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:intangible_temporary_block,technical,IV,helper block and projectile: data/diaithir_overworld_biomes/realms/aerialhell.json
 aerialhell:kodama_spawn_egg,creative,IV,spawn egg: creative and command item
+aerialhell:lapis_robinia_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:lapis_robinia_chest,unported,IV,a plain block on this port: no container or screen
+aerialhell:lapis_robinia_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:lapis_robinia_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:lapis_robinia_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:lazuli_roots,role,IV,dye source: makes gray dye
 aerialhell:lilith_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:lilith_trophy,role,IV,drops from the lilith boss (loot table); trades down into a gold block
+aerialhell:lilith_trophy,role,IV,drops from the lilith boss (loot table); trades down into 3 gold ingots
 aerialhell:liquid_of_the_gods,role,IV,crafted liquid_of_the_gods: golden_solid_ether_fragment + gold_block
-aerialhell:lunar_priest_trophy,role,IV,drops from the lunatic_priest boss (loot table); trades down into a gold block
-aerialhell:lunatic_chest,role,IV,crafted lunatic_chest: chest + light_lunatic_stone
+aerialhell:lunar_priest_trophy,role,IV,drops from the lunatic_priest boss (loot table); trades down into 3 gold ingots
+aerialhell:lunatic_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:lunatic_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:lunatic_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:lunatic_priest_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:mud_chest,role,IV,crafted mud_chest: chest + mud_bricks
+aerialhell:mud_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:mud_cycle_mage_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:mud_cycle_mage_trophy,role,IV,drops from the mud_cycle_mage boss (loot table); trades down into a gold block
+aerialhell:mud_cycle_mage_trophy,role,IV,drops from the mud_cycle_mage boss (loot table); trades down into 3 gold ingots
 aerialhell:mud_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:mud_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:mud_golem_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -125,6 +155,7 @@ aerialhell:mud_spectral_golem_spawn_egg,creative,IV,spawn egg: creative and comm
 aerialhell:mud_spectral_soldier_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:mummy_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:obsidian_spear,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
+aerialhell:oscillator,unported,IV,a plain block on this port: no container or screen
 aerialhell:overheated_ruby,role,IV,smelted from ruby
 aerialhell:purple_shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:purplish_stellar_grass,role,IV,dye source: makes green dye
@@ -133,7 +164,7 @@ aerialhell:shadow_aerial_tree_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_aerial_tree_log,role,IV,crafted shadow_aerial_tree_log: aerial_tree_log + ink_sac
 aerialhell:shadow_automaton_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_brambles,role,IV,dye source: makes gray dye
-aerialhell:shadow_catacombs_chest,role,IV,crafted shadow_catacombs_chest: chest + light_shadow_catacombs_bricks
+aerialhell:shadow_catacombs_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:shadow_catacombs_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:shadow_catacombs_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:shadow_copper_pine_leaves,role,IV,ingredient: 4 make 1 stick
@@ -147,7 +178,11 @@ aerialhell:shadow_grass_ball,role,IV,dye source: makes green dye
 aerialhell:shadow_grass_block,role,IV,dye source: makes light_gray dye
 aerialhell:shadow_lapis_robinia_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_lapis_robinia_log,role,IV,crafted shadow_lapis_robinia_log: lapis_robinia_log + ink_sac
+aerialhell:shadow_pine_barrel,unported,IV,a plain block on this port: no container or screen
 aerialhell:shadow_pine_barrel_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
+aerialhell:shadow_pine_chest,unported,IV,a plain block on this port: no container or screen
+aerialhell:shadow_pine_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:shadow_pine_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_pine_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_spider_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -156,21 +191,30 @@ aerialhell:shadow_stellar_jungle_tree_log,role,IV,crafted shadow_stellar_jungle_
 aerialhell:shadow_stone,role,IV,smelts into stone
 aerialhell:shadow_troll_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shroomboom_spawn_egg,creative,IV,spawn egg: creative and command item
+aerialhell:sky_cactus_fiber_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:sky_cactus_fiber_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:sky_cactus_fiber_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
+aerialhell:sky_cactus_fiber_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:sky_cactus_fiber_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:sky_cactus_fiber_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:slime_ninja_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:slime_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:stellar_boar_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:stellar_chicken_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:stellar_clay,role,IV,crafted stellar_clay: clay_ball + stellar_dirt
+aerialhell:stellar_clay,role,IV,crafted stellar_clay: clay_ball + clay_ball + clay_ball + clay_ball + stellar_dirt
 aerialhell:stellar_clovers,role,IV,dye source: makes gray dye
 aerialhell:stellar_crystal_podzol,role,IV,crafted stellar_crystal_podzol: stellar_dirt + crystal
 aerialhell:stellar_dead_bush,role,IV,dye source: makes green dye
 aerialhell:stellar_dirt_path,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:stellar_egg,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:stellar_ent_spawn_egg,creative,IV,spawn egg: creative and command item
+aerialhell:stellar_furnace,unported,IV,a plain block on this port: no container or screen
 aerialhell:stellar_grass_ball,role,IV,dye source: makes green dye
 aerialhell:stellar_grass_block,role,IV,dye source: makes gray dye
+aerialhell:stellar_jungle_tree_barrel,unported,IV,a plain block on this port: no container or screen
+aerialhell:stellar_jungle_tree_chest,unported,IV,a plain block on this port: no container or screen
+aerialhell:stellar_jungle_tree_composter,unported,IV,a plain block on this port: no container or screen
+aerialhell:stellar_jungle_tree_crafting_table,unported,IV,a plain block on this port: no container or screen
 aerialhell:stellar_jungle_tree_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:stellar_podzol,role,IV,crafted stellar_podzol: stellar_dirt + stellar_fern
 aerialhell:stellar_roots,role,IV,dye source: makes gray dye
@@ -195,11 +239,13 @@ aerialhell:verdigris_zombie_spawn_egg,creative,IV,spawn egg: creative and comman
 aerialhell:vibrant_aerial_berry_bush,role,IV,crafted: aerial_berry_bush + volucite_shard
 aerialhell:vibrant_glowing_stick_fruit,role,IV,crafted: glowing_stick_fruit + volucite_shard
 aerialhell:vibrant_turtle_meat,role,IV,crafted: turtle_meat + volucite_shard
-aerialhell:volucite_chest,role,IV,crafted: chest + volucite_block
+aerialhell:volucite_chest,unported,IV,a plain block on this port: no container or screen
 aerialhell:volucite_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:volucite_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:volucite_golem_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:volucite_warden_spawn_egg,creative,IV,spawn egg: creative and command item
+aerialhell:weak_light_reactor,unported,IV,a plain block on this port: no container or screen
+aerialhell:weak_shadow_reactor,unported,IV,a plain block on this port: no container or screen
 aerialhell:worm_spawn_egg,creative,IV,spawn egg: creative and command item
 aether_ii:abandoned_bag,unported,IV,ruin furnishing or mob drop of an Aether structure
 aether_ii:aechor_plant_spawn_egg,creative,I,spawn egg: creative and command item
@@ -396,19 +442,10 @@ apotheosis:book,variant,I,item model only: no English name and not a registry st
 apotheosis:boss_summoner,java,I,Apotheosis-26.1.2-9.1.0.jar!dev.shadowsoffire.apotheosis.Apotheosis reads Apoth$Items.BOSS_SUMMONER
 apotheosis:sigil_of_supremacy,java,I,Apotheosis-26.1.2-9.1.0.jar!dev.shadowsoffire.apotheosis.Apotheosis reads Apoth$Items.SIGIL_OF_SUPREMACY
 apothic_enchanting:infused_deepshelf,variant,III,item model only: no English name and not a registry string in any class of its jar
-apothic_enchanting:infused_endshelf,role,III,crafted infused_endshelf: infused_hellshelf + infused_seashelf
 aquaculture:arrau_turtle_spawn_egg,creative,I,spawn egg: creative and command item
 aquaculture:box_turtle_spawn_egg,creative,I,spawn egg: creative and command item
-aquaculture:double_obsidian_hook,role,I,crafted double_obsidian_hook: obsidian_hook + obsidian_hook
-aquaculture:glowstone_hook,role,I,"crafted, shaped from glowstone_dust + string"
-aquaculture:obsidian_hook,role,I,"crafted, shaped from obsidian + string"
-aquaculture:obsidian_note_hook,role,I,crafted obsidian_note_hook: obsidian_hook + note_block
-aquaculture:quartz_hook,role,I,"crafted, shaped from quartz + string"
-aquaculture:soul_sand_hook,role,I,"crafted, shaped from soul_sand + string"
 aquaculture:starshell_turtle_spawn_egg,creative,I,spawn egg: creative and command item
 aquaculture:worm,role,I,crafted worm: dirt + rotten_flesh
-archers:spell_book/archer,role,I,crafted: leather + arrow
-archers:spell_scroll/archer,role,I,crafted: string + arrow
 artifacts:mimic_spawn_egg,creative,I,spawn egg: creative and command item
 auroral:aurora_bloom,java,I,auroral-26.1.2-1.5.9.jar!com.breakinblocks.auroral.events.AuroraEventHandler reads ModBlocks.AURORA_BLOOM
 auroral:auroral_nautilus_spawn_egg,creative,I,spawn egg: creative and command item
@@ -692,7 +729,7 @@ chronodawn:dark_time_wood_leaves,role,VI,ingredient: 4 make 1 stick
 chronodawn:dawn_chrono_coral,role,VI,dye source: makes orange dye
 chronodawn:decorative_water,java,VI,diaithir-content-ext2-suite-neoforge-26.1.2-1.0.0.jar!com.chronodawn.fluids.neoforge.FluidFactoryImpl$1 reads ModFluidTypes.DECORATIVE_WATER_TYPE
 chronodawn:decorative_water_bucket,filled,VI,bucket of the fluid block.chronodawn.decorative_water: filled from the fluid itself
-chronodawn:deepslate_temporal_redstone_ore,role,VI,smelts into iron_ingot
+chronodawn:deepslate_temporal_redstone_ore,role,VI,smelts into redstone
 chronodawn:dusk_chrono_coral,role,VI,dye source: makes magenta dye
 chronodawn:entropy_crypt_trapdoor,worldgen,VI,"grown crystal or structure fixture: found where it stands, never made by hand"
 chronodawn:entropy_keeper_spawn_egg,creative,VI,spawn egg: creative and command item
@@ -727,7 +764,7 @@ chronodawn:temporal_moss,role,VI,dye source: makes green dye
 chronodawn:temporal_particle_emitter,worldgen,VI,"grown crystal or structure fixture: found where it stands, never made by hand"
 chronodawn:temporal_phantom_spawn_egg,creative,VI,spawn egg: creative and command item
 chronodawn:temporal_pointed_dripstone,role,VI,smelts into stone
-chronodawn:temporal_redstone_ore,role,VI,smelts into iron_ingot
+chronodawn:temporal_redstone_ore,role,VI,smelts into redstone
 chronodawn:temporal_tall_grass,role,VI,dye source: makes blue dye
 chronodawn:temporal_wraith_spawn_egg,creative,VI,spawn egg: creative and command item
 chronodawn:ticking_sheep_spawn_egg,creative,VI,spawn egg: creative and command item
@@ -2010,26 +2047,26 @@ diaithirworldsys:jewelry_gem_vein,role,III,smelts into jewelry_citrine
 diaithirworldsys:jewelry_jewelers_kit,role,IV,"crafted, shaped from diamond + gold_ingot + iron_ingot + oak_planks"
 diaithirworldsys:jewelry_socket_mount,role,IV,"crafted, shaped from gold_ingot + diamond"
 diaithirworldsys:jewelry_tanzanite,role,IV,crafted jewelry_tanzanite: jewelry_deepslate_gem_vein + ender_pearl
-diaithirworldsys:jewelry_unique_arcane_necklace,role,IV,crafted jewelry_unique_arcane_necklace: gold_ingot + gold_ingot + gold_ingot + amethyst_shard + diamond
-diaithirworldsys:jewelry_unique_arcane_ring,role,IV,crafted jewelry_unique_arcane_ring: gold_ring + amethyst_shard + diamond
-diaithirworldsys:jewelry_unique_archer_necklace,role,IV,crafted jewelry_unique_archer_necklace: gold_ingot + gold_ingot + gold_ingot + arrow + diamond
-diaithirworldsys:jewelry_unique_archer_ring,role,IV,crafted jewelry_unique_archer_ring: gold_ring + arrow + diamond
-diaithirworldsys:jewelry_unique_attack_necklace,role,IV,crafted jewelry_unique_attack_necklace: gold_ingot + gold_ingot + gold_ingot + flint + diamond
-diaithirworldsys:jewelry_unique_attack_ring,role,IV,crafted jewelry_unique_attack_ring: gold_ring + flint + diamond
-diaithirworldsys:jewelry_unique_crit_necklace,role,IV,crafted jewelry_unique_crit_necklace: gold_ingot + gold_ingot + gold_ingot + emerald + diamond
-diaithirworldsys:jewelry_unique_crit_ring,role,IV,crafted jewelry_unique_crit_ring: gold_ring + emerald + diamond
-diaithirworldsys:jewelry_unique_dex_necklace,role,IV,crafted jewelry_unique_dex_necklace: gold_ingot + gold_ingot + gold_ingot + feather + diamond
-diaithirworldsys:jewelry_unique_dex_ring,role,IV,crafted jewelry_unique_dex_ring: gold_ring + feather + diamond
-diaithirworldsys:jewelry_unique_fire_necklace,role,IV,crafted jewelry_unique_fire_necklace: gold_ingot + gold_ingot + gold_ingot + blaze_powder + diamond
-diaithirworldsys:jewelry_unique_fire_ring,role,IV,crafted jewelry_unique_fire_ring: gold_ring + blaze_powder + diamond
-diaithirworldsys:jewelry_unique_frost_necklace,role,IV,crafted jewelry_unique_frost_necklace: gold_ingot + gold_ingot + gold_ingot + snowball + diamond
-diaithirworldsys:jewelry_unique_frost_ring,role,IV,crafted jewelry_unique_frost_ring: gold_ring + snowball + diamond
-diaithirworldsys:jewelry_unique_healing_necklace,role,IV,crafted jewelry_unique_healing_necklace: gold_ingot + gold_ingot + gold_ingot + glistering_melon_slice + diamond
-diaithirworldsys:jewelry_unique_healing_ring,role,IV,crafted jewelry_unique_healing_ring: gold_ring + glistering_melon_slice + diamond
-diaithirworldsys:jewelry_unique_spell_necklace,role,IV,crafted jewelry_unique_spell_necklace: gold_ingot + gold_ingot + gold_ingot + lapis_lazuli + diamond
-diaithirworldsys:jewelry_unique_spell_ring,role,IV,crafted jewelry_unique_spell_ring: gold_ring + lapis_lazuli + diamond
-diaithirworldsys:jewelry_unique_tank_necklace,role,IV,crafted jewelry_unique_tank_necklace: gold_ingot + gold_ingot + gold_ingot + iron_block + diamond
-diaithirworldsys:jewelry_unique_tank_ring,role,IV,crafted jewelry_unique_tank_ring: gold_ring + iron_block + diamond
+diaithirworldsys:jewelry_unique_arcane_necklace,role,IV,crafted jewelry_unique_arcane_necklace: jewelry_emerald_necklace + netherite_ingot + amethyst_shard
+diaithirworldsys:jewelry_unique_arcane_ring,role,IV,crafted jewelry_unique_arcane_ring: jewelry_gold_ring + netherite_ingot + amethyst_shard
+diaithirworldsys:jewelry_unique_archer_necklace,role,IV,crafted jewelry_unique_archer_necklace: jewelry_topaz_necklace + netherite_ingot + arrow
+diaithirworldsys:jewelry_unique_archer_ring,role,IV,crafted jewelry_unique_archer_ring: jewelry_tanzanite_ring + netherite_ingot + arrow
+diaithirworldsys:jewelry_unique_attack_necklace,role,IV,crafted jewelry_unique_attack_necklace: jewelry_citrine_necklace + netherite_ingot + flint
+diaithirworldsys:jewelry_unique_attack_ring,role,IV,crafted jewelry_unique_attack_ring: jewelry_citrine_ring + netherite_ingot + flint
+diaithirworldsys:jewelry_unique_crit_necklace,role,IV,crafted jewelry_unique_crit_necklace: jewelry_citrine_necklace + netherite_ingot + emerald
+diaithirworldsys:jewelry_unique_crit_ring,role,IV,crafted jewelry_unique_crit_ring: jewelry_copper_ring + netherite_ingot + emerald
+diaithirworldsys:jewelry_unique_dex_necklace,role,IV,crafted jewelry_unique_dex_necklace: jewelry_topaz_necklace + netherite_ingot + feather
+diaithirworldsys:jewelry_unique_dex_ring,role,IV,crafted jewelry_unique_dex_ring: jewelry_tanzanite_ring + netherite_ingot + feather
+diaithirworldsys:jewelry_unique_fire_necklace,role,IV,crafted jewelry_unique_fire_necklace: jewelry_citrine_necklace + netherite_ingot + blaze_powder
+diaithirworldsys:jewelry_unique_fire_ring,role,IV,crafted jewelry_unique_fire_ring: jewelry_citrine_ring + netherite_ingot + blaze_powder
+diaithirworldsys:jewelry_unique_frost_necklace,role,IV,crafted jewelry_unique_frost_necklace: jewelry_tanzanite_necklace + netherite_ingot + snowball
+diaithirworldsys:jewelry_unique_frost_ring,role,IV,crafted jewelry_unique_frost_ring: jewelry_iron_ring + netherite_ingot + snowball
+diaithirworldsys:jewelry_unique_healing_necklace,role,IV,crafted jewelry_unique_healing_necklace: jewelry_ruby_necklace + netherite_ingot + glistering_melon_slice
+diaithirworldsys:jewelry_unique_healing_ring,role,IV,crafted jewelry_unique_healing_ring: jewelry_gold_ring + netherite_ingot + glistering_melon_slice
+diaithirworldsys:jewelry_unique_spell_necklace,role,IV,crafted jewelry_unique_spell_necklace: jewelry_topaz_necklace + netherite_ingot + lapis_lazuli
+diaithirworldsys:jewelry_unique_spell_ring,role,IV,crafted jewelry_unique_spell_ring: jewelry_gold_ring + netherite_ingot + lapis_lazuli
+diaithirworldsys:jewelry_unique_tank_necklace,role,IV,crafted jewelry_unique_tank_necklace: jewelry_sapphire_necklace + netherite_ingot + iron_block
+diaithirworldsys:jewelry_unique_tank_ring,role,IV,crafted jewelry_unique_tank_ring: jewelry_diamond_ring + netherite_ingot + iron_block
 diaithirworldsys:simplemagnets_advanced_demagnetization_coil,role,V,"crafted, shaped from gold_ingot + redstone_block + simplemagnets_basic_demagnetization_coil"
 diaithirworldsys:simplemagnets_basic_demagnetization_coil,role,V,"crafted, shaped from redstone + comparator + iron_ingot"
 diaithirworldsys:utilitarian_black_soliciting_carpet,role,II,crafted utilitarian_black_soliciting_carpet: black_carpet + string + brick
@@ -2224,7 +2261,7 @@ eternal_starlight:bouldershroom_block,role,III,dye source: makes magenta dye
 eternal_starlight:bouldershroom_roots,role,III,dye source: makes pink dye
 eternal_starlight:bouldershroom_roots_plant,block_state,III,"placed form of another item of the same name, not held in survival"
 eternal_starlight:bouldershroom_stem,role,III,dye source: makes pink dye
-eternal_starlight:budding_thioquartz,role,III,ingredient: 1 make 1 amethyst_shard
+eternal_starlight:budding_thioquartz,role,III,ingredient: 1 make 4 amethyst_shard
 eternal_starlight:cave_moss_plant,block_state,III,"placed form of another item of the same name, not held in survival"
 eternal_starlight:cave_moss_vein,block_state,III,placed form or face of a block; the game registers no item
 eternal_starlight:circulush,role,III,dye source: makes brown dye
@@ -2442,15 +2479,9 @@ evilcraft:redstone_grenade,role,IV,crafted redstone_grenade: dark_gem_crushed + 
 evilcraft:spirit_portal,worldgen,IV,placed by the mod and drops nothing: no block loot entry
 evilcraft:vengeance_spirit_spawn_egg,creative,IV,spawn egg: creative and command item
 evilcraft:werewolf_spawn_egg,creative,IV,spawn egg: creative and command item
-extendedae:emc_interface_upgrade,role,VII,"crafted, shaped from dark_matter + logic_processor"
-extendedae:emc_io_bus_upgrade,role,VII,"crafted, shaped from dark_matter + logic_processor"
 extendedae:entro_cluster,java,VII,diaithir-extras-suite-neoforge-26.1.2-1.0.0.jar!com.glodblock.github.extendedae.common.blocks.BlockBuddingEntro reads EAESingletons.ENTRO_CLUSTER
 extendedae:entro_cluster_large,unported,VII,"grown crystal or structure fixture: found where it stands, never made by hand"
 extendedae:entro_cluster_medium,unported,VII,"grown crystal or structure fixture: found where it stands, never made by hand"
-extendedae:ex_emc_export_bus_part,role,VII,crafted ex_emc_export_bus_part: export_bus + dark_matter + logic_processor
-extendedae:ex_emc_import_bus_part,role,VII,crafted ex_emc_import_bus_part: import_bus + dark_matter + logic_processor
-extendedae:ex_emc_interface,role,VII,"crafted, shaped from dark_matter + logic_processor + interface + condenser_mk1"
-extendedae:ex_emc_interface_part,role,VII,crafted ex_emc_interface_part: ex_emc_interface
 extendedae:package,java,VII,diaithir-extras-suite-neoforge-26.1.2-1.0.0.jar!com.glodblock.github.extendedae.common.items.ItemMEPackingTape reads EAESingletons.PACKAGE
 extendedcrafting:guide_book,variant,III,item model only: no English name and not a registry string in any class of its jar
 extendedcrafting:recipe_maker,technical,III,"icon, template, fluid block, dummy or retired item"
@@ -2685,15 +2716,8 @@ illagerinvasion:provoker_spawn_egg,creative,III,spawn egg: creative and command 
 illagerinvasion:sorcerer_spawn_egg,creative,III,spawn egg: creative and command item
 illagerinvasion:surrendered_spawn_egg,creative,III,spawn egg: creative and command item
 immersive_pillagers:reinforced_chest,role,VI,dye source: makes light_gray dye
-industrialforegoing:advanced_black_hole_unit,role,VI,"crafted, shaped from diamond_gear + ender_eye + simple_black_hole_unit"
-industrialforegoing:artificial_dye,role,VI,crafted artificial_dye: red_dye + green_dye + blue_dye + iron_gear
 industrialforegoing:biofuel_block,variant,VI,item model only: no English name and not a registry string in any class of its jar
-industrialforegoing:black_hole_controller,role,VI,"crafted, shaped from iron_gear + ender_eye + chest + machine_frame_pity"
-industrialforegoing:book_manual,role,VI,crafted book_manual: book + iron_gear
 industrialforegoing:clean_hydroponic_simulation_processor,variant,VI,item model only: no English name and not a registry string in any class of its jar
-industrialforegoing:common_black_hole_tank,role,VI,"crafted, shaped from ender_eye + bucket + machine_frame_pity"
-industrialforegoing:common_black_hole_unit,role,VI,"crafted, shaped from ender_eye + chest + machine_frame_pity"
-industrialforegoing:energy_field_addon,role,VI,"crafted, shaped from redstone_block + gold_gear + basic_circuit"
 industrialforegoing:essence_block,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:ether_gas_block,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:fermented_ore_meat_bucket,filled,III,bucket of the fluid fluid_type.industrialforegoing.fermented_ore_meat: filled from the fluid itself
@@ -2708,7 +2732,6 @@ industrialforegoing:fluid_transfer_addon_push_north,variant,VI,item model only: 
 industrialforegoing:fluid_transfer_addon_push_south,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:fluid_transfer_addon_push_up,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:fluid_transfer_addon_push_west,variant,VI,item model only: no English name and not a registry string in any class of its jar
-industrialforegoing:fortune_addon,role,VI,"crafted, shaped from emerald + gold_gear + basic_circuit"
 industrialforegoing:infinity_launcher_empty,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:infinity_launcher_full,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:infinity_trident_throwing,variant,VI,item model only: no English name and not a registry string in any class of its jar
@@ -2736,21 +2759,14 @@ industrialforegoing:laser_lens_inverted7,variant,VI,item model only: no English 
 industrialforegoing:laser_lens_inverted9,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:latex_block,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:latex_bucket,filled,VI,filled in game: fluid industrialforegoing:latex is used by pack recipes
-industrialforegoing:leaf_shearing,role,VI,"crafted, shaped from shears + iron_gear + basic_circuit"
 industrialforegoing:machine_settings_copier_stored,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:machinehull,technical,VI,"icon, template, fluid block, dummy or retired item"
 industrialforegoing:meat_block,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:milk_block,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:pink_slime_bucket,filled,VI,filled in game: fluid industrialforegoing:pink_slime is used by pack recipes
-industrialforegoing:pity_black_hole_tank,role,VI,"crafted, shaped from iron_ingot + ender_eye + common_black_hole_tank"
-industrialforegoing:pity_black_hole_unit,role,VI,"crafted, shaped from iron_ingot + ender_eye + common_black_hole_unit"
-industrialforegoing:redstone_inverted,role,VI,"crafted, shaped from redstone_torch + iron_gear + basic_circuit"
 industrialforegoing:sewage_bucket,filled,VI,bucket of the fluid fluid_type.industrialforegoing.sewage: filled from the fluid itself
-industrialforegoing:simple_black_hole_tank,role,VI,"crafted, shaped from gold_gear + ender_eye + pity_black_hole_tank"
-industrialforegoing:simple_black_hole_unit,role,VI,"crafted, shaped from gold_gear + ender_eye + pity_black_hole_unit"
 industrialforegoing:sludge_block,variant,VI,item model only: no English name and not a registry string in any class of its jar
 industrialforegoing:sludge_bucket,filled,VI,bucket of the fluid fluid_type.industrialforegoing.sludge: filled from the fluid itself
-industrialforegoing:supreme_black_hole_unit,role,VI,"crafted, shaped from diamond_gear + nether_star + advanced_black_hole_unit"
 industrialforegoing:tinydryrubber,technical,VI,"icon, template, fluid block, dummy or retired item"
 industrialforegoing:transporter,technical,VI,no English name in its mod: render model or internal id
 integrateddynamics:block_liquid_chorus,technical,VI,"icon, template, fluid block, dummy or retired item"
@@ -2780,10 +2796,6 @@ justdirethings:unrefined_t2_fluid_bucket,java,VII,diaithir-tech-ext-suite-neofor
 justdirethings:unrefined_t4_fluid_bucket,java,VII,diaithir-tech-ext-suite-neoforge-26.1.2-1.0.0.jar!com.direwolf20.justdirethings.common.fluids.unrefinedt4fuel.UnrefinedT4Fuel reads JDTRegistration.UNREFINED_T4_FLUID_BUCKET
 justdirethings:unstable_portal_fluid_bucket,filled,VII,bucket of the fluid fluid_type.justdirethings.unstable_portal_fluid_type: filled from the fluid itself
 justdirethings:xp_fluid_bucket,filled,VII,bucket of the fluid fluid_type.justdirethings.xp_fluid_type: filled from the fluid itself
-kattersstructures:the_beast_within,role,I,"crafted, shaped from nether_star + blaze_rod"
-kattersstructures:the_soul_siphon,role,I,"crafted, shaped from echo_shard + totem_of_undying + blaze_rod"
-kattersstructures:the_staff_of_ages,role,I,"crafted, shaped from heart_of_the_sea + nether_star + blaze_rod"
-kattersstructures:weather_shaper,role,I,"crafted, shaped from heart_of_the_sea + nether_star + blaze_rod"
 kubeui:backpack,java,I,kubeui-0.4.0.jar!dev.kubeui.gui.KubeUIStorageScreenHook reads KubeUIMenus.BACKPACK
 kubeui:machine,java,I,kubeui-0.4.0.jar!dev.kubeui.gui.KubeUIActions reads KubeUIBlocks.MACHINE
 kubeui:storage_crate,java,I,kubeui-0.4.0.jar!dev.kubeui.gui.KubeUIStorageBlockEntity reads KubeUIBlockEntities.STORAGE
@@ -3029,7 +3041,6 @@ mysticalagriculture:imperium_staff,role,II,"crafted, shaped from imperium_ingot 
 mysticalagriculture:inferium_staff,role,II,"crafted, shaped from inferium_ingot + stick"
 mysticalagriculture:infusion_crystal,role,IV,"crafted, shaped from prosperity_shard + diamond"
 mysticalagriculture:mystical_flower_agglomeratio,java,II,"diaithir-content-suite-neoforge-26.1.2-1.0.0.jar!com.blakebr0.mysticalagriculture.lib.ModCrops names ""mysticalagriculture:mystical_flower_agglomeratio"""
-mysticalagriculture:mystical_seeds,role,II,compost: makes bone meal
 mysticalagriculture:prudentium_staff,role,II,"crafted, shaped from prudentium_ingot + stick"
 mysticalagriculture:supremium_staff,role,II,"crafted, shaped from supremium_ingot + stick"
 mysticalagriculture:tertium_staff,role,II,"crafted, shaped from tertium_ingot + stick"
@@ -3100,7 +3111,7 @@ neovitae:base_spiritus_soul_vindicta,java,IV,"made in the world by the mod (spla
 neovitae:blood_battery,java,V,neovitae-26.1.2-1.1.38.jar!com.breakinblocks.neovitae.common.command.RoutingShowcase reads NVBlocks.BLOOD_BATTERY
 neovitae:book,variant,IV,item model only: no English name and not a registry string in any class of its jar
 neovitae:copper_fragment,role,IV,smelts into copper_nugget
-neovitae:copper_gravel,role,IV,sifted back to gravel
+neovitae:copper_gravel,unported,IV,ore gravel of Neo Vitae: sifting it into plain gravel would destroy the metal
 neovitae:daemonium_animaris_spawn_egg,creative,IV,spawn egg: creative and command item
 neovitae:daemonium_corrodis_spawn_egg,creative,IV,spawn egg: creative and command item
 neovitae:daemonium_cruoris_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -3120,19 +3131,19 @@ neovitae:dungeon_seal_inaccessible,worldgen,IV,placed by the mod and drops nothi
 neovitae:dungeon_tester,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 neovitae:explosive_powder,role,IV,crafted explosive_powder: gunpowder + hellforged_dust
 neovitae:gold_fragment,role,IV,smelts into gold_nugget
-neovitae:gold_gravel,role,IV,sifted back to gravel
-neovitae:gravel_netherite_scrap,role,IV,sifted back to gravel
+neovitae:gold_gravel,unported,IV,ore gravel of Neo Vitae: sifting it into plain gravel would destroy the metal
+neovitae:gravel_netherite_scrap,unported,IV,ore gravel of Neo Vitae: sifting it into plain gravel would destroy the metal
 neovitae:guide_book_open,variant,IV,item model only: no English name and not a registry string in any class of its jar
 neovitae:hellforged_explosive_cell,role,IV,crafted hellforged_explosive_cell: primitive_explosive_cell + ingot_hellforged
 neovitae:inversion_pillar,java,IV,neovitae-26.1.2-1.1.38.jar!com.breakinblocks.neovitae.common.blockentity.SpatialRiftBlockEntity reads NVBlocks.INVERSION_PILLAR
 neovitae:inversion_pillar_cap,java,IV,neovitae-26.1.2-1.1.38.jar!com.breakinblocks.neovitae.common.blockentity.SpatialRiftBlockEntity reads NVBlocks.INVERSION_PILLAR_CAP
 neovitae:inverted_master_ritual_stone,java,IV,neovitae-26.1.2-1.1.38.jar!com.breakinblocks.neovitae.common.event.CommonEventHandler reads NVBlocks.INVERTED_MASTER_RITUAL_STONE
 neovitae:iron_fragment,role,IV,smelts into iron_nugget
-neovitae:iron_gravel,role,IV,sifted back to gravel
+neovitae:iron_gravel,unported,IV,ore gravel of Neo Vitae: sifting it into plain gravel would destroy the metal
 neovitae:liquified_experience_bucket,filled,IV,bucket of the fluid fluid.neovitae.liquified_experience: filled from the fluid itself
 neovitae:mimic,role,IV,"crafted, shaped from dungeon_stone + chest"
 neovitae:netherite_scrap_fragment,role,IV,ingredient: 4 make 1 netherite_scrap
-neovitae:netherite_scrap_gravel,role,IV,sifted back to gravel
+neovitae:netherite_scrap_gravel,unported,IV,ore gravel of Neo Vitae: sifting it into plain gravel would destroy the metal
 neovitae:primitive_explosive_cell,role,IV,crafted primitive_explosive_cell: tnt + explosive_powder
 neovitae:prismatic_demonite,role,IV,dye source: makes light_gray dye
 neovitae:slime_vitae_spawn_egg,creative,IV,spawn egg: creative and command item
@@ -3231,10 +3242,6 @@ oritech:still_oil_bucket,filled,VI,bucket of the fluid fluid.oritech.still_oil: 
 oritech:still_silicon_wash_bucket,filled,VI,filled in game: fluid oritech:still_silicon_wash is used by pack recipes
 oritech:still_steam_bucket,filled,VI,filled in game: fluid oritech:still_steam is used by pack recipes
 oritech:tainted_refinery,role,VI,"crafted, shaped from steel_ingot + processing_unit + refinery"
-paladins:spell_book/paladin,role,III,crafted: book + gold_ingot
-paladins:spell_book/priest,role,III,crafted: book + glowstone_dust
-paladins:spell_scroll/paladin,role,III,crafted: paper + gold_ingot
-paladins:spell_scroll/priest,role,III,crafted: paper + glowstone_dust
 paradise_lost:aurel_powder_snow_bucket,java,III,diaithir-world-suite-neoforge-26.1.2-1.0.0.jar!net.id.paradise_lost.item.ParadiseLostDispenserBehaviors$1 reads ItemRegistry.AUREL_POWDER_SNOW_BUCKET
 paradise_lost:blackcurrant_bush,block_state,III,placed form or face of a block; the game registers no item
 paradise_lost:brown_sporecap_block,role,III,dye source: makes brown dye
@@ -3313,7 +3320,6 @@ pointblank:p30l_compensator,role,VI,"crafted, shaped from gunmetal_nugget + basi
 pointblank:p90_2,variant,VI,item model only: no English name and not a registry string in any class of its jar
 pointblank:plasmagun,variant,VII,item model only: no English name and not a registry string in any class of its jar
 pointblank:r870modshotgun,variant,VI,item model only: no English name and not a registry string in any class of its jar
-pointblank:railriser,role,VI,"crafted, shaped from gunmetal_nugget + basic_circuit"
 pointblank:reticle,technical,VI,no English name in its mod: render model or internal id
 pointblank:right_arm,technical,VI,no English name in its mod: render model or internal id
 pointblank:stubbygrip,role,VI,"crafted, shaped from gunmetal_nugget + basic_circuit"
@@ -3551,7 +3557,6 @@ rftoolsutility:charged_porter6,variant,VI,item model only: no English name and n
 rftoolsutility:charged_porter7,variant,VI,item model only: no English name and not a registry string in any class of its jar
 rftoolsutility:charged_porter8,variant,VI,item model only: no English name and not a registry string in any class of its jar
 rftoolsutility:clock_module,role,VI,"crafted, shaped from clock + iron_ingot + basic_circuit + redstone"
-rftoolsutility:computer_module,role,VI,"crafted, shaped from comparator + iron_ingot + basic_circuit + redstone"
 rftoolsutility:counter_module,role,VI,"crafted, shaped from repeater + iron_ingot + basic_circuit + redstone"
 rftoolsutility:counterplus_module,role,VI,crafted counterplus_module: counter_module + diamond + basic_circuit
 rftoolsutility:elevator_button_module,variant,VI,item model only: no English name and not a registry string in any class of its jar
@@ -3588,10 +3593,6 @@ ribbits:swamp_lantern,role,II,dye source: makes yellow dye
 ribbits:toadstool,role,II,dye source: makes pink dye
 ribbits:toadstool_stem,role,II,dye source: makes pink dye
 ribbits:umbrella_leaf,role,II,dye source: makes green dye
-rogues:spell_book/rogue,role,III,crafted: book + leather
-rogues:spell_book/warrior,role,III,crafted: book + flint
-rogues:spell_scroll/rogue,role,III,crafted: string + leather + iron_ingot
-rogues:spell_scroll/warrior,role,III,crafted: paper + flint
 rootsclassic:mana_research_icon,java,I,diaithir-content-ext2-suite-neoforge-26.1.2-1.0.0.jar!elucent.rootsclassic.research.ResearchManager reads RootsRegistry.MANA_RESEARCH_ICON
 rootsclassic:spell_powder,java,I,diaithir-content-ext2-suite-neoforge-26.1.2-1.0.0.jar!elucent.rootsclassic.block.imbuer.ImbuerBlockEntity reads RootsRegistry.SPELL_POWDER
 rootsclassic:staff,java,I,diaithir-content-ext2-suite-neoforge-26.1.2-1.0.0.jar!elucent.rootsclassic.block.imbuer.ImbuerBlockEntity reads RootsRegistry.STAFF
@@ -3769,8 +3770,6 @@ storagedrawers:remote_upgrade_bound,java,II,diaithir-platform-suite-neoforge-26.
 strainers:depleted_drop,java,II,diaithir-tech-ext-suite-neoforge-26.1.2-1.0.0.jar!com.benbenlaw.strainers.item.util.FluidDropResourceHandler reads StrainersItems.DEPLETED_DROP
 strainers:eroding_water_bucket,filled,III,bucket of the fluid block.strainers.eroding_water: filled from the fluid itself
 strainers:purifying_water_bucket,filled,III,bucket of the fluid block.strainers.purifying_water: filled from the fluid itself
-structurize:blockbarreldeco_onside,role,II,crafted blockbarreldeco_onside: barrel + brick + stick
-structurize:blockbarreldeco_standing,role,II,crafted blockbarreldeco_standing: barrel + brick
 structurize:blocktagsubstitution,creative,II,builder tool: com.ldtteam.structurize.items.ItemShapeTool family
 structurize:blocktimberframe,technical,II,no English name in its mod: render model or internal id
 structurize:buildtoolplusplus,variant,II,item model only: no English name and not a registry string in any class of its jar
@@ -4184,17 +4183,6 @@ vampirism:vampire_minion_upgrade_simple,java,III,Vampirism-26.1.2-2.0.0-alpha.2-
 vampirism:vampire_minion_upgrade_special,java,III,Vampirism-26.1.2-2.0.0-alpha.2-diaithir.1.jar!de.teamlapen.vampirism.common.core.ModTasks reads ModItems.VAMPIRE_MINION_UPGRADE_SPECIAL
 vampirism:vampire_spawn_egg,creative,I,spawn egg: creative and command item
 vampirism:velmorra_altar,worldgen,III,creative-mode or world-author item
-wizards:spell_book/arcane,role,III,crafted: book + amethyst_shard
-wizards:spell_book/fire,role,III,crafted: book + blaze_powder
-wizards:spell_book/frost,role,III,crafted: leather + snowball + iron_ingot
-wizards:spell_scroll/arcane,role,III,crafted: paper + amethyst_shard
-wizards:spell_scroll/fire,role,III,crafted: paper + blaze_powder
-wizards:spell_scroll/frost,role,III,crafted: paper + snowball
-wu:ancient_leather_shield,role,I,"crafted, shaped from leather + bone"
-wu:ancient_stone_knive,role,I,crafted ancient_stone_knive: stone_sword + flint
-wu:atrils_arid_rune,role,I,crafted atrils_arid_rune: stone + sand
-wu:atrils_frozen_rune,role,I,crafted atrils_frozen_rune: stone + ice
-wu:atrils_slime_rune,role,I,crafted atrils_slime_rune: stone + slime_ball
 wu:ice_staff,data,I,ruins-and-towers-0.3.jar:data/rnt/trial_spawner/chilling_challenge_tower/boss_borealis_archmage_normal.json
 wu:krah-yan_sword,data,I,ruins-and-towers-0.3.jar:data/rnt/trial_spawner/dry_challenge_tower/boss_krah-yan_normal.json
 wu:slime_staff,data,I,ruins-and-towers-0.3.jar:data/rnt/trial_spawner/swamp_challenge_tower/boss_slime_wizard_normal.json
@@ -4213,10 +4201,36 @@ aether_ii:aether_portal,unverified,,audit orphan whose jar is not on the machine
 aether_ii:bladeshroom_hunter_spawn_egg,unverified,,audit orphan whose jar is not on the machine that measured: not checked
 aether_ii:edward_spawn_egg,unverified,,audit orphan whose jar is not on the machine that measured: not checked
 aether_ii:mimic_spawn_egg,unverified,,audit orphan whose jar is not on the machine that measured: not checked
+apothic_enchanting:infused_endshelf,unregistered,,item model only: no class registers this id
+extendedae:emc_interface_upgrade,unregistered,,item model only: no class registers this id
+extendedae:emc_io_bus_upgrade,unregistered,,item model only: no class registers this id
+extendedae:ex_emc_export_bus_part,unregistered,,item model only: no class registers this id
+extendedae:ex_emc_import_bus_part,unregistered,,item model only: no class registers this id
+extendedae:ex_emc_interface,unregistered,,item model only: no class registers this id
+extendedae:ex_emc_interface_part,unregistered,,item model only: no class registers this id
+industrialforegoing:advanced_black_hole_tank,unregistered,,item model only: no class registers this id
+industrialforegoing:advanced_black_hole_unit,unregistered,,item model only: no class registers this id
+industrialforegoing:artificial_dye,unregistered,,item model only: no class registers this id
+industrialforegoing:black_hole_controller,unregistered,,item model only: no class registers this id
+industrialforegoing:book_manual,unregistered,,item model only: no class registers this id
+industrialforegoing:common_black_hole_tank,unregistered,,item model only: no class registers this id
+industrialforegoing:common_black_hole_unit,unregistered,,item model only: no class registers this id
+industrialforegoing:energy_field_addon,unregistered,,item model only: no class registers this id
+industrialforegoing:fortune_addon,unregistered,,item model only: no class registers this id
+industrialforegoing:leaf_shearing,unregistered,,item model only: no class registers this id
+industrialforegoing:pity_black_hole_tank,unregistered,,item model only: no class registers this id
+industrialforegoing:pity_black_hole_unit,unregistered,,item model only: no class registers this id
+industrialforegoing:redstone_inverted,unregistered,,item model only: no class registers this id
+industrialforegoing:simple_black_hole_tank,unregistered,,item model only: no class registers this id
+industrialforegoing:simple_black_hole_unit,unregistered,,item model only: no class registers this id
+industrialforegoing:supreme_black_hole_tank,unregistered,,item model only: no class registers this id
+industrialforegoing:supreme_black_hole_unit,unregistered,,item model only: no class registers this id
 mts:mts.invisible_seat,unverified,,audit orphan whose jar is not on the machine that measured: not checked
 mts:mts.invisible_standing,unverified,,audit orphan whose jar is not on the machine that measured: not checked
 mts:mts.invisible_wheel,unverified,,audit orphan whose jar is not on the machine that measured: not checked
 mts:mts.y2kbutton,unverified,,audit orphan whose jar is not on the machine that measured: not checked
+mysticalagriculture:mystical_seeds,unregistered,,item model only: no class registers this id
+rftoolsutility:computer_module,unregistered,,item model only: no class registers this id
 the_backwoods:backwoods_portal,unverified,,audit orphan whose jar is not on the machine that measured: not checked
 the_backwoods:loss_portal,unverified,,audit orphan whose jar is not on the machine that measured: not checked
 the_backwoods:the_grain_portal,unverified,,audit orphan whose jar is not on the machine that measured: not checked

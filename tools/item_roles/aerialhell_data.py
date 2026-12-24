@@ -2,7 +2,7 @@
 # python aerialhell_data.py jarset.json <pack>/kubejs <AerialHell checkout>
 # Upstream: github.com/nicochart/AerialHell, branch 26.1.2_NeoForge, CC-BY-NC-SA-4.0. Its json is read, nothing is run.
 # Writes kubejs/data/aerialhell/{loot_table,recipe,structure,tags}. The boss tables gen.py writes are left alone.
-import collections, glob, json, os, sys
+import collections, glob, json, os, re, sys
 import measure, nbt
 from common import PROPS, Grid, alternatives, tag_table
 
@@ -10,6 +10,11 @@ JARSET, KUBEJS, UP = sys.argv[1:4]
 UPDATA = os.path.join(UP, 'src/main/resources/data/aerialhell')
 OUT = os.path.join(KUBEJS, 'data', 'aerialhell')
 BOSSES = {'chained_god', 'lilith', 'lunatic_priest', 'mud_cycle_mage'}
+# plain blocks on this port (no container or screen), so nothing should be crafted into them or through them
+DEAD = re.compile(r'aerialhell:(\w+_(chest|barrel|crafting_table|composter)|stellar_furnace|freezer|oscillator|'
+                  r'(broken_)?(weak|high_power)_(light|shadow)_reactor)')
+# upstream leaves the drop uncapped: a block must not give back more pieces than it is crafted from
+CAPS = {'giant_ganoderma_applanatum_block': 9}
 jarset = json.load(open(JARSET))['jars']
 items, blocks, lang, modids, parsed, use = measure.measure(jarset, KUBEJS)
 jar = next(z for path in jarset.values() for _, z in measure.zips(path)
@@ -129,6 +134,12 @@ for block, spec in sorted(BLOCK.items()):
         skipped['no upstream table'].append(name)
         continue
     t = table(read(path))
+    if t and name in CAPS:
+        for e in (c for p in t['pools'] for x in p['entries'] for c in x.get('children', [x])):
+            fns = e.get('functions', [])
+            if any(f['function'].endswith('apply_bonus') for f in fns):
+                at = next((k for k, f in enumerate(fns) if f['function'].endswith('explosion_decay')), len(fns))
+                fns.insert(at, {'function': 'minecraft:limit_count', 'limit': {'max': CAPS[name]}})
     if not t:
         skipped['nothing registered to drop'].append(name)
     elif only_self(t, block):
@@ -210,6 +221,9 @@ for path in sorted(glob.glob(os.path.join(UPDATA, 'recipe/*.json'))):
     name, j = os.path.basename(path)[:-5], read(path)
     kind = j['type'].split(':')
     if ('aerialhell', name) in have:
+        continue
+    if any(DEAD.fullmatch(v) for v, _ in measure.strings(j)):
+        skipped['makes or uses a block that does nothing on this port'].append(name)
         continue
     if kind[0] != 'minecraft':
         skipped['freezer or oscillator recipe'].append(name)

@@ -276,6 +276,8 @@ def rule(i):
     if re.search(r'_ore$|_ore_deepslate$', p):
         stem = re.sub(r'^deepslate_|_ore(_deepslate)?$', '', p)
         out = first(ns, stem + '_ingot', 'raw_' + stem) if ns != 'diaithir_planets' else None
+        if stem.endswith('redstone'):
+            out = mc('redstone')
         return smelt(i, out or mc(ORE[color(i)])) or smelt(i, mc(ORE[color(i)])) or eat(i, mc('flint'))
     if ns == 'diaithir_planets' and p.endswith('_log'):
         return smelt(i, mc('charcoal'))
@@ -318,10 +320,6 @@ def rule(i):
     if p.startswith('big_') and p.endswith('_can'):
         small = first(ns, p[4:])
         return small is not None and src(i, [small] * 4)
-    if p.startswith(('spell_book/', 'spell_scroll/')):
-        t = {'archer': 'arrow', 'arcane': 'amethyst_shard', 'fire': 'blaze_powder', 'frost': 'snowball', 'paladin': 'gold_ingot',
-             'priest': 'glowstone_dust', 'rogue': 'leather', 'warrior': 'flint'}[p.split('/')[1]]
-        return src(i, [mc('book' if 'book' in p else 'paper'), mc(t)], [mc('leather' if 'book' in p else 'string'), mc(t)])
     # cooked, thawed, golden and vibrant forms of a food
     if p.startswith('cooked_') and bake(first(ns, p[7:], 'raw_' + p[7:], p[7:] + '_meat'), i, 'food'):
         return True
@@ -337,8 +335,6 @@ def rule(i):
         if raw:
             t = (first(ns, 'volucite_shard') if p.startswith('vibrant_') else mc('blaze_powder') if p.startswith('roasted_') else mc('gold_nugget'))
             return src(i, [raw, t], [raw, mc('gold_ingot')])
-    if ns == 'neovitae' and 'gravel' in p:
-        return eat(i, mc('gravel'), why='sifted back to gravel')
     for end, pattern in GEAR:
         if p.endswith('_' + end) or p == end:
             stem = p[:-len(end) - 1]
@@ -418,13 +414,19 @@ def plain(i):
 for trophy, boss in TROPHIES.items():
     ns = trophy.split(':')[0]
     table = json.loads(json.dumps(parsed[(ns, 'loot_table', 'entities/' + boss)][1]))
-    table['pools'].append({'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': trophy}]})
+    pool = {'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': trophy}]}
+    prize, count, noun = mc('gold_block'), 1, 'a gold block'
+    # the Aerial Hell "bosses" are common 20 HP zombies, so the trophy is rare and worth little
+    if ns == 'aerialhell':
+        pool['conditions'] = [{'condition': 'minecraft:killed_by_player'},
+                              {'condition': 'minecraft:random_chance', 'chance': 0.025}]
+        prize, count, noun = mc('gold_ingot'), 3, '3 gold ingots'
+    table['pools'].append(pool)
     os.makedirs(os.path.dirname(table_path(trophy)), exist_ok=True)
     with open(table_path(trophy), 'w', encoding='utf-8', newline='\n') as h:
         json.dump(table, h, separators=(',', ':'))
     grid.add_shapeless([trophy])
-    put(trophy, f'drops from the {boss} boss (loot table); trades down into a gold block',
-        shapeless([trophy], mc('gold_block')))
+    put(trophy, f'drops from the {boss} boss (loot table); trades down into {noun}', shapeless([trophy], prize, count))
 
 def judged(i, kind, x, n):
     """One line of overrides.py, held to the same Age and clash rules as a generated recipe."""
@@ -479,7 +481,10 @@ with open(os.path.join(PLANS, 'ITEM_ROLES_CLOSE.csv'), 'w', encoding='utf-8', ne
     with open(os.path.join(PLANS, 'ITEM_ROLES_ORPHANS.csv'), encoding='utf-8') as a:
         unread = sorted(r['id'] for r in csv.DictReader(a) if r['id'] not in items)
     for i in unread:
-        w.writerow([i, 'unverified', '', 'audit orphan whose jar is not on the machine that measured: not checked'])
+        if measure.UNREGISTERED.fullmatch(i):
+            w.writerow([i, 'unregistered', '', 'item model only: no class registers this id'])
+        else:
+            w.writerow([i, 'unverified', '', 'audit orphan whose jar is not on the machine that measured: not checked'])
 left = [i for i in strict if i in explained and i not in roles]
 print('strict orphans', len(strict))
 print('explained', len(left), dict(collections.Counter(explained[i][0] for i in left).most_common()))

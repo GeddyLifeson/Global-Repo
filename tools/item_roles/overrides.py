@@ -42,6 +42,10 @@ NO_RECIPE = [
      r'clock_tower_teleporter|temporal_particle_emitter)|betternether:(pig_statue_respawner|geyser)|'
      r'graveyard:altar(_side|_center|_corner)?|eternalnether:netherite_bell|pointblank:workstation)', 'unported',
      'grown crystal or structure fixture: found where it stands, never made by hand'),
+    (r'aerialhell:(\w+_(chest|barrel|crafting_table|composter)|stellar_furnace|freezer|oscillator|'
+     r'(weak|high_power)_(light|shadow)_reactor)', 'unported', 'a plain block on this port: no container or screen'),
+    (r'neovitae:((copper|gold|iron|netherite_scrap)_gravel|gravel_netherite_scrap)', 'unported',
+     'ore gravel of Neo Vitae: sifting it into plain gravel would destroy the metal'),
     (r'(stellaris:parasite|untamedwilds:(anemone_sand|anemone_sebae|block_burrow)|biomesoplenty:flesh_tendons_strand|'
      r'regions_unexplored:(bladed_tall_grass|cobalt_webbing)|yungscavebiomes:(ice_sheet|icicle|marble|prickly_peach|rare_ice|'
      r'travertine))', 'unported', 'cave or nest growth that only its own biome makes'),
@@ -79,20 +83,13 @@ aerialhell:cortinarius_violaceus_piece = brown_mushroom stellar_dirt
 aerialhell:aerial_hell_guide_book = book aerial_tree_leaves
 aerialhell:aerial_hell_painting = painting aerial_tree_planks
 aerialhell:thorny_cobweb = cobweb stellar_grass_ball
-aerialhell:stellar_clay = clay_ball stellar_dirt
+aerialhell:stellar_clay = clay_ball clay_ball clay_ball clay_ball stellar_dirt
 aerialhell:stellar_coarse_dirt [DG|GD] D=stellar_dirt G=gravel *4
 aerialhell:stellar_podzol = stellar_dirt stellar_fern
 aerialhell:stellar_crystal_podzol = stellar_dirt crystal
 aerialhell:stellar_sugar_cane = sugar_cane stellar_dirt
 aerialhell:stellar_wheat = wheat stellar_dirt
 # gear and power
-aerialhell:stellar_furnace [###|#.#|###] #=stellar_cobblestone
-aerialhell:freezer [SIS|IFI|SIS] S=stellar_stone_bricks I=packed_ice F=stellar_furnace
-aerialhell:oscillator [VRV|SFS|SSS] V=volucite_shard R=ruby F=stellar_furnace S=stellar_stone_bricks
-aerialhell:weak_light_reactor [SRS|RCR|SRS] S=stellar_stone_bricks R=ruby C=fluorite
-aerialhell:weak_shadow_reactor [SRS|RCR|SRS] S=light_shadow_catacombs_bricks R=ruby C=shadow_crystal
-aerialhell:high_power_light_reactor [VLV|LRL|VLV] V=volucite_shard L=lunatic_crystal R=weak_light_reactor
-aerialhell:high_power_shadow_reactor [VCV|CRC|VCV] V=volucite_shard C=shadow_crystal R=weak_shadow_reactor
 aerialhell:stellar_lighter = stellar_stone_crystal iron_ingot
 aerialhell:stellar_stone_breaker [CCC|CSC|.S.] C=stellar_stone_crystal S=sky_stick
 aerialhell:iron_shuriken [.M.|MSM|.M.] M=iron_ingot S=sky_stick *4
@@ -160,43 +157,17 @@ aerialhell:light_volucite_stone = volucite_stone glowstone_dust
 aerialhell:roof_light_lunatic_stone | light_lunatic_stone
 aerialhell:bone_shadow_catacombs_bricks = light_shadow_catacombs_bricks bone
 aerialhell:golden_nether_bookshelf = bookshelf golden_nether_bricks
-aerialhell:golden_nether_chest = chest golden_nether_bricks
 aerialhell:lunatic_bookshelf = bookshelf light_lunatic_stone
-aerialhell:lunatic_chest = chest light_lunatic_stone
 aerialhell:mud_bookshelf = bookshelf mud_bricks
-aerialhell:mud_chest = chest mud_bricks
 aerialhell:shadow_catacombs_bookshelf = bookshelf light_shadow_catacombs_bricks
-aerialhell:shadow_catacombs_chest = chest light_shadow_catacombs_bricks
 aerialhell:lunatic_chain = iron_chain lunatic_crystal
 aerialhell:shadow_chain = iron_chain shadow_crystal
 aerialhell:volucite_chain = iron_chain volucite_shard
 aerialhell:ruby_chain = iron_chain ruby
-# Ender IO, AE2, Extended AE
+# Ender IO, AE2
 enderio:block_detector [III|IOI|III] I=redstone_alloy_ingot O=observer
 enderio:confusing_powder = soularium_ingot fermented_spider_eye
 ae2:name_press [I|L|I] I=iron_ingot L=logic_processor
-extendedae:ex_emc_interface_part = ex_emc_interface
-extendedae:ex_emc_interface [ALA|PEP|ALA] A=equivox:dark_matter L=ae2:logic_processor P=ae2:interface E=equivox:condenser_mk1
-extendedae:ex_emc_export_bus_part = ae2:export_bus equivox:dark_matter ae2:logic_processor
-extendedae:ex_emc_import_bus_part = ae2:import_bus equivox:dark_matter ae2:logic_processor
-extendedae:emc_interface_upgrade [.D.|DLD|.D.] D=equivox:dark_matter L=ae2:logic_processor
-extendedae:emc_io_bus_upgrade [D.D|.L.|D.D] D=equivox:dark_matter L=ae2:logic_processor
-# Industrial Foregoing: black hole storage climbs common, pity, simple, advanced, supreme
-industrialforegoing:common_black_hole_unit [.E.|CMC|.C.] E=ender_eye C=chest M=machine_frame_pity
-industrialforegoing:pity_black_hole_unit [IEI|IUI|III] I=iron_ingot E=ender_eye U=common_black_hole_unit
-industrialforegoing:simple_black_hole_unit [GEG|GUG|GGG] G=gold_gear E=ender_eye U=pity_black_hole_unit
-industrialforegoing:advanced_black_hole_unit [DED|DUD|DDD] D=diamond_gear E=ender_eye U=simple_black_hole_unit
-industrialforegoing:supreme_black_hole_unit [DND|DUD|DDD] D=diamond_gear N=nether_star U=advanced_black_hole_unit
-industrialforegoing:common_black_hole_tank [.E.|BMB|.B.] E=ender_eye B=bucket M=machine_frame_pity
-industrialforegoing:pity_black_hole_tank [IEI|IUI|III] I=iron_ingot E=ender_eye U=common_black_hole_tank
-industrialforegoing:simple_black_hole_tank [GEG|GUG|GGG] G=gold_gear E=ender_eye U=pity_black_hole_tank
-industrialforegoing:black_hole_controller [IEI|CMC|IEI] I=iron_gear E=ender_eye C=chest M=machine_frame_pity
-industrialforegoing:energy_field_addon [.R.|GCG|.R.] R=redstone_block G=gold_gear C=energizedpower:basic_circuit
-industrialforegoing:fortune_addon [.E.|GCG|.E.] E=emerald G=gold_gear C=energizedpower:basic_circuit
-industrialforegoing:leaf_shearing [.S.|ICI|...] S=shears I=iron_gear C=energizedpower:basic_circuit
-industrialforegoing:redstone_inverted [.T.|ICI|...] T=redstone_torch I=iron_gear C=energizedpower:basic_circuit
-industrialforegoing:book_manual = book iron_gear
-industrialforegoing:artificial_dye = red_dye green_dye blue_dye iron_gear
 # RFTools: one machine base under every machine
 rftoolsbase:machine_base [NNN|NCN|SSS] N=gold_nugget C=energizedpower:basic_circuit S=smooth_stone
 rftoolsbase:machine_infuser [ISI|RMR|III] I=iron_ingot S=dimensionalshard R=redstone M=machine_base
@@ -285,7 +256,6 @@ pointblank:l96a1_hyperbeast = gunmetal_mesh lime_dye purple_dye energizedpower:b
 pointblank:m4a1_asiimov = gunmetal_mesh white_dye orange_dye energizedpower:basic_circuit
 pointblank:m4sopmodii_bartender = gunmetal_mesh brown_dye red_dye energizedpower:basic_circuit
 pointblank:p30l_compensator [MMM|.C.] M=gunmetal_nugget C=energizedpower:basic_circuit
-pointblank:railriser [M.M|MCM] M=gunmetal_nugget C=energizedpower:basic_circuit
 pointblank:stubbygrip [MCM|.M.|.M.] M=gunmetal_nugget C=energizedpower:basic_circuit
 securitycraft:taser_powered = taser redstone_block energizedpower:basic_circuit
 sfm:buffer [ICI|CRC|ICI] I=iron_ingot C=cable R=energizedpower:basic_circuit
@@ -320,8 +290,6 @@ codedefinedgui:attribute_filter = leather string flint
 betterarcheology:music_disc_swings = music_disc_13 brown_dye iron_ingot
 betterarcheology:radiance_totem = totem_of_undying emerald iron_ingot
 ribbits:maraca = bamboo wheat_seeds brick
-structurize:blockbarreldeco_standing = barrel brick
-structurize:blockbarreldeco_onside = barrel brick stick
 tropicraft:music_disc_buried_treasure = music_disc_13 brown_dye brick
 tropicraft:music_disc_low_tide = music_disc_13 green_dye brick
 tropicraft:music_disc_summering = music_disc_13 cyan_dye brick
@@ -335,27 +303,11 @@ neovitae:primitive_explosive_cell = tnt explosive_powder
 neovitae:hellforged_explosive_cell = primitive_explosive_cell ingot_hellforged
 neovitae:deus_explosive_cell = hellforged_explosive_cell demonite_fragment
 neovitae:mimic [DDD|DCD|DDD] D=dungeon_stone C=chest
-wu:ancient_leather_shield [LBL|LLL|.L.] L=leather B=bone
-wu:ancient_stone_knive = stone_sword flint
-wu:atrils_arid_rune = stone sand
-wu:atrils_frozen_rune = stone ice
-wu:atrils_slime_rune = stone slime_ball
-kattersstructures:the_beast_within [.N.|.N.|.R.] N=nether_star R=blaze_rod
-kattersstructures:the_soul_siphon [E.E|.T.|.R.] E=echo_shard T=totem_of_undying R=blaze_rod
-kattersstructures:the_staff_of_ages [.H.|.N.|.R.] H=heart_of_the_sea N=nether_star R=blaze_rod
-kattersstructures:weather_shaper [.H.|HNH|.R.] H=heart_of_the_sea N=nether_star R=blaze_rod
-aquaculture:quartz_hook [.M.|MSM|.M.] M=quartz S=string
-aquaculture:glowstone_hook [.M.|MSM|.M.] M=glowstone_dust S=string
-aquaculture:soul_sand_hook [.M.|MSM|.M.] M=soul_sand S=string
-aquaculture:obsidian_hook [.M.|MSM|.M.] M=obsidian S=string
-aquaculture:double_obsidian_hook = obsidian_hook obsidian_hook
-aquaculture:obsidian_note_hook = obsidian_hook note_block
 aquaculture:worm = dirt rotten_flesh
 mca:letter = feather brick
 framedblocks:framing_saw_pattern = framed_cube flint
 natures_spirit:olive_branch = olive_leaves stick
 betternether:rubeus_cone = rubeus_leaves rubeus_leaves
-apothic_enchanting:infused_endshelf = infused_hellshelf infused_seashelf
 netherex:glowing_obsidian = obsidian glowstone iron_ingot
 eternal_starlight:blazing_starcore_block = starcore_block blaze_powder
 eternal_starlight:golden_grass_block = fantasy_grass_block golden_grass
@@ -376,6 +328,7 @@ CONSUME = {
     'rftoolsbase:dimensionalshard_end': ('smelt', 'rftoolsbase:dimensionalshard'),
     'rftoolsbase:dimensionalshard_nether': ('smelt', 'rftoolsbase:dimensionalshard'),
     'aerialhell:giant_ganoderma_applanatum_block': ('eat', 'aerialhell:ganoderma_applanatum_piece', 4),
+    'eternal_starlight:budding_thioquartz': ('eat', 'minecraft:amethyst_shard', 4),
 }
 # made by one of the CONSUME entries, so they need no recipe of their own
 MADE = {v[1] for v in CONSUME.values() if not v[1].startswith('minecraft:')}
@@ -397,15 +350,20 @@ def _lines():
     for hue in DYES:
         for kind, extra in (('', 'string'), ('trapped_', 'flint')):
             yield f'diaithirworldsys:utilitarian_{hue}_{kind}soliciting_carpet = {hue}_carpet {extra} brick'
-    for school, theme in (('arcane', 'amethyst_shard'), ('archer', 'arrow'), ('attack', 'flint'), ('crit', 'emerald'),
-                          ('dex', 'feather'), ('fire', 'blaze_powder'), ('frost', 'snowball'),
-                          ('healing', 'glistering_melon_slice'), ('spell', 'lapis_lazuli'), ('tank', 'iron_block')):
-        yield f'diaithirworldsys:jewelry_unique_{school}_ring = jewelry:gold_ring {theme} diamond'
-        yield f'diaithirworldsys:jewelry_unique_{school}_necklace = gold_ingot gold_ingot gold_ingot {theme} diamond'
+    # an upgrade of the plain jewel with the same attribute (nearest one where none has it); the theme keeps grids apart
+    for school, theme, ring, necklace in (
+            ('arcane', 'amethyst_shard', 'gold', 'emerald'), ('archer', 'arrow', 'tanzanite', 'topaz'),
+            ('attack', 'flint', 'citrine', 'citrine'), ('crit', 'emerald', 'copper', 'citrine'),
+            ('dex', 'feather', 'tanzanite', 'topaz'), ('fire', 'blaze_powder', 'citrine', 'citrine'),
+            ('frost', 'snowball', 'iron', 'tanzanite'), ('healing', 'glistering_melon_slice', 'gold', 'ruby'),
+            ('spell', 'lapis_lazuli', 'gold', 'topaz'), ('tank', 'iron_block', 'diamond', 'sapphire')):
+        for kind, jewel in (('ring', ring), ('necklace', necklace)):
+            yield (f'diaithirworldsys:jewelry_unique_{school}_{kind} = jewelry_{jewel}_{kind} '
+                   f'minecraft:netherite_ingot {theme}')
     for tier in ('inferium', 'prudentium', 'tertium', 'imperium', 'supremium', 'awakened_supremium'):
         yield f'mysticalagriculture:{tier}_staff [..I|.S.|S..] I={tier}_ingot S=stick'
     # RFTools modules share a frame: the thing it reads, two iron, a circuit, redstone
-    for name, thing in (('button', 'stone_button'), ('clock', 'clock'), ('computer', 'comparator'), ('counter', 'repeater'),
+    for name, thing in (('button', 'stone_button'), ('clock', 'clock'), ('counter', 'repeater'),
                         ('fluid', 'bucket'), ('inventory', 'chest'), ('machineinformation', 'observer'),
                         ('redstone', 'redstone_torch')):
         yield f'rftoolsutility:{name}_module [.X.|ICI|.R.] X={thing} I=iron_ingot C=energizedpower:basic_circuit R=redstone'

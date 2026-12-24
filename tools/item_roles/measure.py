@@ -11,6 +11,17 @@ PLACEMENT = {'advancement', 'advancements', 'worldgen', 'structure', 'structures
              'damage_type', 'lang', 'font', 'particles', 'sounds'}
 # listing every item in the age or price table is not a use
 NOT_A_USE = ('tech_ages_data.js',)
+# A jar can ship an item model for an id no class registers, so these were each checked in the classes.
+UNREGISTERED = re.compile('|'.join((
+    r'industrialforegoing:(\w+_black_hole_(unit|tank)|black_hole_controller|energy_field_addon|fortune_addon|leaf_shearing|'
+    r'redstone_inverted|book_manual|artificial_dye)',
+    r'(archers|paladins|rogues|wizards):spell_(book|scroll)/\w+',
+    r'aquaculture:(quartz|glowstone|soul_sand|obsidian|double_obsidian|obsidian_note)_hook',
+    r'extendedae:(emc_interface_upgrade|emc_io_bus_upgrade|ex_emc_(export|import)_bus_part|ex_emc_interface(_part)?)',
+    r'wu:(ancient_leather_shield|ancient_stone_knive|atrils_(arid|frozen|slime)_rune)',
+    r'kattersstructures:(the_beast_within|the_soul_siphon|the_staff_of_ages|weather_shaper)',
+    r'apothic_enchanting:infused_endshelf', r'pointblank:railriser', r'mysticalagriculture:mystical_seeds',
+    r'rftoolsutility:computer_module', r'structurize:blockbarreldeco_(onside|standing)')))
 # data that lists items (prices, masses, ranges, guide pages) without giving or taking them
 NOT_A_USE_DATA = ('economy/prices', 'economy/derived_prices', 'economy/tech_ages', 'economy/gates', 'economy/drink_value',
                   'codex/', 'library/', 'progression/graph', 'vs_mass', 'earth_ranges', 'museumexhibits', 'patchouli_books',
@@ -82,7 +93,7 @@ def load(jarset, kubejs):
                     p = n[:-5].split('/', 3)
                     if len(p) < 3:
                         continue
-                    if p[2] == 'items' and len(p) == 4:
+                    if p[2] == 'items' and len(p) == 4 and not UNREGISTERED.fullmatch(p[1] + ':' + p[3]):
                         items.setdefault(p[1] + ':' + p[3], key)
                     elif p[2] == 'blockstates' and len(p) == 4:
                         blocks.add(p[1] + ':' + p[3])
