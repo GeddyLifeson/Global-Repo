@@ -1,4 +1,4 @@
-# index_add.py: list the files gen.py wrote, and Aerial Hell's hand-written data, in the packwiz index.
+# index_add.py: list the files gen.py and noloot.py wrote, and Aerial Hell's hand-written data, in the packwiz index.
 # Every other entry is kept.
 # The pack's tools/integrity/refresh_index.py drops files that are not on disk, so it cannot run on a sparse checkout.
 # python index_add.py <pack dir>
@@ -10,6 +10,9 @@ PREFIX = ('kubejs/data/diaithir_roles/', 'kubejs/data/aerialhell/', 'kubejs/data
 TABLES = ['kubejs/data/%s/loot_table/entities/%s.json' % t for t in
           [('aerialhell', b) for b in ('chained_god', 'lilith', 'lunatic_priest', 'mud_cycle_mage')]
           + [('stellaris', b) for b in ('heart_of_luna', 'star_crawler_boss')]]
+data = os.path.join(pack, 'kubejs', 'data')
+PREFIX += tuple(f'kubejs/data/{ns}/loot_table/blocks/' for ns in os.listdir(data)
+                if ns != 'aerialhell' and os.path.isdir(os.path.join(data, ns, 'loot_table', 'blocks')))
 sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 
 with open(os.path.join(pack, 'index.toml'), encoding='utf-8', newline='') as h:
