@@ -1,5 +1,5 @@
 # common.py: Ages, crafting-grid clashes and world mentions, shared by gen.py and validate.py.
-import collections, csv, json, os, re, zlib
+import collections, csv, json, os, re, zipfile, zlib
 from measure import zips, disabled
 
 ORDER = ['TELLING', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'RODOS']
@@ -8,9 +8,15 @@ ANCHOR = {1: 'minecraft:flint', 2: 'minecraft:brick', 3: 'minecraft:iron_ingot',
           5: 'minecraft:comparator', 6: 'energizedpower:basic_circuit', 7: 'ae2:logic_processor'}
 
 
+# ids with a client model but no registered item: the block's placed form, or one face of a pillar
+NOT_ITEMS = re.compile(r'paradise_lost:(potted_\w+|palace_door|blackcurrant_bush)|chronodawn:potted_\w+|'
+                       r'stellaris:(moon_stone_pillar_(end|side)|moon_pillar_side)|'
+                       r'eternal_starlight:(potted_\w+|abyssal_kelp|berries_vines|cave_moss_vein|hanging_sacred_lanternvine)')
+
+
 class Ages:
     """Age index of an item: the pack's table, then the F11 rows, then namespace defaults, else Age I."""
-    def __init__(self, repo, kubejs):
+    def __init__(self, repo, kubejs, jarset):
         s = open(os.path.join(kubejs, 'server_scripts/diaithir/tech_ages_data.js'), encoding='utf-8').read()
         self.t = json.loads(re.search(r'const TECH_AGES = (\{.*?\});?\s*\n', s, re.S)[1])
         self.rows = {}
@@ -18,6 +24,14 @@ class Ages:
             with open(os.path.join(repo, 'data/ages', f + '.csv'), encoding='utf-8') as h:
                 self.rows.update({r['item']: r['age'] for r in csv.DictReader(h)})
         self.defaults = json.load(open(os.path.join(repo, 'data/ages/NAMESPACE_DEFAULTS.json'), encoding='utf-8'))['namespaces']
+        self.bosses = boss_ages(jarset)
+        for boss, age in self.bosses.items():
+            # the table only knows the boss mod's namespace (VII); the boss profile says when the boss is really fought
+            self.t['items'].update({f'diaithirbosses:{boss}_{kind}': ORDER[min(age, 7)] for kind in ('trophy', 'spawn_egg')})
+        # elites drop the token from Age I, so it must never be the thing that holds a recipe to a later Age
+        self.t['items']['diaithirbosses:champion_token'] = 'I'
+        # the first altar starts the Age I rites; the boss mod checks each rite's own Age
+        self.t['items']['diaithirbosses:boss_altar'] = 'I'
 
     def name(self, i):
         ns = i.split(':')[0]
@@ -25,6 +39,19 @@ class Ages:
 
     def of(self, i):
         return max(1, ORDER.index(self.name(i).upper().replace('FUTURE', 'VIII')))
+
+
+def boss_ages(jarset):
+    """boss -> the Age its profile in the boss mod asks for."""
+    found = {}
+    for jar, path in jarset.items():
+        if jar.startswith('diaithir-bosses') or jar.startswith('diaithirbosses'):
+            with zipfile.ZipFile(path) as z:
+                for n in z.namelist():
+                    if re.fullmatch(r'data/diaithirbosses/boss/\w+\.json', n):
+                        j = json.loads(z.read(n))
+                        found[j['id'].split(':')[-1]] = int(j['age'])
+    return found
 
 
 def tag_table(parsed):

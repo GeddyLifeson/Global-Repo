@@ -2,14 +2,15 @@
 # python validate.py jarset.json <pack>/kubejs <plans dir>   (exit 1 on any failure)
 import collections, csv, json, os, sys
 import measure
-from common import Ages, Grid, alternatives, tag_table
+from common import Ages, Grid, NOT_ITEMS, alternatives, tag_table
 
 JARSET, KUBEJS, PLANS = sys.argv[1:4]
 OUT = os.path.join(KUBEJS, 'data', 'diaithir_roles', 'recipe')
 STATION = {'minecraft:crafting_shapeless': 'minecraft:crafting_table', 'minecraft:crafting_shaped': 'minecraft:crafting_table',
            'minecraft:smelting': 'minecraft:furnace', 'minecraft:stonecutting': 'minecraft:stonecutter'}
-items, blocks, lang, modids, parsed, use = measure.measure(json.load(open(JARSET))['jars'], KUBEJS)
-ages = Ages(os.path.dirname(os.path.abspath(PLANS)), KUBEJS)
+jarset = json.load(open(JARSET))['jars']
+items, blocks, lang, modids, parsed, use = measure.measure(jarset, KUBEJS)
+ages = Ages(os.path.dirname(os.path.abspath(PLANS)), KUBEJS, jarset)
 tags = tag_table(parsed)
 errors = collections.defaultdict(list)
 
@@ -39,7 +40,7 @@ for target, j in new.items():
         errors['type'].append(f'{target}: {j.get("type")}')
         continue
     need, out, _ = parts(j)
-    missing = [i for i in [*need, out, target] if i not in items]
+    missing = [i for i in [*need, out, target] if i not in items or NOT_ITEMS.fullmatch(i)]
     if missing:
         errors['missing id'].append(f'{target}: {missing}')
         continue

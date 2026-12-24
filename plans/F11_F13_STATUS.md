@@ -17,8 +17,9 @@
 ## F13 and G67 close (2026-12-23)
 Measured on ports `origin/uxa1b2` jars plus kubejs, rule: no recipe, loot (beyond self-drop), trade, tag or script.
 - Before: 55,952 items, 4,520 strict orphans, 81 boss items among them. The audit's 2,164 was counted on a smaller pack.
-- After: 2,012 strict orphans, all with a proof; 0 unexplained; 0 boss items. 2,460 recipes and 6 boss loot tables on ports branch `claude/item-roles-data`.
+- After (2026-12-24, hand-judged): 2,241 strict orphans, all with a proof; 0 unexplained; 0 boss items. 2,220 recipes and 6 boss loot tables on ports branch `claude/item-roles-data`.
 - Per id: `ITEM_ROLES_CLOSE.csv` (status `role` = given a recipe or loot; any other status = why it needs none; `unverified` = 97 audit ids not checked).
 - Rerun: `jarset.py`, then `gen.py`, `index_add.py`, `validate.py` in `tools/item_roles/`.
-- Limits: proofs are static (class, lang or data), not game logs. Stand-in jar versions for aether_ii, forbidden_arcanus and six FTB mods. Undergarden, Nether Descent, Immersive Vehicles and ScalableLux not read. Recipes follow rules, not hand balance. Boot UNTESTED.
-- Open: champion tokens drop from elites at Age I while the Age table puts `champion_token` at VII.
+- Judged items (fixed recipes, or no recipe and why) are in `tools/item_roles/overrides.py`; an id no rule or override handles stays OPEN and fails `validate.py`.
+- Limits: proofs are static (class, lang or data), not game logs. Stand-in jar versions for aether_ii, forbidden_arcanus and six FTB mods. Undergarden, Nether Descent, Immersive Vehicles and ScalableLux not read. Boot UNTESTED. Aerial Hell ores do not generate yet, so recipes using their materials cannot be crafted until then.
+- Ages: the checker reads each boss profile for trophy and egg Ages, treats `champion_token` as Age I (its first drop) and `boss_altar` as Age I; a rematch egg also costs an item of the boss Age.

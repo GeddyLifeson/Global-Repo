@@ -1,10 +1,11 @@
 # gen.py: give every strict orphan either a proof that it is already used, or one vanilla-type recipe.
 # python gen.py jarset.json <pack>/kubejs <plans dir>
 # Writes <pack>/kubejs/data/diaithir_roles/recipe/** and <plans>/ITEM_ROLES_CLOSE.csv. Safe to rerun.
+# Items judged by hand are listed in overrides.py and applied before the general rules.
 import collections, colorsys, csv, io, json, os, re, shutil, sys, zlib
 from PIL import Image
-import classify, javarefs, measure
-from common import Ages, Grid, ANCHOR, mentioned_in_world
+import classify, javarefs, measure, overrides
+from common import Ages, Grid, ANCHOR, NOT_ITEMS, mentioned_in_world
 
 JARSET, KUBEJS, PLANS = sys.argv[1:4]
 OUT = os.path.join(KUBEJS, 'data', 'diaithir_roles')
@@ -21,7 +22,7 @@ jarset = json.load(open(JARSET))['jars']
 items, blocks, lang, modids, parsed, use = measure.measure(jarset, KUBEJS)
 strict = sorted(i for i in items if not any(k in use[i] for k in measure.STRICT_EXCLUDES))
 m = {'items': items, 'lang': lang, 'use': use, 'strict': strict}
-ages, jars, grid = Ages(os.path.dirname(os.path.abspath(PLANS)), KUBEJS), classify.Jars(jarset), Grid(parsed)
+ages, jars, grid = Ages(os.path.dirname(os.path.abspath(PLANS)), KUBEJS, jarset), classify.Jars(jarset), Grid(parsed)
 natural = mentioned_in_world(jarset, KUBEJS, set(strict))
 
 BOSS = 'diaithirbosses:'
@@ -76,6 +77,14 @@ for i in strict:
         key = next((k for k in json.loads(raw) if re.fullmatch(rx, k)), None) if raw else None
         if key:
             explained[i] = ('filled', f'bucket of the fluid {key}: filled from the fluid itself')
+for i in strict:
+    if NOT_ITEMS.fullmatch(i):
+        explained[i] = ('block_state', 'placed form or face of a block; the game registers no item')
+    elif overrides.no_recipe(i):
+        cls, why = overrides.no_recipe(i)
+        explained[i] = ('worldgen' if i in natural else cls, why)
+    elif i in overrides.MADE:
+        explained[i] = ('made', 'smelted from its ore (role recipe on the ore)')
 todo = [i for i in strict if i not in explained and i not in boss_ids and i not in TROPHIES]
 
 DYES = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple', 'blue',
@@ -137,7 +146,7 @@ def shapeless(ins, out, n=1):
 def src(i, *sets, note='crafted'):
     """A recipe that makes i from one of the ingredient sets, at exactly i's Age."""
     want = ages.of(i)
-    for extra in [None] + [mc(d + '_dye') for d in DYES] + [mc('flint'), mc('stick'), mc('string'), mc('paper')]:
+    for extra in [None, mc('flint')]:
         for s in sets:
             ins = list(s) + ([extra] if extra else [])
             if not all(x in items for x in ins) or i in ins:
@@ -229,31 +238,11 @@ PLANTS = (r'sapling|flower|bloom|rose|lily|orchid|tulip|orbflora|plant|bush|gras
           r'wild_(barley|chickpea|einkorn|emmer|lentil|pea)|morning_glory|butterfly_pea')
 FOOD = (r'meat|_berry$|berries$|steak|bread|soup|fruit$|_nut$|bunch|pickle|chicken|mutton|phantom|turtle|cactus_fiber|'
         r'pancake|pear|aardvark_cucumber|_oil$')
-WEAPON_THEME = [('lightning', 'copper_ingot'), ('speed', 'sugar'), ('night_vision', 'golden_carrot'), ('health', 'golden_apple'),
-                ('regenerat', 'golden_apple'), ('agility', 'rabbit_foot'), ('hero', 'emerald'), ('god', 'gold_block'),
-                ('curse', 'spider_eye'), ('antidote', 'spider_eye'), ('arsonist', 'blaze_powder'), ('light', 'glowstone_dust'),
-                ('head_in', 'feather'), ('ninja', 'string'), ('heavy', 'iron_block'), ('berserk', 'blaze_powder'),
-                ('netherite', 'netherite_scrap'), ('nether', 'blaze_powder'), ('frost', 'snowball'), ('ice', 'snowball'),
-                ('fire', 'blaze_powder'), ('flame', 'blaze_powder'), ('ender', 'ender_pearl'), ('shadow', 'ink_sac'),
-                ('lunatic', 'amethyst_shard'), ('dread', 'bone'), ('troll', 'leather'), ('random', 'emerald'),
-                ('gold', 'gold_ingot'), ('iron', 'iron_ingot'), ('diamond', 'diamond'), ('forgotten', 'prismarine_shard'),
-                ('disloyal', 'rotten_flesh'), ('glouton', 'bread'), ('glass', 'glass'), ('arid', 'sand'), ('slime', 'slime_ball'),
-                ('reaper', 'bone'), ('fishing', 'string'), ('stone', 'flint'), ('bone', 'bone'), ('wither', 'bone')]
-
-
-def theme(p, default='flint'):
-    return mc(next((v for k, v in WEAPON_THEME if k in p), default))
-
-
-GEAR = [  # name ending, vanilla base, shaped pattern (M material, S stick)
-    ('sword', 'iron_sword', ['M', 'M', 'S']), ('pickaxe', 'iron_pickaxe', ['MMM', ' S ', ' S ']),
-    ('axe', 'iron_axe', ['MM', 'MS', ' S']), ('shovel', 'iron_shovel', ['M', 'S', 'S']), ('hoe', 'iron_hoe', ['MM', ' S', ' S']),
-    ('spear', 'iron_spear', ['  M', ' S ', 'S  ']), ('helmet', 'iron_helmet', ['MMM', 'M M']),
-    ('chestplate', 'iron_chestplate', ['M M', 'MMM', 'MMM']), ('leggings', 'iron_leggings', ['MMM', 'M M', 'M M']),
-    ('boots', 'iron_boots', ['M M', 'M M']), ('shinguard', 'iron_leggings', None), ('scythe', 'iron_hoe', None),
-    ('pointaxe', 'iron_pickaxe', None), ('knive', 'iron_sword', None), ('excavator', 'iron_shovel', None),
-    ('hammer', 'iron_pickaxe', None), ('shield', 'shield', None), ('scepter', 'blaze_rod', None), ('staff', 'stick', None),
-    ('trident', 'trident', None), ('blowpipe', 'stick', ['M', 'M', 'M']), ('shuriken', 'flint', [' M ', 'M M', ' M '])]
+GEAR = [  # name ending, shaped pattern (M material, S stick)
+    ('sword', ['M', 'M', 'S']), ('pickaxe', ['MMM', ' S ', ' S ']), ('axe', ['MM', 'MS', ' S']),
+    ('shovel', ['M', 'S', 'S']), ('hoe', ['MM', ' S', ' S']), ('spear', ['  M', ' S ', 'S  ']),
+    ('helmet', ['MMM', 'M M']), ('chestplate', ['M M', 'MMM', 'MMM']), ('leggings', ['MMM', 'M M', 'M M']),
+    ('boots', ['M M', 'M M']), ('blowpipe', ['M', 'M', 'M']), ('shuriken', [' M ', 'M M', ' M '])]
 
 
 def blocks_from_base(i, ns, p):
@@ -280,8 +269,8 @@ def rule(i):
     if p.startswith('waxed_') and first(ns, p[6:]):
         return src(i, [first(ns, p[6:]), mc('honeycomb')], note='waxed')
     if p.startswith('potted_'):
-        plant = first(ns, p[7:], p[7:] + '_block') or dye(i)
-        return src(i, [mc('flower_pot'), plant], [mc('brick'), plant], [mc('bowl'), plant])
+        plant = first(ns, p[7:], p[7:] + '_block')
+        return plant is not None and src(i, [mc('flower_pot'), plant], [mc('brick'), plant], [mc('bowl'), plant])
     if re.search(r'leaves(_pile)?$|^leaves_', p):
         return eat(i, mc('stick'), 1, 4) or eat(i, mc('stick'), 1, 2)
     if re.search(r'_ore$|_ore_deepslate$', p):
@@ -294,7 +283,7 @@ def rule(i):
         return True
     if p.startswith('vertical_'):
         base = first(ns, p[9:], re.sub('_slab$', '', p[9:]), re.sub('_plating_slab$', '_block', p[9:]))
-        return src(i, *([[base]] if base else []), [mc('iron_ingot'), dye(i)], [mc('stone'), dye(i)])
+        return base is not None and src(i, [base])
     if p.startswith(('chiseled_', 'cracked_', 'polished_', 'smooth_', 'stripped_')):
         kind, stem = p.split('_', 1)
         base = first(ns, stem, stem + 's', stem + '_block')
@@ -317,40 +306,22 @@ def rule(i):
             planks = first(ns, stem + '_planks', stem + '_block', stem)
             if planks and planks != i:
                 return src(i, [mc(base), planks])
-    if p.endswith('_mimic') or p == 'mimic':
-        return src(i, [mc('chest'), mc('spider_eye')])
     if p.endswith(('_door', '_trapdoor')):
         stem = re.sub(r'_(trap)?door$', '', p)
         base = first(ns, stem + '_ingot', stem, stem + '_planks', stem + '_block')
         door = mc('iron_trapdoor' if p.endswith('trapdoor') else 'iron_door')
-        return src(i, *([[door, base]] if base else []), [door, dye(i)])
+        return base is not None and src(i, [door, base])
     hue = next((d for d in sorted(DYES, key=len, reverse=True) if re.search(rf'(^|_){d}_', p)), None)
     if 'soliciting_carpet' in p:
         carpet = mc(f'{hue}_carpet')
         return src(i, [carpet, mc('tripwire_hook' if 'trapped' in p else 'paper')], [carpet, mc('flint' if 'trapped' in p else 'string')])
-    if p.endswith('_can'):
-        small = first(ns, p.replace('big_', '', 1))
-        if p.startswith('big_') and small and small != i:
-            return src(i, [small] * 4)
-        return src(i, [mc('iron_nugget'), dye(i)], [mc('iron_ingot'), dye(i)])
+    if p.startswith('big_') and p.endswith('_can'):
+        small = first(ns, p[4:])
+        return small is not None and src(i, [small] * 4)
     if p.startswith(('spell_book/', 'spell_scroll/')):
         t = {'archer': 'arrow', 'arcane': 'amethyst_shard', 'fire': 'blaze_powder', 'frost': 'snowball', 'paladin': 'gold_ingot',
              'priest': 'glowstone_dust', 'rogue': 'leather', 'warrior': 'flint'}[p.split('/')[1]]
         return src(i, [mc('book' if 'book' in p else 'paper'), mc(t)], [mc('leather' if 'book' in p else 'string'), mc(t)])
-    if p.endswith('_wand') and p != 'mask_wand':
-        wood = first(ns, p[:-5] + '_planks', p[:-5] + '_branch')
-        return src(i, *([[mc('stick'), wood]] if wood else []), [mc('stick'), theme(p)])
-    if 'music_disc' in p or p.endswith('_record'):
-        return src(i, [mc('music_disc_13'), dye(i)], [mc('music_disc_cat'), dye(i)])
-    if 'totem' in p:
-        return src(i, [mc('totem_of_undying'), theme(p, 'emerald')], [mc('totem_of_undying'), dye(i)])
-    if p.startswith('jewelry_unique_'):
-        school, slot = p.split('_')[2:4]
-        t = {'arcane': 'amethyst_shard', 'archer': 'arrow', 'attack': 'flint', 'crit': 'diamond', 'dex': 'feather',
-             'fire': 'blaze_powder', 'frost': 'snowball', 'healing': 'glistering_melon_slice', 'spell': 'lapis_lazuli',
-             'tank': 'iron_block'}[school]
-        base = first('jewelry', f'gold_{slot}', f'iron_{slot}', f'copper_{slot}') or mc('gold_ingot')
-        return src(i, [base, mc(t)], [mc('gold_ingot'), mc(t), mc('string')])
     # cooked, thawed, golden and vibrant forms of a food
     if p.startswith('cooked_') and bake(first(ns, p[7:], 'raw_' + p[7:], p[7:] + '_meat'), i, 'food'):
         return True
@@ -366,50 +337,24 @@ def rule(i):
         if raw:
             t = (first(ns, 'volucite_shard') if p.startswith('vibrant_') else mc('blaze_powder') if p.startswith('roasted_') else mc('gold_nugget'))
             return src(i, [raw, t], [raw, mc('gold_ingot')])
-    if ns == 'neovitae':
-        if 'gravel' in p:
-            return eat(i, mc('gravel'), why='sifted back to gravel')
-        if p.endswith('_fragment') or p.startswith('fragment_'):
-            metal = 'netherite_scrap' if 'netherite' in p else 'raw_' + p.split('_')[0]
-            return src(i, [mc(metal), mc('flint')])
-        if p.endswith('explosive_cell'):
-            return src(i, [mc('tnt'), dye(i)])
-    for end, base, pattern in GEAR:
-        if p == end or p.endswith('_' + end) or p.endswith(end + '_of_light'):
-            stem = p[:-len(end) - 1] if p.endswith('_' + end) else ''
+    if ns == 'neovitae' and 'gravel' in p:
+        return eat(i, mc('gravel'), why='sifted back to gravel')
+    for end, pattern in GEAR:
+        if p.endswith('_' + end) or p == end:
+            stem = p[:-len(end) - 1]
             mat = first(ns, stem + '_shard', stem + '_vibrant', stem + '_ingot', stem + '_planks', stem) if stem else None
             if stem == 'sky_wood':
                 mat = first(ns, 'aerial_tree_planks')
-            if mat == i:
-                mat = None
-            if mat and pattern:
+            if mat and mat != i:
                 key = {'M': mat}
                 if 'S' in ''.join(pattern):
                     key['S'] = first(ns, 'sky_stick', 'stick')
                 if shaped(i, pattern, key, 4 if end == 'shuriken' else 1):
                     return True
-            cheaper = [mc(base), mc(base.replace('iron_', 'copper_')), mc(base.replace('iron_', 'leather_' if base.split('_')[-1] in
-                       ('helmet', 'chestplate', 'leggings', 'boots') else 'stone_'))]
-            return src(i, *([[b, mat] for b in cheaper] if mat else []), *[[b, theme(p)] for b in cheaper], [mc(base), dye(i)])
-    if re.search(r'_sword$|sword_of|blade', p):
-        return src(i, [mc('iron_sword'), theme(p)])
     if p.endswith('_arrow'):
         mat = first(ns, p.split('_')[0] + '_shard', p.split('_')[0] + '_vibrant')
-        return src(i, *([[mc('arrow'), mat]] if mat else []), [mc('arrow'), theme(p)])
-    if ns.startswith('rftools'):
-        t = next((v for k, v in [('clock', 'clock'), ('counter', 'comparator'), ('computer', 'comparator'), ('fluid', 'bucket'),
-                                 ('inventory', 'chest'), ('energy', 'redstone_block'), ('redstone', 'redstone_torch'),
-                                 ('button', 'stone_button'), ('machine', 'observer'), ('screen', 'glass_pane'),
-                                 ('charged', 'ender_pearl'), ('pearl', 'ender_pearl'), ('blazing', 'blaze_powder'),
-                                 ('core', 'redstone_block'), ('filter', 'hopper'), ('crafting', 'crafting_table'),
-                                 ('composer', 'note_block'), ('scanner', 'spyglass'), ('dimensional', 'ender_eye'),
-                                 ('tablet', 'map')] if k in p), 'redstone')
-        return src(i, [mc('iron_nugget'), mc(t), mc('redstone')], [mc('iron_ingot'), mc(t)], [mc('paper'), mc(t)], [mc(t), dye(i)])
-    if re.search(r'upgrade|_addon|module|_coil|_slot$|augment|_hook$', p):
-        core = {'emc': 'ender_pearl', 'demagnet': 'redstone_torch', 'energy': 'redstone_block', 'fortune': 'emerald',
-                'storage': 'chest', '_hook': 'tripwire_hook', 'slot': 'chest', 'jet': 'blaze_powder', 'augment': 'gold_ingot'}
-        t = mc(next((v for k, v in core.items() if k in p), 'redstone'))
-        return src(i, [t, dye(i)], [t, mc('iron_ingot')], [mc('string'), theme(p)], [mc('stick'), theme(p)])
+        if mat and src(i, [mc('arrow'), mat]):
+            return True
     # plants: whatever grows becomes dye, seed becomes bone meal
     if p.endswith(('_seeds', 'spores', '_seed')):
         return eat(i, mc('bone_meal'), why='compost: makes bone meal') or eat(i, mc('bone_meal'), 1, 2)
@@ -429,20 +374,7 @@ def rule(i):
                 return True
         return (eat(i, dye(i), why=f'dye source: makes {color(i)} dye') or eat(i, dye(i), 1, 2) or eat(i, dye(i), 1, 4)
                 or smelt(i, dye(i)))
-    # anything left is made by hand from a plain base block or part, coloured to match
-    if i in blocks:
-        near = next((mc(v) for k, v in [('stone', 'stone'), ('rock', 'stone'), ('iron', 'iron_ingot'), ('glass', 'glass'),
-                    ('wool', 'white_wool'), ('log', 'oak_log'), ('planks', 'oak_planks'), ('moon', 'stone'), ('mars', 'red_sand'),
-                    ('ice', 'ice'), ('brick', 'bricks'), ('lamp', 'redstone_lamp'), ('chain', 'iron_chain'),
-                    ('banner', 'white_banner'), ('dirt', 'dirt'), ('sand', 'sand')] if k in p), mc('cobblestone'))
-        return src(i, [near, dye(i)], [near, theme(p)], [mc('cobblestone'), dye(i)], [mc('stick'), dye(i)])
-    part = next((mc(v) for k, v in [('book', 'book'), ('key', 'gold_nugget'), ('coin', 'gold_nugget'), ('map', 'map'),
-                 ('card', 'paper'), ('letter', 'paper'), ('tablet', 'map'), ('seeker', 'compass'), ('tool', 'iron_ingot'),
-                 ('cell', 'iron_ingot'), ('tank', 'bucket'), ('unit', 'chest'), ('jar', 'glass_bottle'), ('bottle', 'glass_bottle'),
-                 ('bowl', 'bowl'), ('egg', 'egg'), ('core', 'iron_ingot'), ('dye', 'bone_meal'), ('rune', 'stone'),
-                 ('amulet', 'string')] if k in p), None)
-    return src(i, *([[part, dye(i)]] if part else []), [theme(p), dye(i)], [mc('iron_nugget'), dye(i)], [mc('paper'), dye(i)],
-               [mc('stick'), dye(i)])
+    return False
 
 
 # bosses first: trophy rematch eggs, then the parts that build the altars and the Gate
@@ -453,14 +385,17 @@ token = BOSS + 'champion_token'
 for trophy in sorted(i for i in boss_ids if i.endswith('_trophy')):
     boss = trophy[len(BOSS):-len('_trophy')]
     egg = f'{BOSS}{boss}_spawn_egg'
-    ins = [trophy, token] + ([BOSS + TIER[boss]] if boss in TIER else [])
+    age = min(ages.bosses[boss], 7)
+    # the Age item keeps a rematch from being bought before the boss's own Age
+    ins = [trophy, token] + ([BOSS + TIER[boss]] if boss in TIER else []) + ([ANCHOR[age]] if age > 1 else [])
     grid.add_shapeless(ins)
     put(egg, 'rematch egg: ' + ' + '.join(x.split(':')[1] for x in ins), shapeless(ins, egg))
     roles[trophy] = f'boss drop (BossController); makes the {boss} rematch egg'
 roles.update({BOSS + p: 'boss loot (boss profile); ingredient of an Ascendant rematch egg'
               for p in ('boss_catalyst', 'boss_catalyst_t2', 'boss_hollow_core')})
 shaped(BOSS + 'boss_altar', ['CCC', 'CTC', 'CCC'], {'C': mc('chiseled_stone_bricks'), 'T': token})
-shaped(BOSS + 'ascendant_altar', ['OGO', 'GAG', 'OGO'], {'O': BOSS + 'ogham_stone', 'G': mc('gold_block'), 'A': BOSS + 'boss_altar'})
+shaped(BOSS + 'ascendant_altar', ['OLO', 'GAG', 'OGO'],
+       {'O': BOSS + 'ogham_stone', 'L': ANCHOR[7], 'G': mc('gold_block'), 'A': BOSS + 'boss_altar'})
 shaped(BOSS + 'shardfall_gate', ['OCO', 'ASA', 'OCO'], {'O': mc('obsidian'), 'C': mc('crying_obsidian'), 'A': BOSS + 'ageshard',
                                                        'S': BOSS + 'boss_sovereign_core'})
 roles[BOSS + 'ogham_stone'] = 'placed by boss structures; four make the corners of an Ascendant altar'
@@ -476,9 +411,8 @@ put(BOSS + 'rush_laurel', 'boss rush reward; turns a golden apple into an enchan
 
 
 def plain(i):
-    """For an early item whose themed recipe needs a later Age: the cheapest things there are."""
-    return (src(i, *[[mc(b), dye(i)] for b in ('flint', 'stick', 'string', 'dirt', 'cobblestone')])
-            or any(eat(i, mc(out), 1, n) for out in ('stick', 'string', 'flint', 'dirt') for n in (2, 3, 4)))
+    """An item no rule could use still breaks down into something plain."""
+    return any(eat(i, mc(out), 1, n) for out in ('stick', 'string', 'flint', 'dirt') for n in (2, 3, 4))
 
 
 for trophy, boss in TROPHIES.items():
@@ -492,7 +426,40 @@ for trophy, boss in TROPHIES.items():
     put(trophy, f'drops from the {boss} boss (loot table); trades down into a gold block',
         shapeless([trophy], mc('gold_block')))
 
-failed = [i for i in todo if not rule(i) and not plain(i)]
+def judged(i, kind, x, n):
+    """One line of overrides.py, held to the same Age and clash rules as a generated recipe."""
+    ins = list(x[1].values()) if kind == 'shaped' else x
+    if any(v not in items or v == i or NOT_ITEMS.fullmatch(v) for v in ins):
+        return f'unknown ingredient in {ins}'
+    want, top = ages.of(i), max(ages.of(v) for v in ins)
+    if top != want:
+        return f'is Age {want}, ingredients are Age {top}: ' + ', '.join(f'{v}={ages.of(v)}' for v in ins)
+    made = f'{i.split(":")[1]} x{n}' if n > 1 else i.split(':')[1]
+    if kind == 'smelt':
+        return None if bake(x[0], i, 'blocks' if i in blocks else 'misc') else 'furnace input already taken'
+    if kind == 'cut':
+        return None if cut(x[0], i, n) else 'stonecutter not available at this Age'
+    if kind == 'shaped':
+        return None if shaped(i, x[0], x[1], n) else 'grid already taken'
+    if grid.clash_shapeless(ins):
+        return 'grid already taken'
+    grid.add_shapeless(ins)
+    put(i, f'crafted {made}: ' + ' + '.join(v.split(':', 1)[1] for v in ins), shapeless(ins, i, n))
+    return None
+
+
+HAND = overrides.recipes(items)
+for i, spec in HAND.items():
+    if i not in todo:
+        print('override not needed (already explained or not an orphan):', i)
+        continue
+    wrong = judged(i, *spec)
+    if wrong:
+        print('override refused:', i, '|', wrong)
+for i, (kind, out, *count) in overrides.CONSUME.items():
+    if i in todo and not (smelt(i, out) if kind == 'smelt' else eat(i, out, *count)):
+        print('consume refused:', i, '->', out)
+failed = [i for i in todo if i not in roles and (i in HAND or i in overrides.CONSUME or (not rule(i) and not plain(i)))]
 
 for name, r in recipes.items():
     f = os.path.join(OUT, 'recipe', name + '.json')
