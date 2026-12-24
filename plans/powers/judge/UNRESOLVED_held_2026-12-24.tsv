@@ -1,0 +1,186 @@
+shard	row	id	reason
+191	41	legend-of-zelda|3447	lead is image/gallery markup, no page passes the lead match
+192	174	xenoblade|3981	passes pages.match but not named by the lead and only 85% of its words match (closest: Common Chroma Katana Level 3 Specials on xenoblade.fandom.com)
+197	221	xcom|162	no page by that name or text passes the lead match
+199	90	world-of-warcraft|297074	name stripped from the lead, search found no matching page
+199	153	world-of-warcraft|150312	passes pages.match but not named by the lead and only 35% of its words match (closest: Northrend blue gems on wowpedia.fandom.com)
+199	220	all-bloons-td|2109	lead is image/gallery markup, no page passes the lead match
+202	145	vampire-the-masquerade|9315	lead is image/gallery markup, no page passes the lead match
+230	80	all-creeper-world|0	lead is image/gallery markup, no page passes the lead match
+230	81	all-metro|1340	passes pages.match but not named by the lead and only 100% of its words match (closest: Route A (New York City Subway) on metro.fandom.com)
+230	82	destiny-1-2|4379	passes pages.match but not named by the lead and only 93% of its words match (closest: Reveal Press Conference on destiny.fandom.com)
+230	83	half-life|371	request failed: combineoverwiki.net: JSONDecodeError
+230	84	thomas-the-tank-engine|4210	lead is image/gallery markup, no page passes the lead match
+230	85	transformers|5429	passes pages.match but not named by the lead and only 87% of its words match (closest: You Have Been Chosen. on transformers.fandom.com)
+266	3	world-of-warcraft|179430	ambiguous: Schematic: Green Rocket Cluster / Schematic: Large Blue Rocket / Schematic: Large Blue Rocket Cluster
+266	4	world-of-warcraft|179431	ambiguous: Schematic: Green Rocket Cluster / Schematic: Large Blue Rocket / Schematic: Large Blue Rocket Cluster
+266	5	world-of-warcraft|179432	ambiguous: Schematic: Green Rocket Cluster / Schematic: Large Blue Rocket / Schematic: Large Blue Rocket Cluster
+266	6	world-of-warcraft|179433	ambiguous: Schematic: Green Rocket Cluster / Schematic: Large Blue Rocket / Schematic: Large Blue Rocket Cluster
+266	7	world-of-warcraft|179434	ambiguous: Schematic: Green Rocket Cluster / Schematic: Large Blue Rocket / Schematic: Large Blue Rocket Cluster
+266	8	world-of-warcraft|179435	ambiguous: Schematic: Green Rocket Cluster / Schematic: Large Blue Rocket / Schematic: Large Blue Rocket Cluster
+266	9	world-of-warcraft|179436	ambiguous: Schematic: Green Rocket Cluster / Schematic: Large Blue Rocket / Schematic: Large Blue Rocket Cluster
+305	32	xcom|161	lead is image/gallery markup, no page passes the lead match
+305	33	xcom|163	page found but fails pages.match (closest: ADVENT Turret on xcom.fandom.com)
+305	34	xcom|166	lead is image/gallery markup, no page passes the lead match
+312	116	xenoblade|24422	passes pages.match but not named by the lead and only 100% of its words match (closest: Endless Battle on www.xenoserieswiki.org)
+313	12	xenoblade|28380	no page by that name or text passes the lead match
+313	93	adventurers-league|6525	lead is image/gallery markup, no page passes the lead match
+313	94	all-bloons-td|394	lead is image/gallery markup, no page passes the lead match
+313	95	all-bloons-td|418	lead is image/gallery markup, no page passes the lead match
+313	96	all-bloons-td|930	lead is image/gallery markup, no page passes the lead match
+313	97	all-bloons-td|1103	lead is image/gallery markup, no page passes the lead match
+313	98	all-bloons-td|2674	passes pages.match but not named by the lead and only 72% of its words match (closest: Project ADHSV on bloons.fandom.com)
+313	99	all-civilization-games|6161	lead is image/gallery markup, no page passes the lead match
+313	101	doom|2772	passes pages.match but not named by the lead and only 80% of its words match (closest: References to Classic Doom in Doom 3 on doom.fandom.com)
+313	106	helldivers-1-2|632	lead is image/gallery markup, no page passes the lead match
+313	107	hotline-miami|0	lead is image/gallery markup, no page passes the lead match
+313	108	hotline-miami|276	passes pages.match but not named by the lead and only 57% of its words match (closest: Modifications (Hotline Miami) on hotlinemiami.fandom.com)
+313	109	jojo-s-bizarre-adventure|1037	lead is image/gallery markup, no page passes the lead match
+313	111	legend-of-zelda|2844	lead is image/gallery markup, no page passes the lead match
+313	112	legend-of-zelda|2845	lead is image/gallery markup, no page passes the lead match
+313	113	major-live-action-disney-films|10553	lead is image/gallery markup, no page passes the lead match
+313	114	major-live-action-disney-films|15120	lead is image/gallery markup, no page passes the lead match
+313	115	major-live-action-disney-films|36165	passes pages.match but not named by the lead and only 65% of its words match (closest: Statler and Waldorf's Box on disney.fandom.com)
+313	116	major-live-action-disney-films|41957	lead is image/gallery markup, no page passes the lead match
+313	117	marvel|93140	lead is image/gallery markup, no page passes the lead match
+313	123	pokemon|10429	lead is image/gallery markup, no page passes the lead match
+313	124	professional-wrestling-wwe-wcw-aaa-nxt-ecw-tna-aew|11173	lead is image/gallery markup, no page passes the lead match
+313	125	professional-wrestling-wwe-wcw-aaa-nxt-ecw-tna-aew|16595	lead is image/gallery markup, no page passes the lead match
+313	126	robocop|539	lead is image/gallery markup, no page passes the lead match
+313	127	soul-calibur|3722	lead is image/gallery markup, no page passes the lead match
+313	128	terminator|125	lead is image/gallery markup, no page passes the lead match
+313	129	terminator|127	lead is image/gallery markup, no page passes the lead match
+313	131	terminator|997	lead is image/gallery markup, no page passes the lead match
+313	133	the-lord-of-the-rings|3097	passes pages.match but not named by the lead and only 80% of its words match (closest: Mark Ordesky on lotr.fandom.com)
+313	135	the-lovecraftian-mythos|6821	lead is image/gallery markup, no page passes the lead match
+313	136	thomas-the-tank-engine|1497	lead is image/gallery markup, no page passes the lead match
+313	137	thomas-the-tank-engine|1575	lead is image/gallery markup, no page passes the lead match
+313	138	thomas-the-tank-engine|1605	lead is image/gallery markup, no page passes the lead match
+313	139	thomas-the-tank-engine|1743	lead is image/gallery markup, no page passes the lead match
+313	140	thomas-the-tank-engine|1754	lead is image/gallery markup, no page passes the lead match
+313	141	thomas-the-tank-engine|2150	lead is image/gallery markup, no page passes the lead match
+313	142	thomas-the-tank-engine|2481	lead is image/gallery markup, no page passes the lead match
+313	143	thomas-the-tank-engine|2583	lead is image/gallery markup, no page passes the lead match
+313	144	thomas-the-tank-engine|2592	lead is image/gallery markup, no page passes the lead match
+313	145	thomas-the-tank-engine|2595	lead is image/gallery markup, no page passes the lead match
+313	146	thomas-the-tank-engine|2601	lead is image/gallery markup, no page passes the lead match
+313	147	thomas-the-tank-engine|2615	lead is image/gallery markup, no page passes the lead match
+313	148	thomas-the-tank-engine|2734	lead is image/gallery markup, no page passes the lead match
+313	149	thomas-the-tank-engine|2735	lead is image/gallery markup, no page passes the lead match
+313	150	thomas-the-tank-engine|2738	lead is image/gallery markup, no page passes the lead match
+313	151	thomas-the-tank-engine|2807	lead is image/gallery markup, no page passes the lead match
+313	152	thomas-the-tank-engine|2895	lead is image/gallery markup, no page passes the lead match
+313	153	thomas-the-tank-engine|2896	lead is image/gallery markup, no page passes the lead match
+313	154	thomas-the-tank-engine|2909	lead is image/gallery markup, no page passes the lead match
+313	155	thomas-the-tank-engine|3028	lead is image/gallery markup, no page passes the lead match
+313	156	thomas-the-tank-engine|3056	lead is image/gallery markup, no page passes the lead match
+313	157	thomas-the-tank-engine|3165	lead is image/gallery markup, no page passes the lead match
+313	158	thomas-the-tank-engine|3222	lead is image/gallery markup, no page passes the lead match
+313	159	thomas-the-tank-engine|3308	lead is image/gallery markup, no page passes the lead match
+313	160	thomas-the-tank-engine|3317	lead is image/gallery markup, no page passes the lead match
+313	161	thomas-the-tank-engine|3445	lead is image/gallery markup, no page passes the lead match
+313	162	thomas-the-tank-engine|3499	lead is image/gallery markup, no page passes the lead match
+313	163	thomas-the-tank-engine|3751	lead is image/gallery markup, no page passes the lead match
+313	164	thomas-the-tank-engine|3764	lead is image/gallery markup, no page passes the lead match
+313	165	thomas-the-tank-engine|3969	lead is image/gallery markup, no page passes the lead match
+313	166	thomas-the-tank-engine|4085	lead is image/gallery markup, no page passes the lead match
+313	167	thomas-the-tank-engine|4208	lead is image/gallery markup, no page passes the lead match
+313	168	thomas-the-tank-engine|4277	lead is image/gallery markup, no page passes the lead match
+313	169	thomas-the-tank-engine|4348	lead is image/gallery markup, no page passes the lead match
+313	170	thomas-the-tank-engine|4650	lead is image/gallery markup, no page passes the lead match
+313	171	thomas-the-tank-engine|4651	lead is image/gallery markup, no page passes the lead match
+313	172	thomas-the-tank-engine|4679	lead is image/gallery markup, no page passes the lead match
+313	173	thomas-the-tank-engine|5038	lead is image/gallery markup, no page passes the lead match
+313	174	thomas-the-tank-engine|5055	lead is image/gallery markup, no page passes the lead match
+313	175	thomas-the-tank-engine|5058	lead is image/gallery markup, no page passes the lead match
+313	176	thomas-the-tank-engine|5208	lead is image/gallery markup, no page passes the lead match
+313	177	thomas-the-tank-engine|5219	lead is image/gallery markup, no page passes the lead match
+313	178	thomas-the-tank-engine|6329	lead is image/gallery markup, no page passes the lead match
+313	179	transformers|1948	passes pages.match but not named by the lead and only 87% of its words match (closest: Hearts of Steel on transformers.fandom.com)
+313	181	vampire-the-masquerade|7339	lead is image/gallery markup, no page passes the lead match
+313	182	vampire-the-masquerade|8024	lead is image/gallery markup, no page passes the lead match
+313	184	vampire-the-masquerade|25433	lead is image/gallery markup, no page passes the lead match
+313	185	vampire-the-masquerade|25738	lead is image/gallery markup, no page passes the lead match
+313	186	vampire-the-masquerade|25739	lead is image/gallery markup, no page passes the lead match
+313	187	vampire-the-masquerade|26611	page found but fails pages.match (closest: Werewolf: The Forsaken on whitewolf.fandom.com)
+313	188	vampire-the-masquerade|26927	lead is image/gallery markup, no page passes the lead match
+480	120	world-of-warcraft|150313	passes pages.match but not named by the lead and only 56% of its words match (closest: Northrend orange gems on wowpedia.fandom.com)
+480	121	world-of-warcraft|150314	name stripped from the lead, search found no matching page
+480	122	world-of-warcraft|150315	passes pages.match but not named by the lead and only 70% of its words match (closest: Northrend purple gems on wowpedia.fandom.com)
+492	132	world-of-warcraft|157114	no page by that name or text passes the lead match
+576	219	world-of-warcraft|201355	passes pages.match but not named by the lead and only 89% of its words match (closest: Stormwind Stockade loot (Classic) on wowpedia.fandom.com)
+584	109	world-of-warcraft|205036	no page by that name or text passes the lead match
+628	141	world-of-warcraft|230019	ambiguous: Vindicator's Pendant of Dominance / Vindicator's Pendant of Triumph
+628	146	world-of-warcraft|230028	ambiguous: Vindicator's Dreadweave Cuffs / Vindicator's Dreadweave Stalkers / Vindicator's Silk Belt
+628	147	world-of-warcraft|230029	ambiguous: Vindicator's Dreadweave Cuffs / Vindicator's Dreadweave Stalkers / Vindicator's Silk Belt
+677	218	world-of-warcraft|252626	name stripped from the lead, search found no matching page
+677	219	world-of-warcraft|252627	name stripped from the lead, search found no matching page
+677	220	world-of-warcraft|252628	name stripped from the lead, search found no matching page
+677	221	world-of-warcraft|252629	name stripped from the lead, search found no matching page
+677	222	world-of-warcraft|252630	name stripped from the lead, search found no matching page
+677	223	world-of-warcraft|252631	name stripped from the lead, search found no matching page
+677	224	world-of-warcraft|252632	name stripped from the lead, search found no matching page
+677	225	world-of-warcraft|252633	name stripped from the lead, search found no matching page
+677	226	world-of-warcraft|252634	name stripped from the lead, search found no matching page
+677	227	world-of-warcraft|252635	name stripped from the lead, search found no matching page
+677	228	world-of-warcraft|252636	name stripped from the lead, search found no matching page
+677	229	world-of-warcraft|252637	name stripped from the lead, search found no matching page
+677	230	world-of-warcraft|252638	name stripped from the lead, search found no matching page
+677	231	world-of-warcraft|252639	name stripped from the lead, search found no matching page
+677	232	world-of-warcraft|252640	name stripped from the lead, search found no matching page
+677	233	world-of-warcraft|252641	name stripped from the lead, search found no matching page
+677	234	world-of-warcraft|252642	name stripped from the lead, search found no matching page
+677	235	world-of-warcraft|252643	name stripped from the lead, search found no matching page
+677	236	world-of-warcraft|252644	name stripped from the lead, search found no matching page
+677	237	world-of-warcraft|252645	name stripped from the lead, search found no matching page
+677	238	world-of-warcraft|252646	name stripped from the lead, search found no matching page
+725	156	world-of-warcraft|269410	passes pages.match but not named by the lead and only 82% of its words match (closest: Goblin technology on warcraft.wiki.gg)
+736	96	world-of-warcraft|273765	name stripped from the lead, search found no matching page
+829	217	xcom|160	lead is image/gallery markup, no page passes the lead match
+829	218	xcom|164	lead is image/gallery markup, no page passes the lead match
+829	219	xcom|165	lead is image/gallery markup, no page passes the lead match
+829	221	xcom|172	lead is image/gallery markup, no page passes the lead match
+903	16	xenoblade|23335	no page by that name or text passes the lead match
+903	41	xenoblade|23371	name stripped from the lead, search found no matching page
+903	91	xenoblade|23432	name stripped from the lead, search found no matching page
+903	92	xenoblade|23433	name stripped from the lead, search found no matching page
+903	141	xenoblade|23493	passes pages.match but not named by the lead and only 100% of its words match (closest: Battle Strategy Conference on www.xenoserieswiki.org)
+903	168	xenoblade|23524	name stripped from the lead, search found no matching page
+903	248	xenoblade|23644	name stripped from the lead, search found no matching page
+904	47	xenoblade|23712	name stripped from the lead, search found no matching page
+904	48	xenoblade|23713	name stripped from the lead, search found no matching page
+904	50	xenoblade|23715	name stripped from the lead, search found no matching page
+904	51	xenoblade|23716	name stripped from the lead, search found no matching page
+904	52	xenoblade|23717	name stripped from the lead, search found no matching page
+905	101	xenoblade|24109	name stripped from the lead, search found no matching page
+905	121	xenoblade|24148	no page by that name or text passes the lead match
+905	154	xenoblade|24189	name stripped from the lead, search found no matching page
+905	155	xenoblade|24190	name stripped from the lead, search found no matching page
+905	213	xenoblade|24267	name stripped from the lead, search found no matching page
+906	32	xenoblade|24366	name stripped from the lead, search found no matching page
+906	112	xenoblade|24483	no page by that name or text passes the lead match
+906	114	xenoblade|24485	no page by that name or text passes the lead match
+907	61	xenoblade|24756	name stripped from the lead, search found no matching page
+907	103	xenoblade|24814	name stripped from the lead, search found no matching page
+907	141	xenoblade|24860	name stripped from the lead, search found no matching page
+907	159	xenoblade|24887	no page by that name or text passes the lead match
+907	160	xenoblade|24888	no page by that name or text passes the lead match
+907	161	xenoblade|24889	no page by that name or text passes the lead match
+908	68	xenoblade|25125	no page by that name or text passes the lead match
+908	75	xenoblade|25133	no page by that name or text passes the lead match
+908	112	xenoblade|25182	name stripped from the lead, search found no matching page
+908	113	xenoblade|25183	name stripped from the lead, search found no matching page
+908	192	xenoblade|25307	name stripped from the lead, search found no matching page
+908	246	xenoblade|25384	passes pages.match but not named by the lead and only 100% of its words match (closest: Life and Death on www.xenoserieswiki.org)
+910	56	xenoblade|25800	no page by that name or text passes the lead match
+910	187	xenoblade|25962	no page by that name or text passes the lead match
+911	246	xenoblade|26355	no page by that name or text passes the lead match
+920	78	xenoblade|28530	name stripped from the lead, search found no matching page
+920	80	xenoblade|28532	name stripped from the lead, search found no matching page
+921	3	xenoblade|28777	no page by that name or text passes the lead match
+921	162	xenoblade|28973	name stripped from the lead, search found no matching page
+921	220	xenoblade|29074	no page by that name or text passes the lead match
+921	226	xenoblade|29081	name stripped from the lead, search found no matching page
+922	48	xenoblade|29320	no page by that name or text passes the lead match
+922	55	xenoblade|29329	no page by that name or text passes the lead match
+922	137	xenoblade|29418	name stripped from the lead, search found no matching page
