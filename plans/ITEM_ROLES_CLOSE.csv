@@ -35,241 +35,84 @@ ae2:wrapped_generic_stack,technical,VII,wrapper or in-world block the mod places
 ae2netanalyser:tick_analyser,java,VII,AE2NetworkAnalyzer-26.1-1.0.0-neoforge.jar!com.glodblock.github.ae2netanalyser.container.ContainerProfiler reads AEASingletons.TICK_ANALYSER
 ae2wtlib:wireless_universal_terminal,java,VII,diaithir-tech-ext-suite-neoforge-26.1.2-1.0.0.jar!de.mari_023.ae2wtlib.AE2wtlib reads AE2wtlibItems.UNIVERSAL_TERMINAL
 aerialhell:absolute_zero_sword,role,IV,crafted absolute_zero_sword: volucite_sword + blue_ice
-aerialhell:aerial_berry,role,IV,compost: makes bone meal
 aerialhell:aerial_berry_bush,role,IV,dye source: makes green dye
-aerialhell:aerial_berry_seeds,role,IV,compost: makes bone meal
-aerialhell:aerial_hell_guide_book,role,IV,crafted aerial_hell_guide_book: book + aerial_tree_leaves
-aerialhell:aerial_hell_painting,role,IV,crafted aerial_hell_painting: painting + aerial_tree_planks
 aerialhell:aerial_hell_portal,worldgen,IV,placed by the mod and drops nothing: no block loot entry
-aerialhell:aerial_tree_barrel,role,IV,crafted: barrel + aerial_tree_planks
-aerialhell:aerial_tree_bookshelf,role,IV,crafted: bookshelf + aerial_tree_planks
-aerialhell:aerial_tree_chest,role,IV,crafted: chest + aerial_tree_planks
 aerialhell:aerial_tree_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:aerial_tree_composter,role,IV,crafted: composter + aerial_tree_planks
-aerialhell:aerial_tree_crafting_table,role,IV,crafted: crafting_table + aerial_tree_planks
 aerialhell:aerial_tree_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:aerial_tree_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:aerial_tree_sapling,role,IV,dye source: makes brown dye
-aerialhell:aerial_tree_vine_rope_spool,role,IV,crafted: string + aerial_tree_planks
-aerialhell:agility_totem,role,IV,crafted agility_totem: totem_of_undying + rabbit_foot + fluorite
-aerialhell:antidote_sword,role,IV,crafted antidote_sword: ruby_sword + fermented_spider_eye
-aerialhell:arsonist_shuriken,role,IV,"crafted, shaped from arsonist_ingot"
-aerialhell:axe_of_light,role,IV,crafted axe_of_light: volucite_axe + glowstone
-aerialhell:azurite_block,role,IV,"crafted, shaped from azurite_crystal"
-aerialhell:azurite_copper_pine_cone,role,IV,crafted azurite_copper_pine_cone: copper_pine_cone + azurite_crystal
-aerialhell:azurite_shuriken,role,IV,"crafted, shaped from azurite_crystal + sky_stick"
-aerialhell:bellflower,role,IV,dye source: makes green dye
-aerialhell:berserk_axe,role,IV,crafted berserk_axe: volucite_axe + blaze_powder
-aerialhell:black_rose,role,IV,dye source: makes black dye
-aerialhell:black_slippery_sand_glass,role,IV,"crafted, shaped from slippery_sand_glass + black_dye"
-aerialhell:black_slippery_sand_glass_pane,role,IV,"crafted, shaped from black_slippery_sand_glass"
 aerialhell:block_cracker,creative,IV,developer tool
 aerialhell:block_updater,creative,IV,developer tool
 aerialhell:blossoming_vines,role,IV,dye source: makes green dye
-aerialhell:blue_flower,role,IV,dye source: makes blue dye
-aerialhell:blue_meanie_cap,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:blue_meanie_cluster,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:blue_meanie_crop,role,IV,dye source: makes blue dye
-aerialhell:blue_meanie_spores,role,IV,compost: makes bone meal
-aerialhell:blue_slippery_sand_glass,role,IV,"crafted, shaped from slippery_sand_glass + blue_dye"
-aerialhell:blue_slippery_sand_glass_pane,role,IV,"crafted, shaped from blue_slippery_sand_glass"
-aerialhell:blue_solid_ether,unported,IV,sky block of Aerial Hell; it breaks down into fragments
-aerialhell:blue_solid_ether_fragment,role,IV,crafted blue_solid_ether_fragment x4: blue_solid_ether
-aerialhell:bluish_fern,role,IV,dye source: makes green dye
-aerialhell:bone_shadow_catacombs_bricks,role,IV,crafted bone_shadow_catacombs_bricks: light_shadow_catacombs_bricks + bone
 aerialhell:brambles,role,IV,dye source: makes gray dye
-aerialhell:broken_high_power_light_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
-aerialhell:broken_high_power_shadow_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
-aerialhell:broken_weak_light_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
-aerialhell:broken_weak_shadow_reactor,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:chained_god_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:chained_god_trophy,role,IV,drops from the chained_god boss (loot table); trades down into a gold block
-aerialhell:chiseled_aerial_tree_planks,role,IV,cut from aerial_tree_planks at the stonecutter
-aerialhell:chiseled_golden_beech_planks,role,IV,cut from golden_beech_planks at the stonecutter
 aerialhell:chiseled_golden_nether_bricks,role,IV,cut from golden_nether_bricks at the stonecutter
 aerialhell:chiseled_lunatic_stone,role,IV,cut from lunatic_stone at the stonecutter
 aerialhell:chiseled_mud_bricks,role,IV,cut from mud_bricks at the stonecutter
 aerialhell:chiseled_shadow_catacombs_bricks,role,IV,cut from shadow_catacombs_bricks at the stonecutter
-aerialhell:chiseled_smoky_quartz_block,role,IV,cut from smoky_quartz_block at the stonecutter
-aerialhell:chiseled_stellar_dirt,role,IV,cut from stellar_dirt at the stonecutter
 aerialhell:chiseled_stellar_grass_block,role,IV,cut from stellar_grass_block at the stonecutter
 aerialhell:chiseled_volucite_stone,role,IV,cut from volucite_stone at the stonecutter
-aerialhell:climbing_vine,role,IV,dye source: makes green dye
-aerialhell:cooked_phantom_meat,role,IV,smelted from phantom_meat
-aerialhell:cooked_turtle_meat,role,IV,smelted from turtle_meat
-aerialhell:copper_pine_barrel,role,IV,crafted: barrel + copper_pine_planks
-aerialhell:copper_pine_bookshelf,role,IV,crafted: bookshelf + copper_pine_planks
-aerialhell:copper_pine_chest,role,IV,crafted: chest + copper_pine_planks
 aerialhell:copper_pine_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:copper_pine_composter,role,IV,crafted: composter + copper_pine_planks
-aerialhell:copper_pine_cone,role,IV,crafted copper_pine_cone: copper_pine_leaves + copper_pine_leaves
-aerialhell:copper_pine_crafting_table,role,IV,crafted: crafting_table + copper_pine_planks
 aerialhell:copper_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:copper_pine_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:copper_pine_sapling,role,IV,dye source: makes brown dye
-aerialhell:copper_pine_vine_rope_spool,role,IV,crafted: string + copper_pine_planks
 aerialhell:cortinarius_cow_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:cortinarius_violaceus,role,IV,dye source: makes gray dye
-aerialhell:cortinarius_violaceus_piece,role,IV,crafted cortinarius_violaceus_piece: brown_mushroom + stellar_dirt
-aerialhell:cracked_light_golden_nether_bricks,role,IV,smelted from light_golden_nether_bricks
-aerialhell:cracked_light_lunatic_stone,role,IV,smelted from light_lunatic_stone
-aerialhell:cracked_light_mud_bricks,role,IV,smelted from light_mud_bricks
-aerialhell:cracked_light_shadow_catacombs_bricks,role,IV,smelted from light_shadow_catacombs_bricks
-aerialhell:cracked_light_volucite_stone,role,IV,smelted from light_volucite_stone
-aerialhell:crystal,role,IV,crafted crystal x2: crystal_bricks
-aerialhell:crystal_block,role,IV,"crafted, shaped from crystal"
 aerialhell:crystal_caterpillar_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:crystal_golem_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:crystal_slime_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:crystal_spider_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:crystallized_fire,role,IV,crafted crystallized_fire: blaze_powder + crystal
 aerialhell:crystallized_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:cursed_crystal_block,role,IV,"crafted, shaped from cursed_crystal"
-aerialhell:cursed_totem,role,IV,crafted cursed_totem: totem_of_undying + cursed_crystal
-aerialhell:cut_slippery_sand_stone,role,IV,smelts into glass
-aerialhell:dark_shadow_fruit,role,IV,compost: makes bone meal
 aerialhell:dead_roots,role,IV,dye source: makes gray dye
 aerialhell:dead_stellar_jungle_tree_log,role,IV,crafted dead_stellar_jungle_tree_log: stellar_jungle_tree_log + dead_bush
-aerialhell:diamond_shuriken,role,IV,"crafted, shaped from diamond + sky_stick"
 aerialhell:dimension_shatterer_projectile,technical,IV,helper block and projectile: data/diaithir_overworld_biomes/realms/aerialhell.json
-aerialhell:disloyal_sword,role,IV,crafted disloyal_sword: ruby_sword + rotten_flesh
 aerialhell:electro_spirit_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:enchanted_lapis_robinia_log,role,IV,crafted enchanted_lapis_robinia_log: lapis_robinia_log + lapis_lazuli
 aerialhell:evil_cow_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:eye_shadow_pine_log,role,IV,crafted eye_shadow_pine_log: shadow_pine_log + spider_eye
 aerialhell:fat_phantom_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:fire_spirit_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:fluorite,made,IV,smelted from its ore (role recipe on the ore)
-aerialhell:fluorite_block,role,IV,"crafted, shaped from fluorite"
-aerialhell:fluorite_ore,role,IV,smelts into fluorite
 aerialhell:flying_jellyfish_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:forest_caterpillar_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:forgotten_battle_trident,role,IV,crafted forgotten_battle_trident: trident + volucite_shard
-aerialhell:freezer,role,IV,"crafted, shaped from stellar_stone_bricks + packed_ice + stellar_furnace"
-aerialhell:frozen_aerial_berry,role,IV,thaws into aerial_berry in a furnace
 aerialhell:frozen_chicken,role,IV,thaws into chicken in a furnace
 aerialhell:frozen_glowing_stick_fruit,role,IV,thaws into glowing_stick_fruit in a furnace
-aerialhell:frozen_mutton,role,IV,thaws into mutton in a furnace
 aerialhell:frozen_phantom_meat,role,IV,thaws into phantom_meat in a furnace
-aerialhell:frozen_solid_ether_soup,role,IV,thaws into solid_ether_soup in a furnace
 aerialhell:frozen_turtle_meat,role,IV,thaws into turtle_meat in a furnace
 aerialhell:full_moon_flower,role,IV,dye source: makes green dye
-aerialhell:ganoderma_applanatum_piece,made,IV,smelted from its ore (role recipe on the ore)
-aerialhell:ghost_azurite_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:ghost_boat_barrel,role,IV,crafted: barrel + ghost_boat_planks
-aerialhell:ghost_boat_chest,role,IV,crafted: chest + ghost_boat_planks
-aerialhell:ghost_boat_crafting_table,role,IV,crafted: crafting_table + ghost_boat_planks
-aerialhell:ghost_boat_vine_rope_spool,role,IV,crafted: string + ghost_boat_planks
 aerialhell:ghost_boat_wool,role,IV,crafted: white_wool + ghost_boat_planks
-aerialhell:ghost_fluorite_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:ghost_gold_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:ghost_ruby_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:ghost_slime_ninja_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:ghost_slime_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:ghost_stellar_cobblestone,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:ghost_stellar_furnace,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:giant_cortinarius_violaceus_bark_stem,role,IV,dye source: makes gray dye
-aerialhell:giant_cortinarius_violaceus_cap_block,role,IV,dye source: makes gray dye
 aerialhell:giant_cortinarius_violaceus_light,role,IV,dye source: makes gray dye
-aerialhell:giant_cortinarius_violaceus_stem,role,IV,dye source: makes gray dye
-aerialhell:giant_ganoderma_applanatum_block,role,IV,ingredient: 1 make 4 ganoderma_applanatum_piece
-aerialhell:giant_root,role,IV,dye source: makes gray dye
 aerialhell:giant_root_shroom,role,IV,dye source: makes gray dye
-aerialhell:giant_verdigris_agaric_bark_stem,role,IV,dye source: makes gray dye
-aerialhell:giant_verdigris_agaric_cap_block,role,IV,dye source: makes gray dye
-aerialhell:giant_verdigris_agaric_stem,role,IV,dye source: makes gray dye
-aerialhell:glass_canon_sword,role,IV,crafted glass_canon_sword: ruby_sword + glass
 aerialhell:gliding_turtle_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:glouton_sword,role,IV,crafted glouton_sword: ruby_sword + bread
-aerialhell:glowing_boletus,role,IV,dye source: makes light_gray dye
 aerialhell:glowing_roots,role,IV,dye source: makes gray dye
 aerialhell:glowing_stellar_grass,role,IV,dye source: makes green dye
-aerialhell:glowing_stick_fruit,role,IV,compost: makes bone meal
 aerialhell:glowing_stick_fruit_vines,role,IV,dye source: makes green dye
-aerialhell:god_sword,role,IV,crafted god_sword: lunatic_sword + gold_block
-aerialhell:god_totem,role,IV,crafted god_totem: totem_of_undying + gold_block + lunatic_crystal
-aerialhell:gods_volucite_aerial_berry,role,IV,crafted: volucite_aerial_berry + gold_nugget
-aerialhell:gold_shuriken,role,IV,"crafted, shaped from gold_ingot + sky_stick"
-aerialhell:golden_beech_barrel,role,IV,crafted: barrel + golden_beech_planks
-aerialhell:golden_beech_bookshelf,role,IV,crafted: bookshelf + golden_beech_planks
-aerialhell:golden_beech_chest,role,IV,crafted: chest + golden_beech_planks
 aerialhell:golden_beech_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:golden_beech_composter,role,IV,crafted: composter + golden_beech_planks
-aerialhell:golden_beech_crafting_table,role,IV,crafted: crafting_table + golden_beech_planks
 aerialhell:golden_beech_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:golden_beech_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:golden_beech_sapling,role,IV,dye source: makes brown dye
-aerialhell:golden_beech_vine_rope_spool,role,IV,crafted: string + golden_beech_planks
-aerialhell:golden_nether_bookshelf,role,IV,crafted golden_nether_bookshelf: bookshelf + golden_nether_bricks
 aerialhell:golden_nether_chest,role,IV,crafted golden_nether_chest: chest + golden_nether_bricks
 aerialhell:golden_nether_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:golden_nether_meat_piece,role,IV,compost: makes bone meal
 aerialhell:golden_nether_prison_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:golden_nether_steak,role,IV,compost: makes bone meal
-aerialhell:golden_solid_ether,unported,IV,sky block of Aerial Hell; it breaks down into fragments
-aerialhell:golden_solid_ether_fragment,role,IV,crafted golden_solid_ether_fragment x4: golden_solid_ether
-aerialhell:gray_shroom_barrel,role,IV,crafted: barrel + gray_shroom_planks
-aerialhell:gray_shroom_bookshelf,role,IV,crafted: bookshelf + gray_shroom_planks
-aerialhell:gray_shroom_chest,role,IV,crafted: chest + gray_shroom_planks
-aerialhell:gray_shroom_composter,role,IV,crafted: composter + gray_shroom_planks
-aerialhell:gray_shroom_crafting_table,role,IV,crafted: crafting_table + gray_shroom_planks
-aerialhell:gray_shroom_vine_rope_spool,role,IV,crafted: string + gray_shroom_planks
-aerialhell:green_slippery_sand_glass,role,IV,"crafted, shaped from slippery_sand_glass + green_dye"
-aerialhell:green_slippery_sand_glass_pane,role,IV,"crafted, shaped from green_slippery_sand_glass"
-aerialhell:green_solid_ether,unported,IV,sky block of Aerial Hell; it breaks down into fragments
-aerialhell:green_solid_ether_fragment,role,IV,crafted green_solid_ether_fragment x4: green_solid_ether
-aerialhell:head_in_the_clouds_totem,role,IV,crafted head_in_the_clouds_totem: totem_of_undying + feather + fluorite
-aerialhell:health_boost_spear,role,IV,crafted health_boost_spear: volucite_spear + golden_apple
-aerialhell:health_boost_sword,role,IV,crafted health_boost_sword: volucite_sword + golden_apple
-aerialhell:heavy_axe,role,IV,crafted heavy_axe: volucite_axe + iron_block
-aerialhell:heavy_sword,role,IV,crafted heavy_sword: volucite_sword + iron_block
 aerialhell:hell_spider_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:hero_totem,role,IV,crafted hero_totem: totem_of_undying + emerald + fluorite
-aerialhell:high_power_light_reactor,role,IV,"crafted, shaped from volucite_shard + lunatic_crystal + weak_light_reactor"
-aerialhell:high_power_shadow_reactor,role,IV,"crafted, shaped from volucite_shard + shadow_crystal + weak_shadow_reactor"
 aerialhell:hollow_purple_shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:hollow_shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:hollow_shadow_pine_log,role,IV,cut from shadow_pine_log at the stonecutter
 aerialhell:ice_spirit_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:intangible_temporary_block,technical,IV,helper block and projectile: data/diaithir_overworld_biomes/realms/aerialhell.json
-aerialhell:iron_shuriken,role,IV,"crafted, shaped from iron_ingot + sky_stick"
 aerialhell:kodama_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:lapis_robinia_barrel,role,IV,crafted: barrel + lapis_robinia_planks
-aerialhell:lapis_robinia_bookshelf,role,IV,crafted: bookshelf + lapis_robinia_planks
-aerialhell:lapis_robinia_chest,role,IV,crafted: chest + lapis_robinia_planks
-aerialhell:lapis_robinia_composter,role,IV,crafted: composter + lapis_robinia_planks
-aerialhell:lapis_robinia_crafting_table,role,IV,crafted: crafting_table + lapis_robinia_planks
 aerialhell:lapis_robinia_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:lapis_robinia_sapling,role,IV,dye source: makes brown dye
-aerialhell:lapis_robinia_vine_rope_spool,role,IV,crafted: string + lapis_robinia_planks
 aerialhell:lazuli_roots,role,IV,dye source: makes gray dye
-aerialhell:light_golden_nether_bricks,role,IV,dye source: makes light_gray dye
-aerialhell:light_lunatic_stone,role,IV,dye source: makes gray dye
-aerialhell:light_mud_bricks,role,IV,crafted light_mud_bricks: mud_bricks + glowstone_dust
-aerialhell:light_shadow_catacombs_bricks,role,IV,dye source: makes gray dye
-aerialhell:light_volucite_stone,role,IV,crafted light_volucite_stone: volucite_stone + glowstone_dust
-aerialhell:lightning_shuriken,role,IV,"crafted, shaped from copper_ingot + sky_stick"
 aerialhell:lilith_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:lilith_trophy,role,IV,drops from the lilith boss (loot table); trades down into a gold block
 aerialhell:liquid_of_the_gods,role,IV,crafted liquid_of_the_gods: golden_solid_ether_fragment + gold_block
 aerialhell:lunar_priest_trophy,role,IV,drops from the lunatic_priest boss (loot table); trades down into a gold block
-aerialhell:lunatic_bookshelf,role,IV,crafted lunatic_bookshelf: bookshelf + light_lunatic_stone
-aerialhell:lunatic_chain,role,IV,crafted lunatic_chain: iron_chain + lunatic_crystal
 aerialhell:lunatic_chest,role,IV,crafted lunatic_chest: chest + light_lunatic_stone
-aerialhell:lunatic_crystal_block,role,IV,"crafted, shaped from lunatic_crystal"
-aerialhell:lunatic_crystal_shuriken,role,IV,"crafted, shaped from lunatic_crystal"
 aerialhell:lunatic_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:lunatic_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:lunatic_pillar,role,IV,cut from lunatic_stone at the stonecutter
-aerialhell:lunatic_pillar_top,role,IV,cut from lunatic_stone at the stonecutter
 aerialhell:lunatic_priest_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:magma_cube_pickaxe,role,IV,crafted magma_cube_pickaxe: magmatic_gel_pickaxe + magma_block
-aerialhell:magma_cube_shovel,role,IV,crafted magma_cube_shovel: magmatic_gel_shovel + magma_block
-aerialhell:magmatic_gel_shuriken,role,IV,"crafted, shaped from magmatic_gel"
-aerialhell:mud_bone,role,IV,crafted mud_bone: bone + stellar_dirt
-aerialhell:mud_bone_block,role,IV,"crafted, shaped from mud_bone"
-aerialhell:mud_bone_pile_block,role,IV,"crafted, shaped from mud_bone"
-aerialhell:mud_bookshelf,role,IV,crafted mud_bookshelf: bookshelf + mud_bricks
 aerialhell:mud_chest,role,IV,crafted mud_chest: chest + mud_bricks
 aerialhell:mud_cycle_mage_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:mud_cycle_mage_trophy,role,IV,drops from the mud_cycle_mage boss (loot table); trades down into a gold block
@@ -281,74 +124,20 @@ aerialhell:mud_spectral_cycle_mage_spawn_egg,creative,IV,spawn egg: creative and
 aerialhell:mud_spectral_golem_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:mud_spectral_soldier_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:mummy_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:netherian_king_sword,role,IV,crafted netherian_king_sword: magmatic_gel_sword + netherite_ingot
-aerialhell:netherite_shuriken,role,IV,"crafted, shaped from netherite_ingot"
-aerialhell:night_vision_totem,role,IV,crafted night_vision_totem: totem_of_undying + golden_carrot + fluorite
-aerialhell:ninja_master_sword,role,IV,crafted ninja_master_sword: volucite_sword + string
-aerialhell:ninja_sword,role,IV,crafted ninja_sword: ruby_sword + string
-aerialhell:obsidian_axe,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
-aerialhell:obsidian_boots,role,IV,"crafted, shaped from obsidian_shard"
-aerialhell:obsidian_chestplate,role,IV,"crafted, shaped from obsidian_shard"
-aerialhell:obsidian_helmet,role,IV,"crafted, shaped from obsidian_shard"
-aerialhell:obsidian_hoe,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
-aerialhell:obsidian_leggings,role,IV,"crafted, shaped from obsidian_shard"
-aerialhell:obsidian_pickaxe,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
-aerialhell:obsidian_shovel,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
-aerialhell:obsidian_shuriken,role,IV,"crafted, shaped from obsidian_shard"
 aerialhell:obsidian_spear,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
-aerialhell:obsidian_sword,role,IV,"crafted, shaped from obsidian_shard + sky_stick"
-aerialhell:oscillator,role,IV,"crafted, shaped from volucite_shard + ruby + stellar_furnace + stellar_stone_bricks"
 aerialhell:overheated_ruby,role,IV,smelted from ruby
-aerialhell:overheated_volucite,role,IV,smelted from volucite_shard
-aerialhell:petrified_aerial_tree_log,role,IV,crafted petrified_aerial_tree_log: aerial_tree_log + stellar_stone
-aerialhell:phantom_meat,role,IV,compost: makes bone meal
-aerialhell:phoenix_feather,role,IV,crafted phoenix_feather: feather + magmatic_gel
-aerialhell:polychrome_fern,role,IV,dye source: makes green dye
-aerialhell:purple_shadow_fruit,role,IV,compost: makes bone meal
 aerialhell:purple_shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:purple_shadow_pine_sapling,role,IV,dye source: makes purple dye
-aerialhell:purple_solid_ether,unported,IV,sky block of Aerial Hell; it breaks down into fragments
-aerialhell:purple_solid_ether_fragment,role,IV,crafted purple_solid_ether_fragment x4: purple_solid_ether
 aerialhell:purplish_stellar_grass,role,IV,dye source: makes green dye
-aerialhell:random_sword,role,IV,crafted random_sword: ruby_sword + emerald
-aerialhell:raw_azurite_crystal,role,IV,smelts into azurite_crystal
-aerialhell:raw_azurite_crystal_block,role,IV,"crafted, shaped from raw_azurite_crystal"
-aerialhell:raw_ruby,role,IV,smelts into ruby
-aerialhell:raw_ruby_block,role,IV,"crafted, shaped from raw_ruby"
-aerialhell:raw_volucite,role,IV,smelts into volucite_shard
-aerialhell:raw_volucite_block,role,IV,"crafted, shaped from raw_volucite"
-aerialhell:reaper_scythe,role,IV,crafted reaper_scythe: lunatic_hoe + wither_skeleton_skull
-aerialhell:red_slippery_sand_glass,role,IV,"crafted, shaped from slippery_sand_glass + red_dye"
-aerialhell:red_slippery_sand_glass_pane,role,IV,"crafted, shaped from red_slippery_sand_glass"
-aerialhell:regeneration_totem,role,IV,crafted regeneration_totem: totem_of_undying + golden_apple + fluorite
-aerialhell:roasted_aerial_berry,role,IV,crafted: aerial_berry + blaze_powder
-aerialhell:roof_light_lunatic_stone,role,IV,cut from light_lunatic_stone at the stonecutter
-aerialhell:roof_lunatic_stone,role,IV,smelts into stone
-aerialhell:rotten_leather,role,IV,crafted rotten_leather: leather + rotten_flesh + stellar_dirt
-aerialhell:ruby_aerial_berry,role,IV,compost: makes bone meal
-aerialhell:ruby_block,role,IV,"crafted, shaped from ruby"
-aerialhell:ruby_blowpipe,role,IV,"crafted, shaped from ruby_shard"
-aerialhell:ruby_blowpipe_arrow,role,IV,crafted: arrow + ruby_shard
-aerialhell:ruby_chain,role,IV,crafted ruby_chain: iron_chain + ruby
-aerialhell:ruby_door,role,IV,crafted: iron_door + ruby
-aerialhell:ruby_ore,role,IV,smelts into ruby
-aerialhell:ruby_resonator,role,IV,"crafted, shaped from ruby + sky_stick"
-aerialhell:ruby_shard,role,IV,crafted ruby_shard x4: ruby
-aerialhell:ruby_shuriken,role,IV,"crafted, shaped from ruby_shard"
-aerialhell:ruby_trapdoor,role,IV,crafted: iron_trapdoor + ruby
 aerialhell:sandy_sheep_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_aerial_tree_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_aerial_tree_log,role,IV,crafted shadow_aerial_tree_log: aerial_tree_log + ink_sac
 aerialhell:shadow_automaton_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_brambles,role,IV,dye source: makes gray dye
-aerialhell:shadow_catacombs_bookshelf,role,IV,crafted shadow_catacombs_bookshelf: bookshelf + light_shadow_catacombs_bricks
 aerialhell:shadow_catacombs_chest,role,IV,crafted shadow_catacombs_chest: chest + light_shadow_catacombs_bricks
 aerialhell:shadow_catacombs_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:shadow_catacombs_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:shadow_chain,role,IV,crafted shadow_chain: iron_chain + shadow_crystal
 aerialhell:shadow_copper_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_copper_pine_log,role,IV,crafted shadow_copper_pine_log: copper_pine_log + ink_sac
-aerialhell:shadow_crystal_block,role,IV,"crafted, shaped from shadow_crystal"
 aerialhell:shadow_flying_skull_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_glowing_roots,role,IV,dye source: makes light_gray dye
 aerialhell:shadow_golden_beech_leaves,role,IV,ingredient: 4 make 1 stick
@@ -358,98 +147,38 @@ aerialhell:shadow_grass_ball,role,IV,dye source: makes green dye
 aerialhell:shadow_grass_block,role,IV,dye source: makes light_gray dye
 aerialhell:shadow_lapis_robinia_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_lapis_robinia_log,role,IV,crafted shadow_lapis_robinia_log: lapis_robinia_log + ink_sac
-aerialhell:shadow_pine_barrel,role,IV,crafted: barrel + shadow_pine_planks
 aerialhell:shadow_pine_barrel_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:shadow_pine_bookshelf,role,IV,crafted: bookshelf + shadow_pine_planks
-aerialhell:shadow_pine_chest,role,IV,crafted: chest + shadow_pine_planks
-aerialhell:shadow_pine_composter,role,IV,crafted: composter + shadow_pine_planks
-aerialhell:shadow_pine_crafting_table,role,IV,crafted: crafting_table + shadow_pine_planks
 aerialhell:shadow_pine_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_pine_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:shadow_pine_sapling,role,IV,dye source: makes brown dye
-aerialhell:shadow_pine_vine_rope_spool,role,IV,crafted: string + shadow_pine_planks
-aerialhell:shadow_shard,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
-aerialhell:shadow_spider_eye,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:shadow_spider_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shadow_stellar_jungle_tree_leaves,role,IV,ingredient: 4 make 1 stick
 aerialhell:shadow_stellar_jungle_tree_log,role,IV,crafted shadow_stellar_jungle_tree_log: stellar_jungle_tree_log + ink_sac
 aerialhell:shadow_stone,role,IV,smelts into stone
-aerialhell:shadow_totem,role,IV,crafted shadow_totem: totem_of_undying + shadow_crystal
 aerialhell:shadow_troll_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:shroomboom_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:skull_shadow_catacombs_bricks,role,IV,dye source: makes gray dye
-aerialhell:sky_cactus,role,IV,dye source: makes gray dye
-aerialhell:sky_cactus_fiber,role,IV,compost: makes bone meal
-aerialhell:sky_cactus_fiber_barrel,role,IV,crafted: barrel + sky_cactus_fiber_planks
-aerialhell:sky_cactus_fiber_bookshelf,role,IV,crafted: bookshelf + sky_cactus_fiber_planks
-aerialhell:sky_cactus_fiber_chest,role,IV,crafted: chest + sky_cactus_fiber_planks
 aerialhell:sky_cactus_fiber_chest_mimic,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:sky_cactus_fiber_composter,role,IV,crafted: composter + sky_cactus_fiber_planks
-aerialhell:sky_cactus_fiber_crafting_table,role,IV,crafted: crafting_table + sky_cactus_fiber_planks
 aerialhell:sky_cactus_fiber_mimic_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:sky_cactus_fiber_vine_rope_spool,role,IV,crafted: string + sky_cactus_fiber_planks
-aerialhell:sky_stick,role,IV,"crafted, shaped from aerial_tree_planks"
-aerialhell:sky_wood_axe,role,IV,"crafted, shaped from aerial_tree_planks + sky_stick"
-aerialhell:sky_wood_hoe,role,IV,"crafted, shaped from aerial_tree_planks + sky_stick"
-aerialhell:sky_wood_pickaxe,role,IV,"crafted, shaped from aerial_tree_planks + sky_stick"
-aerialhell:sky_wood_shovel,role,IV,"crafted, shaped from aerial_tree_planks + sky_stick"
-aerialhell:sky_wood_spear,role,IV,"crafted, shaped from aerial_tree_planks + sky_stick"
-aerialhell:sky_wood_sword,role,IV,"crafted, shaped from aerial_tree_planks + sky_stick"
 aerialhell:slime_ninja_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:slime_pirate_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:slippery_sand,role,IV,cut from slippery_sand_stone at the stonecutter
-aerialhell:slippery_sand_glass,role,IV,smelted from slippery_sand
-aerialhell:slippery_sand_glass_pane,role,IV,"crafted, shaped from slippery_sand_glass"
-aerialhell:smoky_quartz,made,IV,smelted from its ore (role recipe on the ore)
-aerialhell:smoky_quartz_bricks,role,IV,ingredient: 1 make 1 amethyst_shard
-aerialhell:smoky_quartz_ore,role,IV,smelts into smoky_quartz
-aerialhell:smoky_quartz_pillar,role,IV,cut from smoky_quartz_block at the stonecutter
-aerialhell:solid_ether_soup,role,IV,compost: makes bone meal
-aerialhell:speed_ii_totem,role,IV,crafted speed_ii_totem: speed_totem + redstone_block + fluorite
-aerialhell:speed_totem,role,IV,crafted speed_totem: totem_of_undying + sugar + fluorite
 aerialhell:stellar_boar_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:stellar_bread,role,IV,compost: makes bone meal
 aerialhell:stellar_chicken_spawn_egg,creative,IV,spawn egg: creative and command item
 aerialhell:stellar_clay,role,IV,crafted stellar_clay: clay_ball + stellar_dirt
 aerialhell:stellar_clovers,role,IV,dye source: makes gray dye
-aerialhell:stellar_coarse_dirt,role,IV,"crafted, shaped from stellar_dirt + gravel"
 aerialhell:stellar_crystal_podzol,role,IV,crafted stellar_crystal_podzol: stellar_dirt + crystal
 aerialhell:stellar_dead_bush,role,IV,dye source: makes green dye
-aerialhell:stellar_dirt,role,IV,ingredient: 1 make 1 dirt
 aerialhell:stellar_dirt_path,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:stellar_egg,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:stellar_ent_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:stellar_fern,role,IV,dye source: makes green dye
-aerialhell:stellar_furnace,role,IV,"crafted, shaped from stellar_cobblestone"
-aerialhell:stellar_grass,role,IV,dye source: makes green dye
 aerialhell:stellar_grass_ball,role,IV,dye source: makes green dye
 aerialhell:stellar_grass_block,role,IV,dye source: makes gray dye
-aerialhell:stellar_jungle_tree_barrel,role,IV,crafted: barrel + stellar_jungle_tree_planks
-aerialhell:stellar_jungle_tree_bookshelf,role,IV,crafted: bookshelf + stellar_jungle_tree_planks
-aerialhell:stellar_jungle_tree_chest,role,IV,crafted: chest + stellar_jungle_tree_planks
-aerialhell:stellar_jungle_tree_composter,role,IV,crafted: composter + stellar_jungle_tree_planks
-aerialhell:stellar_jungle_tree_crafting_table,role,IV,crafted: crafting_table + stellar_jungle_tree_planks
 aerialhell:stellar_jungle_tree_leaves,role,IV,ingredient: 4 make 1 stick
-aerialhell:stellar_jungle_tree_sapling,role,IV,dye source: makes brown dye
-aerialhell:stellar_jungle_tree_vine_rope_spool,role,IV,crafted: string + stellar_jungle_tree_planks
-aerialhell:stellar_lighter,role,IV,crafted stellar_lighter: stellar_stone_crystal + iron_ingot
 aerialhell:stellar_podzol,role,IV,crafted stellar_podzol: stellar_dirt + stellar_fern
 aerialhell:stellar_roots,role,IV,dye source: makes gray dye
 aerialhell:stellar_stone_automaton_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:stellar_stone_breaker,role,IV,"crafted, shaped from stellar_stone_crystal + sky_stick"
-aerialhell:stellar_stone_crystal_block,role,IV,"crafted, shaped from stellar_stone_crystal"
-aerialhell:stellar_sugar_cane,role,IV,crafted stellar_sugar_cane: sugar_cane + stellar_dirt
 aerialhell:stellar_tall_fern,role,IV,dye source: makes green dye
 aerialhell:stellar_tall_grass,role,IV,dye source: makes green dye
 aerialhell:stellar_very_tall_grass,role,IV,dye source: makes green dye
-aerialhell:stellar_wheat,role,IV,crafted stellar_wheat: wheat + stellar_dirt
-aerialhell:stellar_wheat_seeds,role,IV,compost: makes bone meal
-aerialhell:stripped_giant_cortinarius_violaceus_bark_stem,role,IV,crafted: giant_cortinarius_violaceus_bark_stem + flint
-aerialhell:stripped_giant_cortinarius_violaceus_stem,role,IV,crafted: giant_cortinarius_violaceus_stem + flint
-aerialhell:stripped_giant_verdigris_agaric_bark_stem,role,IV,crafted: giant_verdigris_agaric_bark_stem + flint
-aerialhell:stripped_giant_verdigris_agaric_stem,role,IV,crafted: giant_verdigris_agaric_stem + flint
 aerialhell:structure_void_placer,worldgen,IV,placed by the mod and drops nothing: no block loot entry
-aerialhell:sword_of_light,role,IV,crafted sword_of_light: volucite_sword + glowstone
 aerialhell:tall_bluish_fern,role,IV,dye source: makes green dye
 aerialhell:tall_glowing_boletus,role,IV,dye source: makes gray dye
 aerialhell:tall_polychrome_fern,role,IV,dye source: makes green dye
@@ -461,51 +190,16 @@ aerialhell:trapped_light_lunatic_stone,technical,IV,"dungeon fixture (spawner co
 aerialhell:trapped_light_mud_bricks,worldgen,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:trapped_lunatic_stone,worldgen,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:trapped_mud_bricks,worldgen,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
-aerialhell:turtle_meat,role,IV,compost: makes bone meal
-aerialhell:venomous_snake_skin,unported,IV,"ruin, mob drop or growth of an Aerial Hell structure or creature that does not generate yet"
 aerialhell:venomous_snake_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:verdigris_agaric,role,IV,dye source: makes gray dye
 aerialhell:verdigris_zombie_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:vibrant_aerial_berry,role,IV,crafted: aerial_berry + volucite_shard
 aerialhell:vibrant_aerial_berry_bush,role,IV,crafted: aerial_berry_bush + volucite_shard
-aerialhell:vibrant_aerial_berry_seeds,role,IV,crafted: aerial_berry_seeds + volucite_shard
-aerialhell:vibrant_chicken,role,IV,crafted: chicken + volucite_shard
 aerialhell:vibrant_glowing_stick_fruit,role,IV,crafted: glowing_stick_fruit + volucite_shard
-aerialhell:vibrant_golden_nether_steak,role,IV,crafted: golden_nether_steak + volucite_shard
-aerialhell:vibrant_phantom_meat,role,IV,crafted: phantom_meat + volucite_shard
-aerialhell:vibrant_sky_cactus,role,IV,crafted: sky_cactus + volucite_shard
-aerialhell:vibrant_sky_cactus_fiber,role,IV,crafted: sky_cactus_fiber + volucite_shard
-aerialhell:vibrant_solid_ether_soup,role,IV,crafted: solid_ether_soup + volucite_shard
 aerialhell:vibrant_turtle_meat,role,IV,crafted: turtle_meat + volucite_shard
-aerialhell:vine_blossom,role,IV,crafted vine_blossom: vine + blue_flower
-aerialhell:volucite_aerial_berry,role,IV,compost: makes bone meal
-aerialhell:volucite_axe,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_block,role,IV,"crafted, shaped from volucite_shard"
-aerialhell:volucite_blowpipe,role,IV,"crafted, shaped from volucite_shard"
-aerialhell:volucite_blowpipe_arrow,role,IV,crafted: arrow + volucite_shard
-aerialhell:volucite_bookshelf,role,IV,crafted: bookshelf + volucite_block
-aerialhell:volucite_boots,role,IV,"crafted, shaped from volucite_shard"
-aerialhell:volucite_chain,role,IV,crafted volucite_chain: iron_chain + volucite_shard
 aerialhell:volucite_chest,role,IV,crafted: chest + volucite_block
-aerialhell:volucite_chestplate,role,IV,"crafted, shaped from volucite_shard"
 aerialhell:volucite_dungeon_core,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:volucite_glyph_block,technical,IV,"dungeon fixture (spawner core, glyph, trap, mimic or false block): a structure places it, nobody builds it"
 aerialhell:volucite_golem_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:volucite_helmet,role,IV,"crafted, shaped from volucite_shard"
-aerialhell:volucite_hoe,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_leggings,role,IV,"crafted, shaped from volucite_shard"
-aerialhell:volucite_pickaxe,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_resonator,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_shovel,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_shuriken,role,IV,"crafted, shaped from volucite_shard"
-aerialhell:volucite_spear,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_sword,role,IV,"crafted, shaped from volucite_shard + sky_stick"
-aerialhell:volucite_vibrant,role,IV,crafted volucite_vibrant: volucite_shard + glowstone_dust
 aerialhell:volucite_warden_spawn_egg,creative,IV,spawn egg: creative and command item
-aerialhell:weak_light_reactor,role,IV,"crafted, shaped from stellar_stone_bricks + ruby + fluorite"
-aerialhell:weak_shadow_reactor,role,IV,"crafted, shaped from light_shadow_catacombs_bricks + ruby + shadow_crystal"
-aerialhell:white_solid_ether,unported,IV,sky block of Aerial Hell; it breaks down into fragments
-aerialhell:white_solid_ether_fragment,role,IV,crafted white_solid_ether_fragment x4: white_solid_ether
 aerialhell:worm_spawn_egg,creative,IV,spawn egg: creative and command item
 aether_ii:abandoned_bag,unported,IV,ruin furnishing or mob drop of an Aether structure
 aether_ii:aechor_plant_spawn_egg,creative,I,spawn egg: creative and command item

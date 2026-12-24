@@ -14,6 +14,12 @@ NOT_ITEMS = re.compile(r'paradise_lost:(potted_\w+|palace_door|blackcurrant_bush
                        r'eternal_starlight:(potted_\w+|abyssal_kelp|berries_vines|cave_moss_vein|hanging_sacred_lanternvine)')
 
 
+# the block state properties each kind of placeholder realm block really has
+PROPS = {'slab': {'type'}, 'stairs': {'facing', 'half', 'shape'}, 'door': {'facing', 'half', 'hinge', 'open', 'powered'},
+         'trapdoor': {'facing', 'half', 'open', 'powered'}, 'pillar': {'axis'}, 'gate': {'facing', 'open', 'powered'},
+         'button': {'face', 'facing', 'powered'}, 'plate': {'powered'}, 'leaves': {'distance', 'persistent'}}
+
+
 class Ages:
     """Age index of an item: the pack's table, then the F11 rows, then namespace defaults, else Age I."""
     def __init__(self, repo, kubejs, jarset):
@@ -89,9 +95,17 @@ def alternatives(x, tags, seen=()):
 
 
 def trim(cells):
+    """Cut the empty edges, as the game does; a gap inside the shape (boots) stays."""
     rows = [r for r in range(len(cells)) if any(cells[r])]
     cols = [c for c in range(len(cells[0])) if any(r[c] for r in cells)] if cells else []
-    return tuple(tuple(cells[r][c] for c in cols) for r in rows)
+    if not rows:
+        return ()
+    return tuple(tuple(row[cols[0]:cols[-1] + 1]) for row in cells[rows[0]:rows[-1] + 1])
+
+
+def _cell(x):
+    """One slot: an item id, or the set of ids a tag or list accepts."""
+    return x if isinstance(x, (set, type(None))) else {x}
 
 
 class Grid:
@@ -126,7 +140,7 @@ class Grid:
 
         def place(k, seen):
             for s, alt in enumerate(slots):
-                if ins[k] in alt and s not in seen:
+                if _cell(ins[k]) & alt and s not in seen:
                     seen.add(s)
                     if s not in owner or place(owner[s], seen):
                         owner[s] = k
@@ -139,7 +153,7 @@ class Grid:
         return any(self._matches(ins, slots) for slots in self.less[len(ins)])
 
     def add_shapeless(self, ins):
-        self.less[len(ins)].append([{x} for x in ins])
+        self.less[len(ins)].append([_cell(x) for x in ins])
 
     def _cells(self, pattern, key):
         w = max(map(len, pattern))
@@ -149,13 +163,13 @@ class Grid:
         g = self._cells(pattern, key)
         for other in self.shape[(len(g), len(g[0]))]:
             for o in (other, tuple(r[::-1] for r in other)):
-                if all((a is None) == (b is None) and (a is None or a in b) for r, s in zip(g, o) for a, b in zip(r, s)):
+                if all((a is None) == (b is None) and (a is None or _cell(a) & b) for r, s in zip(g, o) for a, b in zip(r, s)):
                     return True
         return False
 
     def add_shaped(self, pattern, key):
         g = self._cells(pattern, key)
-        g = tuple(tuple({c} if c else None for c in r) for r in g)
+        g = tuple(tuple(_cell(c) for c in r) for r in g)
         self.shape[(len(g), len(g[0]))].append(g)
         slots = [c for r in g for c in r if c]
         self.less[len(slots)].append(slots)

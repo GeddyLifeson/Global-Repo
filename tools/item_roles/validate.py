@@ -1,6 +1,6 @@
 # validate.py: check the generated role recipes and count what is still orphaned.
 # python validate.py jarset.json <pack>/kubejs <plans dir>   (exit 1 on any failure)
-import collections, csv, json, os, sys
+import collections, csv, glob, json, os, sys
 import measure
 from common import Ages, Grid, NOT_ITEMS, alternatives, tag_table
 
@@ -52,7 +52,7 @@ for target, j in new.items():
     if out != target and target not in need:
         errors['role'].append(f'{target}: recipe neither makes nor consumes it')
 
-# the boss loot tables that now drop a trophy
+# entity loot tables: every item known, and no boss drops a trophy of an earlier Age than its own
 tables = 0
 for ns in ('aerialhell', 'stellaris'):
     folder = os.path.join(KUBEJS, 'data', ns, 'loot_table', 'entities')
@@ -63,8 +63,8 @@ for ns in ('aerialhell', 'stellaris'):
         except ValueError as e:
             errors['json'].append(f'{f}: {e}')
             continue
-        tables += 1
-        for n in names - set(items):
+        tables += any(n.endswith('_trophy') for n in names)
+        for n in names - set(items) - {'#' + t for t in tags if tags[t]}:
             errors['missing id'].append(f'{ns}/{f}: {n}')
         for n in names:
             if n in items and n.endswith('_trophy') and ages.of(n) < ages.of(ns + ':' + f[:-5] + '_spawn_egg'):
@@ -118,8 +118,11 @@ def edges(j):
             total[i] += n
     for ids, m in stacks(j.get('result') or j.get('results') or j.get('output') or j.get('outputs')):
         for o in ids:
+            # an input that is also the result is a catalyst: only what it adds comes from the other inputs
+            made = m - total.get(o, 0)
             for i, n in total.items():
-                yield i, o, m / n
+                if i != o and made > 0:
+                    yield i, o, made / n
 
 
 graph = collections.defaultdict(dict)
@@ -187,11 +190,15 @@ for (ns, kind, path), (src, j) in parsed.items():
 hell = realms['aerialhell']['blocks']
 errors['worldgen'] += [f'aerialhell:{b["id"]}: nothing generates it' for b in hell
                        if b['id'].endswith('_ore') and 'aerialhell:' + b['id'] not in ores]
-with open(os.path.join(KUBEJS, 'data', 'minecraft', 'tags', 'block', 'mineable', 'pickaxe.json'), encoding='utf-8') as h:
-    picked = set(json.load(h)['values'])
+tagged = {}
+for f in glob.glob(os.path.join(KUBEJS, 'data', 'minecraft', 'tags', 'block', 'mineable', '*.json')):
+    with open(f, encoding='utf-8') as h:
+        tagged[os.path.basename(f)[:-5]] = {v if isinstance(v, str) else v['id'] for v in json.load(h)['values']}
+picked = tagged['pickaxe']
 need = {'aerialhell:' + b['id'] for b in hell if b['mat'] in ('stone', 'metal', 'ore')}
 errors['worldgen'] += [f'{i}: drops nothing, not in mineable/pickaxe' for i in sorted(need - picked)]
-errors['worldgen'] += [f'mineable/pickaxe: {i} is not a registered block' for i in sorted(picked) if not registered(i)]
+errors['worldgen'] += [f'mineable/{t}: {i} is not a registered block'
+                       for t, ids in tagged.items() for i in sorted(ids) if not registered(i)]
 
 # the overridden noise settings are the mod's own, minus the bedrock roof
 key = 'data/aerialhell/worldgen/noise_settings/aerial_hell.json'
@@ -201,20 +208,45 @@ rules[:] = [r for r in rules if 'minecraft:bedrock_roof' not in json.dumps(r)]
 if parsed['aerialhell', 'worldgen', 'noise_settings/aerial_hell'][1] != original:
     errors['worldgen'].append('noise_settings/aerial_hell differs from the mod beyond the bedrock roof: redo the override')
 
-# the hand-written recipes: known ids, and no grid or furnace input that another recipe already takes
+# Aerial Hell's recipes under kubejs: known ids, and no grid or furnace input that another recipe already takes
 mine = {k: j for k, (src, j) in parsed.items() if k[1] == 'recipe' and src.startswith('kubejs/data/aerialhell/')}
 grid = Grid({k: v for k, v in parsed.items() if k not in mine})
+# the best ratio other recipes already give: a copy of one of them adds no new loop
+known = collections.Counter()
+for k, (_, j) in parsed.items():
+    if k[1] == 'recipe' and k not in mine and isinstance(j, dict):
+        for i, o, r in edges(j):
+            known[i, o] = max(known[i, o], r)
 for (ns, _, path), j in sorted(mine.items()):
-    ins = list(j['key'].values()) if 'key' in j else j.get('ingredients') or [j['ingredient']]
-    bad = [i for i in [*ins, j['result']['id']] if not (alternatives(i, tags) if i.startswith('#') else i in items)]
+    ins = list(j['key'].values()) if 'key' in j else j.get('ingredients') or [
+        j[k] for k in ('ingredient', 'template', 'base', 'addition') if k in j]
+    bad = [i for i in [*ins, j['result']['id']] if not alternatives(i, tags) or not alternatives(i, tags) <= set(items)]
     if bad:
         errors['worldgen'].append(f'{ns}:{path}: unknown {bad}')
-    elif j['type'] == 'minecraft:crafting_shaped':
-        if grid.clash_shaped(j['pattern'], j['key']):
+        continue
+    slots = [alternatives(i, tags) for i in ins]
+    if j['type'] == 'minecraft:crafting_shaped':
+        key = {k: alternatives(v, tags) for k, v in j['key'].items()}
+        if grid.clash_shaped(j['pattern'], key):
             errors['clash'].append(f'{ns}:{path}')
+        grid.add_shaped(j['pattern'], key)
+    elif j['type'] == 'minecraft:crafting_shapeless':
+        if grid.clash_shapeless(slots):
+            errors['clash'].append(f'{ns}:{path}')
+        grid.add_shapeless(slots)
     elif j['type'] == 'minecraft:smelting':
-        taken = alternatives(j['ingredient'], tags) if j['ingredient'].startswith('#') else [j['ingredient']]
-        errors['clash'] += [f'{ns}:{path}' for i in taken if i in grid.smelted]
+        if slots[0] & grid.smelted:
+            errors['clash'].append(f'{ns}:{path}')
+        grid.smelted |= slots[0]
+    elif j['type'] not in ('minecraft:blasting', 'minecraft:stonecutting', 'minecraft:smithing_transform'):
+        errors['type'].append(f'{ns}:{path}: {j["type"]}')
+    need = collections.Counter(j['key'][c] for row in j['pattern'] for c in row if c != ' ') if 'pattern' in j else \
+        collections.Counter(i for i in ins if isinstance(i, str))
+    for i, c in need.items():
+        if isinstance(i, str) and not i.startswith('#') and i != j['result']['id']:
+            gain = j['result'].get('count', 1) / c * best(j['result']['id'], i)
+            if gain > 1.0001 and j['result'].get('count', 1) / c > known[i, j['result']['id']] * 1.0001:
+                errors['gain loop'].append(f'{ns}:{path}: {i} returns x{gain:.2f}')
 print('hand-written features', features, '| ore blocks generated', len(ores), '| hand-written recipes', len(mine))
 
 with open(os.path.join(PLANS, 'ITEM_ROLES_CLOSE.csv'), encoding='utf-8', newline='') as h:
